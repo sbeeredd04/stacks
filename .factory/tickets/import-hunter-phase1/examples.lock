@@ -1,0 +1,11 @@
+{
+  "files": {
+    "examples/accept-categories-and-validate.sh": "48ebd5b594feac8bfd0d0197ab537df038b0a5e38380aea80f40b09ecd1f061d",
+    "examples/accept-fifty-unique.sh": "106f000cfa9760ddf9c7f2d087a2e0aa0e5368bdfb247fa7d05d195f5cfb5f8a",
+    "examples/accept-picks-hidden.sh": "b3fab2364ef46ac2a4994a4229f7382a8c3cd828aad6e389c817a7700ca7535e",
+    "examples/accept-seeds-superseded.sh": "e081f2fc4f39279f272cf3ef1a85b95db084f2965bb9bdefb2b22b6e6bc5f324",
+    "examples/lib.sh": "2017ca8e8151f72dae3e2b0e91e2a5b611914c7e1a8b19a7798198b8bbadf9e6",
+    "examples/reject-duplicate-url.sh": "9cf12bdb3903c859c0572518b2f3cc027febe94057f152cfe20b091c052a025f"
+  },
+  "schema": 1
+}
