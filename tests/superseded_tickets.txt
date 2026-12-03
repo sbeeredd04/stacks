@@ -1,0 +1,2 @@
+# Tickets whose frozen examples describe a replaced design. Their run record is done, not closed, so list them here.
+entry-schema-validation
