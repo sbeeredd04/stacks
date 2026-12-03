@@ -6,7 +6,7 @@ An evidence ledger of agentic dev workflow stacks, skills and tools. It records 
 
 > Seed entries are unreviewed drafts: nobody except the person who drafted them has checked them. They are marked `seed` and stay marked until a reviewer signs an entry.
 
-This ledger is maintained by sbeeredd04, who also authors Software Factory. An entry for an author's own project is marked `author-entry`, kept unranked and cannot be promoted by the maintainer.
+This ledger is maintained by sbeeredd04, who also authors Software Factory. An entry for an author's own project is marked `author-entry`, kept unranked and cannot be promoted by the maintainer. See [DISCLOSURES.md](DISCLOSURES.md); to add or dispute an entry, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## How to read this ledger
 

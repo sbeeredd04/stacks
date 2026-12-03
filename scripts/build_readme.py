@@ -173,7 +173,8 @@ def render_intro(ctx: Ctx) -> str:
                 "checked them. They are marked `seed` and stay marked until a reviewer signs an entry.", ""]
     out += [f"This ledger is maintained by {site['maintainer']}, who also authors Software Factory. "
             "An entry for an author's own project is marked `author-entry`, kept unranked and cannot be "
-            "promoted by the maintainer.", ""]
+            "promoted by the maintainer. See [DISCLOSURES.md](DISCLOSURES.md); to add or dispute an entry, "
+            "see [CONTRIBUTING.md](CONTRIBUTING.md).", ""]
     out += ["## How to read this ledger", "",
             "- Entries are grouped by category. Inside a category the order is evidence tier "
             "(E3, then E2, E1, E0), then the number of `●` cells, then name. Stars, last commit, "

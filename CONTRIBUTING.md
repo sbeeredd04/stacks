@@ -1,0 +1,50 @@
+# Contributing to Stacks Ledger
+
+The repository is [sbeeredd04/stacks](https://github.com/sbeeredd04/stacks). The ledger records
+what projects have published, with a link per cell. It has no composite score. Everyone,
+including the maintainer, follows the same rules; see [DISCLOSURES.md](DISCLOSURES.md).
+
+## Add an entry
+
+1. Pick a slug (lower-case, dashes) and copy a similar file in `entries/` to `entries/<slug>.yaml`.
+2. Fill every required field. Fields are defined in `schema/entry.schema.json`, values in
+   `data/taxonomy.yaml`. Leave `repo_facts` as null: the refresh script fills it from the API.
+3. Score ledger cells L1 to L8 only from sources you link. Use `?` for anything you did not check.
+   A `●` needs a link to a published measurement.
+4. Run the gate: `bash scripts/check.sh` (`--offline` skips the network link check).
+5. Regenerate the README: `python3 scripts/build_readme.py`. Never edit README.md by hand.
+6. Open a pull request. A new entry starts as a seed until a reviewer who is not the author signs it.
+
+Setup: `python3 -m venv .venv && . .venv/bin/activate && pip install -r requirements.txt`.
+
+## The evidence bar
+
+- `E3` reproduced by an independent party on a shared harness; `E2` the project published its own
+  measured evaluation with method and caveats, signed by a reviewer who checked the bar;
+  `E1` a lab, mechanism, anecdotes or others' papers, no verified headline result;
+  `E0` no measurement found in the sources checked. `E0` is not a claim that none exist.
+- Stars, recency and popularity are shown but never rank anything.
+- The validator enforces these rules: `python3 scripts/validate.py --as-of YYYY-MM-DD entries`.
+
+## Correct or dispute an entry
+
+Open an issue or pull request with the source. If a source contradicts a claim, add it as
+evidence with `finding: contradicts`; the entry is then shown as **Contested** with neutral
+wording and the sources listed. A contested entry keeps its tier until the evidence changes it.
+
+## Author entries
+
+If you author the project you add, set `disclosures: [author-entry]`, tier NR and `self_scored`
+on every cell. It is listed unranked. A non-author reviewer may promote it once published numbers exist.
+
+## Commands
+
+| Command | What it does |
+|---|---|
+| `bash scripts/check.sh` | the whole gate: self-test, tests, validator, README freshness, links |
+| `python3 scripts/build_readme.py [--check]` | render README.md, or fail if it is stale |
+| `python3 scripts/validate.py --as-of DATE entries` | schema, taxonomy and duplicate checks |
+| `python3 scripts/check_links.py [--offline]` | dead-link check |
+| `python3 scripts/refresh.py` | refresh stars, last commit and archived (token via `GITHUB_TOKEN`) |
+
+No tokens or secrets belong in any file in this repository.
