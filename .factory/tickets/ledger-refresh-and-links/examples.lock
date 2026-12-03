@@ -1,0 +1,20 @@
+{
+  "files": {
+    "examples/accept-check-gate-passes.sh": "cabcca624ac8598e8ee5827584e76649eba43af72aac7aabc660d92ba1178cdb",
+    "examples/accept-links-offline.sh": "4388e932e1525bc6f43185ff8fa05be1cb7a9b09489452ea36c1d958c36416e9",
+    "examples/accept-links-ok.sh": "7c4a3649fb4c369dbd1567a7a9892401126cbcfb104538f98deb9a5a73efe10d",
+    "examples/accept-links-rate-limited.sh": "cb453023abe257c03601ccd1b0b5c83e08b57acea94e489152694c3fe1e422c5",
+    "examples/accept-links-skip-unpublished.sh": "1f0f4dfdaeb153abbecbe1411e1642a58a9636807e5aa8cf2795cda4fcd6ec96",
+    "examples/accept-refresh-fills.sh": "145d80969334cdcb9aa2fd1f9e2ce18cbfc07966fb14be7f80f2f8f9e6e5096a",
+    "examples/accept-refresh-only-repo-facts.sh": "e002b1242d286a1840098be128f0e8af2fb8d2fb6073bbc72d20bc90f76d38cf",
+    "examples/accept-refresh-parent-scope.sh": "928ec92cbbc25a7f83f97eb88297202f6803f566e5978b7c9fb5a2cb54e570cf",
+    "examples/accept-refresh-skips-non-github.sh": "1c9a64453894f67b15769a063708e567f4fe84d530b2640ee87c2845ceeb2680",
+    "examples/accept-token-never-leaks.sh": "b62436064ec60e1b8f5a7966e892ed64742b0cec9013c13e8626a2b52209770b",
+    "examples/fakeserver.py": "79637f01aa09c74f90ceb360a3a35fff343b5a411366730f504f34edf2e5fcf9",
+    "examples/lib.sh": "bb7f6a0dcf608fefcd6a40e517ec2d2ee4ae8b09a27e4bd12f91404cbb29bb1c",
+    "examples/reject-check-gate-fails-on-stale-readme.sh": "2e61e09bd544e72e5d03364be96891c1d160e0168a1ae0f5a542b0bcbaaf3dd4",
+    "examples/reject-links-404.sh": "33ca516f195a0df4e2b69fefce104d81327ece904c9364464a1c77d5d698137b",
+    "examples/reject-refresh-api-error.sh": "cf876ec4e86084c4ac04418e9de494b75fe004309996db78d8e326102a03538a"
+  },
+  "schema": 1
+}
