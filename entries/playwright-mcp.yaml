@@ -1,0 +1,98 @@
+# Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
+schema_version: 1
+taxonomy_version: 1
+slug: playwright-mcp
+name: Playwright MCP
+category: mcp-server
+one_line: MCP server that lets agents drive a browser through Playwright accessibility snapshots
+url: https://github.com/microsoft/playwright-mcp
+repo: https://github.com/microsoft/playwright-mcp
+author: Microsoft
+maintainer_handles: []
+license: Apache-2.0
+layers:
+- verify
+shapes:
+- mcp-server
+hosts:
+- unknown
+postures: []
+use_cases:
+- verify-work
+- connect-tools
+primary_use_case: verify-work
+repo_facts:
+  stars: {value: 40479, checked: 2026-12-03, scope: repo}
+  last_commit: {date: 2026-12-01, branch: main, checked: 2026-12-03, scope: default-branch}
+  archived: false
+disclosures: []
+evidence_tier: E1
+evidence_search:
+  date: '2026-12-03'
+  checked:
+  - https://github.com/microsoft/playwright-mcp
+  - https://github.com/microsoft/playwright-mcp/blob/HEAD/README.md
+  - https://doccraft.dev/blog/playwright-mcp-vs-devtools-mcp-vs-agent-browser
+  note: 'Phase 2: README read and grepped for benchmark/eval sections; GitHub description read.'
+evidence:
+- id: ev1
+  kind: third-party-measurement
+  url: https://doccraft.dev/blog/playwright-mcp-vs-devtools-mcp-vs-agent-browser
+  date: '2026-10-26'
+  scopes:
+  - component-vs-alternative
+  - cost-footprint
+  task_set: 19 real browser fact-lookup tasks on public sites, each run twice
+  n: 38
+  arms: Playwright MCP 0.0.83 vs Chrome DevTools MCP 1.12.0 vs 5 agent-browser setups
+  model_or_host: Claude Opus 5.5
+  method_url: https://doccraft.dev/blog/playwright-mcp-vs-devtools-mcp-vs-agent-browser
+  caveats_published: true
+  caveats_url: https://doccraft.dev/blog/playwright-mcp-vs-devtools-mcp-vs-agent-browser
+  independent: true
+  finding: mixed
+  meets_bar: false
+  note: 'Doccraft (Satyam Tripathi): all setups 38/38 correct; Playwright MCP median 31K input tokens per task (max
+    86K), $2.10 for 38 tasks. Entry research has not checked C1-C7.'
+ledger:
+  L1:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L2:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L3:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L4:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L5:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L6:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L7:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L8:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+claims_checked: []
+reviewed_by: []
+sources:
+- https://github.com/microsoft/playwright-mcp
+- https://github.com/microsoft/playwright-mcp/blob/HEAD/README.md
+- https://doccraft.dev/blog/playwright-mcp-vs-devtools-mcp-vs-agent-browser
+added: '2026-12-03'
+checked_on: '2026-12-03'
+hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/microsoft/playwright-mcp#readme'

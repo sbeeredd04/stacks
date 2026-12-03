@@ -31,7 +31,8 @@ evidence_search:
   checked:
   - https://github.com/jarrodwatts/claude-hud
   - https://github.com/jarrodwatts/claude-hud/blob/HEAD/README.md
-  note: README read for description and grepped for benchmark/eval sections; no web search for this entry.
+  note: 'README read for description and grepped for benchmark/eval sections; no web search for this entry. Phase
+    2 (2026-12-03): only issues and PRs about context-percentage accuracy; no measurement.'
 evidence: []
 ledger:
   L1:

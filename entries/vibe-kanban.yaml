@@ -32,7 +32,9 @@ evidence_search:
   checked:
   - https://github.com/BloopAI/vibe-kanban
   - https://github.com/BloopAI/vibe-kanban/blob/HEAD/README.md
-  note: README read for description and grepped for benchmark/eval sections; no web search for this entry.
+  - https://elite-ai-assisted-coding.dev/p/vibe-kanban-tool-review
+  note: 'README read for description and grepped for benchmark/eval sections; no web search for this entry. Phase
+    2 (2026-12-03): Eleanor Berger''s review (2025-11-03) read: feature description, no measured outcome.'
 evidence: []
 ledger:
   L1:
@@ -72,7 +74,10 @@ reviewed_by: []
 sources:
 - https://github.com/BloopAI/vibe-kanban
 - https://github.com/BloopAI/vibe-kanban/blob/HEAD/README.md
+- https://elite-ai-assisted-coding.dev/p/vibe-kanban-tool-review
 added: '2026-12-03'
 checked_on: '2026-12-03'
 harness_kind: orchestrator
 hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/BloopAI/vibe-kanban#readme'
+known_limits: Per Eleanor Berger's review (2025-11-03), it runs agents with permission-skipping flags (--dangerously-skip-permissions
+  / --yolo) by default.

@@ -25,14 +25,29 @@ repo_facts:
   last_commit: {date: 2026-07-08, branch: main, checked: 2026-12-03, scope: default-branch}
   archived: false
 disclosures: []
-evidence_tier: E0
+evidence_tier: E1
 evidence_search:
   date: '2026-12-03'
   checked:
   - https://github.com/openai/codex-plugin-cc
   - https://github.com/openai/codex-plugin-cc/blob/HEAD/README.md
+  - https://gittested.com/reviews/codex-plugin-cc/
   note: README read for description and grepped for benchmark/eval sections; no web search for this entry.
-evidence: []
+evidence:
+- id: ev1
+  kind: third-party-measurement
+  url: https://gittested.com/reviews/codex-plugin-cc/
+  date: '2026-10-16'
+  scopes:
+  - component-vs-alternative
+  n: 18
+  arms: plugin review commands vs a fresh Claude review
+  independent: true
+  finding: mixed
+  meets_bar: false
+  note: 'GitTested at commit db52e28 (v1.0.6): /codex:adversarial-review found 10 of 42 real bugs (6 of 13 material)
+    vs 23 (8) for a fresh Claude review; /codex:review found 6 (3) and gave an all-clear on 9 of 18 reviews. The
+    review gate blocks when Codex fails. Entry research has not checked C1-C7.'
 ledger:
   L1:
     cell: '?'
@@ -71,6 +86,7 @@ reviewed_by: []
 sources:
 - https://github.com/openai/codex-plugin-cc
 - https://github.com/openai/codex-plugin-cc/blob/HEAD/README.md
+- https://gittested.com/reviews/codex-plugin-cc/
 added: '2026-12-03'
 checked_on: '2026-12-03'
 hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/openai/codex-plugin-cc#readme'

@@ -17,6 +17,7 @@ step "selftest";  $PY scripts/selftest.py
 if [ "${LEDGER_CHECK_SKIP_PYTEST:-0}" != 1 ]; then step "pytest"; $PY -m pytest -q; fi
 step "validate entries (as of $AS_OF)"; $PY scripts/validate.py --as-of "$AS_OF" entries
 step "README is current"; $PY scripts/build_readme.py --check
+step "picks leak guard"; $PY scripts/check_picks_leak.py
 if [ "${1:-}" = "--offline" ]; then step "link syntax"; $PY scripts/check_links.py --offline
 else step "links (online)"; $PY scripts/check_links.py; fi
 echo "check.sh: all green"

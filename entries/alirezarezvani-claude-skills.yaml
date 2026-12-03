@@ -25,14 +25,26 @@ repo_facts:
   last_commit: {date: 2026-12-03, branch: main, checked: 2026-12-03, scope: default-branch}
   archived: false
 disclosures: []
-evidence_tier: E0
+evidence_tier: E1
 evidence_search:
   date: '2026-12-03'
   checked:
   - https://github.com/alirezarezvani/claude-skills
   - https://github.com/alirezarezvani/claude-skills/blob/HEAD/README.md
+  - https://github.com/alirezarezvani/claude-skills/blob/main/VERIFIED.md
   note: README read for description and grepped for benchmark/eval sections; no web search for this entry.
-evidence: []
+evidence:
+- id: ev1
+  kind: project-eval-report
+  url: https://github.com/alirezarezvani/claude-skills/blob/main/VERIFIED.md
+  date: '2026-11-03'
+  scopes:
+  - component-behavior
+  independent: false
+  meets_bar: false
+  note: 'VERIFIED.md (Claude Code 2.1.317, sonnet): ''152 of the 389 skills we tested loaded on every plain-language
+    test prompt and stayed quiet on the unrelated one''. 2 positive prompts plus 1 negative per skill. Trigger test
+    only, not an outcome measure.'
 ledger:
   L1:
     cell: '?'
@@ -71,6 +83,7 @@ reviewed_by: []
 sources:
 - https://github.com/alirezarezvani/claude-skills
 - https://github.com/alirezarezvani/claude-skills/blob/HEAD/README.md
+- https://github.com/alirezarezvani/claude-skills/blob/main/VERIFIED.md
 added: '2026-12-03'
 checked_on: '2026-12-03'
 hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/alirezarezvani/claude-skills#readme'

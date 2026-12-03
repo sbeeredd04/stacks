@@ -1,0 +1,79 @@
+# Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
+schema_version: 1
+taxonomy_version: 1
+slug: codexbar
+name: CodexBar
+category: harness-tool
+one_line: Menu-bar usage stats for OpenAI Codex and Claude Code
+url: https://github.com/steipete/CodexBar
+repo: https://github.com/steipete/CodexBar
+author: Peter Steinberger
+maintainer_handles: []
+license: MIT
+layers:
+- cross-cutting
+shapes:
+- cli
+hosts:
+- codex
+- claude-code
+postures: []
+use_cases:
+- cut-token-cost
+primary_use_case: cut-token-cost
+repo_facts:
+  stars: {value: 23567, checked: 2026-12-03, scope: repo}
+  last_commit: {date: 2026-11-21, branch: main, checked: 2026-12-03, scope: default-branch}
+  archived: false
+disclosures: []
+evidence_tier: E0
+evidence_search:
+  date: '2026-12-03'
+  checked:
+  - https://github.com/steipete/CodexBar
+  - https://github.com/steipete/CodexBar/blob/HEAD/README.md
+  note: 'Phase 2: README read and grepped for benchmark/eval sections; GitHub description read. No evaluation, benchmark
+    or measured user report found at README level; deeper web search not done for this entry.'
+evidence: []
+ledger:
+  L1:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L2:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L3:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L4:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L5:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L6:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L7:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L8:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+claims_checked: []
+reviewed_by: []
+sources:
+- https://github.com/steipete/CodexBar
+- https://github.com/steipete/CodexBar/blob/HEAD/README.md
+added: '2026-12-03'
+checked_on: '2026-12-03'
+harness_kind: observability
+hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/steipete/CodexBar#readme'

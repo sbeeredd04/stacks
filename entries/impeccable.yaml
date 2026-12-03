@@ -1,0 +1,95 @@
+# Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
+schema_version: 1
+taxonomy_version: 1
+slug: impeccable
+name: Impeccable
+category: skill
+one_line: Design-vocabulary skills to steer, critique and audit agent-built UI before it ships
+url: https://github.com/pbakaus/impeccable
+repo: https://github.com/pbakaus/impeccable
+author: Paul Bakaus
+maintainer_handles: []
+license: Apache-2.0
+layers:
+- build-loop
+- review
+shapes:
+- skills-pack
+hosts:
+- unknown
+postures: []
+use_cases:
+- build-feature
+- review-code
+primary_use_case: build-feature
+repo_facts:
+  stars: {value: 121539, checked: 2026-12-03, scope: repo}
+  last_commit: {date: 2026-12-03, branch: main, checked: 2026-12-03, scope: default-branch}
+  archived: false
+disclosures: []
+evidence_tier: E1
+evidence_search:
+  date: '2026-12-03'
+  checked:
+  - https://github.com/pbakaus/impeccable
+  - https://github.com/pbakaus/impeccable/blob/HEAD/README.md
+  - https://ddewhurst.com/blog/hallmark-vs-impeccable-vs-taste-skill/
+  note: 'Phase 2: README read and grepped for benchmark/eval sections; GitHub description read.'
+evidence:
+- id: ev1
+  kind: third-party-measurement
+  url: https://ddewhurst.com/blog/hallmark-vs-impeccable-vs-taste-skill/
+  date: '2026-11-07'
+  scopes:
+  - component-vs-alternative
+  - cost-footprint
+  n: 3
+  arms: Hallmark vs Impeccable vs Taste Skill
+  independent: true
+  finding: supports
+  meets_bar: false
+  note: 'ddewhurst, Impeccable at c3bb418: about $6 and 21 minutes per page; most original page in all three tests.
+    Five AI judges ranked Impeccable > Hallmark > Taste Skill. Disclosure: the blog itself was designed with Impeccable.
+    Three briefs. Entry research has not checked C1-C7.'
+ledger:
+  L1:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L2:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L3:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L4:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L5:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L6:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L7:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L8:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+claims_checked: []
+reviewed_by: []
+sources:
+- https://github.com/pbakaus/impeccable
+- https://github.com/pbakaus/impeccable/blob/HEAD/README.md
+- https://ddewhurst.com/blog/hallmark-vs-impeccable-vs-taste-skill/
+added: '2026-12-03'
+checked_on: '2026-12-03'
+hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/pbakaus/impeccable#readme'

@@ -1,0 +1,79 @@
+# Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
+schema_version: 1
+taxonomy_version: 1
+slug: elephant-goldfish-model
+name: Elephant Goldfish Model (EGM)
+category: plugin
+one_line: Open-source plugin for designing and reviewing software with agents
+url: https://github.com/google/elephant-goldfish-model
+repo: https://github.com/google/elephant-goldfish-model
+author: Google
+maintainer_handles: []
+license: Apache-2.0
+layers:
+- planning
+- review
+shapes:
+- plugin
+hosts:
+- unknown
+postures: []
+use_cases:
+- review-code
+- ground-intent
+primary_use_case: review-code
+repo_facts:
+  stars: {value: 24723, checked: 2026-12-03, scope: repo}
+  last_commit: {date: 2026-12-03, branch: main, checked: 2026-12-03, scope: default-branch}
+  archived: false
+disclosures: []
+evidence_tier: E0
+evidence_search:
+  date: '2026-12-03'
+  checked:
+  - https://github.com/google/elephant-goldfish-model
+  - https://github.com/google/elephant-goldfish-model/blob/HEAD/README.md
+  note: 'Phase 2: README read and grepped for benchmark/eval sections; GitHub description read. No evaluation, benchmark
+    or measured user report found at README level; deeper web search not done for this entry.'
+evidence: []
+ledger:
+  L1:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L2:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L3:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L4:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L5:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L6:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L7:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L8:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+claims_checked: []
+reviewed_by: []
+sources:
+- https://github.com/google/elephant-goldfish-model
+- https://github.com/google/elephant-goldfish-model/blob/HEAD/README.md
+added: '2026-12-03'
+checked_on: '2026-12-03'
+hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/google/elephant-goldfish-model#readme'

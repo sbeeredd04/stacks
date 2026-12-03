@@ -41,6 +41,12 @@ related:
 - role: port
   url: https://github.com/backnotprop/pstack
   note: Community port; own repo and stars.
+- role: port
+  url: https://github.com/ericlitman/open-pstack
+  note: Community port 'pstack for Claude Code and Codex, tracking Cursor pstack upstream'; 604 stars (2026-12-03).
+- role: port
+  url: https://github.com/chhoumann/t3-pstack
+  note: Port for T3 Code, via michael-denyer/pstack-claude; 361 stars (2026-12-03).
 disclosures: []
 evidence_tier: E1
 evidence_search:
@@ -137,10 +143,11 @@ ledger:
     note: Not checked in the 2026-12-03 first hunt.
 notable_feature: /poteto-mode plus playbooks (bug fix, hillclimb, autopilot, shipping) and a blinded eval playbook.
   Canonical source is cursor/plugins, with the README signed by poteto.
-known_limits: Stars are the parent repo cursor/plugins' (21,354 on 2026-12-03), not pstack's own; never compare
+known_limits: 'Stars are the parent repo cursor/plugins'' (21,354 on 2026-12-03), not pstack''s own; never compare
   them head-to-head with single-purpose repos. Lives in a multi-plugin repo, so star counts are for the parent.
   Community ports exist and have their own stars; they are not the upstream. No published pstack eval results were
-  found in the upstream README.
+  found in the upstream README. Name collision: ''pstack'' is also a Unix stack-trace tool (e.g. github.com/peadar/pstack),
+  unrelated. Canonical upstream for this entry is cursor/plugins/pstack; ports are listed in related.'
 claims_checked:
 - claim: pstack includes a blinded eval playbook for testing skill or prompt changes.
   source_url: https://github.com/cursor/plugins/blob/main/pstack/README.md

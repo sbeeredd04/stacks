@@ -1,0 +1,94 @@
+# Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
+schema_version: 1
+taxonomy_version: 1
+slug: claude-context
+name: Claude Context
+category: mcp-server
+one_line: Code-search MCP that indexes the whole codebase as context for coding agents
+url: https://github.com/zilliztech/claude-context
+repo: https://github.com/zilliztech/claude-context
+author: Zilliz
+maintainer_handles: []
+license: MIT
+layers:
+- memory
+shapes:
+- mcp-server
+hosts:
+- claude-code
+postures: []
+use_cases:
+- onboard-codebase
+- cut-token-cost
+primary_use_case: onboard-codebase
+repo_facts:
+  stars: {value: 12750, checked: 2026-12-03, scope: repo}
+  last_commit: {date: 2026-11-24, branch: master, checked: 2026-12-03, scope: default-branch}
+  archived: false
+disclosures: []
+evidence_tier: E1
+evidence_search:
+  date: '2026-12-03'
+  checked:
+  - https://github.com/zilliztech/claude-context
+  - https://github.com/zilliztech/claude-context/blob/HEAD/README.md
+  - https://github.com/zilliztech/claude-context/tree/master/evaluation
+  note: 'Phase 2: README read and grepped for benchmark/eval sections; GitHub description read.'
+evidence:
+- id: ev1
+  kind: project-eval-report
+  url: https://github.com/zilliztech/claude-context/tree/master/evaluation
+  date: '2026-12-03'
+  scopes:
+  - cost-footprint
+  independent: false
+  meets_bar: false
+  note: 'README ''Evaluation'': about 40% token reduction at equivalent retrieval quality in the project''s controlled
+    evaluation; method in the evaluation directory. Date is the read date.'
+ledger:
+  L1:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L2:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L3:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L4:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L5:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L6:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L7:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L8:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+claims_checked:
+- claim: About 40% token reduction under equivalent retrieval quality.
+  source_url: https://github.com/zilliztech/claude-context/tree/master/evaluation
+  status: unconfirmed
+  date: '2026-12-03'
+  note: Project's own evaluation; not independently checked.
+reviewed_by: []
+sources:
+- https://github.com/zilliztech/claude-context
+- https://github.com/zilliztech/claude-context/blob/HEAD/README.md
+- https://github.com/zilliztech/claude-context/tree/master/evaluation
+added: '2026-12-03'
+checked_on: '2026-12-03'
+hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/zilliztech/claude-context#readme'

@@ -1,0 +1,125 @@
+# Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
+schema_version: 1
+taxonomy_version: 1
+slug: headroom
+name: Headroom
+category: harness-tool
+one_line: Compresses tool outputs, logs, files and RAG chunks before they reach the model
+url: https://github.com/headroomlabs-ai/headroom
+repo: https://github.com/headroomlabs-ai/headroom
+author: Headroom Labs
+maintainer_handles: []
+license: Apache-2.0
+layers:
+- cross-cutting
+shapes:
+- cli
+- framework
+hosts:
+- claude-code
+- codex
+- copilot
+postures: []
+use_cases:
+- cut-token-cost
+primary_use_case: cut-token-cost
+repo_facts:
+  stars: {value: 81455, checked: 2026-12-03, scope: repo}
+  last_commit: {date: 2026-12-02, branch: main, checked: 2026-12-03, scope: default-branch}
+  archived: false
+disclosures: []
+evidence_tier: E1
+evidence_search:
+  date: '2026-12-03'
+  checked:
+  - https://github.com/headroomlabs-ai/headroom
+  - https://github.com/headroomlabs-ai/headroom/blob/HEAD/README.md
+  - https://github.com/headroomlabs-ai/headroom#proof-measured-token-savings
+  - https://arxiv.org/abs/2607.12161
+  - https://www.reddit.com/r/ClaudeAI/comments/1w3hxt1/i_tested_3_claude_code_plugins_to_reduce_costs/
+  note: 'Phase 2: README read and grepped for benchmark/eval sections; GitHub description read.'
+evidence:
+- id: ev1
+  kind: project-eval-report
+  url: https://github.com/headroomlabs-ai/headroom#proof-measured-token-savings
+  date: '2026-12-03'
+  scopes:
+  - output-size
+  independent: false
+  meets_bar: false
+  note: 'README ''Proof'': 21-57% fewer input tokens on four offline scenarios built from MCP output formats (seed
+    20260902); accuracy suite N=100 per benchmark, deltas within the interval. Payload-level, not whole-task cost.
+    Date is the read date; publication date unknown.'
+- id: ev2
+  kind: paper
+  url: https://arxiv.org/abs/2607.12161
+  date: '2026-07-13'
+  scopes:
+  - vs-no-stack-baseline
+  - cost-footprint
+  independent: true
+  meets_bar: false
+  note: 'PointFive (Weinberger, Hozez), ''Token Reduction Is Not Cost Reduction'', arXiv 2607.12161, submitted 2026-07-13.
+    Claude Code 2.1.201, provider-billed cost, 712 runs per arm over 103 tasks; baseline success 96.2%. Headroom
+    v0.27.0 via ANTHROPIC_BASE_URL: billed cost +48.4% [+42.3, +55.0]; success +1.4 pp [-0.2, +3.1]; cost per success
+    1.464.'
+- id: ev3
+  kind: anecdote
+  url: https://www.reddit.com/r/ClaudeAI/comments/1w3hxt1/i_tested_3_claude_code_plugins_to_reduce_costs/
+  date: '2026-08-31'
+  scopes:
+  - cost-footprint
+  independent: true
+  meets_bar: false
+  note: 'Reddit r/ClaudeAI post, 2026-08-31 08:57 PT, score 21: tested ponytail, caveman and headroom on own sessions.
+    Headroom''s token mode cut cache reads by about 10% but broke the cache prefix.'
+ledger:
+  L1:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L2:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L3:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L4:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L5:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L6:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L7:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L8:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+claims_checked:
+- claim: About 20% fewer tokens for coding agents, same answers.
+  source_url: https://arxiv.org/abs/2607.12161
+  status: unconfirmed
+  date: '2026-12-03'
+  note: PointFive measured billed cost (+48.4%) rather than token count; the token claim itself was not tested there.
+reviewed_by: []
+sources:
+- https://github.com/headroomlabs-ai/headroom
+- https://github.com/headroomlabs-ai/headroom/blob/HEAD/README.md
+- https://github.com/headroomlabs-ai/headroom#proof-measured-token-savings
+- https://arxiv.org/abs/2607.12161
+- https://www.reddit.com/r/ClaudeAI/comments/1w3hxt1/i_tested_3_claude_code_plugins_to_reduce_costs/
+added: '2026-12-03'
+checked_on: '2026-12-03'
+harness_kind: observability
+hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/headroomlabs-ai/headroom#readme'

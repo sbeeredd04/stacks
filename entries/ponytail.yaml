@@ -36,6 +36,10 @@ repo_facts:
   stars: {value: 204280, checked: 2026-12-03, scope: repo}
   last_commit: {date: 2026-11-22, branch: main, checked: 2026-12-03, scope: default-branch}
   archived: false
+related:
+- role: port
+  url: https://github.com/ilindaniel/ponytail-lite
+  note: Derivative 'Inspired by Ponytail, but without the plugin madness'; 264 stars (2026-12-03).
 disclosures: []
 evidence_tier: E1
 evidence_search:
@@ -45,6 +49,12 @@ evidence_search:
   - https://github.com/DietrichGebert/ponytail/blob/main/benchmarks/results/2026-10-07-agentic.md
   - https://github.com/DietrichGebert/ponytail/tree/main/benchmarks/agentic
   - https://blog.jetbrains.com/ai/2026/07/ponytail-skill-claude-tested/
+  - https://github.com/simonether/skill-placebo
+  - https://github.com/simonether/skill-placebo/blob/main/METHOD.md
+  - https://www.stet.sh/blog/gpt-56-token-saving-modes
+  - https://www.reddit.com/r/ClaudeAI/comments/1wz4677/i_tested_the_ponytail_skill_on_sonnet_24_runs_23/
+  - https://www.reddit.com/r/ClaudeAI/comments/1w3hxt1/i_tested_3_claude_code_plugins_to_reduce_costs/
+  - https://x.com/ntnormal00/status/2099418396832244215
 evidence:
 - id: ev1
   kind: project-eval-report
@@ -86,6 +96,86 @@ evidence:
   note: 'Advertised (v4 README): -54% code, -22% tokens, -20% cost, -27% time. Measured: -15.4% code (p=0.088),
     -10.3% cost (p=0.004; bootstrap CI on the median just touches zero), -11% time; quality 6 better / 9 worse /
     65 identical. Direction holds, magnitude is a quarter to a half of advertised. Ponytail 5 was not tested.'
+- id: ev3
+  kind: third-party-measurement
+  url: https://github.com/simonether/skill-placebo
+  date: '2026-09-30'
+  scopes:
+  - component-vs-alternative
+  - cost-footprint
+  task_set: 15 public tasks (SWE-bench Verified, Terminal-Bench 2.1, OpenThoughts-TBLite)
+  n: 30
+  arms: skill vs a same-length placebo instruction file vs no skill, in Claude Code
+  model_or_host: claude-opus-5-5 in Claude Code; small Codex pilot
+  method_url: https://github.com/simonether/skill-placebo/blob/main/METHOD.md
+  caveats_published: true
+  caveats_url: https://github.com/simonether/skill-placebo
+  losses_published: true
+  independent: true
+  finding: mixed
+  meets_bar: false
+  note: 'Ponytail: cost 0.88x placebo [0.76, 0.97]; pass 90% vs 87%; verdict ''beats placebo'', yet not cheaper
+    than no skill. Placebo alone moved cost +2% to +16% vs no skill; none of the nine skills was cheaper than no
+    skill. Preregistered; 30 trials per arm; measured 2026-09-30, corrected 2026-10-06. Author: u/simon_ether (Reddit
+    post 2026-10-06 PT, https://www.reddit.com/r/ClaudeAI/comments/1wz4rfz/i_gave_the_9_most_popular_claude_code_skills_a/);
+    repo has 0 stars. Entry research has not checked C1-C7.'
+- id: ev4
+  kind: third-party-measurement
+  url: https://www.stet.sh/blog/gpt-56-token-saving-modes
+  date: '2026-07-20'
+  scopes:
+  - vs-no-stack-baseline
+  - cost-footprint
+  task_set: 10 real coding tasks x 2 repetitions (140 runs total)
+  n: 20
+  arms: method vs the same Codex setup with no method
+  model_or_host: Codex, GPT-5.6 Sol
+  method_url: https://www.stet.sh/blog/gpt-56-token-saving-modes
+  caveats_published: true
+  caveats_url: https://www.stet.sh/blog/gpt-56-token-saving-modes
+  independent: true
+  finding: contradicts
+  meets_bar: false
+  note: 'Ponytail: total tokens +7% vs no method. Author Ben is the founder of Stet and says he builds the measuring
+    tool. Published 2026-07-20, updated 2026-11-11. Entry research has not checked C1-C7.'
+- id: ev5
+  kind: third-party-measurement
+  url: https://www.reddit.com/r/ClaudeAI/comments/1wz4677/i_tested_the_ponytail_skill_on_sonnet_24_runs_23/
+  date: '2026-10-06'
+  scopes:
+  - vs-no-stack-baseline
+  - output-size
+  - cost-footprint
+  task_set: author's own tasks
+  n: 24
+  arms: ponytail vs no skill
+  model_or_host: Claude Code, Sonnet 5.5
+  independent: true
+  finding: mixed
+  meets_bar: false
+  note: 'Reddit r/ClaudeAI, 2026-10-06 07:33 PT: 24 runs per arm on Sonnet 5.5: code -23.3%, cost -6.5%, tokens
+    -0.4%, time +2.3%, 24/24 correct in both arms. User post; method in the post only. Entry research has not checked C1-C7.'
+- id: ev6
+  kind: anecdote
+  url: https://www.reddit.com/r/ClaudeAI/comments/1w3hxt1/i_tested_3_claude_code_plugins_to_reduce_costs/
+  date: '2026-08-31'
+  scopes:
+  - output-size
+  independent: true
+  meets_bar: false
+  note: 'Reddit r/ClaudeAI post, 2026-08-31 08:57 PT, score 21: tested ponytail, caveman and headroom on own sessions.
+    Ponytail cut code by about 50%.'
+- id: ev7
+  kind: anecdote
+  url: https://x.com/ntnormal00/status/2099418396832244215
+  date: '2026-09-14'
+  scopes:
+  - output-size
+  - cost-footprint
+  independent: true
+  meets_bar: false
+  note: 'X post by @ntnormal00: ''On my first 6 VulcanBench SWE v4 tasks with Luna max, it added 22% fewer lines
+    but used 66% more solver tokens and took 38% longer than baseline.'' Setup: https://x.com/ntnormal00/status/2099418802559844445'
 ledger:
   L1:
     cell: ◐
@@ -160,6 +250,11 @@ claims_checked:
   status: confirmed
   date: '2026-12-03'
   note: Numbers match the results file, read in full 2026-12-03. Not reproduced in entry research.
+- claim: 'Ponytail v4: about 22% fewer tokens than the same agent without the skill.'
+  source_url: https://www.stet.sh/blog/gpt-56-token-saving-modes
+  status: contradicted
+  date: '2026-12-03'
+  note: Stet measured +7% total tokens on Codex.
 reviewed_by: []
 sources:
 - https://github.com/DietrichGebert/ponytail
@@ -171,6 +266,14 @@ sources:
 - https://github.com/DietrichGebert/ponytail/tree/main/benchmarks/agentic
 - https://blog.jetbrains.com/ai/2026/07/ponytail-skill-claude-tested/
 - https://github.com/DietrichGebert/ponytail#readme
+- https://github.com/simonether/skill-placebo
+- https://github.com/simonether/skill-placebo/blob/main/METHOD.md
+- https://www.reddit.com/r/ClaudeAI/comments/1wz4rfz/i_gave_the_9_most_popular_claude_code_skills_a/
+- https://www.stet.sh/blog/gpt-56-token-saving-modes
+- https://www.reddit.com/r/ClaudeAI/comments/1v9xjh0/i_tested_5_popular_token_saving_methods_across_10/
+- https://www.reddit.com/r/ClaudeAI/comments/1wz4677/i_tested_the_ponytail_skill_on_sonnet_24_runs_23/
+- https://www.reddit.com/r/ClaudeAI/comments/1w3hxt1/i_tested_3_claude_code_plugins_to_reduce_costs/
+- https://x.com/ntnormal00/status/2099418396832244215
 added: '2026-12-03'
 checked_on: '2026-12-03'
 contested:
@@ -180,3 +283,6 @@ contested:
   - url: https://blog.jetbrains.com/ai/2026/07/ponytail-skill-claude-tested/
     evidence_id: ev2
     note: 'JetBrains, 80 paired SkillsBench tasks on v4.8.4: -15.4% code, -10.3% cost, -11% time; quality unchanged.'
+  - url: https://www.stet.sh/blog/gpt-56-token-saving-modes
+    evidence_id: ev4
+    note: 'Stet (Codex, GPT-5.6 Sol): total tokens +7% vs no method.'

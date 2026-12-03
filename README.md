@@ -18,6 +18,8 @@ Statuses and checked dates are as of 2026-12-03. A `Checked` date more than 45 d
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | [gstack](https://github.com/garrytan/gstack) · seed | E1 | ◐ | ◐ | ◐ | ? | ◐ | ? | ? | ● | 143,384 | 2026-12-03 | active | 2026-12-03 |
 | [Agent OS](https://github.com/buildermethods/agent-os) · seed | E1 | ? | ? | ? | ? | ? | ? | ? | ? | 5,671 | 2026-10-07 | slow | 2026-12-03 |
+| [AI Blueprint](https://github.com/aiblueprinthq/ai-blueprint) · seed | E1 | ? | ? | ? | ? | ◐ | ? | ? | ? | 529 | 2026-11-22 | active | 2026-12-03 |
+| [AIDD (AI-Driven Dev Framework)](https://github.com/ai-driven-dev/framework) · seed | E1 | ? | ? | ? | ? | ◐ | ? | ? | ? | 597 | 2026-11-30 | active | 2026-12-03 |
 | [BMad Method](https://github.com/bmad-code-org/BMAD-METHOD) · seed | E1 | ◐ | ? | ? | ? | ◐ | ? | ? | ? | 56,132 | 2026-11-30 | active | 2026-12-03 |
 | [cc-sdd](https://github.com/gotalab/cc-sdd) · seed | E1 | ? | ? | ? | ? | ? | ? | ? | ? | 3,791 | 2026-09-23 | slow | 2026-12-03 |
 | [Compound Engineering](https://github.com/EveryInc/compound-engineering-plugin) · seed | E1 | ◐ | ? | ? | ? | ◐ | ? | ? | ? | 26,330 | 2026-12-03 | active | 2026-12-03 |
@@ -28,6 +30,7 @@ Statuses and checked dates are as of 2026-12-03. A `Checked` date more than 45 d
 | [pstack](https://github.com/cursor/plugins/tree/main/pstack) · seed | E1 | ◐ | ? | ? | ? | ? | ? | ? | ? | 21,357 (parent repo) | 2026-11-30 | active | 2026-12-03 |
 | [Spec Kit](https://github.com/github/spec-kit) · seed | E1 | ◐ | ? | ? | ? | ◐ | ? | ? | ? | 153,681 | 2026-12-03 | active | 2026-12-03 |
 | [Superpowers](https://github.com/obra/superpowers) · seed | E1 | ◐ | ? | ? | ? | ◐ | ? | ? | ? | 332,227 | 2026-11-03 | active | 2026-12-03 |
+| [Agentic Project Management (APM)](https://github.com/sdi2200262/agentic-project-management) · seed | E0 | ? | ? | ? | ? | ? | ? | ? | ? | 2,458 | 2026-12-03 | active | 2026-12-03 |
 | [SuperClaude Framework](https://github.com/SuperClaude-Org/SuperClaude_Framework) · seed | E0 | ? | ? | ? | ? | ? | ? | ? | ? | 23,982 | 2026-12-03 | active | 2026-12-03 |
 
 ## Skills
@@ -35,24 +38,33 @@ Statuses and checked dates are as of 2026-12-03. A `Checked` date more than 45 d
 | Name | Tier | L1 | L2 | L3 | L4 | L5 | L6 | L7 | L8 | Stars | Last commit | Status | Checked |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | [Agent Skills (Addy Osmani)](https://github.com/addyosmani/agent-skills) · seed | E1 | ? | ? | ? | ? | ? | ? | ? | ? | 122,432 | 2026-12-03 | active | 2026-12-03 |
+| [Anthropic Agent Skills](https://github.com/anthropics/skills) · seed | E1 | ? | ? | ? | ? | ? | ? | ? | ? | 204,022 | 2026-12-01 | active | 2026-12-03 |
+| [claude-skills (alirezarezvani)](https://github.com/alirezarezvani/claude-skills) · seed | E1 | ? | ? | ? | ? | ? | ? | ? | ? | 30,878 | 2026-12-03 | active | 2026-12-03 |
 | [graphify](https://github.com/Graphify-Labs/graphify) · seed | E1 | ? | ? | ? | ? | ? | ? | ? | ? | 156,683 | 2026-12-03 | active | 2026-12-03 |
+| [hallmark](https://github.com/Nutlope/hallmark) · seed | E1 | ? | ? | ? | ? | ? | ? | ? | ? | 66,181 | 2026-11-11 | active | 2026-12-03 |
+| [Impeccable](https://github.com/pbakaus/impeccable) · seed | E1 | ? | ? | ? | ? | ? | ? | ? | ? | 121,539 | 2026-12-03 | active | 2026-12-03 |
+| [JS Mastery skills](https://github.com/jsmastery-pro/skills) · seed | E1 | ? | ? | ? | ? | ◐ | ? | ? | ? | 1,678 | 2026-08-07 | stale | 2026-12-03 |
 | [Matt Pocock skills](https://github.com/mattpocock/skills) · seed | E1 | ? | ? | ? | ? | ◐ | ? | ? | ? | 338,582 | 2026-12-03 | active | 2026-12-03 |
 | [planning-with-files](https://github.com/OthmanAdi/planning-with-files) · seed | E1 | ? | ? | ? | ? | ? | ? | ? | ? | 28,351 | 2026-12-03 | active | 2026-12-03 |
-| [Anthropic Agent Skills](https://github.com/anthropics/skills) · seed | E0 | ? | ? | ? | ? | ? | ? | ? | ? | 204,022 | 2026-12-01 | active | 2026-12-03 |
-| [claude-skills (alirezarezvani)](https://github.com/alirezarezvani/claude-skills) · seed | E0 | ? | ? | ? | ? | ? | ? | ? | ? | 30,878 | 2026-12-03 | active | 2026-12-03 |
-| [hallmark](https://github.com/Nutlope/hallmark) · seed | E0 | ? | ? | ? | ? | ? | ? | ? | ? | 66,181 | 2026-11-11 | active | 2026-12-03 |
+| [Taste Skill](https://github.com/Leonxlnx/taste-skill) · seed | E1 | ? | ? | ? | ? | ? | ? | ? | ? | 125,175 | 2026-11-26 | active | 2026-12-03 |
+| [Browser Harness](https://github.com/browser-use/browser-harness) · seed | E0 | ? | ? | ? | ? | ? | ? | ? | ? | 19,367 | 2026-11-30 | active | 2026-12-03 |
+| [Emil Kowalski skills](https://github.com/emilkowalski/skills) · seed | E0 | ? | ? | ? | ? | ? | ? | ? | ? | 62,491 | 2026-12-02 | active | 2026-12-03 |
 | [OpenAI Codex skills catalog](https://github.com/openai/skills) · seed | E0 | ? | ? | ? | ? | ? | ? | ? | ? | 29,313 | 2026-06-24 | stale | 2026-12-03 |
+| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) · seed | E0 | ? | ? | ? | ? | ? | ? | ? | ? | 158,184 | 2026-12-03 | active | 2026-12-03 |
+| [Understand Anything](https://github.com/Egonex-AI/Understand-Anything) · seed | E0 | ? | ? | ? | ? | ? | ? | ? | ? | 95,330 | 2026-11-25 | active | 2026-12-03 |
 
 ## Plugins
 
 | Name | Tier | L1 | L2 | L3 | L4 | L5 | L6 | L7 | L8 | Stars | Last commit | Status | Checked |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | [Anthropic official plugins](https://github.com/anthropics/claude-plugins-official) · seed | E1 | ◐ | ? | ? | ? | ? | ? | ? | ? | 49,080 | 2026-12-02 | active | 2026-12-03 |
+| [claude-mem](https://github.com/thedotmack/claude-mem) · seed | E1 | ? | ? | ? | ? | ? | ? | ? | ? | 121,593 | 2026-12-03 | active | 2026-12-03 |
+| [Codex plugin for Claude Code](https://github.com/openai/codex-plugin-cc) · seed | E1 | ? | ? | ? | ? | ? | ? | ? | ? | 35,673 | 2026-07-08 | stale | 2026-12-03 |
 | [Conductor](https://github.com/gemini-cli-extensions/conductor) · seed | E1 | ? | ? | ? | ? | ? | ? | ? | ? | 3,838 | 2026-09-01 | stale | 2026-12-03 |
 | [wshobson/agents](https://github.com/wshobson/agents) · seed | E1 | ○ | ◐ | ? | ? | ◐ | ? | ? | ? | 43,195 | 2026-12-02 | active | 2026-12-03 |
+| [Claude Code Action](https://github.com/anthropics/claude-code-action) · seed | E0 | ? | ? | ? | ? | ? | ? | ? | ? | 10,192 | 2026-12-03 | active | 2026-12-03 |
 | [claude-code-templates](https://github.com/davila7/claude-code-templates) · seed | E0 | ? | ? | ? | ? | ? | ? | ? | ? | 34,764 | 2026-12-03 | active | 2026-12-03 |
-| [claude-mem](https://github.com/thedotmack/claude-mem) · seed | E0 | ? | ? | ? | ? | ? | ? | ? | ? | 121,593 | 2026-12-03 | active | 2026-12-03 |
-| [Codex plugin for Claude Code](https://github.com/openai/codex-plugin-cc) · seed | E0 | ? | ? | ? | ? | ? | ? | ? | ? | 35,673 | 2026-07-08 | stale | 2026-12-03 |
+| [Elephant Goldfish Model (EGM)](https://github.com/google/elephant-goldfish-model) · seed | E0 | ? | ? | ? | ? | ? | ? | ? | ? | 24,723 | 2026-12-03 | active | 2026-12-03 |
 | [OpenAI plugins (Codex marketplace)](https://github.com/openai/plugins) · seed | E0 | ? | ? | ? | ? | ? | ? | ? | ? | 8,547 | 2026-11-18 | active | 2026-12-03 |
 
 ## Prompt modes
@@ -61,27 +73,40 @@ Statuses and checked dates are as of 2026-12-03. A `Checked` date more than 45 d
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | [Benjamin-Plus](https://github.com/JetBrains/benjamin-plus-skill) · seed | E1 | ? | ? | ? | ? | ? | ? | ? | ? | 341 | 2026-08-25 | stale | 2026-12-03 |
 | [Caveman](https://github.com/JuliusBrussee/caveman) · seed · Contested | E1 | ◐ | ? | ? | ? | ◐ | ◐ | ? | ◐ | 124,710 | 2026-11-30 | active | 2026-12-03 |
+| [i-have-adhd](https://github.com/ayghri/i-have-adhd) · seed | E1 | ? | ? | ? | ? | ? | ? | ? | ? | 64,003 | 2026-12-01 | active | 2026-12-03 |
 | [Ponytail](https://github.com/DietrichGebert/ponytail) · seed · Contested | E1 | ◐ | ? | ? | ? | ◐ | ◐ | ? | ? | 204,280 | 2026-11-22 | active | 2026-12-03 |
 
 ## Harness tools
 
 | Name | Tier | L1 | L2 | L3 | L4 | L5 | L6 | L7 | L8 | Stars | Last commit | Status | Checked |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| [Claude Code Router](https://github.com/musistudio/claude-code-router) · seed | E1 | ? | ? | ? | ? | ? | ? | ? | ? | 38,471 | 2026-11-21 | active | 2026-12-03 |
+| [Comet](https://github.com/rpamis/comet) · seed | E1 | ? | ? | ? | ? | ? | ? | ? | ? | 3,333 | 2026-12-03 | active | 2026-12-03 |
+| [eve + Foreman template](https://github.com/vercel/eve) · seed | E1 | ? | ◐ | ? | ? | ? | ? | ◐ | ? | 6,202 | 2026-12-03 | active | 2026-12-03 |
+| [Headroom](https://github.com/headroomlabs-ai/headroom) · seed | E1 | ? | ? | ? | ? | ? | ? | ? | ? | 81,455 | 2026-12-02 | active | 2026-12-03 |
+| [oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) · seed | E1 | ? | ? | ? | ? | ? | ? | ? | ? | 41,186 | 2026-12-01 | active | 2026-12-03 |
+| [Open Code Review](https://github.com/alibaba/open-code-review) · seed | E1 | ? | ? | ? | ? | ? | ? | ? | ? | 58,047 | 2026-12-03 | active | 2026-12-03 |
 | [Ruflo](https://github.com/ruvnet/ruflo) · seed | E1 | ◐ | ? | ? | ? | ◐ | ? | ? | ? | 82,829 | 2026-12-02 | active | 2026-12-03 |
+| [SkillsBench](https://github.com/benchflow-ai/skillsbench) · seed | E1 | – | – | ? | ? | ? | ? | ? | ? | 1,946 | 2026-12-01 | active | 2026-12-03 |
 | [Archon](https://github.com/coleam00/Archon) · seed | E0 | ? | ? | ? | ? | ? | ? | ? | ? | 24,056 | 2026-12-03 | active | 2026-12-03 |
-| [Claude Code Router](https://github.com/musistudio/claude-code-router) · seed | E0 | ? | ? | ? | ? | ? | ? | ? | ? | 38,471 | 2026-11-21 | active | 2026-12-03 |
+| [ccusage](https://github.com/ccusage/ccusage) · seed | E0 | ? | ? | ? | ? | ? | ? | ? | ? | 19,723 | 2026-12-03 | active | 2026-12-03 |
+| [Claude Squad](https://github.com/smtg-ai/claude-squad) · seed | E0 | ? | ? | ? | ? | ? | ? | ? | ? | 8,919 | 2026-11-13 | active | 2026-12-03 |
 | [claude-hud](https://github.com/jarrodwatts/claude-hud) · seed | E0 | ? | ? | ? | ? | ? | ? | ? | ? | 29,355 | 2026-12-03 | active | 2026-12-03 |
-| [eve + Foreman template](https://github.com/vercel/eve) · seed | E0 | ? | ◐ | ? | ? | ? | ? | ◐ | ? | 6,202 | 2026-12-03 | active | 2026-12-03 |
-| [oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) · seed | E0 | ? | ? | ? | ? | ? | ? | ? | ? | 41,186 | 2026-12-01 | active | 2026-12-03 |
+| [cmux](https://github.com/manaflow-ai/cmux) · seed | E0 | ? | ? | ? | ? | ? | ? | ? | ? | 29,080 | 2026-12-03 | active | 2026-12-03 |
+| [CodexBar](https://github.com/steipete/CodexBar) · seed | E0 | ? | ? | ? | ? | ? | ? | ? | ? | 23,567 | 2026-11-21 | active | 2026-12-03 |
+| [container-use](https://github.com/dagger/container-use) · seed | E0 | ? | ? | ? | ? | ? | ? | ? | ? | 4,112 | 2026-12-03 | active | 2026-12-03 |
+| [herdr](https://github.com/herdrdev/herdr) · seed | E0 | ? | ? | ? | ? | ? | ? | ? | ? | 54,098 | 2026-11-19 | active | 2026-12-03 |
 | [oh-my-openagent (OmO)](https://github.com/code-yeongyu/oh-my-openagent) · seed | E0 | ? | ? | ? | ? | ? | ? | ? | ? | 71,313 | 2026-12-03 | active | 2026-12-03 |
-| [SkillsBench](https://github.com/benchflow-ai/skillsbench) · seed | E0 | – | – | ? | ? | ? | ? | ? | ? | 1,946 | 2026-12-01 | active | 2026-12-03 |
+| [Orca](https://github.com/stablyai/orca) · seed | E0 | ? | ? | ? | ? | ? | ? | ? | ? | 154,155 | 2026-12-03 | active | 2026-12-03 |
+| [Paseo](https://github.com/getpaseo/paseo) · seed | E0 | ? | ? | ? | ? | ? | ? | ? | ? | 26,965 | 2026-12-03 | active | 2026-12-03 |
 | [Vibe Kanban](https://github.com/BloopAI/vibe-kanban) · seed | E0 | ? | ? | ? | ? | ? | ? | ? | ? | 28,906 | 2026-12-01 | active | 2026-12-03 |
 
 ## Subagent packs
 
 | Name | Tier | L1 | L2 | L3 | L4 | L5 | L6 | L7 | L8 | Stars | Last commit | Status | Checked |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) · seed | E0 | ? | ? | ? | ? | ? | ? | ? | ? | 26,904 | 2026-11-02 | slow | 2026-12-03 |
+| [awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) · seed | E1 | ? | ? | ? | ? | ? | ? | ? | ? | 26,904 | 2026-11-02 | slow | 2026-12-03 |
+| [Claude Code Game Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) · seed | E0 | ? | ? | ? | ? | ? | ? | ? | ? | 41,889 | 2026-11-09 | active | 2026-12-03 |
 
 ## Hook packs
 
@@ -94,10 +119,18 @@ Statuses and checked dates are as of 2026-12-03. A `Checked` date more than 45 d
 | Name | Tier | L1 | L2 | L3 | L4 | L5 | L6 | L7 | L8 | Stars | Last commit | Status | Checked |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | [agentmemory](https://github.com/rohitg00/agentmemory) · seed | E1 | ? | ? | ? | ? | ? | ? | ? | ? | 30,755 | 2026-11-30 | active | 2026-12-03 |
+| [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) · seed | E1 | ? | ? | ? | ? | ? | ? | ? | ? | 60,359 | 2026-12-03 | active | 2026-12-03 |
+| [Claude Context](https://github.com/zilliztech/claude-context) · seed | E1 | ? | ? | ? | ? | ? | ? | ? | ? | 12,750 | 2026-11-24 | active | 2026-12-03 |
 | [code-review-graph](https://github.com/tirth8205/code-review-graph) · seed | E1 | ? | ? | ? | ? | ? | ? | ? | ? | 33,035 | 2026-11-12 | active | 2026-12-03 |
+| [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) · seed | E1 | ? | ? | ? | ? | ? | ? | ? | ? | 49,565 | 2026-12-03 | active | 2026-12-03 |
 | [CodeGraph](https://github.com/colbymchenry/codegraph) · seed | E1 | ? | ? | ? | ? | ? | ? | ? | ? | 79,501 | 2026-12-03 | active | 2026-12-03 |
 | [context-mode](https://github.com/mksglu/context-mode) · seed | E1 | ? | ? | ? | ? | ? | ? | ? | ? | 34,724 | 2026-12-03 | active | 2026-12-03 |
+| [Context7](https://github.com/upstash/context7) · seed | E1 | ? | ? | ? | ? | ? | ? | ? | ? | 65,845 | 2026-12-03 | active | 2026-12-03 |
+| [Playwright MCP](https://github.com/microsoft/playwright-mcp) · seed | E1 | ? | ? | ? | ? | ? | ? | ? | ? | 40,479 | 2026-12-01 | active | 2026-12-03 |
 | [Serena](https://github.com/oraios/serena) · seed | E1 | ? | ? | ? | ? | ? | ? | ? | ? | 31,941 | 2026-11-27 | active | 2026-12-03 |
+| [Framelink Figma MCP](https://github.com/GLips/Figma-Context-MCP) · seed | E0 | ? | ? | ? | ? | ? | ? | ? | ? | 16,377 | 2026-06-24 | stale | 2026-12-03 |
+| [GitHub MCP Server](https://github.com/github/github-mcp-server) · seed | E0 | ? | ? | ? | ? | ? | ? | ? | ? | 34,941 | 2026-12-03 | active | 2026-12-03 |
+| [Spec Workflow MCP](https://github.com/Pimzino/spec-workflow-mcp) · seed | E0 | ? | ? | ? | ? | ? | ? | ? | ? | 4,304 | 2026-07-03 | stale | 2026-12-03 |
 
 ## Archive
 
@@ -106,7 +139,11 @@ Archived repositories, and entries with no commit for more than 180 days. Same o
 | Name | Tier | L1 | L2 | L3 | L4 | L5 | L6 | L7 | L8 | Stars | Last commit | Status | Checked |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | [Taskmaster AI](https://github.com/eyaltoledano/claude-task-master) · seed | E1 | ? | ? | ? | ? | ? | ? | ? | ? | 28,601 | 2026-04-23 | stale | 2026-12-03 |
-| [andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) · seed | E0 | ? | ? | ? | ? | ? | ? | ? | ? | 238,295 | 2026-04-20 | stale | 2026-12-03 |
+| [Claude Code Hooks Mastery](https://github.com/disler/claude-code-hooks-mastery) · seed | E0 | ? | ? | ? | ? | ? | ? | ? | ? | 3,998 | 2026-02-01 | stale | 2026-12-03 |
+| [andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) · seed | E1 | ? | ? | ? | ? | ? | ? | ? | ? | 238,295 | 2026-04-20 | stale | 2026-12-03 |
+| [agent-rules (steipete)](https://github.com/steipete/agent-rules) · seed | E0 | ? | ? | ? | ? | ? | ? | ? | ? | 5,662 | 2026-04-27 | archived | 2026-12-03 |
+| [awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules) · seed | E0 | ? | ? | ? | ? | ? | ? | ? | ? | 41,208 | 2026-05-30 | stale | 2026-12-03 |
+| [contains-studio agents](https://github.com/contains-studio/agents) · seed | E0 | ? | ? | ? | ? | ? | ? | ? | ? | 12,426 | 2025-07-28 | stale | 2026-12-03 |
 
 ## Author's entry
 
@@ -141,6 +178,7 @@ Evidence:
 - ev1 (project-eval-report, 2026-11-23): [link](https://github.com/garrytan/gstack/blob/main/docs/evals/ship-panel-plain-reads-results.md) README: 78.9% vs 42.2% planted bugs caught, $1.60 vs $0.66 per run, n=90 per arm. entry research pre-read only; reviewer to decide meets_bar.
 - ev2 (project-eval-report, 2026-11-21): [link](https://github.com/garrytan/gstack-evals/blob/main/wiki/board/2026-11-21-geva-560-destructive-guard-before-after/README.md) Guard caught 930 of 948 destructive commands (98.1%). README caveat: exploratory replay; 98% of destructive calls were Terminal-Bench 2 sysadmin work.
 - ev3 (eval-repo, 2026-12-03): [link](https://github.com/garrytan/gstack-evals) Public eval repo (6 stars, 2026-12-03), including losses.
+- ev4 (anecdote, 2026-08-16): [link](https://x.com/rhoml/status/2089101530578505823) X post by @rhoml: 'I stopped using gstack. Lots of goodness but over-engineered, token hungry, and not best outcomes.' Opinion, no data.
 
 Claims checked:
 - confirmed (2026-12-03): /gstack-ship review panel caught 78.9% of planted bugs vs 42.2% for one plain read on Claude Opus 5.5 (n=90/arm, Nov 23, 2026), at ~2.4x cost. [source](https://github.com/garrytan/gstack)
@@ -168,6 +206,50 @@ Injects codebase standards and writes specs for spec-driven development
 
 Evidence:
 - ev1 (third-party-measurement, 2026-11-07): [link](https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark) Version 3.0.0+e892e61. Run cost 1.15x baseline; quality 99.7/100; tests 1.34x baseline; author's weighted score 8.6 vs baseline 9.2. Headline: on a precise spec plain Claude Code did as well as every tool (62/62). Author limits: one app, 3 runs per tool, review gates played by the agent, one model. Entry research has not checked C1-C7; reviewer to set meets_bar.
+
+### AI Blueprint
+
+File-backed, spec-driven AI coding workflow framework that keeps the developer in control
+
+- Category: stack; author: aiblueprinthq; license: MIT
+- Layers: spec, planning, review; shapes: skills-pack; hosts: unknown
+- Primary use: write-specs; checked on 2026-12-03
+
+| Cell | Value | Source | Note |
+|---|---|---|---|
+| L1 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L2 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L3 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L4 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L5 | ◐ | [link](https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark) | Third-party cost: 3.18x baseline run cost (Kiruban). |
+| L6 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L7 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L8 | ? |  | Not checked in the 2026-12-03 first hunt. |
+
+Evidence:
+- ev1 (third-party-measurement, 2026-11-07): [link](https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark) Version 1.13.0. Acceptance 62/62/59; run cost 3.18x baseline; quality 98.3/100; tests 1.88x baseline; author's weighted score 5.9 vs baseline 9.2. Headline: on a precise spec plain Claude Code did as well as every tool. Author limits: one app, 3 runs per tool, one model. Entry research has not checked C1-C7.
+
+### AIDD (AI-Driven Dev Framework)
+
+Marketplace framework of plugins, agents, skills, hooks and templates for an AI-driven SDLC
+
+- Category: stack; author: ai-driven-dev; license: MIT
+- Layers: spec, planning, build-loop; shapes: plugin, skills-pack; hosts: unknown
+- Primary use: write-specs; checked on 2026-12-03
+
+| Cell | Value | Source | Note |
+|---|---|---|---|
+| L1 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L2 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L3 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L4 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L5 | ◐ | [link](https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark) | Third-party cost: 5.0x baseline run cost (Kiruban). |
+| L6 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L7 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L8 | ? |  | Not checked in the 2026-12-03 first hunt. |
+
+Evidence:
+- ev1 (third-party-measurement, 2026-11-07): [link](https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark) Version 5.13.0. Acceptance 62/62/62; run cost 5.0x baseline; quality 99.7/100; tests 3.04x baseline; author's weighted score 5.7 vs baseline 9.2. Headline: on a precise spec plain Claude Code did as well as every tool. Author limits: one app, 3 runs per tool, one model. Entry research has not checked C1-C7.
 
 ### BMad Method
 
@@ -239,6 +321,8 @@ Evidence:
 
 Evidence:
 - ev1 (third-party-measurement, 2026-11-03): [link](https://surgehq.ai/blog/benchmarking-coding-agent-harnesses) Compound Engineering cost 8x vanilla 'without a statistically clear improvement'; anecdote of 17 spawned agents missing the core business requirement. Page shows two dates (November 3 and November 11, 2026); the earlier is used. Entry research has not checked C1-C7.
+- ev2 (third-party-measurement, 2026-09-30): [link](https://github.com/simonether/skill-placebo) Compound Engineering: cost 1.04x placebo, verdict 'no better than placebo'; Codex pilot +42% cost (worse). Placebo alone moved cost +2% to +16% vs no skill; none of the nine skills was cheaper than no skill. Preregistered; 30 trials per arm; measured 2026-09-30, corrected 2026-10-06. Author: u/simon_ether (Reddit post 2026-10-06 PT, https://www.reddit.com/r/ClaudeAI/comments/1wz4rfz/i_gave_the_9_most_popular_claude_code_skills_a/); repo has 0 stars. Entry research has not checked C1-C7.
+- ev3 (anecdote, 2026-05-26): [link](https://x.com/nurijanian/status/2059319662597611914) X post by @nurijanian (1,018 likes when read): 'I switched from Superpowers to Compound Engineering'. Preference, no data.
 
 ### Everything Claude Code / ECC
 
@@ -335,6 +419,7 @@ Lightweight spec-driven development layer, described as fluid rather than rigid,
 Evidence:
 - ev1 (third-party-measurement, 2026-11-07): [link](https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark) Version 1.14.3. Run cost 1.63x baseline; quality 99.5/100; tests 1.29x baseline; author's weighted score 7.0 vs baseline 9.2. Headline: on a precise spec plain Claude Code did as well as every tool (62/62). Author limits: one app, 3 runs per tool, review gates played by the agent, one model. Entry research has not checked C1-C7; reviewer to set meets_bar.
 - ev2 (third-party-measurement, 2026-12-02): [link](https://uvik.net/blog/spec-driven-development-benchmark/) 42/50 merged, $2.71 per merged ticket; no-spec control 36/50 merged at $2.43. Spec arms paid back on feature and data-pipeline tickets, not on bug fix, refactor or test writing. Publisher is a software agency; client code is private. Date is the page's 'last updated' date. Entry research has not checked C1-C7.
+- ev3 (anecdote, 2026-10-15): [link](https://x.com/eelcodotdev/status/2110636542675038459) X post by @eelcodotdev: stopped using OpenSpec after 9 months, 'tired for the verbosity'. Opinion, no data.
 
 ### pstack
 
@@ -413,10 +498,31 @@ Evidence:
 - ev3 (third-party-measurement, 2026-11-07): [link](https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark) Version 7.0.1. Run cost 2.57x baseline; quality 100.0/100; tests 1.98x baseline; author's weighted score 6.7 vs baseline 9.2. Headline: on a precise spec plain Claude Code did as well as every tool (62/62). Author limits: one app, 3 runs per tool, review gates played by the agent, one model. Entry research has not checked C1-C7; reviewer to set meets_bar.
 - ev4 (third-party-measurement, 2026-09-29): [link](https://bartlomiejkrupa.dev/articles/does-superpowers-beat-no-plugin/) Better deliverable on 1 of 7 positive tasks (regression test 8/8 vs 4/8); 1.33x cost per task. Date taken from the results folder timestamp; article has no visible date.
 - ev5 (third-party-measurement, 2026-10-21): [link](https://github.com/meabs/experiments/blob/main/2026-10-skills-impact/REPORT.md) Superpowers 24/24 vs 22/24 with no skills on the two discriminating tasks (+8 points, 95% interval -7 to +26). Preregistered.
+- ev6 (third-party-measurement, 2026-09-30): [link](https://github.com/simonether/skill-placebo) Superpowers: cost 0.98x placebo; pass 83% vs 87% placebo; verdict 'no better than placebo'. Placebo alone moved cost +2% to +16% vs no skill; none of the nine skills was cheaper than no skill. Preregistered; 30 trials per arm; measured 2026-09-30, corrected 2026-10-06. Author: u/simon_ether (Reddit post 2026-10-06 PT, https://www.reddit.com/r/ClaudeAI/comments/1wz4rfz/i_gave_the_9_most_popular_claude_code_skills_a/); repo has 0 stars. Entry research has not checked C1-C7.
+- ev7 (anecdote, 2026-08-27): [link](https://x.com/HeyJuano/status/2093112687202881850) X post by @HeyJuano: uninstalled Superpowers; reports better results with gstack and ponytail. Opinion, no data.
 
 Claims checked:
 - confirmed (2026-12-03): A Superpowers evals lab exists at prime-radiant-inc/superpowers-evals. [source](https://github.com/prime-radiant-inc/superpowers-evals)
 - unconfirmed (2026-12-03): Published headline eval results for Superpowers. [source](https://github.com/obra/superpowers)
+
+### Agentic Project Management (APM)
+
+Spec-driven multi-agent framework for AI-assisted software engineering
+
+- Category: stack; author: sdi2200262; license: NOASSERTION
+- Layers: spec, orchestration; shapes: template, prompt-file; hosts: unknown
+- Primary use: coordinate-agents; checked on 2026-12-03
+
+| Cell | Value | Source | Note |
+|---|---|---|---|
+| L1 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L2 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L3 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L4 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L5 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L6 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L7 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L8 | ? |  | Not checked in the 2026-12-03 first hunt. |
 
 ### SuperClaude Framework
 
@@ -461,6 +567,51 @@ Engineering skills that package senior-engineer workflows and quality gates for 
 
 Evidence:
 - ev1 (third-party-measurement, 2026-11-07): [link](https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark) Version 0.6.13. Run cost 2.85x baseline; quality 97.4/100; tests 1.97x baseline; author's weighted score 5.8 vs baseline 9.2. Headline: on a precise spec plain Claude Code did as well as every tool (62/62). Author limits: one app, 3 runs per tool, review gates played by the agent, one model. Entry research has not checked C1-C7; reviewer to set meets_bar.
+- ev2 (third-party-measurement, 2026-09-30): [link](https://github.com/simonether/skill-placebo) Agent Skills: cost 0.95x placebo [0.90, 0.99], verdict 'beats placebo'; Codex pilot +24% cost (worse), yet not cheaper than no skill. Placebo alone moved cost +2% to +16% vs no skill; none of the nine skills was cheaper than no skill. Preregistered; 30 trials per arm; measured 2026-09-30, corrected 2026-10-06. Author: u/simon_ether (Reddit post 2026-10-06 PT, https://www.reddit.com/r/ClaudeAI/comments/1wz4rfz/i_gave_the_9_most_popular_claude_code_skills_a/); repo has 0 stars. Entry research has not checked C1-C7.
+
+### Anthropic Agent Skills
+
+Anthropic's public repository of Agent Skills
+
+- Category: skill; author: Anthropic; license: unknown
+- Layers: cross-cutting; shapes: skills-pack; hosts: claude-code
+- Primary use: find-and-install; checked on 2026-12-03
+
+| Cell | Value | Source | Note |
+|---|---|---|---|
+| L1 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L2 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L3 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L4 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L5 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L6 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L7 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L8 | ? |  | Not checked in the 2026-12-03 first hunt. |
+
+Evidence:
+- ev1 (eval-repo, 2026-03-06): [link](https://github.com/anthropics/skills/blob/main/skills/skill-creator/SKILL.md) skill-creator includes an eval/benchmark mode: runs with and without a skill, assertions, blind comparator. Described in Anthropic's article of 2026-03-03: https://claude.com/resources/articles/improving-skill-creator-test-measure-and-refine-agent-skills
+
+### claude-skills (alirezarezvani)
+
+Large collection of Claude Code skills, agents and plugins
+
+- Category: skill; author: alirezarezvani; license: MIT
+- Layers: cross-cutting; shapes: skills-pack; hosts: claude-code
+- Primary use: find-and-install; checked on 2026-12-03
+
+| Cell | Value | Source | Note |
+|---|---|---|---|
+| L1 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L2 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L3 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L4 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L5 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L6 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L7 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L8 | ? |  | Not checked in the 2026-12-03 first hunt. |
+
+Evidence:
+- ev1 (project-eval-report, 2026-11-03): [link](https://github.com/alirezarezvani/claude-skills/blob/main/VERIFIED.md) VERIFIED.md (Claude Code 2.1.317, sonnet): '152 of the 389 skills we tested loaded on every plain-language test prompt and stayed quiet on the unrelated one'. 2 positive prompts plus 1 negative per skill. Trigger test only, not an outcome measure.
 
 ### graphify
 
@@ -484,6 +635,73 @@ Turns a codebase and its docs into a queryable knowledge graph via a /graphify s
 Evidence:
 - ev1 (project-eval-report, 2026-12-03): [link](https://github.com/Graphify-Labs/graphify#benchmarks-0497-recall10-0-llm-credits) README: 0.497 recall@10 with 0 LLM credits; judge blind-validated against a second judge (90.6% agreement, kappa 0.81). Date unknown; check date used. From the README only; method not reviewed against C1-C7.
 
+### hallmark
+
+Design skill for Claude Code, Cursor and Codex aimed at avoiding generic AI-looking UI
+
+- Category: skill; author: Nutlope; license: MIT
+- Layers: build-loop; shapes: skills-pack; hosts: claude-code, cursor, codex
+- Primary use: build-feature; checked on 2026-12-03
+
+| Cell | Value | Source | Note |
+|---|---|---|---|
+| L1 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L2 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L3 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L4 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L5 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L6 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L7 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L8 | ? |  | Not checked in the 2026-12-03 first hunt. |
+
+Evidence:
+- ev1 (third-party-measurement, 2026-09-10): [link](https://github.com/Nutlope/hallmark/issues/74) ktlesr ablation (claude-haiku-4-5): pure black/white 40/40 without the skill vs 14/28 with; 12 of 40 skill attempts stopped at the design-context gate; skill activated 0/12 unless named; 'transition: all' 16/28 vs 14/40. Report: https://github.com/ktlesr/skill-trigger-measurements/blob/master/reports/hallmark.ablation.md Entry research has not checked C1-C7.
+- ev2 (third-party-measurement, 2026-11-07): [link](https://ddewhurst.com/blog/hallmark-vs-impeccable-vs-taste-skill/) ddewhurst, Hallmark at 407fa68: about $3.60 and 10 minutes per page; stayed closest to the brief; passed its own lint each time. Five AI judges ranked Impeccable > Hallmark > Taste Skill. Disclosure: the blog itself was designed with Impeccable. Three briefs. Entry research has not checked C1-C7.
+
+### Impeccable
+
+Design-vocabulary skills to steer, critique and audit agent-built UI before it ships
+
+- Category: skill; author: Paul Bakaus; license: Apache-2.0
+- Layers: build-loop, review; shapes: skills-pack; hosts: unknown
+- Primary use: build-feature; checked on 2026-12-03
+
+| Cell | Value | Source | Note |
+|---|---|---|---|
+| L1 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L2 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L3 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L4 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L5 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L6 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L7 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L8 | ? |  | Not checked in the 2026-12-03 first hunt. |
+
+Evidence:
+- ev1 (third-party-measurement, 2026-11-07): [link](https://ddewhurst.com/blog/hallmark-vs-impeccable-vs-taste-skill/) ddewhurst, Impeccable at c3bb418: about $6 and 21 minutes per page; most original page in all three tests. Five AI judges ranked Impeccable > Hallmark > Taste Skill. Disclosure: the blog itself was designed with Impeccable. Three briefs. Entry research has not checked C1-C7.
+
+### JS Mastery skills
+
+Agent Skills taking a change from scope to shipped, verified, documented code, one skill per phase
+
+- Category: skill; author: JS Mastery; license: MIT
+- Layers: planning, spec, build-loop, verify; shapes: skills-pack; hosts: unknown
+- Primary use: build-feature; checked on 2026-12-03
+
+| Cell | Value | Source | Note |
+|---|---|---|---|
+| L1 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L2 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L3 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L4 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L5 | ◐ | [link](https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark) | Third-party cost: 4.88x baseline run cost (Kiruban). |
+| L6 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L7 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L8 | ? |  | Not checked in the 2026-12-03 first hunt. |
+
+Evidence:
+- ev1 (third-party-measurement, 2026-11-07): [link](https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark) Version main@43b69e4. Acceptance 62/62/62; run cost 4.88x baseline; quality 100.0/100; tests 1.17x baseline; author's weighted score 5.5 vs baseline 9.2. Headline: on a precise spec plain Claude Code did as well as every tool. Author limits: one app, 3 runs per tool, one model. Entry research has not checked C1-C7.
+
 ### Matt Pocock skills
 
 Small composable engineering skills from the author's own .agents directory
@@ -505,6 +723,7 @@ Small composable engineering skills from the author's own .agents directory
 
 Evidence:
 - ev1 (third-party-measurement, 2026-11-07): [link](https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark) Version 1.3.1. Run cost 3.16x baseline; quality 97.7/100; tests 2.69x baseline; author's weighted score 6.0 vs baseline 9.2. Headline: on a precise spec plain Claude Code did as well as every tool (62/62). Author limits: one app, 3 runs per tool, review gates played by the agent, one model. Entry research has not checked C1-C7; reviewer to set meets_bar.
+- ev2 (third-party-measurement, 2026-09-30): [link](https://github.com/simonether/skill-placebo) Matt Pocock skills: cost 1.05x placebo; verdict 'no better than placebo'. Placebo alone moved cost +2% to +16% vs no skill; none of the nine skills was cheaper than no skill. Preregistered; 30 trials per arm; measured 2026-09-30, corrected 2026-10-06. Author: u/simon_ether (Reddit post 2026-10-06 PT, https://www.reddit.com/r/ClaudeAI/comments/1wz4rfz/i_gave_the_9_most_popular_claude_code_skills_a/); repo has 0 stars. Entry research has not checked C1-C7.
 
 ### planning-with-files
 
@@ -527,33 +746,15 @@ File-based persistent planning for coding agents; plans on disk survive /clear, 
 
 Evidence:
 - ev1 (project-eval-report, 2026-12-03): [link](https://github.com/OthmanAdi/planning-with-files/blob/master/docs/evals.md) README badge: 96.7% assertion pass (29/30) with the skill; 'plan on disk turned a 13.3-turn re-orientation into 5.0 turns'. Date unknown; check date used. From the README only; method not reviewed against C1-C7.
+- ev2 (third-party-measurement, 2026-09-30): [link](https://github.com/simonether/skill-placebo) planning-with-files: cost 1.05x placebo; pass 80% vs 100% placebo; verdict 'worse than placebo'. No README headline claim was tested directly, so not marked contradicts. Placebo alone moved cost +2% to +16% vs no skill; none of the nine skills was cheaper than no skill. Preregistered; 30 trials per arm; measured 2026-09-30, corrected 2026-10-06. Author: u/simon_ether (Reddit post 2026-10-06 PT, https://www.reddit.com/r/ClaudeAI/comments/1wz4rfz/i_gave_the_9_most_popular_claude_code_skills_a/); repo has 0 stars. Entry research has not checked C1-C7.
 
-### Anthropic Agent Skills
+### Taste Skill
 
-Anthropic's public repository of Agent Skills
+Agent skills for art direction, reference images and a browser check instead of generic AI pages
 
-- Category: skill; author: Anthropic; license: unknown
-- Layers: cross-cutting; shapes: skills-pack; hosts: claude-code
-- Primary use: find-and-install; checked on 2026-12-03
-
-| Cell | Value | Source | Note |
-|---|---|---|---|
-| L1 | ? |  | Not checked in the 2026-12-03 first hunt. |
-| L2 | ? |  | Not checked in the 2026-12-03 first hunt. |
-| L3 | ? |  | Not checked in the 2026-12-03 first hunt. |
-| L4 | ? |  | Not checked in the 2026-12-03 first hunt. |
-| L5 | ? |  | Not checked in the 2026-12-03 first hunt. |
-| L6 | ? |  | Not checked in the 2026-12-03 first hunt. |
-| L7 | ? |  | Not checked in the 2026-12-03 first hunt. |
-| L8 | ? |  | Not checked in the 2026-12-03 first hunt. |
-
-### claude-skills (alirezarezvani)
-
-Large collection of Claude Code skills, agents and plugins
-
-- Category: skill; author: alirezarezvani; license: MIT
-- Layers: cross-cutting; shapes: skills-pack; hosts: claude-code
-- Primary use: find-and-install; checked on 2026-12-03
+- Category: skill; author: Leonxlnx; license: MIT
+- Layers: build-loop, verify; shapes: skills-pack; hosts: unknown
+- Primary use: build-feature; checked on 2026-12-03
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -566,12 +767,34 @@ Large collection of Claude Code skills, agents and plugins
 | L7 | ? |  | Not checked in the 2026-12-03 first hunt. |
 | L8 | ? |  | Not checked in the 2026-12-03 first hunt. |
 
-### hallmark
+Evidence:
+- ev1 (third-party-measurement, 2026-11-07): [link](https://ddewhurst.com/blog/hallmark-vs-impeccable-vs-taste-skill/) ddewhurst, Taste Skill at 9b4bf93: weakest of the three skills in the author's comparison. Five AI judges ranked Impeccable > Hallmark > Taste Skill. Disclosure: the blog itself was designed with Impeccable. Three briefs. Entry research has not checked C1-C7.
 
-Design skill for Claude Code, Cursor and Codex aimed at avoiding generic AI-looking UI
+### Browser Harness
 
-- Category: skill; author: Nutlope; license: MIT
-- Layers: build-loop; shapes: skills-pack; hosts: claude-code, cursor, codex
+Lets Claude Code, Codex or Cursor drive your real, logged-in Chrome
+
+- Category: skill; author: Browser Use; license: MIT
+- Layers: verify; shapes: skills-pack, cli; hosts: claude-code, codex, cursor
+- Primary use: connect-tools; checked on 2026-12-03
+
+| Cell | Value | Source | Note |
+|---|---|---|---|
+| L1 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L2 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L3 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L4 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L5 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L6 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L7 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L8 | ? |  | Not checked in the 2026-12-03 first hunt. |
+
+### Emil Kowalski skills
+
+Design and UI-engineering skills for designers and engineers
+
+- Category: skill; author: Emil Kowalski; license: MIT
+- Layers: build-loop; shapes: skills-pack; hosts: unknown
 - Primary use: build-feature; checked on 2026-12-03
 
 | Cell | Value | Source | Note |
@@ -592,6 +815,44 @@ Skills catalog for Codex
 - Category: skill; author: OpenAI; license: unknown
 - Layers: cross-cutting; shapes: skills-pack; hosts: codex
 - Primary use: find-and-install; checked on 2026-12-03
+
+| Cell | Value | Source | Note |
+|---|---|---|---|
+| L1 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L2 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L3 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L4 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L5 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L6 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L7 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L8 | ? |  | Not checked in the 2026-12-03 first hunt. |
+
+### UI UX Pro Max
+
+Design-intelligence skill for building UI/UX across platforms, with a saved design system
+
+- Category: skill; author: nextlevelbuilder; license: MIT
+- Layers: build-loop; shapes: skills-pack; hosts: unknown
+- Primary use: build-feature; checked on 2026-12-03
+
+| Cell | Value | Source | Note |
+|---|---|---|---|
+| L1 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L2 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L3 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L4 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L5 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L6 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L7 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L8 | ? |  | Not checked in the 2026-12-03 first hunt. |
+
+### Understand Anything
+
+Turns a codebase into an interactive knowledge graph to explore, search and question
+
+- Category: skill; author: Egonex-AI; license: MIT
+- Layers: memory; shapes: skills-pack, plugin; hosts: unknown
+- Primary use: onboard-codebase; checked on 2026-12-03
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -629,6 +890,53 @@ Evidence:
 Claims checked:
 - confirmed (2026-12-03): The official directory includes feature-dev, code-review, pr-review-toolkit, ralph-loop, hookify, and code-simplifier. [source](https://github.com/anthropics/claude-plugins-official)
 - confirmed (2026-12-03): License: Apache-2.0 per the GitHub API. [source](https://github.com/anthropics/claude-plugins-official)
+
+### claude-mem
+
+Captures agent sessions, compresses them with AI and injects context into later sessions
+
+- Category: plugin; author: thedotmack; license: Apache-2.0
+- Layers: memory; shapes: plugin; hosts: claude-code
+- Primary use: carry-memory; checked on 2026-12-03
+
+| Cell | Value | Source | Note |
+|---|---|---|---|
+| L1 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L2 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L3 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L4 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L5 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L6 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L7 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L8 | ? |  | Not checked in the 2026-12-03 first hunt. |
+
+Evidence:
+- ev1 (third-party-measurement, 2026-11-18): [link](https://hackernoon.com/claude-mem-tested-perfect-recall-but-at-a-cost-of-5200-tokens-per-request) OpenCode 1.19, claude-mem 15.18.1, 3 runs per arm: with memory 3/3 recalled the rule (126,307 context tokens); no memory 0/3; re-explaining the rule 3/3 at 65,739 tokens. Full install adds +5,231 tokens to the first request. Entry research has not checked C1-C7.
+
+Claims checked:
+- unconfirmed (2026-12-03): claude-mem saves about 10x tokens. [source](https://docs.claude-mem.ai)
+
+### Codex plugin for Claude Code
+
+Use Codex from Claude Code to review code or delegate tasks
+
+- Category: plugin; author: OpenAI; license: Apache-2.0
+- Layers: review; shapes: plugin; hosts: claude-code
+- Primary use: review-code; checked on 2026-12-03
+
+| Cell | Value | Source | Note |
+|---|---|---|---|
+| L1 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L2 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L3 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L4 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L5 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L6 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L7 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L8 | ? |  | Not checked in the 2026-12-03 first hunt. |
+
+Evidence:
+- ev1 (third-party-measurement, 2026-10-16): [link](https://gittested.com/reviews/codex-plugin-cc/) GitTested at commit db52e28 (v1.0.6): /codex:adversarial-review found 10 of 42 real bugs (6 of 13 material) vs 23 (8) for a fresh Claude review; /codex:review found 6 (3) and gave an all-clear on 9 of 18 reviews. The review gate blocks when Codex fails. Entry research has not checked C1-C7.
 
 ### Conductor
 
@@ -680,6 +988,25 @@ Claims checked:
 - unconfirmed (2026-12-03): A deterministic judge scored the Verified versions of two workflows, with published scorecards. [source](https://github.com/wshobson/agents/blob/main/docs/verified/README.md)
 - confirmed (2026-12-03): Verified scorecards: debug 29/30, ship-feature 20/30 (Nov 23, 2026). [source](https://github.com/wshobson/agents/blob/main/docs/verified/README.md)
 
+### Claude Code Action
+
+GitHub Action that runs Claude Code on PRs and issues to answer questions and implement changes
+
+- Category: plugin; author: Anthropic; license: MIT
+- Layers: ship, review; shapes: plugin; hosts: claude-code
+- Primary use: review-code; checked on 2026-12-03
+
+| Cell | Value | Source | Note |
+|---|---|---|---|
+| L1 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L2 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L3 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L4 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L5 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L6 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L7 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L8 | ? |  | Not checked in the 2026-12-03 first hunt. |
+
 ### claude-code-templates
 
 Registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings
@@ -699,31 +1026,12 @@ Registry and CLI for Claude Code components: agents, commands, skills, hooks, MC
 | L7 | ? |  | Not checked in the 2026-12-03 first hunt. |
 | L8 | ? |  | Not checked in the 2026-12-03 first hunt. |
 
-### claude-mem
+### Elephant Goldfish Model (EGM)
 
-Captures agent sessions, compresses them with AI and injects context into later sessions
+Open-source plugin for designing and reviewing software with agents
 
-- Category: plugin; author: thedotmack; license: Apache-2.0
-- Layers: memory; shapes: plugin; hosts: claude-code
-- Primary use: carry-memory; checked on 2026-12-03
-
-| Cell | Value | Source | Note |
-|---|---|---|---|
-| L1 | ? |  | Not checked in the 2026-12-03 first hunt. |
-| L2 | ? |  | Not checked in the 2026-12-03 first hunt. |
-| L3 | ? |  | Not checked in the 2026-12-03 first hunt. |
-| L4 | ? |  | Not checked in the 2026-12-03 first hunt. |
-| L5 | ? |  | Not checked in the 2026-12-03 first hunt. |
-| L6 | ? |  | Not checked in the 2026-12-03 first hunt. |
-| L7 | ? |  | Not checked in the 2026-12-03 first hunt. |
-| L8 | ? |  | Not checked in the 2026-12-03 first hunt. |
-
-### Codex plugin for Claude Code
-
-Use Codex from Claude Code to review code or delegate tasks
-
-- Category: plugin; author: OpenAI; license: Apache-2.0
-- Layers: review; shapes: plugin; hosts: claude-code
+- Category: plugin; author: Google; license: Apache-2.0
+- Layers: planning, review; shapes: plugin; hosts: unknown
 - Primary use: review-code; checked on 2026-12-03
 
 | Cell | Value | Source | Note |
@@ -786,7 +1094,7 @@ Output-brevity skill plus a local proxy that shrinks tool output the agent reads
 - Layers: cross-cutting; shapes: skills-pack, plugin, cli; hosts: claude-code, codex, cursor, copilot
 - Primary use: cut-token-cost; checked on 2026-12-03
 
-Contested: Caveman's former headline claim of about 65% fewer output tokens per reply (not stated in the README as of 2026-12-03). Sources: [ev2](https://blog.jetbrains.com/ai/2026/07/speak-to-ai-agents-like-cavemen-tosave-tokens/)
+Contested: Caveman's former headline of about 65% fewer output tokens per reply. The project withdrew it: docs/HONEST-NUMBERS.md (commit 966a491, 2026-09-08) says the fixed 65% ratio had no reviewed result. The withdrawal counts in the project's favor. Sources: [ev2](https://blog.jetbrains.com/ai/2026/07/speak-to-ai-agents-like-cavemen-tosave-tokens/), [ev4](https://github.com/simonether/skill-placebo), [ev5](https://www.stet.sh/blog/gpt-56-token-saving-modes)
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -803,6 +1111,9 @@ Evidence:
 - ev1 (project-eval-report, 2026-11-30): [link](https://github.com/JuliusBrussee/caveman/blob/main/benchmarks/trim2-bench/results/claude-REPORT.md) Report read in full 2026-12-03: 32/32 exact quality both arms; input tokens 2,447,108 -> 2,047,020 (-16.3%, 95% CI 5.1-26.6%); cost $1.6615 -> $0.9482 (42.9%). Losing rows kept (legal -80%, finance -85% tokens; fail-closed -2.5% cost). Measures the read-less proxy, not the voice skill. Trials=1. Not reproduced in entry research (needs paid API runs).
 - ev2 (third-party-measurement, 2026-07-16): [link](https://blog.jetbrains.com/ai/2026/07/speak-to-ai-agents-like-cavemen-tosave-tokens/) Advertised 65% output saving vs measured -8.5% (592k -> 542k output tokens over 82 paired tasks); quality no detectable difference (p=0.82). Page shows no date; 2026-07-16 is the date of the earliest dated coverage found (TechTimes) and JetBrains' July 20 rtk post calls this Part 1.
 - ev3 (third-party-measurement, 2026-04-29): [link](https://www.maxtaylor.me/articles/i-benchmarked-caveman-against-two-words) Mean tokens 636 / 419 / 401 / 404 / 449; quality within 1.5% for all arms. 'be brief.' matched caveman on tokens and quality. Single-shot; long-session persistence not tested.
+- ev4 (third-party-measurement, 2026-09-30): [link](https://github.com/simonether/skill-placebo) Caveman: cost 0.99x placebo; pass 90% vs 83%; output tokens -2% [-9%, +6%] vs no skill; cost +14% vs no skill. Placebo alone moved cost +2% to +16% vs no skill; none of the nine skills was cheaper than no skill. Preregistered; 30 trials per arm; measured 2026-09-30, corrected 2026-10-06. Author: u/simon_ether (Reddit post 2026-10-06 PT, https://www.reddit.com/r/ClaudeAI/comments/1wz4rfz/i_gave_the_9_most_popular_claude_code_skills_a/); repo has 0 stars. Entry research has not checked C1-C7.
+- ev5 (third-party-measurement, 2026-07-20): [link](https://www.stet.sh/blog/gpt-56-token-saving-modes) Caveman: total tokens -2% vs no method. Author Ben is the founder of Stet and says he builds the measuring tool. Published 2026-07-20, updated 2026-11-11. Entry research has not checked C1-C7.
+- ev6 (anecdote, 2026-08-31): [link](https://www.reddit.com/r/ClaudeAI/comments/1w3hxt1/i_tested_3_claude_code_plugins_to_reduce_costs/) Reddit r/ClaudeAI post, 2026-08-31 08:57 PT, score 21: tested ponytail, caveman and headroom on own sessions. Caveman gave about 65% fewer output tokens, but the added instructions outweighed the savings.
 
 Claims checked:
 - confirmed (2026-12-03): 32-task paired benchmark: 32/32 passed on both arms, cost $1.6615 vs $0.9482 (42.9% saved), input tokens -16.3%. [source](https://github.com/JuliusBrussee/caveman/blob/HEAD/benchmarks/trim2-bench/results/claude-REPORT.md)
@@ -812,6 +1123,31 @@ Claims checked:
 - confirmed (2026-12-03): README: 'Cited by Adobe Research' and '1.4 to 2.4x cheaper with caveman-style output'. [source](https://arxiv.org/abs/2606.24083)
 - confirmed (2026-12-03): README: 'Remade for Elasticsearch on Elasticsearch Labs', 63.6% fewer response tokens. [source](https://www.elastic.co/search-labs/blog/elastic-caveman-ai-token-reduction)
 - confirmed (2026-12-03): 32-task report read in full; numbers match README. [source](https://github.com/JuliusBrussee/caveman/blob/main/benchmarks/trim2-bench/results/claude-REPORT.md)
+- confirmed (2026-12-03): Caveman withdrew the fixed 65% output-saving figure. [source](https://github.com/JuliusBrussee/caveman/commit/966a49117b4dd7b4aaa130ef8b7024e6b5d326be)
+- contradicted (2026-12-03): Caveman cuts about 65% of output tokens (former headline). [source](https://github.com/simonether/skill-placebo)
+- contradicted (2026-12-03): Caveman cuts about 65% of output tokens (former headline). [source](https://www.stet.sh/blog/gpt-56-token-saving-modes)
+
+### i-have-adhd
+
+Skill that makes the coding agent lead with the answer instead of burying it
+
+- Category: prompt-mode; author: ayghri; license: MIT
+- Layers: cross-cutting; shapes: skills-pack; hosts: unknown
+- Primary use: cut-token-cost; checked on 2026-12-03
+
+| Cell | Value | Source | Note |
+|---|---|---|---|
+| L1 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L2 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L3 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L4 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L5 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L6 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L7 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L8 | ? |  | Not checked in the 2026-12-03 first hunt. |
+
+Evidence:
+- ev1 (third-party-measurement, 2026-09-30): [link](https://github.com/simonether/skill-placebo) i-have-adhd: cost 0.92x placebo; verdict 'no better than placebo' (Holm p=0.095). Placebo alone moved cost +2% to +16% vs no skill; none of the nine skills was cheaper than no skill. Preregistered; 30 trials per arm; measured 2026-09-30, corrected 2026-10-06. Author: u/simon_ether (Reddit post 2026-10-06 PT, https://www.reddit.com/r/ClaudeAI/comments/1wz4rfz/i_gave_the_9_most_popular_claude_code_skills_a/); repo has 0 stars. Entry research has not checked C1-C7.
 
 ### Ponytail
 
@@ -821,7 +1157,7 @@ Claims checked:
 - Layers: review, build-loop; shapes: skills-pack, plugin; hosts: claude-code, codex, cursor, copilot
 - Primary use: keep-changes-small; checked on 2026-12-03
 
-Contested: Ponytail v4's headline claim of about 54% less code, 22% fewer tokens, 20% lower cost and 27% less time than the same agent without the skill. Sources: [ev2](https://blog.jetbrains.com/ai/2026/07/ponytail-skill-claude-tested/)
+Contested: Ponytail v4's headline claim of about 54% less code, 22% fewer tokens, 20% lower cost and 27% less time than the same agent without the skill. Sources: [ev2](https://blog.jetbrains.com/ai/2026/07/ponytail-skill-claude-tested/), [ev4](https://www.stet.sh/blog/gpt-56-token-saving-modes)
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -837,6 +1173,11 @@ Contested: Ponytail v4's headline claim of about 54% less code, 22% fewer tokens
 Evidence:
 - ev1 (project-eval-report, 2026-10-07): [link](https://github.com/DietrichGebert/ponytail/blob/main/benchmarks/results/2026-10-07-agentic.md) Read in full 2026-12-03. Ponytail 5 vs no skill: lines -53%, output tokens -45%, cost -26% [-36..-16], time -41%; hidden checks 87/90 vs 86/90; test where logic needs one 98% vs 68%. Also published: injected bugs caught where a test exists 69% vs 77% for no skill, and Ponytail 5 replies lost the blind judge to no skill 82:106 (p=0.09). Bash disabled by design.
 - ev2 (third-party-measurement, 2026-07-28): [link](https://blog.jetbrains.com/ai/2026/07/ponytail-skill-claude-tested/) Advertised (v4 README): -54% code, -22% tokens, -20% cost, -27% time. Measured: -15.4% code (p=0.088), -10.3% cost (p=0.004; bootstrap CI on the median just touches zero), -11% time; quality 6 better / 9 worse / 65 identical. Direction holds, magnitude is a quarter to a half of advertised. Ponytail 5 was not tested.
+- ev3 (third-party-measurement, 2026-09-30): [link](https://github.com/simonether/skill-placebo) Ponytail: cost 0.88x placebo [0.76, 0.97]; pass 90% vs 87%; verdict 'beats placebo', yet not cheaper than no skill. Placebo alone moved cost +2% to +16% vs no skill; none of the nine skills was cheaper than no skill. Preregistered; 30 trials per arm; measured 2026-09-30, corrected 2026-10-06. Author: u/simon_ether (Reddit post 2026-10-06 PT, https://www.reddit.com/r/ClaudeAI/comments/1wz4rfz/i_gave_the_9_most_popular_claude_code_skills_a/); repo has 0 stars. Entry research has not checked C1-C7.
+- ev4 (third-party-measurement, 2026-07-20): [link](https://www.stet.sh/blog/gpt-56-token-saving-modes) Ponytail: total tokens +7% vs no method. Author Ben is the founder of Stet and says he builds the measuring tool. Published 2026-07-20, updated 2026-11-11. Entry research has not checked C1-C7.
+- ev5 (third-party-measurement, 2026-10-06): [link](https://www.reddit.com/r/ClaudeAI/comments/1wz4677/i_tested_the_ponytail_skill_on_sonnet_24_runs_23/) Reddit r/ClaudeAI, 2026-10-06 07:33 PT: 24 runs per arm on Sonnet 5.5: code -23.3%, cost -6.5%, tokens -0.4%, time +2.3%, 24/24 correct in both arms. User post; method in the post only. Entry research has not checked C1-C7.
+- ev6 (anecdote, 2026-08-31): [link](https://www.reddit.com/r/ClaudeAI/comments/1w3hxt1/i_tested_3_claude_code_plugins_to_reduce_costs/) Reddit r/ClaudeAI post, 2026-08-31 08:57 PT, score 21: tested ponytail, caveman and headroom on own sessions. Ponytail cut code by about 50%.
+- ev7 (anecdote, 2026-09-14): [link](https://x.com/ntnormal00/status/2099418396832244215) X post by @ntnormal00: 'On my first 6 VulcanBench SWE v4 tasks with Luna max, it added 22% fewer lines but used 66% more solver tokens and took 38% longer than baseline.' Setup: https://x.com/ntnormal00/status/2099418802559844445
 
 Claims checked:
 - confirmed (2026-12-03): Benchmarked in Claude Code, same agent with and without the skill: 39 tasks, Opus 5.5, 5 runs each. [source](https://github.com/DietrichGebert/ponytail#numbers)
@@ -844,6 +1185,148 @@ Claims checked:
 - confirmed (2026-12-03): License: MIT per the GitHub API. [source](https://github.com/DietrichGebert/ponytail)
 - contradicted (2026-12-03): Ponytail v4 README: about 54% less code, 22% fewer tokens, 20% lower cost and 27% less time than no skill. [source](https://blog.jetbrains.com/ai/2026/07/ponytail-skill-claude-tested/)
 - confirmed (2026-12-03): Ponytail 5 headline: -53% code, -41% time, -26% cost, -45% tokens; 98% vs 68% of risky logic ships with a test. [source](https://github.com/DietrichGebert/ponytail/blob/main/benchmarks/results/2026-10-07-agentic.md)
+- contradicted (2026-12-03): Ponytail v4: about 22% fewer tokens than the same agent without the skill. [source](https://www.stet.sh/blog/gpt-56-token-saving-modes)
+
+### Claude Code Router
+
+Local control plane that routes coding-agent requests across models
+
+- Category: harness-tool; author: musistudio; license: MIT
+- Layers: platform; shapes: cli; hosts: claude-code
+- Primary use: connect-tools; checked on 2026-12-03
+
+| Cell | Value | Source | Note |
+|---|---|---|---|
+| L1 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L2 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L3 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L4 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L5 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L6 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L7 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L8 | ? |  | Not checked in the 2026-12-03 first hunt. |
+
+Evidence:
+- ev1 (anecdote, 2026-08-07): [link](https://projectresearch.co.kr/claude-code-router-gpt-5-6-sol-native-codex-benchmark/) Project Research (Korean), Claude Code + CCR + GPT-5.6 Sol vs native Codex on the same model: CCR path total time 38% shorter; native Codex average quality 2.4 points higher. Small n per scenario.
+
+### Comet
+
+Agent-skill harness that turns ideas into evaluated workflows (Native, Classic, SDK, Eval)
+
+- Category: harness-tool; author: rpamis; license: MIT
+- Layers: build-loop, evaluation; shapes: cli, framework; hosts: unknown
+- Primary use: evaluate-agents; checked on 2026-12-03
+
+| Cell | Value | Source | Note |
+|---|---|---|---|
+| L1 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L2 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L3 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L4 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L5 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L6 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L7 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L8 | ? |  | Not checked in the 2026-12-03 first hunt. |
+
+Evidence:
+- ev1 (eval-repo, 2026-12-03): [link](https://docs.comet.rpamis.com/en/eval/applications) Comet Eval: rubric, Pass@k and Pass^k scoring for skills and full workflow applications. Measurement tooling; no published result for Comet itself was found. Classic mode wraps OpenSpec + Superpowers. Date is the read date.
+
+### eve + Foreman template
+
+Filesystem-first framework for durable AI agents, plus a Foreman template that plans, implements, reviews, and opens a draft PR
+
+- Category: harness-tool; author: Vercel; license: Apache-2.0
+- Layers: platform, build-loop, review; shapes: framework, template, hosted; hosts: unknown
+- Primary use: run-unattended; checked on 2026-12-03
+
+| Cell | Value | Source | Note |
+|---|---|---|---|
+| L1 | ? |  | READMEs were read for description. Not searched for published evals of eve or Foreman as a workflow stack. |
+| L2 | ◐ | [link](https://github.com/vercel-labs/eve-software-factory-template) | The Foreman template README describes a Reviewer that sees only the pushed branch, never the implementer's reasoning. No measured false-pass or catch rate was found in that README pass. |
+| L3 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L4 | ? | [link](https://github.com/vercel-labs/eve-software-factory-template) | Template README describes triggers (GitHub label, Linear, HTTP, red CI). Unattended quality was not measured here. |
+| L5 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L6 | ? |  | Install of the template or framework was not independently verified here. |
+| L7 | ◐ | [link](https://github.com/vercel-labs/eve-software-factory-template) | Template README documents triggers including GitHub label, Linear delegation, HTTP, and red CI. An auditable-receipt measurement was not recorded here. |
+| L8 | ? |  | Not checked in the 2026-12-03 first hunt. |
+
+Evidence:
+- ev1 (anecdote, 2026-06-24): [link](https://zackproser.com/blog/reviewing-vercels-eve-agent-framework) Zack Proser review: runs a three-bot business team on eve in production; notes beta churn and silent-failure observability gaps.
+
+Claims checked:
+- confirmed (2026-12-03): Foreman's Reviewer sees only the pushed branch, never the implementer's reasoning. [source](https://github.com/vercel-labs/eve-software-factory-template)
+- confirmed (2026-12-03): License: Apache-2.0 per the GitHub API. [source](https://github.com/vercel/eve)
+
+### Headroom
+
+Compresses tool outputs, logs, files and RAG chunks before they reach the model
+
+- Category: harness-tool; author: Headroom Labs; license: Apache-2.0
+- Layers: cross-cutting; shapes: cli, framework; hosts: claude-code, codex, copilot
+- Primary use: cut-token-cost; checked on 2026-12-03
+
+| Cell | Value | Source | Note |
+|---|---|---|---|
+| L1 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L2 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L3 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L4 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L5 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L6 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L7 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L8 | ? |  | Not checked in the 2026-12-03 first hunt. |
+
+Evidence:
+- ev1 (project-eval-report, 2026-12-03): [link](https://github.com/headroomlabs-ai/headroom#proof-measured-token-savings) README 'Proof': 21-57% fewer input tokens on four offline scenarios built from MCP output formats (seed 20260902); accuracy suite N=100 per benchmark, deltas within the interval. Payload-level, not whole-task cost. Date is the read date; publication date unknown.
+- ev2 (paper, 2026-07-13): [link](https://arxiv.org/abs/2607.12161) PointFive (Weinberger, Hozez), 'Token Reduction Is Not Cost Reduction', arXiv 2607.12161, submitted 2026-07-13. Claude Code 2.1.201, provider-billed cost, 712 runs per arm over 103 tasks; baseline success 96.2%. Headroom v0.27.0 via ANTHROPIC_BASE_URL: billed cost +48.4% [+42.3, +55.0]; success +1.4 pp [-0.2, +3.1]; cost per success 1.464.
+- ev3 (anecdote, 2026-08-31): [link](https://www.reddit.com/r/ClaudeAI/comments/1w3hxt1/i_tested_3_claude_code_plugins_to_reduce_costs/) Reddit r/ClaudeAI post, 2026-08-31 08:57 PT, score 21: tested ponytail, caveman and headroom on own sessions. Headroom's token mode cut cache reads by about 10% but broke the cache prefix.
+
+Claims checked:
+- unconfirmed (2026-12-03): About 20% fewer tokens for coding agents, same answers. [source](https://arxiv.org/abs/2607.12161)
+
+### oh-my-claudecode
+
+Teams-first multi-agent orchestration for Claude Code
+
+- Category: harness-tool; author: Yeachan-Heo; license: MIT
+- Layers: orchestration; shapes: plugin; hosts: claude-code
+- Primary use: coordinate-agents; checked on 2026-12-03
+
+| Cell | Value | Source | Note |
+|---|---|---|---|
+| L1 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L2 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L3 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L4 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L5 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L6 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L7 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L8 | ? |  | Not checked in the 2026-12-03 first hunt. |
+
+Evidence:
+- ev1 (eval-repo, 2026-06-30): [link](https://github.com/Yeachan-Heo/oh-my-claudecode/tree/main/benchmark) SWE-bench vanilla-vs-OMC benchmark suite in the repo (last touched 2026-06-30 PT). No published results found: results/comparison_report.md returned 404.
+
+### Open Code Review
+
+Hybrid code-review tool: deterministic pipelines plus an LLM agent for line-level PR comments
+
+- Category: harness-tool; author: Alibaba; license: Apache-2.0
+- Layers: review; shapes: cli; hosts: unknown
+- Primary use: review-code; checked on 2026-12-03
+
+| Cell | Value | Source | Note |
+|---|---|---|---|
+| L1 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L2 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L3 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L4 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L5 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L6 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L7 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L8 | ? |  | Not checked in the 2026-12-03 first hunt. |
+
+Evidence:
+- ev1 (project-eval-report, 2026-12-03): [link](https://github.com/alibaba/open-code-review#benchmark) README benchmark on AACR-Bench (50 repos, 200 real PRs, 1,505 annotated issues): higher precision and F1 than Claude Code with the same model, about 1/9 of the tokens, lower recall (stated as a deliberate trade-off). Numbers only in an image. Date is the read date.
 
 ### Ruflo
 
@@ -870,6 +1353,28 @@ Evidence:
 Claims checked:
 - confirmed (2026-12-03): Ruflo is an agent meta-harness for Claude Code and Codex. [source](https://github.com/ruvnet/ruflo)
 
+### SkillsBench
+
+Benchmark that evaluates how well skills work and how effectively agents use them
+
+- Category: harness-tool; author: BenchFlow; license: Apache-2.0
+- Layers: evaluation; shapes: framework; hosts: claude-code
+- Primary use: evaluate-agents; checked on 2026-12-03
+
+| Cell | Value | Source | Note |
+|---|---|---|---|
+| L1 | – |  | n/a |
+| L2 | – |  | n/a |
+| L3 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L4 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L5 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L6 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L7 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L8 | ? |  | Not checked in the 2026-12-03 first hunt. |
+
+Evidence:
+- ev1 (paper, 2026-02-13): [link](https://arxiv.org/abs/2602.12670) SkillsBench paper (arXiv 2602.12670, submitted 2026-02-13, v4 read): 87 tasks, 8 domains, 18 model-harness configurations; curated skills raised pass rate from 33.9% to 50.5%. Written by the benchmark's authors.
+
 ### Archon
 
 Open-source harness builder for AI coding aimed at deterministic, repeatable workflows
@@ -889,13 +1394,35 @@ Open-source harness builder for AI coding aimed at deterministic, repeatable wor
 | L7 | ? |  | Not checked in the 2026-12-03 first hunt. |
 | L8 | ? |  | Not checked in the 2026-12-03 first hunt. |
 
-### Claude Code Router
+Claims checked:
+- unconfirmed (2026-12-03): Deterministic harnesses lift PR acceptance from 6.7% to about 70%. [source](https://agentconn.com/blog/archon-open-source-harness-builder-ai-coding-deterministic-review/)
 
-Local control plane that routes coding-agent requests across models
+### ccusage
 
-- Category: harness-tool; author: musistudio; license: MIT
-- Layers: platform; shapes: cli; hosts: claude-code
-- Primary use: connect-tools; checked on 2026-12-03
+CLI that reports token usage and cost from local coding-agent logs
+
+- Category: harness-tool; author: ryoppippi; license: MIT
+- Layers: cross-cutting; shapes: cli; hosts: claude-code
+- Primary use: cut-token-cost; checked on 2026-12-03
+
+| Cell | Value | Source | Note |
+|---|---|---|---|
+| L1 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L2 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L3 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L4 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L5 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L6 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L7 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L8 | ? |  | Not checked in the 2026-12-03 first hunt. |
+
+### Claude Squad
+
+Manages multiple terminal agents such as Claude Code, Codex, OpenCode and Amp in parallel
+
+- Category: harness-tool; author: smtg-ai; license: AGPL-3.0
+- Layers: orchestration; shapes: cli; hosts: claude-code, codex, opencode
+- Primary use: coordinate-agents; checked on 2026-12-03
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -927,35 +1454,69 @@ Claude Code plugin showing context usage, active tools, running agents and todo 
 | L7 | ? |  | Not checked in the 2026-12-03 first hunt. |
 | L8 | ? |  | Not checked in the 2026-12-03 first hunt. |
 
-### eve + Foreman template
+### cmux
 
-Filesystem-first framework for durable AI agents, plus a Foreman template that plans, implements, reviews, and opens a draft PR
+Ghostty-based macOS terminal with vertical tabs and notifications for running many coding agents
 
-- Category: harness-tool; author: Vercel; license: Apache-2.0
-- Layers: platform, build-loop, review; shapes: framework, template, hosted; hosts: unknown
+- Category: harness-tool; author: Manaflow; license: NOASSERTION
+- Layers: orchestration; shapes: cli; hosts: unknown
+- Primary use: coordinate-agents; checked on 2026-12-03
+
+| Cell | Value | Source | Note |
+|---|---|---|---|
+| L1 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L2 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L3 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L4 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L5 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L6 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L7 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L8 | ? |  | Not checked in the 2026-12-03 first hunt. |
+
+### CodexBar
+
+Menu-bar usage stats for OpenAI Codex and Claude Code
+
+- Category: harness-tool; author: Peter Steinberger; license: MIT
+- Layers: cross-cutting; shapes: cli; hosts: codex, claude-code
+- Primary use: cut-token-cost; checked on 2026-12-03
+
+| Cell | Value | Source | Note |
+|---|---|---|---|
+| L1 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L2 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L3 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L4 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L5 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L6 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L7 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L8 | ? |  | Not checked in the 2026-12-03 first hunt. |
+
+### container-use
+
+Isolated development environments so multiple coding agents can work safely in parallel
+
+- Category: harness-tool; author: Dagger; license: Apache-2.0
+- Layers: platform; shapes: cli, mcp-server; hosts: unknown
 - Primary use: run-unattended; checked on 2026-12-03
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
-| L1 | ? |  | READMEs were read for description. Not searched for published evals of eve or Foreman as a workflow stack. |
-| L2 | ◐ | [link](https://github.com/vercel-labs/eve-software-factory-template) | The Foreman template README describes a Reviewer that sees only the pushed branch, never the implementer's reasoning. No measured false-pass or catch rate was found in that README pass. |
+| L1 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L2 | ? |  | Not checked in the 2026-12-03 first hunt. |
 | L3 | ? |  | Not checked in the 2026-12-03 first hunt. |
-| L4 | ? | [link](https://github.com/vercel-labs/eve-software-factory-template) | Template README describes triggers (GitHub label, Linear, HTTP, red CI). Unattended quality was not measured here. |
+| L4 | ? |  | Not checked in the 2026-12-03 first hunt. |
 | L5 | ? |  | Not checked in the 2026-12-03 first hunt. |
-| L6 | ? |  | Install of the template or framework was not independently verified here. |
-| L7 | ◐ | [link](https://github.com/vercel-labs/eve-software-factory-template) | Template README documents triggers including GitHub label, Linear delegation, HTTP, and red CI. An auditable-receipt measurement was not recorded here. |
+| L6 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L7 | ? |  | Not checked in the 2026-12-03 first hunt. |
 | L8 | ? |  | Not checked in the 2026-12-03 first hunt. |
 
-Claims checked:
-- confirmed (2026-12-03): Foreman's Reviewer sees only the pushed branch, never the implementer's reasoning. [source](https://github.com/vercel-labs/eve-software-factory-template)
-- confirmed (2026-12-03): License: Apache-2.0 per the GitHub API. [source](https://github.com/vercel/eve)
+### herdr
 
-### oh-my-claudecode
+Runtime that coding agents live on
 
-Teams-first multi-agent orchestration for Claude Code
-
-- Category: harness-tool; author: Yeachan-Heo; license: MIT
-- Layers: orchestration; shapes: plugin; hosts: claude-code
+- Category: harness-tool; author: herdrdev; license: Apache-2.0
+- Layers: platform, orchestration; shapes: cli; hosts: unknown
 - Primary use: coordinate-agents; checked on 2026-12-03
 
 | Cell | Value | Source | Note |
@@ -988,18 +1549,37 @@ Agent harness add-on triggered by keywords in the prompt
 | L7 | ? |  | Not checked in the 2026-12-03 first hunt. |
 | L8 | ? |  | Not checked in the 2026-12-03 first hunt. |
 
-### SkillsBench
+### Orca
 
-Benchmark that evaluates how well skills work and how effectively agents use them
+Runs a fleet of coding-agent bots (Claude Code, Codex and others) on your own subscription, desktop and mobile
 
-- Category: harness-tool; author: BenchFlow; license: Apache-2.0
-- Layers: evaluation; shapes: framework; hosts: claude-code
-- Primary use: evaluate-agents; checked on 2026-12-03
+- Category: harness-tool; author: Stably AI; license: MIT
+- Layers: orchestration; shapes: hosted, cli; hosts: claude-code, codex, other-host
+- Primary use: coordinate-agents; checked on 2026-12-03
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
-| L1 | – |  | n/a |
-| L2 | – |  | n/a |
+| L1 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L2 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L3 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L4 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L5 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L6 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L7 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L8 | ? |  | Not checked in the 2026-12-03 first hunt. |
+
+### Paseo
+
+Orchestrates multiple coding agents from desktop and mobile
+
+- Category: harness-tool; author: Paseo; license: NOASSERTION
+- Layers: orchestration; shapes: cli, hosted; hosts: unknown
+- Primary use: coordinate-agents; checked on 2026-12-03
+
+| Cell | Value | Source | Note |
+|---|---|---|---|
+| L1 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L2 | ? |  | Not checked in the 2026-12-03 first hunt. |
 | L3 | ? |  | Not checked in the 2026-12-03 first hunt. |
 | L4 | ? |  | Not checked in the 2026-12-03 first hunt. |
 | L5 | ? |  | Not checked in the 2026-12-03 first hunt. |
@@ -1045,6 +1625,28 @@ Collection of 100+ specialized Claude Code subagents
 | L7 | ? |  | Not checked in the 2026-12-03 first hunt. |
 | L8 | ? |  | Not checked in the 2026-12-03 first hunt. |
 
+Evidence:
+- ev1 (anecdote, 2026-11-05): [link](https://aiparabellum.com/awesome-claude-code-subagents-best-ones-tested/) AI Parabellum, commit ed74d11, Claude Code v2.1.318: 166 agent files, 106 with the full six-tool set; security-auditor, debugger and code-reviewer found the planted issues on a tiny demo. Small n.
+
+### Claude Code Game Studios
+
+Game-dev studio setup for Claude Code: 49 agents, 75 workflow skills and a coordination hierarchy
+
+- Category: subagent-pack; author: Donchitos; license: MIT
+- Layers: orchestration, build-loop; shapes: agent-files, skills-pack; hosts: claude-code
+- Primary use: coordinate-agents; checked on 2026-12-03
+
+| Cell | Value | Source | Note |
+|---|---|---|---|
+| L1 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L2 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L3 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L4 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L5 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L6 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L7 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L8 | ? |  | Not checked in the 2026-12-03 first hunt. |
+
 ### rtk (Rust Token Killer)
 
 CLI proxy and PreToolUse hook that compresses dev-command output before the agent reads it
@@ -1053,7 +1655,7 @@ CLI proxy and PreToolUse hook that compresses dev-command output before the agen
 - Layers: cross-cutting; shapes: cli; hosts: claude-code
 - Primary use: cut-token-cost; checked on 2026-12-03
 
-Contested: rtk's claim of a 60-90% reduction in LLM token consumption on common dev commands. Sources: [ev1](https://blog.jetbrains.com/ai/2026/07/rtk-claude-code-token-savings/)
+Contested: rtk's claim of a 60-90% reduction in LLM token consumption on common dev commands. Sources: [ev1](https://blog.jetbrains.com/ai/2026/07/rtk-claude-code-token-savings/), [ev2](https://www.stet.sh/blog/gpt-56-token-saving-modes)
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -1068,10 +1670,13 @@ Contested: rtk's claim of a 60-90% reduction in LLM token consumption on common 
 
 Evidence:
 - ev1 (third-party-measurement, 2026-07-20): [link](https://blog.jetbrains.com/ai/2026/07/rtk-claude-code-token-savings/) Advertised 60-90% token cut; measured +7.6% cost per typical task at low effort (p=0.004), no difference at high effort; quality unchanged (10 better, 8 worse, 133 identical). Endpoints pre-registered.
+- ev2 (third-party-measurement, 2026-07-20): [link](https://www.stet.sh/blog/gpt-56-token-saving-modes) RTK: total tokens +5% vs no method. Author Ben is the founder of Stet and says he builds the measuring tool. Published 2026-07-20, updated 2026-11-11. Entry research has not checked C1-C7.
+- ev3 (paper, 2026-07-13): [link](https://arxiv.org/abs/2607.12161) PointFive (Weinberger, Hozez), 'Token Reduction Is Not Cost Reduction', arXiv 2607.12161, submitted 2026-07-13. Claude Code 2.1.201, provider-billed cost, 712 runs per arm over 103 tasks; baseline success 96.2%. RTK v0.44.1: billed cost -2.7% [-5.6, -0.1]; success -0.2 pp [-2.9, +1.9]; cost per success 0.968 [0.937, 1.004].
 
 Claims checked:
 - contradicted (2026-12-03): rtk reduces LLM token consumption by 60-90% on common dev commands. [source](https://blog.jetbrains.com/ai/2026/07/rtk-claude-code-token-savings/)
 - confirmed (2026-12-03): License: README badge says Apache-2.0 plus BUSL-1.1; GitHub API says Apache-2.0. [source](https://github.com/rtk-ai/rtk)
+- contradicted (2026-12-03): rtk reduces LLM token consumption by 60-90% on common dev commands. [source](https://www.stet.sh/blog/gpt-56-token-saving-modes)
 
 ### agentmemory
 
@@ -1095,6 +1700,53 @@ Persistent memory for AI coding agents with triple-stream retrieval
 Evidence:
 - ev1 (project-eval-report, 2026-10-28): [link](https://github.com/rohitg00/agentmemory/blob/main/benchmark/COMPARISON.md) README: 12.6 points higher complete-source retrieval than a lexical baseline, 500 questions per adapter, measured 2026-10-28; says competitor scores are not a head-to-head ranking. From the README only; method not reviewed against C1-C7.
 
+### Chrome DevTools MCP
+
+Chrome DevTools for coding agents: debug, inspect and automate a live Chrome over MCP
+
+- Category: mcp-server; author: Chrome DevTools team; license: Apache-2.0
+- Layers: verify; shapes: mcp-server; hosts: unknown
+- Primary use: verify-work; checked on 2026-12-03
+
+| Cell | Value | Source | Note |
+|---|---|---|---|
+| L1 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L2 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L3 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L4 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L5 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L6 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L7 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L8 | ? |  | Not checked in the 2026-12-03 first hunt. |
+
+Evidence:
+- ev1 (third-party-measurement, 2026-10-26): [link](https://doccraft.dev/blog/playwright-mcp-vs-devtools-mcp-vs-agent-browser) Doccraft (Satyam Tripathi): all setups 38/38 correct; Chrome DevTools MCP median 46K input tokens per task (max 251K), $2.32 for 38 tasks. Entry research has not checked C1-C7.
+
+### Claude Context
+
+Code-search MCP that indexes the whole codebase as context for coding agents
+
+- Category: mcp-server; author: Zilliz; license: MIT
+- Layers: memory; shapes: mcp-server; hosts: claude-code
+- Primary use: onboard-codebase; checked on 2026-12-03
+
+| Cell | Value | Source | Note |
+|---|---|---|---|
+| L1 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L2 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L3 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L4 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L5 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L6 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L7 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L8 | ? |  | Not checked in the 2026-12-03 first hunt. |
+
+Evidence:
+- ev1 (project-eval-report, 2026-12-03): [link](https://github.com/zilliztech/claude-context/tree/master/evaluation) README 'Evaluation': about 40% token reduction at equivalent retrieval quality in the project's controlled evaluation; method in the evaluation directory. Date is the read date.
+
+Claims checked:
+- unconfirmed (2026-12-03): About 40% token reduction under equivalent retrieval quality. [source](https://github.com/zilliztech/claude-context/tree/master/evaluation)
+
 ### code-review-graph
 
 Local code-intelligence graph for MCP and CLI so tools read only what matters
@@ -1116,6 +1768,31 @@ Local code-intelligence graph for MCP and CLI so tools read only what matters
 
 Evidence:
 - ev1 (project-eval-report, 2026-12-03): [link](https://github.com/tirth8205/code-review-graph/blob/main/docs/REPRODUCING.md) README: median per-question token reduction ~63x across 6 repos (whole-corpus baseline vs graph query); 358x max on one repo. Date unknown; check date used. From the README only; method not reviewed against C1-C7.
+
+### codebase-memory-mcp
+
+Local code-intelligence graph of code, docs and infrastructure exposed to agents through MCP tools
+
+- Category: mcp-server; author: DeusData; license: MIT
+- Layers: memory; shapes: mcp-server, cli; hosts: unknown
+- Primary use: onboard-codebase; checked on 2026-12-03
+
+| Cell | Value | Source | Note |
+|---|---|---|---|
+| L1 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L2 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L3 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L4 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L5 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L6 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L7 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L8 | ? |  | Not checked in the 2026-12-03 first hunt. |
+
+Evidence:
+- ev1 (paper, 2026-03-28): [link](https://arxiv.org/abs/2603.27277) Project's own preprint (arXiv 2603.27277, 'Codebase-Memory', submitted 2026-03-28): README reports 10x lower token use and 2.1x fewer tool calls vs file-by-file exploration across 31 repositories. Numbers taken from the README, paper not read in full.
+
+Claims checked:
+- unconfirmed (2026-12-03): 10x lower token use and 2.1x fewer tool calls than file-by-file exploration. [source](https://arxiv.org/abs/2603.27277)
 
 ### CodeGraph
 
@@ -1160,6 +1837,55 @@ Local plugin that keeps tool output out of the context window via a sandbox and 
 
 Evidence:
 - ev1 (project-eval-report, 2026-12-03): [link](https://github.com/mksglu/context-mode#benchmarks) README Benchmarks: byte reductions, median of 5 runs per row, ctx_bytes vs raw_bytes. Date unknown; check date used. From the README only; method not reviewed against C1-C7.
+- ev2 (third-party-measurement, 2026-07-20): [link](https://www.stet.sh/blog/gpt-56-token-saving-modes) context-mode: total tokens +68%, cost +51% vs no method. The project's claim is per reply (99.4% of output bytes), a different quantity, so recorded as mixed, not contradicts. Author Ben is the founder of Stet and says he builds the measuring tool. Published 2026-07-20, updated 2026-11-11. Entry research has not checked C1-C7.
+
+Claims checked:
+- unconfirmed (2026-12-03): context-mode keeps about 99.4% of tool-output bytes out of the context window. [source](https://www.stet.sh/blog/gpt-56-token-saving-modes)
+
+### Context7
+
+MCP server and platform giving coding agents up-to-date, version-specific library docs
+
+- Category: mcp-server; author: Upstash; license: MIT
+- Layers: build-loop; shapes: mcp-server, hosted; hosts: unknown
+- Primary use: connect-tools; checked on 2026-12-03
+
+| Cell | Value | Source | Note |
+|---|---|---|---|
+| L1 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L2 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L3 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L4 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L5 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L6 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L7 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L8 | ? |  | Not checked in the 2026-12-03 first hunt. |
+
+Evidence:
+- ev1 (third-party-measurement, 2026-11-24): [link](https://thegdsks.com/blog/context7-six-libraries-coding-agent-benchmark) Six libraries changed in 2026, Claude Code headless (sonnet): told to use Context7 44/45 vs 35/45 plain; installed but not told, it was barely called (0.6 calls/run) and scored like plain. Tokens up where the model already knew the API. Author wrote the tasks and picked changed libraries; repo thegdsks/docs-ab-bench. Entry research has not checked C1-C7.
+- ev2 (third-party-measurement, 2026-04-10): [link](https://marginlab.ai/blog/do-mcps-improve-coding-agents-part-1/) Terminal-Bench 2.0 with Codex GPT-5.4 xhigh: 64/89 with Context7 vs 63/89 without; Context7 called in 6 of 89 tasks despite an AGENTS.md directive; none of those 6 changed outcome. Entry research has not checked C1-C7.
+
+### Playwright MCP
+
+MCP server that lets agents drive a browser through Playwright accessibility snapshots
+
+- Category: mcp-server; author: Microsoft; license: Apache-2.0
+- Layers: verify; shapes: mcp-server; hosts: unknown
+- Primary use: verify-work; checked on 2026-12-03
+
+| Cell | Value | Source | Note |
+|---|---|---|---|
+| L1 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L2 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L3 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L4 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L5 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L6 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L7 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L8 | ? |  | Not checked in the 2026-12-03 first hunt. |
+
+Evidence:
+- ev1 (third-party-measurement, 2026-10-26): [link](https://doccraft.dev/blog/playwright-mcp-vs-devtools-mcp-vs-agent-browser) Doccraft (Satyam Tripathi): all setups 38/38 correct; Playwright MCP median 31K input tokens per task (max 86K), $2.10 for 38 tasks. Entry research has not checked C1-C7.
 
 ### Serena
 
@@ -1182,6 +1908,63 @@ MCP toolkit giving agents symbol-level semantic retrieval and editing
 
 Evidence:
 - ev1 (project-eval-report, 2026-12-03): [link](https://oraios.github.io/serena/04-evaluation/000_evaluation-intro.html) README: evaluation prompt leads the agent through ~20 routine coding tasks; full methodology in docs. Date unknown; check date used. From the README only; method not reviewed against C1-C7.
+
+### Framelink Figma MCP
+
+MCP server that gives coding agents such as Cursor Figma layout information
+
+- Category: mcp-server; author: GLips; license: MIT
+- Layers: build-loop; shapes: mcp-server; hosts: cursor
+- Primary use: connect-tools; checked on 2026-12-03
+
+| Cell | Value | Source | Note |
+|---|---|---|---|
+| L1 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L2 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L3 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L4 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L5 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L6 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L7 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L8 | ? |  | Not checked in the 2026-12-03 first hunt. |
+
+### GitHub MCP Server
+
+GitHub's official MCP server for repos, issues, PRs and Actions
+
+- Category: mcp-server; author: GitHub; license: MIT
+- Layers: ship; shapes: mcp-server, hosted; hosts: unknown
+- Primary use: connect-tools; checked on 2026-12-03
+
+| Cell | Value | Source | Note |
+|---|---|---|---|
+| L1 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L2 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L3 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L4 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L5 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L6 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L7 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L8 | ? |  | Not checked in the 2026-12-03 first hunt. |
+
+### Spec Workflow MCP
+
+MCP server with structured spec-driven development workflow tools and a dashboard
+
+- Category: mcp-server; author: Pimzino; license: GPL-3.0
+- Layers: spec, planning; shapes: mcp-server; hosts: unknown
+- Primary use: write-specs; checked on 2026-12-03
+
+| Cell | Value | Source | Note |
+|---|---|---|---|
+| L1 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L2 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L3 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L4 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L5 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L6 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L7 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L8 | ? |  | Not checked in the 2026-12-03 first hunt. |
 
 ### Taskmaster AI
 
@@ -1208,6 +1991,25 @@ Evidence:
 Claims checked:
 - unconfirmed (2026-12-03): README comment: core mode gives ~70% token reduction. [source](https://github.com/eyaltoledano/claude-task-master)
 
+### Claude Code Hooks Mastery
+
+Worked examples of every Claude Code hook event
+
+- Category: hook-pack; author: disler; license: unknown
+- Layers: cross-cutting; shapes: template; hosts: claude-code
+- Primary use: enforce-guardrails; checked on 2026-12-03
+
+| Cell | Value | Source | Note |
+|---|---|---|---|
+| L1 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L2 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L3 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L4 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L5 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L6 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L7 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L8 | ? |  | Not checked in the 2026-12-03 first hunt. |
+
 ### andrej-karpathy-skills
 
 A single CLAUDE.md derived from Andrej Karpathy's observations on LLM coding pitfalls
@@ -1215,6 +2017,69 @@ A single CLAUDE.md derived from Andrej Karpathy's observations on LLM coding pit
 - Category: rules-template; author: multica-ai; license: unknown
 - Layers: cross-cutting; shapes: prompt-file; hosts: claude-code
 - Primary use: keep-changes-small; checked on 2026-12-03
+
+| Cell | Value | Source | Note |
+|---|---|---|---|
+| L1 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L2 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L3 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L4 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L5 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L6 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L7 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L8 | ? |  | Not checked in the 2026-12-03 first hunt. |
+
+Evidence:
+- ev1 (third-party-measurement, 2026-09-30): [link](https://github.com/simonether/skill-placebo) andrej-karpathy-skills: cost 1.09x placebo; verdict 'no better than placebo'. Placebo alone moved cost +2% to +16% vs no skill; none of the nine skills was cheaper than no skill. Preregistered; 30 trials per arm; measured 2026-09-30, corrected 2026-10-06. Author: u/simon_ether (Reddit post 2026-10-06 PT, https://www.reddit.com/r/ClaudeAI/comments/1wz4rfz/i_gave_the_9_most_popular_claude_code_skills_a/); repo has 0 stars. Entry research has not checked C1-C7.
+- ev2 (third-party-measurement, 2026-10-10): [link](https://notanaiapp.com/news/karpathy-claude-md-skills-test) 36 jobs, Claude Code 2.1.280: Haiku 4.5 152/186 checks with the file vs 155/186 without; Sonnet 5.5 186/186 both ways. Page corrected 2026-10-19. Entry research has not checked C1-C7.
+- ev3 (third-party-measurement, 2026-10-20): [link](https://loopnotes.dev/karpathy-claude-md-tested/) 60 runs, Claude Code 2.1.296, Sonnet 5.5: on a vague task the agent asked before editing in 3/6 runs with the file vs 0/6 without; it wrote a reproducing test 0/12 both ways. Entry research has not checked C1-C7.
+- ev4 (third-party-measurement, 2026-10-28): [link](https://driftproofhq.com/r/abbbf0c5e42ecbf92e392786e9aaa4b690f9714289f08be29347f6331af18fd4/) Driftproof report: 19 cases, score 0.987 with vs 0.987 without; +2,105 input tokens per call. Entry research has not checked C1-C7.
+
+### agent-rules (steipete)
+
+Rules and knowledge files for working with agents such as Claude Code or Cursor (archived)
+
+- Category: rules-template; author: Peter Steinberger; license: MIT
+- Layers: cross-cutting; shapes: prompt-file; hosts: claude-code, cursor
+- Primary use: find-and-install; checked on 2026-12-03
+
+| Cell | Value | Source | Note |
+|---|---|---|---|
+| L1 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L2 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L3 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L4 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L5 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L6 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L7 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L8 | ? |  | Not checked in the 2026-12-03 first hunt. |
+
+### awesome-cursorrules
+
+Collection of .cursorrules configuration files for the Cursor editor
+
+- Category: rules-template; author: PatrickJS; license: CC0-1.0
+- Layers: cross-cutting; shapes: prompt-file; hosts: cursor
+- Primary use: find-and-install; checked on 2026-12-03
+
+| Cell | Value | Source | Note |
+|---|---|---|---|
+| L1 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L2 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L3 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L4 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L5 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L6 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L7 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L8 | ? |  | Not checked in the 2026-12-03 first hunt. |
+
+### contains-studio agents
+
+Claude Code subagent definitions the studio uses day to day
+
+- Category: subagent-pack; author: Contains Studio; license: unknown
+- Layers: orchestration; shapes: agent-files; hosts: claude-code
+- Primary use: coordinate-agents; checked on 2026-12-03
 
 | Cell | Value | Source | Note |
 |---|---|---|---|

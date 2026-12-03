@@ -9,3 +9,7 @@ readme-from-entries/accept-picks-slot
 
 # entry research's ../entries/ has grown past the imported 50-entry snapshot; this example compared the live tree.
 import-hunter-phase1/accept-fifty-unique
+
+# Hard-coded 50-entry checks, replaced by sync-hunter-entries.
+import-hunter-phase1/accept-picks-hidden
+import-hunter-phase1/accept-categories-and-validate

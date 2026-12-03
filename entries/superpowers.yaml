@@ -55,6 +55,9 @@ evidence_search:
   - https://bartlomiejkrupa.dev/articles/does-superpowers-beat-no-plugin/
   - https://github.com/bartek-890/superpowers-evals/blob/main/docs/METHODOLOGY.md
   - https://github.com/meabs/experiments/blob/main/2026-10-skills-impact/REPORT.md
+  - https://github.com/simonether/skill-placebo
+  - https://github.com/simonether/skill-placebo/blob/main/METHOD.md
+  - https://x.com/HeyJuano/status/2093112687202881850
 evidence:
 - id: ev1
   kind: eval-repo
@@ -143,6 +146,38 @@ evidence:
   meets_bar: false
   note: Superpowers 24/24 vs 22/24 with no skills on the two discriminating tasks (+8 points, 95% interval -7 to
     +26). Preregistered.
+- id: ev6
+  kind: third-party-measurement
+  url: https://github.com/simonether/skill-placebo
+  date: '2026-09-30'
+  scopes:
+  - component-vs-alternative
+  - cost-footprint
+  task_set: 15 public tasks (SWE-bench Verified, Terminal-Bench 2.1, OpenThoughts-TBLite)
+  n: 30
+  arms: skill vs a same-length placebo instruction file vs no skill, in Claude Code
+  model_or_host: claude-opus-5-5 in Claude Code; small Codex pilot
+  method_url: https://github.com/simonether/skill-placebo/blob/main/METHOD.md
+  caveats_published: true
+  caveats_url: https://github.com/simonether/skill-placebo
+  losses_published: true
+  independent: true
+  finding: null-result
+  meets_bar: false
+  note: 'Superpowers: cost 0.98x placebo; pass 83% vs 87% placebo; verdict ''no better than placebo''. Placebo alone
+    moved cost +2% to +16% vs no skill; none of the nine skills was cheaper than no skill. Preregistered; 30 trials
+    per arm; measured 2026-09-30, corrected 2026-10-06. Author: u/simon_ether (Reddit post 2026-10-06 PT, https://www.reddit.com/r/ClaudeAI/comments/1wz4rfz/i_gave_the_9_most_popular_claude_code_skills_a/);
+    repo has 0 stars. Entry research has not checked C1-C7.'
+- id: ev7
+  kind: anecdote
+  url: https://x.com/HeyJuano/status/2093112687202881850
+  date: '2026-08-27'
+  scopes:
+  - component-behavior
+  independent: true
+  meets_bar: false
+  note: 'X post by @HeyJuano: uninstalled Superpowers; reports better results with gstack and ponytail. Opinion,
+    no data.'
 ledger:
   L1:
     cell: ◐
@@ -213,5 +248,9 @@ sources:
 - https://github.com/obra/superpowers#gemini-cli
 - https://github.com/obra/superpowers#github-copilot-cli
 - https://github.com/obra/superpowers#opencode
+- https://github.com/simonether/skill-placebo
+- https://github.com/simonether/skill-placebo/blob/main/METHOD.md
+- https://www.reddit.com/r/ClaudeAI/comments/1wz4rfz/i_gave_the_9_most_popular_claude_code_skills_a/
+- https://x.com/HeyJuano/status/2093112687202881850
 added: '2026-12-03'
 checked_on: '2026-12-03'

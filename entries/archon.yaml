@@ -32,7 +32,10 @@ evidence_search:
   checked:
   - https://github.com/coleam00/Archon
   - https://github.com/coleam00/Archon/blob/HEAD/README.md
-  note: README read for description and grepped for benchmark/eval sections; no web search for this entry.
+  - https://agentconn.com/blog/archon-open-source-harness-builder-ai-coding-deterministic-review/
+  note: 'README read for description and grepped for benchmark/eval sections; no web search for this entry. Phase
+    2 (2026-12-03): AgentConn review (2026-04-14) read; its PR-acceptance figure is attributed to studies cited
+    by the community, not measured on Archon.'
 evidence: []
 ledger:
   L1:
@@ -67,11 +70,17 @@ ledger:
     cell: '?'
     link: null
     note: Not checked in the 2026-12-03 first hunt.
-claims_checked: []
+claims_checked:
+- claim: Deterministic harnesses lift PR acceptance from 6.7% to about 70%.
+  source_url: https://agentconn.com/blog/archon-open-source-harness-builder-ai-coding-deterministic-review/
+  status: unconfirmed
+  date: '2026-12-03'
+  note: Review attributes it to 'studies cited by Archon's community'; no measurement of Archon itself found.
 reviewed_by: []
 sources:
 - https://github.com/coleam00/Archon
 - https://github.com/coleam00/Archon/blob/HEAD/README.md
+- https://agentconn.com/blog/archon-open-source-harness-builder-ai-coding-deterministic-review/
 added: '2026-12-03'
 checked_on: '2026-12-03'
 harness_kind: runtime-framework

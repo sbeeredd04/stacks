@@ -38,14 +38,25 @@ related:
   url: https://github.com/vercel-labs/eve-software-factory-template
   note: Foreman / eve software factory template; 1203 stars (2026-12-03); last commit 2026-11-24 PT; license MIT
 disclosures: []
-evidence_tier: E0
+evidence_tier: E1
 evidence_search:
   date: '2026-12-03'
   checked:
   - https://github.com/vercel/eve
+  - https://zackproser.com/blog/reviewing-vercels-eve-agent-framework
   note: Read eve README and the Foreman template README. No eval searched beyond them; web search for eve evals
     not done.
-evidence: []
+evidence:
+- id: ev1
+  kind: anecdote
+  url: https://zackproser.com/blog/reviewing-vercels-eve-agent-framework
+  date: '2026-06-24'
+  scopes:
+  - component-behavior
+  independent: true
+  meets_bar: false
+  note: 'Zack Proser review: runs a three-bot business team on eve in production; notes beta churn and silent-failure
+    observability gaps.'
 ledger:
   L1:
     cell: '?'
@@ -106,5 +117,6 @@ sources:
 - https://github.com/vercel/eve
 - https://github.com/vercel/eve/blob/HEAD/README.md
 - https://github.com/vercel-labs/eve-software-factory-template
+- https://zackproser.com/blog/reviewing-vercels-eve-agent-framework
 added: '2026-12-03'
 checked_on: '2026-12-03'

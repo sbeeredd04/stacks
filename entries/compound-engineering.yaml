@@ -43,6 +43,9 @@ evidence_search:
   checked:
   - https://github.com/EveryInc/compound-engineering-plugin
   - https://surgehq.ai/blog/benchmarking-coding-agent-harnesses
+  - https://github.com/simonether/skill-placebo
+  - https://github.com/simonether/skill-placebo/blob/main/METHOD.md
+  - https://x.com/nurijanian/status/2059319662597611914
   note: Searched README, HN (https://news.ycombinator.com/item?id=46237139), web. No project-published eval found.
 evidence:
 - id: ev1
@@ -66,6 +69,39 @@ evidence:
   note: Compound Engineering cost 8x vanilla 'without a statistically clear improvement'; anecdote of 17 spawned
     agents missing the core business requirement. Page shows two dates (November 3 and November 11, 2026); the earlier
     is used. Entry research has not checked C1-C7.
+- id: ev2
+  kind: third-party-measurement
+  url: https://github.com/simonether/skill-placebo
+  date: '2026-09-30'
+  scopes:
+  - component-vs-alternative
+  - cost-footprint
+  task_set: 15 public tasks (SWE-bench Verified, Terminal-Bench 2.1, OpenThoughts-TBLite)
+  n: 30
+  arms: skill vs a same-length placebo instruction file vs no skill, in Claude Code
+  model_or_host: claude-opus-5-5 in Claude Code; small Codex pilot
+  method_url: https://github.com/simonether/skill-placebo/blob/main/METHOD.md
+  caveats_published: true
+  caveats_url: https://github.com/simonether/skill-placebo
+  losses_published: true
+  independent: true
+  finding: null-result
+  meets_bar: false
+  note: 'Compound Engineering: cost 1.04x placebo, verdict ''no better than placebo''; Codex pilot +42% cost (worse).
+    Placebo alone moved cost +2% to +16% vs no skill; none of the nine skills was cheaper than no skill. Preregistered;
+    30 trials per arm; measured 2026-09-30, corrected 2026-10-06. Author: u/simon_ether (Reddit post 2026-10-06
+    PT, https://www.reddit.com/r/ClaudeAI/comments/1wz4rfz/i_gave_the_9_most_popular_claude_code_skills_a/); repo
+    has 0 stars. Entry research has not checked C1-C7.'
+- id: ev3
+  kind: anecdote
+  url: https://x.com/nurijanian/status/2059319662597611914
+  date: '2026-05-26'
+  scopes:
+  - component-behavior
+  independent: true
+  meets_bar: false
+  note: 'X post by @nurijanian (1,018 likes when read): ''I switched from Superpowers to Compound Engineering''.
+    Preference, no data.'
 ledger:
   L1:
     cell: ◐
@@ -116,5 +152,9 @@ sources:
 - https://github.com/EveryInc/compound-engineering-plugin#codex-cli
 - https://github.com/EveryInc/compound-engineering-plugin#github-copilot
 - https://github.com/EveryInc/compound-engineering-plugin#opencode
+- https://github.com/simonether/skill-placebo
+- https://github.com/simonether/skill-placebo/blob/main/METHOD.md
+- https://www.reddit.com/r/ClaudeAI/comments/1wz4rfz/i_gave_the_9_most_popular_claude_code_skills_a/
+- https://x.com/nurijanian/status/2059319662597611914
 added: '2026-12-03'
 checked_on: '2026-12-03'

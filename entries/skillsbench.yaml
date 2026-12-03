@@ -25,14 +25,25 @@ repo_facts:
   last_commit: {date: 2026-12-01, branch: main, checked: 2026-12-03, scope: default-branch}
   archived: false
 disclosures: []
-evidence_tier: E0
+evidence_tier: E1
 evidence_search:
   date: '2026-12-03'
   checked:
   - https://github.com/benchflow-ai/skillsbench
   - https://github.com/benchflow-ai/skillsbench/blob/HEAD/README.md
+  - https://arxiv.org/abs/2602.12670
   note: README read for description and grepped for benchmark/eval sections; no web search for this entry.
-evidence: []
+evidence:
+- id: ev1
+  kind: paper
+  url: https://arxiv.org/abs/2602.12670
+  date: '2026-02-13'
+  scopes:
+  - vs-no-stack-baseline
+  independent: false
+  meets_bar: false
+  note: 'SkillsBench paper (arXiv 2602.12670, submitted 2026-02-13, v4 read): 87 tasks, 8 domains, 18 model-harness
+    configurations; curated skills raised pass rate from 33.9% to 50.5%. Written by the benchmark''s authors.'
 ledger:
   L1:
     cell: –
@@ -73,6 +84,8 @@ reviewed_by: []
 sources:
 - https://github.com/benchflow-ai/skillsbench
 - https://github.com/benchflow-ai/skillsbench/blob/HEAD/README.md
+- https://arxiv.org/abs/2602.12670
+- https://www.benchflow.ai/news/skillsbench-paper
 added: '2026-12-03'
 checked_on: '2026-12-03'
 harness_kind: eval-harness

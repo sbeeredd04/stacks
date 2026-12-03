@@ -47,6 +47,7 @@ evidence_search:
   - https://uvik.net/blog/spec-driven-development-benchmark/
   - https://openspec.dev/
   - https://news.ycombinator.com/item?id=49734264
+  - https://x.com/eelcodotdev/status/2110636542675038459
   note: Searched README, openspec.dev, HN (204-point launch thread https://news.ycombinator.com/item?id=49734264)
     and the web. No project-published eval found.
 evidence:
@@ -92,6 +93,16 @@ evidence:
   note: 42/50 merged, $2.71 per merged ticket; no-spec control 36/50 merged at $2.43. Spec arms paid back on feature
     and data-pipeline tickets, not on bug fix, refactor or test writing. Publisher is a software agency; client
     code is private. Date is the page's 'last updated' date. Entry research has not checked C1-C7.
+- id: ev3
+  kind: anecdote
+  url: https://x.com/eelcodotdev/status/2110636542675038459
+  date: '2026-10-15'
+  scopes:
+  - component-behavior
+  independent: true
+  meets_bar: false
+  note: 'X post by @eelcodotdev: stopped using OpenSpec after 9 months, ''tired for the verbosity''. Opinion, no
+    data.'
 ledger:
   L1:
     cell: ◐
@@ -138,5 +149,6 @@ sources:
 - https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
 - https://uvik.net/blog/spec-driven-development-benchmark/
 - https://openspec.dev/docs/supported-tools
+- https://x.com/eelcodotdev/status/2110636542675038459
 added: '2026-12-03'
 checked_on: '2026-12-03'

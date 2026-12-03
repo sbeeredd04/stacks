@@ -1,0 +1,82 @@
+# Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
+schema_version: 1
+taxonomy_version: 1
+slug: ccusage
+name: ccusage
+category: harness-tool
+one_line: CLI that reports token usage and cost from local coding-agent logs
+url: https://github.com/ccusage/ccusage
+repo: https://github.com/ccusage/ccusage
+author: ryoppippi
+maintainer_handles: []
+license: MIT
+layers:
+- cross-cutting
+shapes:
+- cli
+hosts:
+- claude-code
+postures: []
+use_cases:
+- cut-token-cost
+primary_use_case: cut-token-cost
+repo_facts:
+  stars: {value: 19723, checked: 2026-12-03, scope: repo}
+  last_commit: {date: 2026-12-03, branch: main, checked: 2026-12-03, scope: default-branch}
+  archived: false
+related:
+- role: predecessor
+  url: https://github.com/ryoppippi/ccusage
+  note: Former repo path; the GitHub API redirects ryoppippi/ccusage to ccusage/ccusage (checked 2026-12-03).
+disclosures: []
+evidence_tier: E0
+evidence_search:
+  date: '2026-12-03'
+  checked:
+  - https://github.com/ccusage/ccusage
+  - https://github.com/ccusage/ccusage/blob/HEAD/README.md
+  note: 'Phase 2: README read and grepped for benchmark/eval sections; GitHub description read. No evaluation, benchmark
+    or measured user report found at README level; deeper web search not done for this entry.'
+evidence: []
+ledger:
+  L1:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L2:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L3:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L4:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L5:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L6:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L7:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L8:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+claims_checked: []
+reviewed_by: []
+sources:
+- https://github.com/ccusage/ccusage
+- https://github.com/ccusage/ccusage/blob/HEAD/README.md
+added: '2026-12-03'
+checked_on: '2026-12-03'
+harness_kind: observability
+hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/ccusage/ccusage#readme'

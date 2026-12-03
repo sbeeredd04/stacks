@@ -32,7 +32,9 @@ evidence_search:
   checked:
   - https://github.com/SuperClaude-Org/SuperClaude_Framework
   - https://github.com/SuperClaude-Org/SuperClaude_Framework/blob/HEAD/README.md
-  note: README read for description and grepped for benchmark/eval sections; no web search for this entry.
+  note: 'README read for description and grepped for benchmark/eval sections; no web search for this entry. Phase
+    2 (2026-12-03): no comparison against vanilla Claude Code found; docs QUALITY_COMPARISON.md (2025-10-21) compares
+    the project''s Python and TypeScript implementations, not a baseline.'
 evidence: []
 ledger:
   L1:

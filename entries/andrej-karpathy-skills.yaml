@@ -25,14 +25,84 @@ repo_facts:
   last_commit: {date: 2026-04-20, branch: main, checked: 2026-12-03, scope: default-branch}
   archived: false
 disclosures: []
-evidence_tier: E0
+evidence_tier: E1
 evidence_search:
   date: '2026-12-03'
   checked:
   - https://github.com/multica-ai/andrej-karpathy-skills
   - https://github.com/multica-ai/andrej-karpathy-skills/blob/HEAD/README.md
+  - https://github.com/simonether/skill-placebo
+  - https://github.com/simonether/skill-placebo/blob/main/METHOD.md
+  - https://notanaiapp.com/news/karpathy-claude-md-skills-test
+  - https://loopnotes.dev/karpathy-claude-md-tested/
+  - https://driftproofhq.com/r/abbbf0c5e42ecbf92e392786e9aaa4b690f9714289f08be29347f6331af18fd4/
   note: README read for description and grepped for benchmark/eval sections; no web search for this entry.
-evidence: []
+evidence:
+- id: ev1
+  kind: third-party-measurement
+  url: https://github.com/simonether/skill-placebo
+  date: '2026-09-30'
+  scopes:
+  - component-vs-alternative
+  - cost-footprint
+  task_set: 15 public tasks (SWE-bench Verified, Terminal-Bench 2.1, OpenThoughts-TBLite)
+  n: 30
+  arms: skill vs a same-length placebo instruction file vs no skill, in Claude Code
+  model_or_host: claude-opus-5-5 in Claude Code; small Codex pilot
+  method_url: https://github.com/simonether/skill-placebo/blob/main/METHOD.md
+  caveats_published: true
+  caveats_url: https://github.com/simonether/skill-placebo
+  losses_published: true
+  independent: true
+  finding: null-result
+  meets_bar: false
+  note: 'andrej-karpathy-skills: cost 1.09x placebo; verdict ''no better than placebo''. Placebo alone moved cost
+    +2% to +16% vs no skill; none of the nine skills was cheaper than no skill. Preregistered; 30 trials per arm;
+    measured 2026-09-30, corrected 2026-10-06. Author: u/simon_ether (Reddit post 2026-10-06 PT, https://www.reddit.com/r/ClaudeAI/comments/1wz4rfz/i_gave_the_9_most_popular_claude_code_skills_a/);
+    repo has 0 stars. Entry research has not checked C1-C7.'
+- id: ev2
+  kind: third-party-measurement
+  url: https://notanaiapp.com/news/karpathy-claude-md-skills-test
+  date: '2026-10-10'
+  scopes:
+  - vs-no-stack-baseline
+  n: 36
+  arms: CLAUDE.md file vs none
+  model_or_host: Claude Code 2.1.280; Haiku 4.5 and Sonnet 5.5
+  independent: true
+  finding: null-result
+  meets_bar: false
+  note: '36 jobs, Claude Code 2.1.280: Haiku 4.5 152/186 checks with the file vs 155/186 without; Sonnet 5.5 186/186
+    both ways. Page corrected 2026-10-19. Entry research has not checked C1-C7.'
+- id: ev3
+  kind: third-party-measurement
+  url: https://loopnotes.dev/karpathy-claude-md-tested/
+  date: '2026-10-20'
+  scopes:
+  - vs-no-stack-baseline
+  - component-behavior
+  n: 60
+  arms: file vs none
+  model_or_host: Claude Code 2.1.296, Sonnet 5.5
+  independent: true
+  finding: mixed
+  meets_bar: false
+  note: '60 runs, Claude Code 2.1.296, Sonnet 5.5: on a vague task the agent asked before editing in 3/6 runs with
+    the file vs 0/6 without; it wrote a reproducing test 0/12 both ways. Entry research has not checked C1-C7.'
+- id: ev4
+  kind: third-party-measurement
+  url: https://driftproofhq.com/r/abbbf0c5e42ecbf92e392786e9aaa4b690f9714289f08be29347f6331af18fd4/
+  date: '2026-10-28'
+  scopes:
+  - vs-no-stack-baseline
+  - cost-footprint
+  n: 19
+  arms: file vs none
+  independent: true
+  finding: null-result
+  meets_bar: false
+  note: 'Driftproof report: 19 cases, score 0.987 with vs 0.987 without; +2,105 input tokens per call. entry research has
+    not checked C1-C7.'
 ledger:
   L1:
     cell: '?'
@@ -71,6 +141,12 @@ reviewed_by: []
 sources:
 - https://github.com/multica-ai/andrej-karpathy-skills
 - https://github.com/multica-ai/andrej-karpathy-skills/blob/HEAD/README.md
+- https://github.com/simonether/skill-placebo
+- https://github.com/simonether/skill-placebo/blob/main/METHOD.md
+- https://www.reddit.com/r/ClaudeAI/comments/1wz4rfz/i_gave_the_9_most_popular_claude_code_skills_a/
+- https://notanaiapp.com/news/karpathy-claude-md-skills-test
+- https://loopnotes.dev/karpathy-claude-md-tested/
+- https://driftproofhq.com/r/abbbf0c5e42ecbf92e392786e9aaa4b690f9714289f08be29347f6331af18fd4/
 added: '2026-12-03'
 checked_on: '2026-12-03'
 hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/multica-ai/andrej-karpathy-skills#readme'

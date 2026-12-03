@@ -1,0 +1,97 @@
+# Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
+schema_version: 1
+taxonomy_version: 1
+slug: codebase-memory-mcp
+name: codebase-memory-mcp
+category: mcp-server
+one_line: Local code-intelligence graph of code, docs and infrastructure exposed to agents through MCP tools
+url: https://github.com/DeusData/codebase-memory-mcp
+repo: https://github.com/DeusData/codebase-memory-mcp
+author: DeusData
+maintainer_handles: []
+license: MIT
+layers:
+- memory
+shapes:
+- mcp-server
+- cli
+hosts:
+- unknown
+postures: []
+use_cases:
+- onboard-codebase
+- cut-token-cost
+primary_use_case: onboard-codebase
+repo_facts:
+  stars: {value: 49565, checked: 2026-12-03, scope: repo}
+  last_commit: {date: 2026-12-03, branch: main, checked: 2026-12-03, scope: default-branch}
+  archived: false
+disclosures: []
+evidence_tier: E1
+evidence_search:
+  date: '2026-12-03'
+  checked:
+  - https://github.com/DeusData/codebase-memory-mcp
+  - https://github.com/DeusData/codebase-memory-mcp/blob/HEAD/README.md
+  - https://arxiv.org/abs/2603.27277
+  note: 'Phase 2: README read and grepped for benchmark/eval sections; GitHub description read.'
+evidence:
+- id: ev1
+  kind: paper
+  url: https://arxiv.org/abs/2603.27277
+  date: '2026-03-28'
+  scopes:
+  - component-vs-alternative
+  - cost-footprint
+  independent: false
+  meets_bar: false
+  note: 'Project''s own preprint (arXiv 2603.27277, ''Codebase-Memory'', submitted 2026-03-28): README reports 10x
+    lower token use and 2.1x fewer tool calls vs file-by-file exploration across 31 repositories. Numbers taken
+    from the README, paper not read in full.'
+ledger:
+  L1:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L2:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L3:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L4:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L5:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L6:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L7:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L8:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+claims_checked:
+- claim: 10x lower token use and 2.1x fewer tool calls than file-by-file exploration.
+  source_url: https://arxiv.org/abs/2603.27277
+  status: unconfirmed
+  date: '2026-12-03'
+  note: Project's own preprint; no independent measurement found.
+reviewed_by: []
+sources:
+- https://github.com/DeusData/codebase-memory-mcp
+- https://github.com/DeusData/codebase-memory-mcp/blob/HEAD/README.md
+- https://arxiv.org/abs/2603.27277
+added: '2026-12-03'
+checked_on: '2026-12-03'
+hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/DeusData/codebase-memory-mcp#readme'

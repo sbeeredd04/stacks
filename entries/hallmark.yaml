@@ -27,14 +27,48 @@ repo_facts:
   last_commit: {date: 2026-11-11, branch: main, checked: 2026-12-03, scope: default-branch}
   archived: false
 disclosures: []
-evidence_tier: E0
+evidence_tier: E1
 evidence_search:
   date: '2026-12-03'
   checked:
   - https://github.com/Nutlope/hallmark
   - https://github.com/Nutlope/hallmark/blob/HEAD/README.md
+  - https://github.com/Nutlope/hallmark/issues/74
+  - https://ddewhurst.com/blog/hallmark-vs-impeccable-vs-taste-skill/
   note: README read for description and grepped for benchmark/eval sections; no web search for this entry.
-evidence: []
+evidence:
+- id: ev1
+  kind: third-party-measurement
+  url: https://github.com/Nutlope/hallmark/issues/74
+  date: '2026-09-10'
+  scopes:
+  - vs-no-stack-baseline
+  - component-behavior
+  n: 40
+  arms: skill vs no skill
+  model_or_host: claude-haiku-4-5
+  independent: true
+  finding: mixed
+  meets_bar: false
+  note: 'ktlesr ablation (claude-haiku-4-5): pure black/white 40/40 without the skill vs 14/28 with; 12 of 40 skill
+    attempts stopped at the design-context gate; skill activated 0/12 unless named; ''transition: all'' 16/28 vs
+    14/40. Report: https://github.com/ktlesr/skill-trigger-measurements/blob/master/reports/hallmark.ablation.md
+    Entry research has not checked C1-C7.'
+- id: ev2
+  kind: third-party-measurement
+  url: https://ddewhurst.com/blog/hallmark-vs-impeccable-vs-taste-skill/
+  date: '2026-11-07'
+  scopes:
+  - component-vs-alternative
+  - cost-footprint
+  n: 3
+  arms: Hallmark vs Impeccable vs Taste Skill
+  independent: true
+  finding: mixed
+  meets_bar: false
+  note: 'ddewhurst, Hallmark at 407fa68: about $3.60 and 10 minutes per page; stayed closest to the brief; passed
+    its own lint each time. Five AI judges ranked Impeccable > Hallmark > Taste Skill. Disclosure: the blog itself
+    was designed with Impeccable. Three briefs. Entry research has not checked C1-C7.'
 ledger:
   L1:
     cell: '?'
@@ -73,6 +107,9 @@ reviewed_by: []
 sources:
 - https://github.com/Nutlope/hallmark
 - https://github.com/Nutlope/hallmark/blob/HEAD/README.md
+- https://github.com/Nutlope/hallmark/issues/74
+- https://github.com/ktlesr/skill-trigger-measurements/blob/master/reports/hallmark.ablation.md
+- https://ddewhurst.com/blog/hallmark-vs-impeccable-vs-taste-skill/
 added: '2026-12-03'
 checked_on: '2026-12-03'
 hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/Nutlope/hallmark#readme'

@@ -1,0 +1,104 @@
+# Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
+schema_version: 1
+taxonomy_version: 1
+slug: i-have-adhd
+name: i-have-adhd
+category: prompt-mode
+one_line: Skill that makes the coding agent lead with the answer instead of burying it
+url: https://github.com/ayghri/i-have-adhd
+repo: https://github.com/ayghri/i-have-adhd
+author: ayghri
+maintainer_handles: []
+license: MIT
+layers:
+- cross-cutting
+shapes:
+- skills-pack
+hosts:
+- unknown
+postures: []
+use_cases:
+- cut-token-cost
+primary_use_case: cut-token-cost
+repo_facts:
+  stars: {value: 64003, checked: 2026-12-03, scope: repo}
+  last_commit: {date: 2026-12-01, branch: main, checked: 2026-12-03, scope: default-branch}
+  archived: false
+disclosures: []
+evidence_tier: E1
+evidence_search:
+  date: '2026-12-03'
+  checked:
+  - https://github.com/ayghri/i-have-adhd
+  - https://github.com/ayghri/i-have-adhd/blob/HEAD/README.md
+  - https://github.com/simonether/skill-placebo
+  - https://github.com/simonether/skill-placebo/blob/main/METHOD.md
+  note: 'Phase 2: README read and grepped for benchmark/eval sections; GitHub description read.'
+evidence:
+- id: ev1
+  kind: third-party-measurement
+  url: https://github.com/simonether/skill-placebo
+  date: '2026-09-30'
+  scopes:
+  - component-vs-alternative
+  - cost-footprint
+  task_set: 15 public tasks (SWE-bench Verified, Terminal-Bench 2.1, OpenThoughts-TBLite)
+  n: 30
+  arms: skill vs a same-length placebo instruction file vs no skill, in Claude Code
+  model_or_host: claude-opus-5-5 in Claude Code; small Codex pilot
+  method_url: https://github.com/simonether/skill-placebo/blob/main/METHOD.md
+  caveats_published: true
+  caveats_url: https://github.com/simonether/skill-placebo
+  losses_published: true
+  independent: true
+  finding: null-result
+  meets_bar: false
+  note: 'i-have-adhd: cost 0.92x placebo; verdict ''no better than placebo'' (Holm p=0.095). Placebo alone moved
+    cost +2% to +16% vs no skill; none of the nine skills was cheaper than no skill. Preregistered; 30 trials per
+    arm; measured 2026-09-30, corrected 2026-10-06. Author: u/simon_ether (Reddit post 2026-10-06 PT, https://www.reddit.com/r/ClaudeAI/comments/1wz4rfz/i_gave_the_9_most_popular_claude_code_skills_a/);
+    repo has 0 stars. Entry research has not checked C1-C7.'
+ledger:
+  L1:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L2:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L3:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L4:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L5:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L6:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L7:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L8:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+claims_checked: []
+reviewed_by: []
+sources:
+- https://github.com/ayghri/i-have-adhd
+- https://github.com/ayghri/i-have-adhd/blob/HEAD/README.md
+- https://github.com/simonether/skill-placebo
+- https://github.com/simonether/skill-placebo/blob/main/METHOD.md
+- https://www.reddit.com/r/ClaudeAI/comments/1wz4rfz/i_gave_the_9_most_popular_claude_code_skills_a/
+added: '2026-12-03'
+checked_on: '2026-12-03'
+mode_axis: output-terseness
+hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/ayghri/i-have-adhd#readme'

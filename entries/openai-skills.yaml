@@ -24,6 +24,11 @@ repo_facts:
   stars: {value: 29313, checked: 2026-12-03, scope: repo}
   last_commit: {date: 2026-06-24, branch: main, checked: 2026-12-03, scope: default-branch}
   archived: false
+related:
+- role: successor
+  url: https://github.com/openai/plugins
+  note: 'README: ''This repository is deprecated. For current Codex skill and plugin examples, use the OpenAI Plugins
+    repository''. See entry openai-plugins.'
 disclosures: []
 evidence_tier: E0
 evidence_search:
@@ -31,7 +36,8 @@ evidence_search:
   checked:
   - https://github.com/openai/skills
   - https://github.com/openai/skills/blob/HEAD/README.md
-  note: README read for description and grepped for benchmark/eval sections; no web search for this entry.
+  note: 'README read for description and grepped for benchmark/eval sections; no web search for this entry. Phase
+    2 (2026-12-03): README says the repository is deprecated and points to openai/plugins; no evaluation found.'
 evidence: []
 ledger:
   L1:

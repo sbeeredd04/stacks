@@ -34,6 +34,7 @@ evidence_search:
   - https://github.com/mksglu/context-mode
   - https://github.com/mksglu/context-mode/blob/HEAD/README.md
   - https://github.com/mksglu/context-mode#benchmarks
+  - https://www.stet.sh/blog/gpt-56-token-saving-modes
   note: README read for description and grepped for benchmark/eval sections; no web search for this entry.
 evidence:
 - id: ev1
@@ -46,6 +47,26 @@ evidence:
   meets_bar: false
   note: 'README Benchmarks: byte reductions, median of 5 runs per row, ctx_bytes vs raw_bytes. Date unknown; check
     date used. From the README only; method not reviewed against C1-C7.'
+- id: ev2
+  kind: third-party-measurement
+  url: https://www.stet.sh/blog/gpt-56-token-saving-modes
+  date: '2026-07-20'
+  scopes:
+  - vs-no-stack-baseline
+  - cost-footprint
+  task_set: 10 real coding tasks x 2 repetitions (140 runs total)
+  n: 20
+  arms: method vs the same Codex setup with no method
+  model_or_host: Codex, GPT-5.6 Sol
+  method_url: https://www.stet.sh/blog/gpt-56-token-saving-modes
+  caveats_published: true
+  caveats_url: https://www.stet.sh/blog/gpt-56-token-saving-modes
+  independent: true
+  finding: mixed
+  meets_bar: false
+  note: 'context-mode: total tokens +68%, cost +51% vs no method. The project''s claim is per reply (99.4% of output
+    bytes), a different quantity, so recorded as mixed, not contradicts. Author Ben is the founder of Stet and says
+    he builds the measuring tool. Published 2026-07-20, updated 2026-11-11. Entry research has not checked C1-C7.'
 ledger:
   L1:
     cell: '?'
@@ -79,12 +100,19 @@ ledger:
     cell: '?'
     link: null
     note: Not checked in the 2026-12-03 first hunt.
-claims_checked: []
+claims_checked:
+- claim: context-mode keeps about 99.4% of tool-output bytes out of the context window.
+  source_url: https://www.stet.sh/blog/gpt-56-token-saving-modes
+  status: unconfirmed
+  date: '2026-12-03'
+  note: Stet measured whole-task tokens (+68%), not bytes per reply; the per-reply figure was not tested.
 reviewed_by: []
 sources:
 - https://github.com/mksglu/context-mode
 - https://github.com/mksglu/context-mode/blob/HEAD/README.md
 - https://github.com/mksglu/context-mode#benchmarks
+- https://www.stet.sh/blog/gpt-56-token-saving-modes
+- https://www.reddit.com/r/ClaudeAI/comments/1v9xjh0/i_tested_5_popular_token_saving_methods_across_10/
 added: '2026-12-03'
 checked_on: '2026-12-03'
 hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/mksglu/context-mode#readme'

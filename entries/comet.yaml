@@ -1,0 +1,93 @@
+# Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
+schema_version: 1
+taxonomy_version: 1
+slug: comet
+name: Comet
+category: harness-tool
+one_line: Agent-skill harness that turns ideas into evaluated workflows (Native, Classic, SDK, Eval)
+url: https://github.com/rpamis/comet
+repo: https://github.com/rpamis/comet
+author: rpamis
+maintainer_handles: []
+license: MIT
+layers:
+- build-loop
+- evaluation
+shapes:
+- cli
+- framework
+hosts:
+- unknown
+postures: []
+use_cases:
+- evaluate-agents
+- build-feature
+primary_use_case: evaluate-agents
+repo_facts:
+  stars: {value: 3333, checked: 2026-12-03, scope: repo}
+  last_commit: {date: 2026-12-03, branch: master, checked: 2026-12-03, scope: default-branch}
+  archived: false
+disclosures: []
+evidence_tier: E1
+evidence_search:
+  date: '2026-12-03'
+  checked:
+  - https://github.com/rpamis/comet
+  - https://github.com/rpamis/comet/blob/HEAD/README.md
+  - https://docs.comet.rpamis.com/en/eval/applications
+  note: 'Phase 2: README read and grepped for benchmark/eval sections; GitHub description read.'
+evidence:
+- id: ev1
+  kind: eval-repo
+  url: https://docs.comet.rpamis.com/en/eval/applications
+  date: '2026-12-03'
+  scopes:
+  - component-behavior
+  independent: false
+  meets_bar: false
+  note: 'Comet Eval: rubric, Pass@k and Pass^k scoring for skills and full workflow applications. Measurement tooling;
+    no published result for Comet itself was found. Classic mode wraps OpenSpec + Superpowers. Date is the read
+    date.'
+ledger:
+  L1:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L2:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L3:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L4:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L5:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L6:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L7:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L8:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+claims_checked: []
+reviewed_by: []
+sources:
+- https://github.com/rpamis/comet
+- https://github.com/rpamis/comet/blob/HEAD/README.md
+- https://docs.comet.rpamis.com/en/eval/applications
+added: '2026-12-03'
+checked_on: '2026-12-03'
+harness_kind: eval-harness
+hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/rpamis/comet#readme'

@@ -47,6 +47,7 @@ evidence_search:
   - https://github.com/garrytan/gstack/blob/main/docs/evals/ship-panel-plain-reads-results.md
   - https://github.com/garrytan/gstack-evals/blob/main/wiki/board/2026-11-21-geva-560-destructive-guard-before-after/README.md
   - https://github.com/garrytan/gstack-evals
+  - https://x.com/rhoml/status/2089101530578505823
 evidence:
 - id: ev1
   kind: project-eval-report
@@ -91,6 +92,16 @@ evidence:
   independent: false
   meets_bar: false
   note: Public eval repo (6 stars, 2026-12-03), including losses.
+- id: ev4
+  kind: anecdote
+  url: https://x.com/rhoml/status/2089101530578505823
+  date: '2026-08-16'
+  scopes:
+  - component-behavior
+  independent: true
+  meets_bar: false
+  note: 'X post by @rhoml: ''I stopped using gstack. Lots of goodness but over-engineered, token hungry, and not
+    best outcomes.'' Opinion, no data.'
 ledger:
   L1:
     cell: ◐
@@ -180,5 +191,6 @@ sources:
 - https://github.com/garrytan/gstack/blob/main/docs/install.md
 - https://github.com/garrytan/gstack/blob/main/docs/pr-receipt.md
 - https://github.com/garrytan/gstack#readme
+- https://x.com/rhoml/status/2089101530578505823
 added: '2026-12-03'
 checked_on: '2026-12-03'

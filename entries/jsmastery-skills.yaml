@@ -1,0 +1,104 @@
+# Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
+schema_version: 1
+taxonomy_version: 1
+slug: jsmastery-skills
+name: JS Mastery skills
+category: skill
+one_line: Agent Skills taking a change from scope to shipped, verified, documented code, one skill per phase
+url: https://github.com/jsmastery-pro/skills
+repo: https://github.com/jsmastery-pro/skills
+author: JS Mastery
+maintainer_handles: []
+license: MIT
+layers:
+- planning
+- spec
+- build-loop
+- verify
+shapes:
+- skills-pack
+hosts:
+- unknown
+postures: []
+use_cases:
+- build-feature
+- write-specs
+primary_use_case: build-feature
+repo_facts:
+  stars: {value: 1678, checked: 2026-12-03, scope: repo}
+  last_commit: {date: 2026-08-07, branch: main, checked: 2026-12-03, scope: default-branch}
+  archived: false
+disclosures: []
+evidence_tier: E1
+evidence_search:
+  date: '2026-12-03'
+  checked:
+  - https://github.com/jsmastery-pro/skills
+  - https://github.com/jsmastery-pro/skills/blob/HEAD/README.md
+  - https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+  note: 'Phase 2: README read and grepped for benchmark/eval sections; GitHub description read.'
+evidence:
+- id: ev1
+  kind: third-party-measurement
+  url: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+  date: '2026-11-07'
+  scopes:
+  - vs-no-stack-baseline
+  - cost-footprint
+  task_set: One medium app built from one frozen precise spec; 62 hidden acceptance tests (52 API, 10 UI) plus a
+    quality score
+  n: 3
+  arms: tool vs the same Claude Code with no framework (instructed to plan, TDD and verify)
+  model_or_host: Claude Code 2.1.299 headless, Opus
+  method_url: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+  caveats_published: true
+  caveats_url: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+  finding: null-result
+  independent: true
+  meets_bar: false
+  note: 'Version main@43b69e4. Acceptance 62/62/62; run cost 4.88x baseline; quality 100.0/100; tests 1.17x baseline;
+    author''s weighted score 5.5 vs baseline 9.2. Headline: on a precise spec plain Claude Code did as well as every
+    tool. Author limits: one app, 3 runs per tool, one model. Entry research has not checked C1-C7.'
+ledger:
+  L1:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L2:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L3:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L4:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L5:
+    cell: ◐
+    link: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+    note: 'Third-party cost: 4.88x baseline run cost (Kiruban).'
+    source: third-party-published
+  L6:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L7:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L8:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+claims_checked: []
+reviewed_by: []
+sources:
+- https://github.com/jsmastery-pro/skills
+- https://github.com/jsmastery-pro/skills/blob/HEAD/README.md
+- https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+added: '2026-12-03'
+checked_on: '2026-12-03'
+hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/jsmastery-pro/skills#readme'

@@ -31,7 +31,10 @@ evidence_search:
   checked:
   - https://github.com/davila7/claude-code-templates
   - https://github.com/davila7/claude-code-templates/blob/HEAD/README.md
-  note: README read for description and grepped for benchmark/eval sections; no web search for this entry.
+  - https://github.com/davila7/claude-code-templates/security/advisories/GHSA-4jm9-m3fr-9jpx
+  - https://www.aitmpl.com/security/
+  note: 'README read for description and grepped for benchmark/eval sections; no web search for this entry. Phase
+    2 (2026-12-03): no outcome measurement found; only security material.'
 evidence: []
 ledger:
   L1:
@@ -71,6 +74,10 @@ reviewed_by: []
 sources:
 - https://github.com/davila7/claude-code-templates
 - https://github.com/davila7/claude-code-templates/blob/HEAD/README.md
+- https://github.com/davila7/claude-code-templates/security/advisories/GHSA-4jm9-m3fr-9jpx
+- https://www.aitmpl.com/security/
 added: '2026-12-03'
 checked_on: '2026-12-03'
 hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/davila7/claude-code-templates#readme'
+known_limits: 'Security: advisory GHSA-4jm9-m3fr-9jpx (published 2026-10-09, High): unauthenticated OS command injection
+  via the analytics dashboard Console Bridge WebSocket, affected 1.11.0 to 1.29.6, fixed in 1.29.7.'

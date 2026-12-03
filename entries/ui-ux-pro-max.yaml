@@ -1,0 +1,78 @@
+# Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
+schema_version: 1
+taxonomy_version: 1
+slug: ui-ux-pro-max
+name: UI UX Pro Max
+category: skill
+one_line: Design-intelligence skill for building UI/UX across platforms, with a saved design system
+url: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+repo: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+author: nextlevelbuilder
+maintainer_handles: []
+license: MIT
+layers:
+- build-loop
+shapes:
+- skills-pack
+hosts:
+- unknown
+postures: []
+use_cases:
+- build-feature
+primary_use_case: build-feature
+repo_facts:
+  stars: {value: 158184, checked: 2026-12-03, scope: repo}
+  last_commit: {date: 2026-12-03, branch: main, checked: 2026-12-03, scope: default-branch}
+  archived: false
+disclosures: []
+evidence_tier: E0
+evidence_search:
+  date: '2026-12-03'
+  checked:
+  - https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+  - https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/HEAD/README.md
+  note: 'Phase 2: README read; it labels its demo media ''not a benchmark'' and ''not ... a runtime test of the
+    skill''. No evaluation found. No evaluation, benchmark or measured user report found at README level; deeper
+    web search not done for this entry.'
+evidence: []
+ledger:
+  L1:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L2:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L3:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L4:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L5:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L6:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L7:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L8:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+claims_checked: []
+reviewed_by: []
+sources:
+- https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+- https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/HEAD/README.md
+added: '2026-12-03'
+checked_on: '2026-12-03'
+hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill#readme'

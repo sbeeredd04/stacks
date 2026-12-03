@@ -32,6 +32,8 @@ evidence_search:
   - https://github.com/rtk-ai/rtk
   - https://github.com/rtk-ai/rtk/blob/HEAD/README.md
   - https://blog.jetbrains.com/ai/2026/07/rtk-claude-code-token-savings/
+  - https://www.stet.sh/blog/gpt-56-token-saving-modes
+  - https://arxiv.org/abs/2607.12161
   note: README read for description and grepped for benchmark/eval sections; no web search for this entry.
 evidence:
 - id: ev1
@@ -52,6 +54,37 @@ evidence:
   meets_bar: false
   note: Advertised 60-90% token cut; measured +7.6% cost per typical task at low effort (p=0.004), no difference
     at high effort; quality unchanged (10 better, 8 worse, 133 identical). Endpoints pre-registered.
+- id: ev2
+  kind: third-party-measurement
+  url: https://www.stet.sh/blog/gpt-56-token-saving-modes
+  date: '2026-07-20'
+  scopes:
+  - vs-no-stack-baseline
+  - cost-footprint
+  task_set: 10 real coding tasks x 2 repetitions (140 runs total)
+  n: 20
+  arms: method vs the same Codex setup with no method
+  model_or_host: Codex, GPT-5.6 Sol
+  method_url: https://www.stet.sh/blog/gpt-56-token-saving-modes
+  caveats_published: true
+  caveats_url: https://www.stet.sh/blog/gpt-56-token-saving-modes
+  independent: true
+  finding: contradicts
+  meets_bar: false
+  note: 'RTK: total tokens +5% vs no method. Author Ben is the founder of Stet and says he builds the measuring
+    tool. Published 2026-07-20, updated 2026-11-11. Entry research has not checked C1-C7.'
+- id: ev3
+  kind: paper
+  url: https://arxiv.org/abs/2607.12161
+  date: '2026-07-13'
+  scopes:
+  - vs-no-stack-baseline
+  - cost-footprint
+  independent: true
+  meets_bar: false
+  note: 'PointFive (Weinberger, Hozez), ''Token Reduction Is Not Cost Reduction'', arXiv 2607.12161, submitted 2026-07-13.
+    Claude Code 2.1.201, provider-billed cost, 712 runs per arm over 103 tasks; baseline success 96.2%. RTK v0.44.1:
+    billed cost -2.7% [-5.6, -0.1]; success -0.2 pp [-2.9, +1.9]; cost per success 0.968 [0.937, 1.004].'
 ledger:
   L1:
     cell: '?'
@@ -97,11 +130,19 @@ claims_checked:
   status: confirmed
   date: '2026-12-03'
   note: Both read 2026-12-03.
+- claim: rtk reduces LLM token consumption by 60-90% on common dev commands.
+  source_url: https://www.stet.sh/blog/gpt-56-token-saving-modes
+  status: contradicted
+  date: '2026-12-03'
+  note: Stet measured +5% total tokens per task; the claim is per command.
 reviewed_by: []
 sources:
 - https://github.com/rtk-ai/rtk
 - https://github.com/rtk-ai/rtk/blob/HEAD/README.md
 - https://blog.jetbrains.com/ai/2026/07/rtk-claude-code-token-savings/
+- https://www.stet.sh/blog/gpt-56-token-saving-modes
+- https://www.reddit.com/r/ClaudeAI/comments/1v9xjh0/i_tested_5_popular_token_saving_methods_across_10/
+- https://arxiv.org/abs/2607.12161
 added: '2026-12-03'
 checked_on: '2026-12-03'
 hosts_note: Claude Code PreToolUse hook per JetBrains' description and the README; other hosts not established.
@@ -110,3 +151,6 @@ contested:
   sources:
   - url: https://blog.jetbrains.com/ai/2026/07/rtk-claude-code-token-savings/
     evidence_id: ev1
+  - url: https://www.stet.sh/blog/gpt-56-token-saving-modes
+    evidence_id: ev2
+    note: 'Stet (Codex, GPT-5.6 Sol): total tokens +5% vs no method.'

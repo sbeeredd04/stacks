@@ -25,14 +25,25 @@ repo_facts:
   last_commit: {date: 2026-12-01, branch: main, checked: 2026-12-03, scope: default-branch}
   archived: false
 disclosures: []
-evidence_tier: E0
+evidence_tier: E1
 evidence_search:
   date: '2026-12-03'
   checked:
   - https://github.com/anthropics/skills
   - https://github.com/anthropics/skills/blob/HEAD/README.md
+  - https://github.com/anthropics/skills/blob/main/skills/skill-creator/SKILL.md
   note: README read for description and grepped for benchmark/eval sections; no web search for this entry.
-evidence: []
+evidence:
+- id: ev1
+  kind: eval-repo
+  url: https://github.com/anthropics/skills/blob/main/skills/skill-creator/SKILL.md
+  date: '2026-03-06'
+  scopes:
+  - component-behavior
+  independent: false
+  meets_bar: false
+  note: 'skill-creator includes an eval/benchmark mode: runs with and without a skill, assertions, blind comparator.
+    Described in Anthropic''s article of 2026-03-03: https://claude.com/resources/articles/improving-skill-creator-test-measure-and-refine-agent-skills'
 ledger:
   L1:
     cell: '?'
@@ -71,6 +82,8 @@ reviewed_by: []
 sources:
 - https://github.com/anthropics/skills
 - https://github.com/anthropics/skills/blob/HEAD/README.md
+- https://github.com/anthropics/skills/blob/main/skills/skill-creator/SKILL.md
+- https://claude.com/resources/articles/improving-skill-creator-test-measure-and-refine-agent-skills
 added: '2026-12-03'
 checked_on: '2026-12-03'
 hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/anthropics/skills#readme'

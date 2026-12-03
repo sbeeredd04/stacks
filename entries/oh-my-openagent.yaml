@@ -31,7 +31,11 @@ evidence_search:
   checked:
   - https://github.com/code-yeongyu/oh-my-openagent
   - https://github.com/code-yeongyu/oh-my-openagent/blob/HEAD/README.md
-  note: README read for description and grepped for benchmark/eval sections; no web search for this entry.
+  - https://github.com/code-yeongyu/oh-my-openagent/issues/186
+  - https://github.com/code-yeongyu/oh-my-openagent/issues/2743
+  note: 'README read for description and grepped for benchmark/eval sections; no web search for this entry. Phase
+    2 (2026-12-03): maintainer declined to run Terminal-Bench in issue #186 (opened 2025-12-23 PT, closed); issue
+    #2743 (Terminal-Bench 2.0 leaderboard request) closed as not planned; no Terminal-Bench harness.'
 evidence: []
 ledger:
   L1:
@@ -71,6 +75,8 @@ reviewed_by: []
 sources:
 - https://github.com/code-yeongyu/oh-my-openagent
 - https://github.com/code-yeongyu/oh-my-openagent/blob/HEAD/README.md
+- https://github.com/code-yeongyu/oh-my-openagent/issues/186
+- https://github.com/code-yeongyu/oh-my-openagent/issues/2743
 added: '2026-12-03'
 checked_on: '2026-12-03'
 harness_kind: orchestrator

@@ -25,14 +25,25 @@ repo_facts:
   last_commit: {date: 2026-11-21, branch: main, checked: 2026-12-03, scope: default-branch}
   archived: false
 disclosures: []
-evidence_tier: E0
+evidence_tier: E1
 evidence_search:
   date: '2026-12-03'
   checked:
   - https://github.com/musistudio/claude-code-router
   - https://github.com/musistudio/claude-code-router/blob/HEAD/README.md
+  - https://projectresearch.co.kr/claude-code-router-gpt-5-6-sol-native-codex-benchmark/
   note: README read for description and grepped for benchmark/eval sections; no web search for this entry.
-evidence: []
+evidence:
+- id: ev1
+  kind: anecdote
+  url: https://projectresearch.co.kr/claude-code-router-gpt-5-6-sol-native-codex-benchmark/
+  date: '2026-08-07'
+  scopes:
+  - component-vs-alternative
+  independent: true
+  meets_bar: false
+  note: 'Project Research (Korean), Claude Code + CCR + GPT-5.6 Sol vs native Codex on the same model: CCR path
+    total time 38% shorter; native Codex average quality 2.4 points higher. Small n per scenario.'
 ledger:
   L1:
     cell: '?'
@@ -71,6 +82,7 @@ reviewed_by: []
 sources:
 - https://github.com/musistudio/claude-code-router
 - https://github.com/musistudio/claude-code-router/blob/HEAD/README.md
+- https://projectresearch.co.kr/claude-code-router-gpt-5-6-sol-native-codex-benchmark/
 added: '2026-12-03'
 checked_on: '2026-12-03'
 harness_kind: runtime-framework

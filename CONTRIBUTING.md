@@ -48,3 +48,25 @@ on every cell. It is listed unranked. A non-author reviewer may promote it once 
 | `python3 scripts/refresh.py` | refresh stars, last commit and archived (token via `GITHUB_TOKEN`) |
 
 No tokens or secrets belong in any file in this repository.
+
+## Sri's picks and preview fixtures
+
+Real `take` fields belong only on entries, and only with `take.by: sri`. They are Sri's
+opinions. A layout preview of the picks section is generated from
+`tests/fixtures/picks-preview-takes.yaml` into `notes/readme-preview-with-picks.md`
+(or another path under `notes/`). Those fixtures, and any rendered preview, must stay under
+`tests/` or `notes/`. Never copy them into `entries/` or into the live `README.md`.
+
+`python3 scripts/check_picks_leak.py` (run by `scripts/check.sh`) fails if preview take
+lines appear in `entries/` or `README.md`, or if an entry has a `take` whose `by` is not
+`sri`. The preview reuses real slugs, so a slug match is not treated as a leak; the
+illustrative wording is.
+
+## Syncing the upstream entry tree
+
+Until 13 December 2026, `bash scripts/sync_entries.sh` copies `../entries` into `entries/`
+after validating the source, reapplies repo-side overlays, refreshes new GitHub facts,
+regenerates the README and METHODOLOGY.md, runs the gate, and commits on `dev` when
+something changed. On or after that date, or if `.factory/FREEZE` exists, the script
+refuses unless `--force` is passed. A second run with no changes is a no-op.
+

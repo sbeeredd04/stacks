@@ -35,6 +35,8 @@ evidence_search:
   - https://github.com/mattpocock/skills
   - https://github.com/mattpocock/skills/blob/HEAD/README.md
   - https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+  - https://github.com/simonether/skill-placebo
+  - https://github.com/simonether/skill-placebo/blob/main/METHOD.md
   note: README read; Kiruban and meabs third-party studies found by web search.
 evidence:
 - id: ev1
@@ -59,6 +61,28 @@ evidence:
     6.0 vs baseline 9.2. Headline: on a precise spec plain Claude Code did as well as every tool (62/62). Author
     limits: one app, 3 runs per tool, review gates played by the agent, one model. Entry research has not checked C1-C7;
     reviewer to set meets_bar.'
+- id: ev2
+  kind: third-party-measurement
+  url: https://github.com/simonether/skill-placebo
+  date: '2026-09-30'
+  scopes:
+  - component-vs-alternative
+  - cost-footprint
+  task_set: 15 public tasks (SWE-bench Verified, Terminal-Bench 2.1, OpenThoughts-TBLite)
+  n: 30
+  arms: skill vs a same-length placebo instruction file vs no skill, in Claude Code
+  model_or_host: claude-opus-5-5 in Claude Code; small Codex pilot
+  method_url: https://github.com/simonether/skill-placebo/blob/main/METHOD.md
+  caveats_published: true
+  caveats_url: https://github.com/simonether/skill-placebo
+  losses_published: true
+  independent: true
+  finding: null-result
+  meets_bar: false
+  note: 'Matt Pocock skills: cost 1.05x placebo; verdict ''no better than placebo''. Placebo alone moved cost +2%
+    to +16% vs no skill; none of the nine skills was cheaper than no skill. Preregistered; 30 trials per arm; measured
+    2026-09-30, corrected 2026-10-06. Author: u/simon_ether (Reddit post 2026-10-06 PT, https://www.reddit.com/r/ClaudeAI/comments/1wz4rfz/i_gave_the_9_most_popular_claude_code_skills_a/);
+    repo has 0 stars. Entry research has not checked C1-C7.'
 ledger:
   L1:
     cell: '?'
@@ -99,6 +123,9 @@ sources:
 - https://github.com/mattpocock/skills
 - https://github.com/mattpocock/skills/blob/HEAD/README.md
 - https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+- https://github.com/simonether/skill-placebo
+- https://github.com/simonether/skill-placebo/blob/main/METHOD.md
+- https://www.reddit.com/r/ClaudeAI/comments/1wz4rfz/i_gave_the_9_most_popular_claude_code_skills_a/
 added: '2026-12-03'
 checked_on: '2026-12-03'
 hosts_note: README says the skills 'work with any model'; specific hosts not established in this hunt.
