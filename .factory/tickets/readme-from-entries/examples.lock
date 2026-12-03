@@ -1,0 +1,17 @@
+{
+  "files": {
+    "examples/accept-categories.sh": "59a4ed169d680b5e3f1fa1161a94af5c55e9de60e16f62961d2bfbc7eac4f740",
+    "examples/accept-contested.sh": "4e05edbb9b2982fd81e51b0cf7e03bd3d5a712827920523d659a04758d41a500",
+    "examples/accept-deterministic.sh": "2447dfcc5b38613895b42a9774d52897075d3366e228ae086028228d1fc18884",
+    "examples/accept-not-refreshed.sh": "e74cb19ae95b5427484d152f42d880082b85d4db405f9ac26725d6088445bc20",
+    "examples/accept-order.sh": "188c645c0510eb82e55fc5a9948e7f925a2799188b7d65b2794d6e9bc80fd6bf",
+    "examples/accept-picks-slot.sh": "c88ee881468242abb0583329376dc11ba0e5096404a8f5b84e2c4ce6eee56fd0",
+    "examples/accept-seed-author.sh": "f7096629850249f73020aed89cd60a048172820ffc8bb6d18758440e9058ca44",
+    "examples/accept-status-archive.sh": "9b861952846856c73c6f3d8c108e7736b9b0378809af35790c68292f066e5978",
+    "examples/fixture-stack.yaml": "45f1288ceef448b7b21fcd19383151e9dd14686fde02b28dc28cb10beba69a85",
+    "examples/lib.sh": "b68cd5dba1d91ce6db152cd67c8643f69de9f86196f00ffed3422a2ec36f6472",
+    "examples/reject-invalid-entries.sh": "01b86470a0c3cf587b146b30a1bb6bc92eb753dd774734235af46a40f3180a4e",
+    "examples/reject-stale-readme.sh": "e3d5ebcbda42e91e3c9c8638fd5e6680b41f625e0ede99280a05426f7499a91d"
+  },
+  "schema": 1
+}
