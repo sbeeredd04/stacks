@@ -1,0 +1,86 @@
+# SEED entry. Drafted 2026-12-03 from public READMEs and docs. Not yet reviewed by a second person.
+slug: gstack
+name: gstack
+repo: https://github.com/garrytan/gstack
+one_line: Role-based skills for review, QA and shipping, plus a destructive-command guard, for Claude Code and Codex.
+author: Garry Tan
+license: MIT
+tags: [build-loop, review, ship, skills-pack, plugin, evidence-gated, claude-code, multi-host]
+hosts: [claude-code, codex]
+evidence_tier: E2
+ledger:
+  L1:
+    cell: "●"
+    link: https://github.com/garrytan/gstack/blob/main/docs/evals/ship-panel-plain-reads-results.md
+    note: >-
+      Published planted-bug study of the /gstack-ship review panel against one plain review,
+      not a general coding lift against a no-stack baseline. 30 gstack PRs, 3 trials each
+      (90 per arm), Claude Opus 5.5, 2026-11-23: 78.9% vs 42.2% caught, $1.60 vs $0.66 per run.
+  L2:
+    cell: "◐"
+    link: https://github.com/garrytan/gstack-evals
+    note: >-
+      The review panel's catch rate is published, but the README's review flow can also
+      fix issues, so this is not a verifier that cannot edit the work.
+  L3:
+    cell: "●"
+    link: https://github.com/garrytan/gstack-evals/blob/main/wiki/board/2026-11-21-geva-560-destructive-guard-before-after/README.md
+    note: >-
+      The guard caught 930 of 948 destructive commands (98.1%) in a replay of 254,322 commands
+      (2026-11-21). Caveats in the README: exploratory replay, 98% of destructive calls came from
+      Terminal-Bench 2 sysadmin work, and in headless runs confirmation prompts become warnings.
+  L4:
+    cell: "?"
+    link: null
+    note: Not checked as an unattended run with a stop rule and a cost cap.
+  L5:
+    cell: "●"
+    link: https://github.com/garrytan/gstack/blob/main/docs/context-bill.md
+    note: >-
+      The README reports the Core-10 skills load about 2,185 tokens of passive frontmatter at
+      session start, with a CI-checked table on this page. The panel study reports about 2.4x
+      the cost of one plain read.
+  L6:
+    cell: "?"
+    link: https://github.com/garrytan/gstack/blob/main/docs/install.md
+    note: Install docs and a hosts page exist. A second-repo install was not verified here.
+  L7:
+    cell: "?"
+    link: https://github.com/garrytan/gstack/blob/main/docs/pr-receipt.md
+    note: >-
+      An opt-in PR receipt footer is documented. Whether runs start from a schedule, a GitHub
+      event or a CI failure was not checked.
+  L8:
+    cell: "●"
+    link: https://github.com/garrytan/gstack/blob/main/docs/cut-skills.md
+    note: >-
+      A public cut list of skills removed after evals: /cso (2026-11-25) and /investigate
+      (2026-11-07), each with the test, numbers and limits.
+notable_feature: Publishes measured results with method, caveats and losses in a public evals repo, plus a cut list of deleted skills.
+known_limits: >-
+  Per the README: planted bugs come from gstack's own PRs; the preregistered primary test
+  (panel against two plain reads plus a second-model reviewer) was not met; on GPT-6.2 Sol the
+  panel's interval crossed zero; results predate the 2026-12-02 default changes.
+claims_checked:
+  - claim: The /gstack-ship review panel caught 78.9% of planted bugs vs 42.2% for one plain read on Claude Opus 5.5 (n=90 per arm), at about 2.4x the cost.
+    source_url: https://github.com/garrytan/gstack
+    status: confirmed
+    date: "2026-12-03"
+    note: Read in the README "Measured" section on 2026-12-03. It is a planted-bug review comparison, not a general coding baseline.
+  - claim: The guard caught 98.1% of destructive commands in a 254,322-command replay.
+    source_url: https://github.com/garrytan/gstack
+    status: confirmed
+    date: "2026-12-03"
+    note: Read in the README on 2026-12-03, with its listed caveats.
+  - claim: gstack deletes skills that lose evals.
+    source_url: https://github.com/garrytan/gstack/blob/main/docs/cut-skills.md
+    status: confirmed
+    date: "2026-12-03"
+    note: The cut list names /cso and /investigate with removal dates.
+related:
+  - repo: https://github.com/garrytan/gstack-evals
+    note: Public eval repo that holds the plans and results, including losses.
+disclosure: none
+reviewed_by: []
+seed: true
+seed_note: Seed entry from a single-person pass on 2026-12-03. Needs a second reviewer before launch.
