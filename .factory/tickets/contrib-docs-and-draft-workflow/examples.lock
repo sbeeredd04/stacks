@@ -1,0 +1,12 @@
+{
+  "files": {
+    "examples/accept-contributing-complete.sh": "737d8e484369a528b638ed856e2d9401c92b8131c2a9f2324454755878f210e1",
+    "examples/accept-disclosures.sh": "bb58f29fdf2dfc342877f031a309b01589c000afd272cdfd5576713e599851a5",
+    "examples/accept-readme-links-docs.sh": "f77a6a30a85120b47e3404c7719b28c9aaae2b2a69ae94c9415dca2d06168157",
+    "examples/accept-workflow-draft.sh": "ca7730fe28d6c00962b079359e917d4fe345f4961b87e6c8ef872d8cc02c8d84",
+    "examples/accept-workflow-runs-the-gate.sh": "849a7faa7a193c0387342f2a418fe110674d25e6e686d8cf4e4a72f45e2d77e6",
+    "examples/lib.sh": "fdf8f7ed2694254178c3c409d8cf9ce34bbd47d19ca09b87eed49f426f65002c",
+    "examples/reject-workflow-pushes-main.sh": "a15a7120781638fe38d0215ad4043fc12aafbbf04fcd673d081d7ebb311bc032"
+  },
+  "schema": 1
+}
