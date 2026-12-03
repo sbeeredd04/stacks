@@ -1,0 +1,13 @@
+{
+  "files": {
+    "examples/accept-deterministic.sh": "b34a1045fc60b4c6c38e179f6a9d4f684aa0ea935d1e25f3bacd9a3ceb548a47",
+    "examples/accept-labels.sh": "5ee1b1421cbf6f100b05f74b2902b611f5c0447aa03d4b8929c73ee5d559252c",
+    "examples/accept-no-health.sh": "467415979824eb9d8367328bea3bee96d846eb94228a54a13f08ea9c34839278",
+    "examples/accept-order.sh": "b7cbccfa465573fe263efd0aec0b354ca50714ecdc86c5f38796b94e1b7a9ad5",
+    "examples/accept-status.sh": "4d92273ee9fd152cf46e1f944efad567e4749775e6903e426f3d096797da18cc",
+    "examples/lib.sh": "c65f15803494a3fa1137f1fe8dceed3d2ee8a238e2f9d09577ac0210ffd2139c",
+    "examples/reject-invalid-entries.sh": "9b7bb3102a727aa9bbd25ed50f97f8c8289d6bd4fdf8dfc7e27ed5dc6654af33",
+    "examples/reject-stale-readme.sh": "69091c1db47671d5d01486b3a65906bc7327062fe7cfed7aba49473e67bf4381"
+  },
+  "schema": 1
+}
