@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Render README.md from entries/*.yaml, data/taxonomy.yaml and data/site.yaml.
 
-    python3 scripts/build_readme.py                 # validate, then write README.md
-    python3 scripts/build_readme.py --check         # exit 1 if README.md differs from a fresh render
+    python3 scripts/build_readme.py                 # validate, then write README.md and METHODOLOGY.md
+    python3 scripts/build_readme.py --check         # exit 1 if either file differs from a fresh render
     python3 scripts/build_readme.py --as-of 2026-12-03
+    python3 scripts/build_readme.py --preview-takes tests/fixtures/picks-preview-takes.yaml --out PATH
 
 Order (spec/ranking.md): entries are grouped by category; inside a category the order is
 evidence tier E3 > E2 > E1 > E0, then number of filled cells, then name. Stars, recency, `take`
@@ -12,9 +13,9 @@ and `contested` never change the order. Author entries (tier NR) get their own s
 The output depends only on the inputs and the as-of date, which defaults to the newest
 `checked` date found in the entries, so two renders of the same files are byte-identical.
 
-SECTIONS below is the slot list. A section is one function (Ctx) -> str placed in a list; Sri's
-picks is one of them and renders nothing when no entry has a `take`. To add a section, write a
-function and add it to SECTIONS at the position it should appear.
+SECTIONS below is the slot list for README.md. A section is one function (Ctx) -> str placed in
+a list; Sri's picks is the first heading after the intro and renders nothing when no entry has
+a `take`. Methodology is a separate generated file, METHODOLOGY.md, not a README section.
 """
 
 from __future__ import annotations
@@ -32,6 +33,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import ledgerlib as lib  # noqa: E402
 
 README = lib.ROOT / "README.md"
+METHODOLOGY = lib.ROOT / "METHODOLOGY.md"
 HEADINGS = {
     "stack": "Stacks", "skill": "Skills", "plugin": "Plugins", "prompt-mode": "Prompt modes",
     "harness-tool": "Harness tools", "subagent-pack": "Subagent packs", "hook-pack": "Hook packs",
@@ -158,55 +160,41 @@ def table(entries: list[dict], ctx: Ctx) -> str:
 # --- sections -----------------------------------------------------------------------------
 
 def render_intro(ctx: Ctx) -> str:
+    """Short opener: what this is, why to trust it, and the links. No rubric tables."""
     site = ctx.site
     url = f"https://github.com/{site['repo']}"
     out = [f"# {site['title']}", "",
-           "An evidence ledger of agentic dev workflow stacks, skills and tools. It records what each "
-           "project has published, with a link to every cell. It has no performance ranks and no "
-           "composite score.", ""]
+           "What each project has published, with a link in every cell. No composite scores, no paid listings.", "",
+           f"Maintained by {site['maintainer']}, who also authors Software Factory. "
+           "An entry for the maintainer's own project is unranked and cannot be promoted by him. "
+           "[Disclosures](DISCLOSURES.md) · [Methodology](METHODOLOGY.md) · [Contributing](CONTRIBUTING.md)", "",
+           "Scripts and other code are [MIT](LICENSE). Entries, data, schema, and the prose docs are "
+           "[CC0 1.0](LICENSE-DATA).", ""]
     if not site.get("published"):
         out += [f"> Draft, local only. The repository [{site['repo']}]({url}) is not published yet.", ""]
-    else:
-        out += [f"Repository: [{site['repo']}]({url})", ""]
     if any(is_seed(e) for e in ctx.entries):
         out += ["> Seed entries are unreviewed drafts: nobody except the person who drafted them has "
                 "checked them. They are marked `seed` and stay marked until a reviewer signs an entry.", ""]
-    out += [f"This ledger is maintained by {site['maintainer']}, who also authors Software Factory. "
-            "An entry for an author's own project is marked `author-entry`, kept unranked and cannot be "
-            "promoted by the maintainer. See [DISCLOSURES.md](DISCLOSURES.md); to add or dispute an entry, "
-            "see [CONTRIBUTING.md](CONTRIBUTING.md).", ""]
-    out += ["## How to read this ledger", "",
-            "- Entries are grouped by category. Inside a category the order is evidence tier "
-            "(E3, then E2, E1, E0), then the number of `●` cells, then name. Stars, last commit, "
-            "status, Sri's take and the Contested marker never change the order. No order exists across categories.",
-            "- Each ledger cell is a fact with a link, not a score. Values: "
-            + "; ".join(f"`{k}` {desc(v).split(" (only")[0]}" for k, v in ctx.taxonomy["cell_values"].items()) + ".", ""]
-    out += ["| Cell | What it records |", "|---|---|"]
-    out += [f"| {k} | {esc(desc(v))} |" for k, v in ctx.taxonomy["ledger_cells"].items()]
-    out += ["", "| Tier | Meaning |", "|---|---|"]
-    out += [f"| {k} | {esc(desc(v))} |" for k, v in ctx.taxonomy["evidence_tiers"].items()]
-    out += ["", f"Facts were read on the dates shown. Statuses are computed as of {ctx.as_of}; "
-            f"a `Checked` date more than {OLD_CHECK_DAYS} days older is marked `(old)`."]
-    return "\n".join(out)
+    out += [f"Statuses and checked dates are as of {ctx.as_of}. A `Checked` date more than "
+            f"{OLD_CHECK_DAYS} days older is marked `(old)`."]
+    return "\n".join(out).rstrip()
 
 
 def render_picks(ctx: Ctx) -> str:
-    """Sri's picks: opinion, apart from the ledger. Omitted when no entry has a take."""
+    """Sri's picks: short, opinionated, one line per pick. Omitted when no entry has a take."""
     taken = [e for e in ctx.entries if isinstance(e.get("take"), dict)]
     if not taken:
         return ""
     out = ["## Sri's picks", "",
-           "These are Sri's opinions. They do not change any tier or order; the evidence cells below are the ledger.", ""]
+           "Sri's opinions. They do not change any tier, order, or evidence cell.", ""]
     for verdict in TAKE_ORDER:
         group = sorted((e for e in taken if e["take"].get("verdict") == verdict), key=lambda e: e["name"].lower())
         if not group:
             continue
         out += [f"### {TAKE_LABEL[verdict]}", ""]
         for e in group:
-            t = e["take"]
-            uses = "uses it" if t.get("uses_it") else "does not use it"
-            out.append(f"- [{esc(e['name'])}]({e['url']}): {t.get('line', '')} ({uses}, {t.get('date', '')})")
-            out += [f"  - {why}" for why in t.get("why") or []]
+            line = e["take"].get("line") or ""
+            out.append(f"- [{esc(e['name'])}]({e['url']}) — {line}")
         out.append("")
     return "\n".join(out).rstrip()
 
@@ -284,16 +272,51 @@ def render_details(ctx: Ctx) -> str:
     return "\n".join(out).rstrip()
 
 
+def render_methodology(ctx: Ctx) -> str:
+    """Standalone methodology page, generated from data/taxonomy.yaml."""
+    tax = ctx.taxonomy
+    out = ["# How this ledger is scored", "",
+           "This page is generated from `data/taxonomy.yaml`. It is the scoring and ordering rule; "
+           "the [README](README.md) is the ledger. Sri's picks, stars, last commit, status and the "
+           "Contested marker never change a tier or an order.", "",
+           "## Order", "",
+           "Entries are grouped by category. Inside a category the order is evidence tier "
+           "(E3, then E2, E1, E0), then the number of `●` cells, then name. There is no order "
+           "across categories. Author entries (tier NR) have their own section and stay unranked "
+           "until published numbers exist and a non-author reviewer signs off.", "",
+           f"Archived repositories, and entries with no commit for more than "
+           f"{tax.get('archive_section_after_days', 180)} days, are listed under Archive, using the same order rule.", "",
+           "## Cells", "",
+           "Each ledger cell is a fact with a link, not a score. Values:", ""]
+    out += [f"- `{k}` {desc(v).split(' (only')[0]}" for k, v in tax["cell_values"].items()]
+    out += ["", "| Cell | What it records |", "|---|---|"]
+    out += [f"| {k} | {esc(desc(v))} |" for k, v in tax["ledger_cells"].items()]
+    out += ["", "## Tiers", "", "| Tier | Meaning |", "|---|---|"]
+    out += [f"| {k} | {esc(desc(v))} |" for k, v in tax["evidence_tiers"].items()]
+    out += ["", "## Status", "",
+            f"Statuses are computed from the last default-branch (or path) commit, as of the date "
+            f"shown on the README ({ctx.as_of}):", ""]
+    out += [f"- `{k}` {v}" for k, v in tax["statuses"].items()]
+    out += ["", f"A `Checked` date more than {OLD_CHECK_DAYS} days older than that as-of date is marked `(old)`.",
+            "", "## Disclosures", ""]
+    out += [f"- `{k}` {v}" for k, v in tax["disclosures"].items()]
+    out += ["", "See also [DISCLOSURES.md](DISCLOSURES.md) and [CONTRIBUTING.md](CONTRIBUTING.md).",
+            "", "---", "",
+            "Generated by `scripts/build_readme.py`. Do not edit by hand."]
+    return "\n".join(out) + "\n"
+
+
 def render_footer(ctx: Ctx) -> str:
-    return ("---\n\nGenerated by `scripts/build_readme.py` from `entries/` and `data/`. Do not edit by hand: "
-            "change an entry and run the generator. See CONTRIBUTING.md.")
+    return ("---\n\nGenerated by `scripts/build_readme.py` from `entries/` and `data/`. "
+            "Do not edit README.md or METHODOLOGY.md by hand: change an entry or `data/taxonomy.yaml` "
+            "and run the generator. See CONTRIBUTING.md.")
 
 
-# Slot list: the order here is the order in the README. Add a section by adding a function.
+# Slot list: the order here is the order in the README. Picks comes right after the intro.
 SECTIONS: list[tuple[str, Callable[[Ctx], str]]] = [
-    ("intro", render_intro),       # title, draft and seed banners, how to read
-    ("picks", render_picks),       # Sri's picks (optional take); renders nothing without takes
-    ("ledger", render_ledger),     # one table per category
+    ("intro", render_intro),       # short title, trust line, links, draft/seed banners
+    ("picks", render_picks),       # Sri's picks; first heading when takes exist; hidden otherwise
+    ("ledger", render_ledger),     # one evidence table per category
     ("archive", render_archive),
     ("author", render_author),
     ("details", render_details),
@@ -307,14 +330,39 @@ def render(entries: list[dict], taxonomy: dict, site: dict, as_of: dt.date) -> s
     return "\n\n".join(b for b in blocks if b) + "\n"
 
 
+def render_docs(entries: list[dict], taxonomy: dict, site: dict, as_of: dt.date) -> tuple[str, str]:
+    ctx = Ctx(entries=entries, taxonomy=taxonomy, site=site, as_of=as_of)
+    return render(entries, taxonomy, site, as_of), render_methodology(ctx)
+
+
+PREVIEW_BANNER = """<!-- PREVIEW ONLY. Illustrative takes for layout. These are not Sri's published opinions. Do not copy them into entries/. -->
+
+> **Preview, not published.** The picks below are fixture data used to show how this page will look once real takes land. They are not Sri's opinions.
+
+"""
+
+
+def apply_preview_takes(entries: list[dict], takes_path: Path) -> list[dict]:
+    overlay = lib.load_yaml(takes_path) or {}
+    out = []
+    for e in entries:
+        item = dict(e)
+        if e["slug"] in overlay:
+            item["take"] = overlay[e["slug"]]
+        out.append(item)
+    return out
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--entries", type=Path, default=lib.ENTRIES_DIR)
     ap.add_argument("--data", type=Path, default=lib.DATA_DIR)
     ap.add_argument("--out", type=Path, default=README)
+    ap.add_argument("--methodology", type=Path, default=METHODOLOGY)
     ap.add_argument("--as-of", help="YYYY-MM-DD; default: newest checked date in the entries")
-    ap.add_argument("--check", action="store_true", help="exit 1 if --out differs from a fresh render")
+    ap.add_argument("--check", action="store_true", help="exit 1 if README.md or METHODOLOGY.md differs from a fresh render")
     ap.add_argument("--skip-validate", action="store_true", help="tests only: skip the validator")
+    ap.add_argument("--preview-takes", type=Path, help="YAML map of slug -> take; write a labelled preview to --out only")
     args = ap.parse_args(argv)
 
     taxonomy = lib.load_yaml(args.data / "taxonomy.yaml")
@@ -331,16 +379,31 @@ def main(argv: list[str] | None = None) -> int:
             sys.stderr.write("entries are invalid; README not written\n")
             return 1
 
-    text = render(entries, taxonomy, site, as_of)
+    if args.preview_takes:
+        entries = apply_preview_takes(entries, args.preview_takes)
+        text, _ = render_docs(entries, taxonomy, site, as_of)
+        args.out.parent.mkdir(parents=True, exist_ok=True)
+        args.out.write_text(PREVIEW_BANNER + text, encoding="utf-8")
+        print(f"wrote preview {args.out} ({len(entries)} entries, as of {as_of}; illustrative takes)")
+        return 0
+
+    text, methodology = render_docs(entries, taxonomy, site, as_of)
     if args.check:
+        stale = []
         current = args.out.read_text(encoding="utf-8") if args.out.exists() else None
         if current != text:
-            sys.stderr.write(f"{args.out} is out of date: run python3 scripts/build_readme.py\n")
+            stale.append(str(args.out))
+        meth = args.methodology.read_text(encoding="utf-8") if args.methodology.exists() else None
+        if meth != methodology:
+            stale.append(str(args.methodology))
+        if stale:
+            sys.stderr.write("out of date: " + ", ".join(stale) + ". run python3 scripts/build_readme.py\n")
             return 1
-        print(f"ok: {args.out.name} is up to date")
+        print(f"ok: {args.out.name} and {args.methodology.name} are up to date")
         return 0
     args.out.write_text(text, encoding="utf-8")
-    print(f"wrote {args.out} ({len(entries)} entries, as of {as_of})")
+    args.methodology.write_text(methodology, encoding="utf-8")
+    print(f"wrote {args.out} and {args.methodology} ({len(entries)} entries, as of {as_of})")
     return 0
 
 

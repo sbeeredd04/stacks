@@ -8,8 +8,9 @@ from conftest import FIXTURES, ROOT
 
 
 def test_locked_fixtures_validate(run):
-    result = run("validate.py", "--as-of", "2026-12-03", str(FIXTURES))
-    assert result.returncode == 0, result.stdout
+    for path in sorted(FIXTURES.glob("placeholder-*.yaml")):
+        result = run("validate.py", "--as-of", "2026-12-03", str(path))
+        assert result.returncode == 0, path.name + "\n" + result.stdout
 
 
 def test_repo_entries_validate(run):

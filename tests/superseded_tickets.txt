@@ -3,3 +3,9 @@ entry-schema-validation
 
 # The 3-seed count was replaced by import-hunter-phase1 (50 entries).
 adopt-locked-v1/accept-seed-entries
+
+# Layout replaced: picks now lead, methodology is METHODOLOGY.md.
+readme-from-entries/accept-picks-slot
+
+# entry research's ../entries/ has grown past the imported 50-entry snapshot; this example compared the live tree.
+import-hunter-phase1/accept-fifty-unique

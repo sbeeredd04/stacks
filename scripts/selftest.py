@@ -7,7 +7,13 @@ FIX = HERE.parent / "tests" / "fixtures"  # LOCAL: fixtures live under tests/
 def run(d):
     r = subprocess.run([sys.executable, str(HERE / "validate.py"), "--as-of", "2026-12-03", str(d)], capture_output=True, text=True)
     return r.returncode, r.stdout
-rc, out = run(FIX); assert rc == 0, out
+# LOCAL: only placeholder-*.yaml are entry fixtures; other YAML in this folder is not.
+import tempfile as _tmp
+with _tmp.TemporaryDirectory() as _t:
+    _td = pathlib.Path(_t)
+    for _f in sorted(FIX.glob("placeholder-*.yaml")):
+        (_td / _f.name).write_bytes(_f.read_bytes())
+    rc, out = run(_td); assert rc == 0, out
 
 def pos(name, base, fn):
     d = yaml.safe_load((FIX / f"{base}.yaml").read_text()); fn(d)

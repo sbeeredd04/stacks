@@ -12,7 +12,7 @@ including the maintainer, follows the same rules; see [DISCLOSURES.md](DISCLOSUR
 3. Score ledger cells L1 to L8 only from sources you link. Use `?` for anything you did not check.
    A `●` needs a link to a published measurement.
 4. Run the gate: `bash scripts/check.sh` (`--offline` skips the network link check).
-5. Regenerate the README: `python3 scripts/build_readme.py`. Never edit README.md by hand.
+5. Regenerate the README and METHODOLOGY.md: `python3 scripts/build_readme.py`. Never edit either by hand.
 6. Open a pull request. A new entry starts as a seed until a reviewer who is not the author signs it.
 
 Setup: `python3 -m venv .venv && . .venv/bin/activate && pip install -r requirements.txt`.
@@ -42,7 +42,7 @@ on every cell. It is listed unranked. A non-author reviewer may promote it once 
 | Command | What it does |
 |---|---|
 | `bash scripts/check.sh` | the whole gate: self-test, tests, validator, README freshness, links |
-| `python3 scripts/build_readme.py [--check]` | render README.md, or fail if it is stale |
+| `python3 scripts/build_readme.py [--check]` | render README.md and METHODOLOGY.md, or fail if either is stale |
 | `python3 scripts/validate.py --as-of DATE entries` | schema, taxonomy and duplicate checks |
 | `python3 scripts/check_links.py [--offline]` | dead-link check |
 | `python3 scripts/refresh.py` | refresh stars, last commit and archived (token via `GITHUB_TOKEN`) |

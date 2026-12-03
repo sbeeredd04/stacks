@@ -1,0 +1,28 @@
+# Illustrative takes for a README layout preview only. NOT Sri's published opinions.
+# Do not copy these into entries/.
+gstack:
+  by: sri
+  verdict: daily-driver
+  uses_it: true
+  line: "Illustrative preview — not a published take."
+  date: 2026-12-03
+  why:
+    - "Fixture reason, not a real opinion."
+superpowers:
+  by: sri
+  verdict: recommended
+  uses_it: true
+  line: "Illustrative preview — not a published take."
+  date: 2026-12-03
+spec-kit:
+  by: sri
+  verdict: situational
+  uses_it: false
+  line: "Illustrative preview — not a published take."
+  date: 2026-12-03
+caveman:
+  by: sri
+  verdict: skip
+  uses_it: false
+  line: "Illustrative preview — not a published take."
+  date: 2026-12-03
