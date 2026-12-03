@@ -1,0 +1,5 @@
+# Settings the README generator reads. Not part of the entry schema.
+title: Stacks Ledger
+repo: sbeeredd04/stacks          # decided by the owner; the repository is NOT created yet
+published: false                 # keep false until the repository exists and the owner says go
+maintainer: sbeeredd04
