@@ -3,7 +3,7 @@ id: contrib-docs-and-draft-workflow
 title: "A contributor can add an entry from CONTRIBUTING.md alone, the author disclosure is public, and the weekly refresh workflow exists as a draft that cannot run"
 source: "prompt: CONTRIBUTING.md and a drafted weekly GitHub Actions workflow (file only, never enabled); Maintainer request: author entry unranked, disclosure public"
 risk: low
-kind: docs
+kind: feature
 after: [ledger-refresh-and-links]
 ---
 
