@@ -1,0 +1,14 @@
+{
+  "files": {
+    "examples/accept-seed-entries.sh": "2cae70eb45a05ca83572e720188e7a186f7762f08d75236a0d4e7f842ed5e096",
+    "examples/accept-valid-entry.sh": "79a1f2b6bd6a5acf1d09a8bea28d379c898d3478239990b6227ea795c3d27e15",
+    "examples/lib.sh": "3484a235cb4365573145f2d9e4042a34f5d7b7fa798e009c204457d0c76769e2",
+    "examples/reject-author-entry-ranked.sh": "3ffd6da37421adfc1c2873d668b1538ce5a4b2dddceaab9a4a9346010d7a11b4",
+    "examples/reject-duplicate-repo.sh": "9abd56b1a23a8a0206d71c54ca420ae027364bca2d1d5e490074ef20a2a826c2",
+    "examples/reject-filled-cell-without-link.sh": "775abd12c8c8d20c3389b69542e5e4e44f7d744def5ab14e9c33b9d38d46f545",
+    "examples/reject-missing-field.sh": "710202630715cb31db36b4f41b2efa4f5246a35eacf79235a66d208a034dbbd0",
+    "examples/reject-slug-mismatch.sh": "d1aeab8752e11ee007ed1a8125415725638620214056f882e80bc14c0a2fb3bf",
+    "examples/reject-unknown-tag.sh": "9ec4ebbf908a4fc49df0550f336861445e8023d633e7cd182bc11e348655cd6f"
+  },
+  "schema": 1
+}
