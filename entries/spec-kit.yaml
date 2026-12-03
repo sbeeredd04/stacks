@@ -1,26 +1,47 @@
-# SEED entry. Drafted 2026-12-03 from the public README only. Not yet reviewed by a second person.
+# SEED entry, drafted 2026-12-03 by one person from the project's public README only.
+# Nobody has reviewed it yet, so it carries no reviewed_by item and the README marks it as a seed.
+schema_version: 1
+taxonomy_version: 1
 slug: spec-kit
 name: Spec Kit
-repo: https://github.com/github/spec-kit
+category: stack
 one_line: Toolkit for spec-driven development with process templates for building, bug fixing and idea assessment.
+url: https://github.com/github/spec-kit
+repo: https://github.com/github/spec-kit
+path: null
 author: GitHub
 license: MIT
-tags: [spec, planning, spec-first, multi-host]
-hosts: [multi-host]
+layers: [spec, planning]
+shapes: [cli, template]
+hosts: [unknown]
+hosts_note: README describes an agent-agnostic toolkit; per-host documentation links were not collected.
+postures: [spec-first]
+use_cases: [write-specs, build-feature]
+primary_use_case: write-specs
+repo_facts:
+  stars: {value: null, checked: null, scope: none}
+  last_commit: {date: null, branch: null, checked: null, scope: none}
+  archived: null
+disclosures: []
 evidence_tier: E0
+evidence_search:
+  date: 2026-12-03
+  checked:
+    - https://github.com/github/spec-kit
+  note: README read for description only. E0 means nothing found in what was checked, not that none exists.
+evidence: []
 ledger:
-  L1: {cell: "?", link: null, note: "README read for description only. E0 means nothing found in what was checked, not that none exists."}
-  L2: {cell: "?", link: null}
-  L3: {cell: "?", link: null}
-  L4: {cell: "?", link: null}
-  L5: {cell: "?", link: null}
-  L6: {cell: "?", link: https://github.com/github/spec-kit, note: "The README describes an agent-agnostic toolkit. Install was not verified here."}
-  L7: {cell: "?", link: null}
-  L8: {cell: "?", link: null}
-notable_feature: A "choose your process" model (spec-driven development, bug fixing, idea assessment) that is agent-agnostic.
-known_limits: Published measurements were not searched for beyond the README description.
+  L1: {cell: "?", link: null, note: "Not checked beyond the README description."}
+  L2: {cell: "?", link: null, note: "Not checked."}
+  L3: {cell: "?", link: null, note: "Not checked."}
+  L4: {cell: "?", link: null, note: "Not checked."}
+  L5: {cell: "?", link: null, note: "Not checked."}
+  L6: {cell: "?", link: https://github.com/github/spec-kit, note: "README describes an installable toolkit with a specify CLI. Install was not verified here."}
+  L7: {cell: "?", link: null, note: "Not checked."}
+  L8: {cell: "?", link: null, note: "Not checked."}
 claims_checked: []
-disclosure: none
+sources:
+  - https://github.com/github/spec-kit
+added: 2026-12-03
 reviewed_by: []
-seed: true
-seed_note: Seed entry from a single-person pass on 2026-12-03. Needs a second reviewer before launch.
+checked_on: 2026-12-03

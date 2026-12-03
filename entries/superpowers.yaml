@@ -1,49 +1,67 @@
-# SEED entry. Drafted 2026-12-03 from public READMEs and docs. Not yet reviewed by a second person.
+# SEED entry, drafted 2026-12-03 by one person from the project's public README.
+# Nobody has reviewed it yet, so it carries no reviewed_by item and the README marks it as a seed.
+schema_version: 1
+taxonomy_version: 1
 slug: superpowers
 name: Superpowers
-repo: https://github.com/obra/superpowers
+category: stack
 one_line: "Skills-based methodology: brainstorm, design sign-off, plan, then subagent-driven TDD."
+url: https://github.com/obra/superpowers
+repo: https://github.com/obra/superpowers
+path: null
 author: Jesse Vincent
 license: MIT
-tags: [planning, build-loop, review, skills-pack, plugin, multi-host]
-hosts: [multi-host]
+layers: [planning, build-loop, review]
+shapes: [skills-pack, plugin]
+hosts: [claude-code]
+hosts_note: The README documents a Claude Code plugin install and lists other hosts; only Claude Code was confirmed here, so only it is recorded.
+postures: []
+use_cases: [ground-intent, build-feature, review-code]
+primary_use_case: build-feature
+repo_facts:
+  stars: {value: null, checked: null, scope: none}
+  last_commit: {date: null, branch: null, checked: null, scope: none}
+  archived: null
+disclosures: []
 evidence_tier: E1
+evidence_search:
+  date: 2026-12-03
+  checked:
+    - https://github.com/obra/superpowers
+    - https://github.com/prime-radiant-inc/superpowers-evals
+  note: README read; no headline result found there. The evals repo was confirmed to exist but not read in full.
+evidence:
+  - id: ev1
+    kind: eval-repo
+    url: https://github.com/prime-radiant-inc/superpowers-evals
+    date: 2026-12-03
+    scopes: [other]
+    independent: false
+    meets_bar: false
+    note: Separate evals lab that the Superpowers README points to. No LICENSE file at its root on 2026-12-03. Contents not read in full.
 ledger:
-  L1:
-    cell: "◐"
-    link: https://github.com/prime-radiant-inc/superpowers-evals
-    note: >-
-      An evals lab exists and the README points at it. No headline result was found in the
-      Superpowers README on 2026-12-03.
-  L2: {cell: "?", link: null}
-  L3: {cell: "?", link: null}
-  L4: {cell: "?", link: null}
-  L5: {cell: "?", link: null}
-  L6:
-    cell: "?"
-    link: https://github.com/obra/superpowers
-    note: The README lists many hosts. A second-repo install was not verified here.
-  L7: {cell: "?", link: null}
-  L8: {cell: "?", link: null}
-notable_feature: Auto-triggering skills, with the evals kept in a separate lab repository.
-known_limits: >-
-  No headline benchmark was found in the README. The evals lab repo has no LICENSE file at
-  its root as of 2026-12-03 and its default branch was last committed to on 2026-09-11.
+  L1: {cell: "◐", link: https://github.com/prime-radiant-inc/superpowers-evals, source: project-published, note: "An evals lab exists. No headline result was found in the Superpowers README on 2026-12-03."}
+  L2: {cell: "?", link: null, note: "Not checked."}
+  L3: {cell: "?", link: null, note: "Not checked."}
+  L4: {cell: "?", link: null, note: "Not checked."}
+  L5: {cell: "?", link: null, note: "Not checked."}
+  L6: {cell: "?", link: https://github.com/obra/superpowers, note: "README documents a plugin install. A second-repo install was not verified here."}
+  L7: {cell: "?", link: null, note: "Not checked."}
+  L8: {cell: "?", link: null, note: "Not checked."}
 claims_checked:
   - claim: A Superpowers evals lab exists at prime-radiant-inc/superpowers-evals.
     source_url: https://github.com/prime-radiant-inc/superpowers-evals
     status: confirmed
-    date: "2026-12-03"
+    date: 2026-12-03
     note: Repository exists and is public.
   - claim: Superpowers publishes headline eval results.
     source_url: https://github.com/obra/superpowers
     status: unconfirmed
-    date: "2026-12-03"
+    date: 2026-12-03
     note: None seen in the README. The evals repo itself was not read in full.
-related:
-  - repo: https://github.com/prime-radiant-inc/superpowers-evals
-    note: Separate evals lab.
-disclosure: none
+sources:
+  - https://github.com/obra/superpowers
+  - https://github.com/prime-radiant-inc/superpowers-evals
+added: 2026-12-03
 reviewed_by: []
-seed: true
-seed_note: Seed entry from a single-person pass on 2026-12-03. Needs a second reviewer before launch.
+checked_on: 2026-12-03

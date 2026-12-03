@@ -1,0 +1,41 @@
+# ILLUSTRATIVE PLACEHOLDER. Not a real project. Every value is fake and exists only to test the schema.
+schema_version: 1
+taxonomy_version: 1
+slug: placeholder-author-entry
+name: "Placeholder Author Entry"
+category: stack
+one_line: "Illustrative placeholder for an unranked author entry; not a real project"
+url: "https://example.com/placeholder-author-entry"
+repo: null
+path: null
+author: "List Maintainer"
+maintainer_handles: [list-maintainer]
+license: MIT
+layers: [build-loop]
+shapes: [plugin]
+hosts: [claude-code]
+postures: []
+use_cases: [build-feature]
+primary_use_case: build-feature
+repo_facts:
+  stars: {value: 0, checked: 2026-12-03, scope: repo}
+  last_commit: {date: 2026-10-01, branch: main, checked: 2026-12-03, scope: default-branch}
+  archived: false
+disclosures: [author-entry]
+evidence_tier: NR
+evidence_search: {date: 2026-12-03, checked: ["https://example.com/placeholder-author-entry"]}
+evidence: []
+ledger:
+  L1: {cell: "◐", link: "https://example.com/doc", source: project-published, self_scored: true, note: "Placeholder."}
+  L2: {cell: "○", link: null, self_scored: true, note: "Placeholder."}
+  L3: {cell: "○", link: null, self_scored: true, note: "Placeholder."}
+  L4: {cell: "○", link: null, self_scored: true, note: "Placeholder."}
+  L5: {cell: "○", link: null, self_scored: true, note: "Placeholder."}
+  L6: {cell: "○", link: null, self_scored: true, note: "Placeholder."}
+  L7: {cell: "○", link: null, self_scored: true, note: "Placeholder."}
+  L8: {cell: "○", link: null, self_scored: true, note: "Placeholder."}
+claims_checked: []
+sources: ["https://example.com/placeholder-author-entry"]
+added: 2026-12-03
+reviewed_by: []
+checked_on: 2026-12-03

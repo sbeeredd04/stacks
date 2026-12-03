@@ -1,139 +1,114 @@
 #!/usr/bin/env python3
-"""Validate entries/*.yaml: JSON Schema, closed tags, duplicates and the ledger rules.
+"""VENDORED from the Stacks Ledger spec (Product, locked v1) on 2026-12-03: spec/tools/validate_entries.py.
+Local changes, marked LOCAL below: schema path, a duplicate repo/url check, a main() guard.
+Re-sync with scripts/sync_from_spec.sh; do not edit the locked rules here.
 
-    python3 scripts/validate.py                    # validate the repo's entries
-    python3 scripts/validate.py --entries DIR      # validate another directory (tests, CI)
+Validate Stacks Ledger entries against entry.schema.json plus cross-reference rules (schema.md section 4).
+Usage: python3 scripts/validate.py [--as-of YYYY-MM-DD] FILE_OR_DIR...
+Reads only. Exit 1 if any ERROR. Needs PyYAML and jsonschema."""
+import argparse, datetime as dt, json, pathlib, re, sys
+import yaml
+from jsonschema import Draft202012Validator
 
-Exit 0 when every entry passes, 1 when any error is found. Warnings never change the exit code.
-Nothing here touches the network.
-"""
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+SCHEMA = json.loads((ROOT / "schema" / "entry.schema.json").read_text())  # LOCAL: synced copy
+CELL_SCOPES = {"L1": {"vs-no-stack-baseline"}, "L2": {"component-behavior", "component-vs-alternative"}, "L3": {"component-behavior"},
+               "L4": {"vs-no-stack-baseline", "other"}, "L5": {"cost-footprint", "output-size"}}
+HYPE = re.compile(r"\b(best|fastest|ultimate|revolutionary|blazing|game[- ]changing|10x|supercharge[sd]?|world[- ]class|next[- ]gen(eration)?)\b", re.I)
 
-from __future__ import annotations
+def check(path, as_of):
+    errs, warns = [], []
+    d = yaml.safe_load(path.read_text())
+    if not isinstance(d, dict):
+        return [f"{path}: not a mapping"], []
+    for e in sorted(Draft202012Validator(SCHEMA).iter_errors(json.loads(json.dumps(d, default=str))), key=lambda e: list(e.absolute_path)):
+        errs.append("schema: " + "/".join(map(str, e.absolute_path)) + ": " + e.message[:200])
+    if errs:
+        return errs, warns
+    if d["slug"] != path.stem: errs.append(f"slug '{d['slug']}' != filename '{path.stem}'")
+    if d["url"] not in d["sources"]: errs.append("sources must include url")
+    if d["primary_use_case"] not in d["use_cases"]: errs.append("primary_use_case must be one of use_cases")
+    ev = {e["id"]: e for e in d["evidence"]}
+    if len(ev) != len(d["evidence"]): errs.append("duplicate evidence ids")
+    for e in d["evidence"]:
+        if e["meets_bar"] and e["kind"] not in ("project-eval-report", "third-party-measurement", "reproduction"):
+            errs.append(f"{e['id']}: meets_bar allowed only for project-eval-report, third-party-measurement or reproduction")
+        if e.get("finding") == "contradicts" and not any(c["source_url"] == e["url"] and c["status"] == "contradicted" for c in d["claims_checked"]):
+            errs.append(f"{e['id']}: finding 'contradicts' needs a claims_checked entry with source_url = this url and status contradicted")
+        if e["kind"] == "project-eval-report" and e.get("independent"): errs.append(f"{e['id']}: project-eval-report cannot be independent")
+        if e["kind"] == "reproduction" and not e.get("independent") and "author-entry" in d["disclosures"]:
+            errs.append(f"{e['id']}: reproduction of the author entry must be independent")
+    for c, cell in d["ledger"].items():
+        for i in cell.get("evidence_ids", []):
+            if i not in ev: errs.append(f"{c}: evidence id {i} not in evidence list")
+        if cell["cell"] == "●" and c in ("L1", "L2", "L3", "L4", "L5"):
+            ids = cell.get("evidence_ids", [])
+            ok = CELL_SCOPES[c]
+            for i in ids:
+                if i in ev and not set(ev[i]["scopes"]) & ok:
+                    errs.append(f"{c}: evidence {i} scopes {ev[i]['scopes']} do not fit this cell (needs one of {sorted(ok)}); use ◐ and put the number in the note")
+            good = lambda i: ev.get(i, {}).get("meets_bar") or (c == "L3" and ev.get(i, {}).get("kind") == "enforcement-test")
+            pub = {"project-eval-report": "project-published", "third-party-measurement": "third-party-published", "reproduction": "reproduced-by-reviewer", "enforcement-test": "project-published"}
+            if ids and len({pub.get(ev[i]["kind"]) for i in ids if i in ev}) > 1: errs.append(f"{c}: evidence_ids mix publishers; split into separate evidence or pick one")
+            elif ids and all(i in ev for i in ids) and cell.get("source") != pub.get(ev[ids[0]]["kind"]): errs.append(f"{c}: source '{cell.get('source')}' does not match the cited evidence ({pub.get(ev[ids[0]]['kind'])})")
+            if not ids or not all(good(i) for i in ids):
+                errs.append(f"{c}: ● in L1-L5 needs evidence_ids that all have meets_bar: true" + (" or kind enforcement-test" if c == "L3" else "") + " (else use ◐)")
+    t = d["evidence_tier"]
+    kinds_ok = [e for e in d["evidence"] if e["meets_bar"]]
+    if t in ("E2", "E3") and not any(e["kind"] == "project-eval-report" and e["meets_bar"] for e in d["evidence"]) and t == "E2":
+        errs.append("E2 needs a project-eval-report with meets_bar: true")
+    tier_items = [e for e in d["evidence"] if e["kind"] != "enforcement-test"]
+    if t == "E0" and tier_items: errs.append("E0 means no measurement found; only enforcement-test items may be listed (use E1)")
+    if t == "E1" and not tier_items: errs.append("E1 needs at least one evidence item other than enforcement-test")
+    if t == "E1" and any(e["meets_bar"] and e["kind"] == "project-eval-report" for e in d["evidence"]):
+        warns.append("E1 declared but a project-eval-report meets the bar; promote to E2 if a reviewer agrees")
+    if "author-entry" in d["disclosures"] and t in ("E2", "E3"):
+        non_author = [r for r in d["reviewed_by"] if r["scope"] == "tier-promotion" and r["handle"] not in d.get("maintainer_handles", [])]
+        if not non_author: errs.append("author-entry at E2/E3 needs a tier-promotion review by a handle not in maintainer_handles")
+    if "author-entry" in d["disclosures"] and t not in ("NR", "E2", "E3"):
+        warns.append("author-entry normally stays NR until promoted (rubric.md)")
+    if d["evidence_tier"] not in ("NR",) and "author-entry" in d["disclosures"] and t in ("E0", "E1"):
+        errs.append("author-entry must be NR until a non-author reviewer promotes it to E2/E3")
+    if HYPE.search(d["one_line"]): warns.append("one_line contains marketing wording; edit to neutral")
+    if d.get("repo") and d["repo"].startswith("https://github.com/") and d["repo_facts"]["stars"]["value"] is None:
+        warns.append("GitHub repo but stars not recorded (fetch live and record the date)")
+    age = (as_of - dt.date.fromisoformat(str(d["checked_on"]))).days
+    if age > 45: warns.append(f"checked_on is {age} days old (>45: flagged stale, plan 2.6)")
+    return [f"{path.name}: {e}" for e in errs], [f"{path.name}: {w}" for w in warns]
 
-import argparse
-import sys
-from pathlib import Path
-
-sys.path.insert(0, str(Path(__file__).resolve().parent))
-
-import yaml  # noqa: E402
-
-import ledgerlib as lib  # noqa: E402
-
-TAG_GROUPS = ("layers", "shapes", "hosts", "postures", "statuses", "disclosures")
-
-
-def closed_tags(data_dir: Path) -> set[str]:
-    tags = lib.load_yaml(data_dir / "tags.yaml")
-    out: set[str] = set()
-    for group in TAG_GROUPS:
-        out.update((tags.get(group) or {}).keys())
-    return out
-
-
-def host_names(data_dir: Path) -> set[str]:
-    return set((lib.load_yaml(data_dir / "tags.yaml").get("hosts") or {}).keys())
-
-
-def validate(entries_dir: Path, data_dir: Path, schema_path: Path):
-    """Return (errors, warnings, count). Each message starts with the file name."""
-    schema = lib.load_json(schema_path)
-    tags_ok = closed_tags(data_dir)
-    hosts_ok = host_names(data_dir)
-    errors: list[str] = []
-    warnings: list[str] = []
-    files = lib.entry_files(entries_dir)
-    seen_slug: dict[str, str] = {}
-    seen_name: dict[str, str] = {}
-    seen_repo: dict[str, str] = {}
-
-    for path in files:
-        fname = path.name
+def main():
+    ap = argparse.ArgumentParser(); ap.add_argument("paths", nargs="+"); ap.add_argument("--as-of", default=dt.date.today().isoformat())
+    a = ap.parse_args(); as_of = dt.date.fromisoformat(a.as_of)
+    files = []
+    for p in map(pathlib.Path, a.paths):
+        files += sorted(p.glob("*.y*ml")) if p.is_dir() else [p]
+    E = W = 0; slugs = {}; names = {}; repos = {}  # LOCAL: repos
+    for f in files:
+        e, w = check(f, as_of); E += len(e); W += len(w)
+        for m in e: print("ERROR", m)
+        for m in w: print("WARN ", m)
+        slugs.setdefault(f.stem, []).append(f)
         try:
-            entry = lib.load_yaml(path)
-        except yaml.YAMLError as exc:
-            mark = getattr(exc, "problem_mark", None)
-            where = f" (line {mark.line + 1})" if mark else ""
-            problem = getattr(exc, "problem", None) or "invalid YAML"
-            errors.append(f"{fname}: cannot parse YAML{where}: {problem}")
-            continue
-        if not isinstance(entry, dict):
-            errors.append(f"{fname}: top level must be a mapping")
-            continue
-
-        for message in lib.check_schema(entry, schema):
-            errors.append(f"{fname}: {message}")
-        if not isinstance(entry.get("slug"), str):
-            continue  # the rest keys off the slug; the schema error above already says why
-
-        slug = entry["slug"]
-        if slug != path.stem:
-            errors.append(f"{fname}: slug '{slug}' must equal the file name '{path.stem}'")
-        if not entry.get("repo") and not entry.get("product_url"):
-            errors.append(f"{fname}: needs repo (public repository) or product_url (closed source)")
-
-        if slug in seen_slug:
-            errors.append(f"{fname}: duplicate slug '{slug}' (also in {seen_slug[slug]})")
-        seen_slug.setdefault(slug, fname)
-        name_key = str(entry.get("name", "")).strip().lower()
-        if name_key in seen_name:
-            errors.append(f"{fname}: duplicate name '{entry.get('name')}' (also in {seen_name[name_key]})")
-        seen_name.setdefault(name_key, fname)
-        for url_field in ("repo", "product_url"):
-            url = entry.get(url_field)
-            if isinstance(url, str):
-                key = lib.normalize_url(url) + (f"#{entry['path']}" if entry.get("path") else "")
-                if key in seen_repo:
-                    errors.append(f"{fname}: duplicate repo {url} (also in {seen_repo[key]})")
-                seen_repo.setdefault(key, fname)
-
-        for tag in entry.get("tags") or []:
-            if isinstance(tag, str) and tag not in tags_ok:
-                errors.append(f"{fname}: unknown tag '{tag}' (closed set in data/tags.yaml)")
-        for host in entry.get("hosts") or []:
-            if isinstance(host, str) and host not in hosts_ok:
-                errors.append(f"{fname}: unknown host '{host}' (closed set in data/tags.yaml)")
-
-        ledger = entry.get("ledger") if isinstance(entry.get("ledger"), dict) else {}
-        for key in lib.CELL_KEYS:
-            cell = ledger.get(key)
-            if isinstance(cell, dict) and cell.get("cell") == "●" and not cell.get("link"):
-                errors.append(f"{fname}: ledger {key} is ● but has no link (no link means ○ or ?)")
-
-        tier = entry.get("evidence_tier")
-        disclosure = entry.get("disclosure")
-        if disclosure == "author-entry" and tier != "NR" and not entry.get("reviewed_by"):
-            errors.append(
-                f"{fname}: author-entry needs tier NR or a non-author reviewer in reviewed_by"
-            )
-        if tier == "NR" and disclosure != "author-entry":
-            errors.append(f"{fname}: tier NR is reserved for author-entry entries")
-        if tier in ("E2", "E3") and not any(
-            isinstance(c, dict) and c.get("cell") == "●" for c in ledger.values()
-        ):
-            errors.append(f"{fname}: tier {tier} needs at least one ● ledger cell with a link")
-
-    return errors, warnings, len(files)
-
-
-def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    parser.add_argument("--entries", type=Path, default=lib.ENTRIES_DIR)
-    parser.add_argument("--data", type=Path, default=lib.DATA_DIR)
-    parser.add_argument("--schema", type=Path, default=lib.SCHEMA_PATH)
-    args = parser.parse_args(argv)
-
-    errors, warnings, count = validate(args.entries, args.data, args.schema)
-    for message in warnings:
-        print(f"warn: {message}")
-    for message in errors:
-        print(f"ERROR {message}")
-    if errors:
-        print(f"{len(errors)} error(s) in {count} entries")
-        return 1
-    print(f"ok: {count} entries")
-    return 0
-
-
+            nm = str(yaml.safe_load(f.read_text()).get("name", "")).strip().lower()
+            if nm and nm in names: print("ERROR duplicate name", nm, f.name, names[nm]); E += 1
+            names.setdefault(nm, f.name)
+        except Exception: pass
+    # LOCAL: two entries for the same repo (or same url without a repo) are one stack listed twice.
+    for f in files:
+        try:
+            d = yaml.safe_load(f.read_text())
+            link = d.get("repo") or d.get("url")
+            if not link: continue
+            key = link.strip().lower().rstrip("/")
+            key = key[:-4] if key.endswith(".git") else key
+            key = key.rstrip("/") + (f"#{d['path']}" if d.get("path") else "")
+            if key in repos:
+                print("ERROR duplicate repo", link, f.name, repos[key]); E += 1
+            repos.setdefault(key, f.name)
+        except Exception: pass
+    for s, fs in slugs.items():
+        if len(fs) > 1: print("ERROR duplicate slug", s); E += 1
+    print(f"{len(files)} file(s), {E} error(s), {W} warning(s)")
+    sys.exit(1 if E else 0)
 if __name__ == "__main__":
-    sys.exit(main())
+    main()

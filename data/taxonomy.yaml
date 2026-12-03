@@ -1,0 +1,166 @@
+# LOCKED v1 (2026-12-03). Machine-readable closed sets for the Stacks Ledger.
+# This file is the single source of truth for every enum used in entries.
+# entry.schema.json is generated from it (tools/gen_schema.py). Do not hand-edit the schema enums.
+# Items marked "proposed: true" are Product additions beyond awesome-list-plan.md section 2.3 / draft criteria.yaml.
+# Adding or renaming any value needs a CONTRIBUTING.md-governed change and a taxonomy_version bump.
+taxonomy_version: 1
+
+categories:
+  stack:         {label: "Full stack / methodology", needs: []}
+  skill:         {label: "Skill or focused skill set", needs: []}
+  plugin:        {label: "Plugin or plugin marketplace", needs: []}
+  prompt-mode:   {label: "Prompt mode", needs: [mode_axis]}
+  harness-tool:  {label: "Harness tool", needs: [harness_kind]}
+  subagent-pack: {label: "Subagent pack", needs: []}
+  hook-pack:     {label: "Hook pack", needs: []}
+  mcp-server:    {label: "MCP server", needs: []}
+  rules-template: {label: "Rules / instruction-file template", needs: []}
+
+mode_axes:            # only for category: prompt-mode
+  output-terseness: "Changes how much the agent writes back (e.g. caveman)"
+  build-minimalism: "Changes how much the agent builds (e.g. ponytail)"
+  persona-role:     "Gives the agent a role or voice that is not about size"
+  reasoning-style:  "Changes how the agent thinks through a task before acting"
+
+harness_kinds:        # only for category: harness-tool
+  eval-harness:      "Runs benchmarks or evals on agents or stacks"
+  orchestrator:      "Schedules, fans out or coordinates agent runs"
+  runtime-framework: "Library or runtime for building and hosting agents"
+  sandbox:           "Isolated execution environment for agent runs"
+  observability:     "Cost, token, trace or session reporting for agent runs"
+
+layers:               # at least one per entry
+  planning:      "Intent, brainstorming, scoping, or roadmap work before a spec is frozen"
+  spec:          "Spec-driven development, constitutions, or living specs"
+  build-loop:    "The implement / test / iterate loop"
+  review:        "Code or design review of work already produced"
+  verify:        "Independent verification, acceptance cases, or real-app checks"
+  ship:          "PR, merge, release, or delivery evidence"
+  memory:        "Lessons, context carry-over, or compounding knowledge"
+  orchestration: "Multi-agent or multi-feature coordination"
+  platform:      "A runtime or framework that hosts agents, not only a workflow pack"
+  cross-cutting: {description: "Applies across all phases instead of one (prompt modes, MCP servers, most hooks)", proposed: true}
+  evaluation:    {description: "Measures agents or workflows themselves (evals, benchmarks, eval harnesses)", proposed: true}
+
+shapes:               # install artifact(s); at least one per entry
+  skills-pack:  "A set of skills or slash commands"
+  plugin:       "Installed as a plugin into a coding agent"
+  cli:          "A command-line tool"
+  hosted:       "A hosted product or cloud service"
+  framework:    "A library or runtime for building agents"
+  template:     "A deployable app or repo template"
+  prompt-file:  {description: "One prompt or rules file copied into a project or loaded as a skill", proposed: true}
+  mcp-server:   {description: "A Model Context Protocol server", proposed: true}
+  agent-files:  {description: "A set of subagent definition files", proposed: true}
+
+hosts:                # hosts with DOCUMENTED support (a link in the entry); multi-host is derived
+  claude-code:  "Claude Code"
+  codex:        "OpenAI Codex CLI (or Codex)"
+  cursor:       "Cursor"
+  copilot:      {description: "GitHub Copilot", proposed: true}
+  gemini-cli:   {description: "Gemini CLI", proposed: true}
+  opencode:     {description: "OpenCode", proposed: true}
+  other-host:   {description: "Any other coding agent; name it in hosts_note", proposed: true}
+  vendor-locked: "Tied to one vendor's hosted product (use instead of a host id)"
+  unknown:      {description: "Support not established yet", proposed: true}
+
+postures:             # zero or more
+  spec-first:       "Starts from a written spec"
+  evidence-gated:   "A gate that requires evidence before the work is treated as done"
+  parallel-agents:  "Designed for several agents working at once"
+  unattended:       "Can run with little or no interactive prompting"
+  human-in-loop:    "Expects a human at key decisions"
+
+statuses:             # DERIVED by the build from repo_facts and as_of date, except now-built-in
+  active:        "Default-branch (or path) commit within the last 30 days"
+  slow:          "Last such commit 31 to 90 days ago"
+  stale:         "Last such commit more than 90 days ago"
+  archived:      "The repository is archived on GitHub"
+  now-built-in:  "Anthropic (or the host platform) shipped an equivalent; link the changelog or official plugin (stored as now_built_in object)"
+  unknown:       {description: "No repo or no readable commit date (e.g. closed product)", proposed: true}
+archive_section_after_days: 180   # plan section 2.6
+
+disclosures:          # zero or more; empty list = none
+  author-entry:         "Maintained or authored by the maintainer of this list"
+  vendor-submitted:     "Submitted or substantially written by the vendor or author of the stack"
+  affiliated-reviewer:  "A reviewer had a disclosed affiliation with the stack"
+
+use_cases:            # 1 to 4 per entry, exactly one primary. All proposed (plan has layers, not use cases).
+  ground-intent:        "Work out what to build before building it (brainstorm, clarify, scope)"
+  write-specs:          "Write and maintain specs, PRDs or acceptance criteria"
+  build-feature:        "Implement a feature or ticket end to end"
+  fix-bugs:             "Find, reproduce and fix defects"
+  review-code:          "Review a diff or design before merge"
+  verify-work:          "Check, independently of the builder, that the work does what was asked"
+  enforce-guardrails:   "Block or gate unsafe or non-compliant agent actions with deterministic checks"
+  ship-changes:         "Open PRs, run release steps, leave delivery receipts"
+  run-unattended:       "Run long or headless sessions with stop rules and cost caps"
+  coordinate-agents:    "Split work across several agents or sessions and merge results"
+  carry-memory:         "Carry lessons and context between sessions or phases"
+  cut-token-cost:       "Reduce output tokens, input context or dollars per task"
+  keep-changes-small:   "Stop the agent from over-building; prefer the smallest complete change"
+  evaluate-agents:      "Measure agents or workflows with evals or benchmarks"
+  connect-tools:        "Give the agent access to external tools, data or services"
+  onboard-codebase:     "Get the agent productive on an existing (brownfield) codebase"
+  find-and-install:     "Discover, pick and install components from a catalog or marketplace"
+  unknown:              "Not yet established from a source. Allowed only as the sole use case, and only until a source supports a real one."
+
+ledger_cells:
+  L1: {name: "Measured lift vs no-stack baseline", baseline_criterion: 1}
+  L2: {name: "Independent verification", baseline_criterion: 2}
+  L3: {name: "Deterministic enforcement", baseline_criterion: 3}
+  L4: {name: "Unattended run quality", baseline_criterion: 4}
+  L5: {name: "Cost and context footprint", baseline_criterion: 5}
+  L6: {name: "Install and portability", baseline_criterion: 6}
+  L7: {name: "Event-driven operation", baseline_criterion: 7}
+  L8: {name: "Claims traceable, losers deleted", baseline_criterion: 8}
+
+cell_values:          # stored as the symbol
+  "●": "measured and published (with a link)"
+  "◐": "documented mechanism, no measurement found"
+  "○": "none found"
+  "?": "not checked"
+  "–": {description: "not applicable to this category (only where allowed below; needs na_reason)", proposed: true}
+
+cell_na_allowed:      # PROPOSED: cells that may be marked "–" per category
+  stack: []
+  skill: [L3, L4, L7]
+  plugin: [L2, L4, L7]
+  prompt-mode: [L2, L3, L4, L7]
+  harness-tool: [L1, L2]
+  subagent-pack: [L3, L7]
+  hook-pack: [L2, L4, L7]
+  mcp-server: [L2, L4, L7]
+  rules-template: [L2, L3, L4, L7]
+
+evidence_tiers:       # E0-E3 from plan section 2.2; NR from plan 2.5 and draft criteria.yaml
+  E3: {order: 3,  meaning: "Reproduced by us or an independent party on a shared harness"}
+  E2: {order: 2,  meaning: "The project published its own measured evaluation with method and caveats"}
+  E1: {order: 1,  meaning: "An eval lab or mechanism exists, or only anecdotes or papers by others; no verified headline result is recorded here"}
+  E0: {order: 0,  meaning: "No measurement found in the sources we checked. This is not a claim that none exist."}
+  NR: {order: -1, meaning: "Unranked. Used for the author's own entry until published numbers exist and a non-author reviewer signs off."}
+
+evidence_kinds:
+  project-eval-report:     "A report of a measurement published by the project itself"
+  eval-repo:               "A public eval lab or harness repository for the stack (no result implied)"
+  third-party-measurement: "A measurement of the stack by someone other than its authors (not on the shared harness)"
+  paper:                   "A paper or preprint about the stack or its technique"
+  anecdote:                "A blog post, thread or testimonial with no method"
+  reproduction:            "A run on the shared harness by us or an independent party (E3)"
+  enforcement-test:        "A test in the project's repo or CI that shows a hook, script or check blocks (cell L3 only; not a tier-bearing measurement)"
+
+evidence_scopes:
+  vs-no-stack-baseline:    "Stack on versus the same agent without it (cell L1 scope)"
+  component-vs-alternative: "One component against another alternative (e.g. a review panel vs one plain read)"
+  component-behavior:      "A rate for one behavior (e.g. destructive commands blocked)"
+  cost-footprint:          "Tokens, dollars or context bytes"
+  output-size:             "Size of the agent's replies"
+  other:                   "Anything else; describe in note"
+
+claim_statuses: [confirmed, unconfirmed, contradicted]
+
+evidence_findings:     # for third-party-measurement and reproduction items: how the result relates to the project's own headline claim
+  supports:     "Result is consistent with the project's headline claim"
+  mixed:        "Some parts hold and some do not; say which in note"
+  null-result:  "No detectable difference, which is not the same as equivalence"
+  contradicts:  "Result is materially smaller than, or opposite to, the headline claim (also record a contradicted entry in claims_checked)"

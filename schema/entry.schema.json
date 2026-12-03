@@ -1,90 +1,3168 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://example.invalid/stacks-ledger/entry.schema.json",
-  "title": "Stacks Ledger entry",
-  "description": "One file per stack at entries/<slug>.yaml. Auto-refreshed numbers (stars, last commit) do not belong here; they live in data/health.json. Rules a schema cannot express (closed tags, duplicates, link-per-filled-cell, author-entry ranking) are checked by scripts/validate.py.",
+  "$id": "stacks-ledger/entry.schema.json",
+  "title": "Stacks Ledger entry (LOCKED v1)",
+  "description": "Generated from taxonomy.yaml by tools/gen_schema.py. Cross-reference rules that JSON Schema cannot express are in tools/validate_entries.py and schema.md section 4.",
   "type": "object",
   "additionalProperties": false,
   "required": [
-    "slug", "name", "one_line", "author", "tags", "evidence_tier",
-    "ledger", "notable_feature", "known_limits", "claims_checked", "disclosure", "reviewed_by"
+    "schema_version",
+    "taxonomy_version",
+    "slug",
+    "name",
+    "category",
+    "one_line",
+    "url",
+    "author",
+    "license",
+    "layers",
+    "shapes",
+    "hosts",
+    "postures",
+    "use_cases",
+    "primary_use_case",
+    "repo_facts",
+    "disclosures",
+    "evidence_tier",
+    "evidence_search",
+    "evidence",
+    "ledger",
+    "claims_checked",
+    "reviewed_by",
+    "sources",
+    "added",
+    "checked_on"
   ],
   "properties": {
-    "slug": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "maxLength": 60},
-    "name": {"type": "string", "minLength": 1, "maxLength": 80},
-    "repo": {"type": "string", "pattern": "^https://[^\\s]+$", "description": "Public repository URL. Omit for a closed-source product and set product_url."},
-    "path": {"type": "string", "description": "Sub-folder when the stack lives inside a larger repository."},
-    "product_url": {"type": "string", "pattern": "^https://[^\\s]+$"},
-    "one_line": {"type": "string", "minLength": 10, "maxLength": 140, "description": "Neutral wording, no superlatives."},
-    "author": {"type": "string", "minLength": 1},
-    "license": {"type": "string", "description": "SPDX id as listed by the project, or the word unknown."},
-    "tags": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string"}},
-    "hosts": {"type": "array", "uniqueItems": true, "items": {"type": "string"}},
-    "evidence_tier": {"type": "string", "enum": ["E0", "E1", "E2", "E3", "NR"]},
-    "ledger": {
-      "type": "object",
-      "additionalProperties": false,
-      "required": ["L1", "L2", "L3", "L4", "L5", "L6", "L7", "L8"],
-      "properties": {
-        "L1": {"$ref": "#/$defs/cell"}, "L2": {"$ref": "#/$defs/cell"},
-        "L3": {"$ref": "#/$defs/cell"}, "L4": {"$ref": "#/$defs/cell"},
-        "L5": {"$ref": "#/$defs/cell"}, "L6": {"$ref": "#/$defs/cell"},
-        "L7": {"$ref": "#/$defs/cell"}, "L8": {"$ref": "#/$defs/cell"}
+    "schema_version": {
+      "const": 1
+    },
+    "taxonomy_version": {
+      "const": 1
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "maxLength": 60
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "category": {
+      "enum": [
+        "stack",
+        "skill",
+        "plugin",
+        "prompt-mode",
+        "harness-tool",
+        "subagent-pack",
+        "hook-pack",
+        "mcp-server",
+        "rules-template"
+      ]
+    },
+    "category_note": {
+      "type": "string",
+      "description": "Required when two category rules matched; say why this one won"
+    },
+    "mode_axis": {
+      "enum": [
+        "output-terseness",
+        "build-minimalism",
+        "persona-role",
+        "reasoning-style"
+      ]
+    },
+    "harness_kind": {
+      "enum": [
+        "eval-harness",
+        "orchestrator",
+        "runtime-framework",
+        "sandbox",
+        "observability"
+      ]
+    },
+    "one_line": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 140
+    },
+    "url": {
+      "type": "string",
+      "pattern": "^https?://\\S+$"
+    },
+    "repo": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^https?://\\S+$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "path": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Sub-path when the entry lives inside a multi-plugin repo"
+    },
+    "author": {
+      "type": "string",
+      "minLength": 1
+    },
+    "maintainer_handles": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "GitHub handles of the stack's authors; used by the non-author reviewer rule"
+    },
+    "license": {
+      "type": "string",
+      "minLength": 1,
+      "description": "SPDX id, or unknown, or NOASSERTION"
+    },
+    "layers": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "planning",
+          "spec",
+          "build-loop",
+          "review",
+          "verify",
+          "ship",
+          "memory",
+          "orchestration",
+          "platform",
+          "cross-cutting",
+          "evaluation"
+        ]
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "shapes": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "skills-pack",
+          "plugin",
+          "cli",
+          "hosted",
+          "framework",
+          "template",
+          "prompt-file",
+          "mcp-server",
+          "agent-files"
+        ]
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "hosts": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "claude-code",
+          "codex",
+          "cursor",
+          "copilot",
+          "gemini-cli",
+          "opencode",
+          "other-host",
+          "vendor-locked",
+          "unknown"
+        ]
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "hosts_note": {
+      "type": "string"
+    },
+    "postures": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "spec-first",
+          "evidence-gated",
+          "parallel-agents",
+          "unattended",
+          "human-in-loop"
+        ]
+      },
+      "uniqueItems": true
+    },
+    "use_cases": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "ground-intent",
+          "write-specs",
+          "build-feature",
+          "fix-bugs",
+          "review-code",
+          "verify-work",
+          "enforce-guardrails",
+          "ship-changes",
+          "run-unattended",
+          "coordinate-agents",
+          "carry-memory",
+          "cut-token-cost",
+          "keep-changes-small",
+          "evaluate-agents",
+          "connect-tools",
+          "onboard-codebase",
+          "find-and-install",
+          "unknown"
+        ]
+      },
+      "minItems": 1,
+      "maxItems": 4,
+      "uniqueItems": true,
+      "if": {
+        "contains": {
+          "const": "unknown"
+        }
+      },
+      "then": {
+        "maxItems": 1
       }
     },
-    "notable_feature": {"type": "string", "minLength": 1},
-    "known_limits": {"type": "string", "minLength": 1},
-    "claims_checked": {"type": "array", "items": {"$ref": "#/$defs/claim"}},
-    "disclosure": {"type": "string", "enum": ["none", "author-entry", "vendor-submitted", "affiliated-reviewer"]},
-    "disclosure_note": {"type": "string"},
-    "reviewed_by": {"type": "array", "items": {"$ref": "#/$defs/review"}},
-    "related": {"type": "array", "items": {"$ref": "#/$defs/related"}},
-    "seed": {"type": "boolean", "description": "true marks a draft seed entry that has not had a second-person review."},
-    "seed_note": {"type": "string"}
-  },
-  "$defs": {
-    "date": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
-    "cell": {
+    "primary_use_case": {
+      "enum": [
+        "ground-intent",
+        "write-specs",
+        "build-feature",
+        "fix-bugs",
+        "review-code",
+        "verify-work",
+        "enforce-guardrails",
+        "ship-changes",
+        "run-unattended",
+        "coordinate-agents",
+        "carry-memory",
+        "cut-token-cost",
+        "keep-changes-small",
+        "evaluate-agents",
+        "connect-tools",
+        "onboard-codebase",
+        "find-and-install",
+        "unknown"
+      ]
+    },
+    "now_built_in": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["cell"],
+      "required": [
+        "equivalent",
+        "source_url",
+        "checked"
+      ],
       "properties": {
-        "cell": {"type": "string", "enum": ["●", "◐", "○", "?"]},
-        "link": {"type": ["string", "null"], "pattern": "^https://[^\\s]+$"},
-        "note": {"type": ["string", "null"]},
-        "self_scored": {"type": "boolean"}
+        "equivalent": {
+          "type": "string"
+        },
+        "source_url": {
+          "type": "string",
+          "pattern": "^https?://\\S+$"
+        },
+        "checked": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        }
       }
     },
-    "claim": {
+    "repo_facts": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["claim", "source_url", "status", "date"],
+      "required": [
+        "stars",
+        "last_commit",
+        "archived"
+      ],
       "properties": {
-        "claim": {"type": "string", "minLength": 1},
-        "source_url": {"type": "string", "pattern": "^https://[^\\s]+$"},
-        "status": {"type": "string", "enum": ["confirmed", "unconfirmed", "contradicted"]},
-        "date": {"$ref": "#/$defs/date"},
-        "note": {"type": "string"}
-      }
-    },
-    "review": {
-      "type": "object",
-      "additionalProperties": false,
-      "required": ["handle", "date"],
-      "properties": {
-        "handle": {"type": "string", "minLength": 1},
-        "date": {"$ref": "#/$defs/date"},
-        "note": {"type": "string"}
+        "stars": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "value",
+            "checked",
+            "scope"
+          ],
+          "properties": {
+            "value": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "checked": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "scope": {
+              "enum": [
+                "repo",
+                "parent-repo",
+                "none"
+              ]
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "value": {
+                    "type": "integer"
+                  }
+                },
+                "required": [
+                  "value"
+                ]
+              },
+              "then": {
+                "properties": {
+                  "checked": {
+                    "type": "string",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                  },
+                  "scope": {
+                    "enum": [
+                      "repo",
+                      "parent-repo"
+                    ]
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "last_commit": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "date",
+            "branch",
+            "checked",
+            "scope"
+          ],
+          "properties": {
+            "date": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "branch": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "checked": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "scope": {
+              "enum": [
+                "default-branch",
+                "path",
+                "none"
+              ]
+            },
+            "note": {
+              "type": "string"
+            }
+          }
+        },
+        "archived": {
+          "enum": [
+            true,
+            false,
+            null
+          ]
+        },
+        "latest_release": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "properties": {
+            "tag": {
+              "type": "string"
+            },
+            "date": {
+              "type": "string",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            },
+            "checked": {
+              "type": "string",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            }
+          }
+        }
       }
     },
     "related": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "role",
+          "url"
+        ],
+        "properties": {
+          "role": {
+            "enum": [
+              "successor",
+              "predecessor",
+              "port",
+              "eval-repo",
+              "component",
+              "parent"
+            ]
+          },
+          "url": {
+            "type": "string",
+            "pattern": "^https?://\\S+$"
+          },
+          "note": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "disclosures": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "author-entry",
+          "vendor-submitted",
+          "affiliated-reviewer"
+        ]
+      },
+      "uniqueItems": true
+    },
+    "disclosure_note": {
+      "type": "string"
+    },
+    "evidence_tier": {
+      "enum": [
+        "E3",
+        "E2",
+        "E1",
+        "E0",
+        "NR"
+      ]
+    },
+    "evidence_search": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["repo", "note"],
+      "required": [
+        "date",
+        "checked"
+      ],
       "properties": {
-        "repo": {"type": "string", "pattern": "^https://[^\\s]+$"},
-        "note": {"type": "string", "minLength": 1}
+        "date": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "checked": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "pattern": "^https?://\\S+$"
+          }
+        },
+        "note": {
+          "type": "string"
+        }
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "kind",
+          "url",
+          "date",
+          "scopes",
+          "meets_bar"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^ev[0-9]+$"
+          },
+          "kind": {
+            "enum": [
+              "project-eval-report",
+              "eval-repo",
+              "third-party-measurement",
+              "paper",
+              "anecdote",
+              "reproduction",
+              "enforcement-test"
+            ]
+          },
+          "url": {
+            "type": "string",
+            "pattern": "^https?://\\S+$"
+          },
+          "date": {
+            "type": "string",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          },
+          "scopes": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "vs-no-stack-baseline",
+                "component-vs-alternative",
+                "component-behavior",
+                "cost-footprint",
+                "output-size",
+                "other"
+              ]
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "task_set": {
+            "type": "string"
+          },
+          "n": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 1
+          },
+          "arms": {
+            "type": "string"
+          },
+          "model_or_host": {
+            "type": "string"
+          },
+          "method_url": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^https?://\\S+$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "caveats_published": {
+            "type": "boolean"
+          },
+          "caveats_url": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^https?://\\S+$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "losses_published": {
+            "type": "boolean"
+          },
+          "finding": {
+            "enum": [
+              "supports",
+              "mixed",
+              "null-result",
+              "contradicts"
+            ]
+          },
+          "independent": {
+            "type": "boolean",
+            "description": "True only if run or written by someone other than the stack's authors (list maintainers count as independent for third-party stacks, never for the author entry)"
+          },
+          "meets_bar": {
+            "type": "boolean",
+            "description": "Reviewer's verdict that the measurement bar C1-C7 in rubric.md holds (any publisher)"
+          },
+          "note": {
+            "type": "string"
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "kind": {
+                  "enum": [
+                    "third-party-measurement",
+                    "reproduction"
+                  ]
+                }
+              },
+              "required": [
+                "kind"
+              ]
+            },
+            "then": {
+              "required": [
+                "finding"
+              ]
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "meets_bar": {
+                  "const": true
+                }
+              },
+              "required": [
+                "meets_bar"
+              ]
+            },
+            "then": {
+              "required": [
+                "task_set",
+                "n",
+                "arms",
+                "model_or_host",
+                "method_url",
+                "caveats_published"
+              ],
+              "properties": {
+                "method_url": {
+                  "type": "string",
+                  "pattern": "^https?://\\S+$"
+                },
+                "caveats_published": {
+                  "const": true
+                },
+                "n": {
+                  "type": "integer"
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "ledger": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "L1",
+        "L2",
+        "L3",
+        "L4",
+        "L5",
+        "L6",
+        "L7",
+        "L8"
+      ],
+      "properties": {
+        "L1": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "cell",
+            "link",
+            "note"
+          ],
+          "properties": {
+            "cell": {
+              "enum": [
+                "●",
+                "◐",
+                "○",
+                "?",
+                "–"
+              ]
+            },
+            "link": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^https?://\\S+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "note": {
+              "type": "string",
+              "minLength": 1
+            },
+            "source": {
+              "enum": [
+                "project-published",
+                "third-party-published",
+                "reproduced-by-reviewer"
+              ]
+            },
+            "evidence_ids": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^ev[0-9]+$"
+              },
+              "uniqueItems": true
+            },
+            "self_scored": {
+              "type": "boolean"
+            },
+            "na_reason": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐"
+                    ]
+                  }
+                },
+                "required": [
+                  "cell"
+                ]
+              },
+              "then": {
+                "properties": {
+                  "link": {
+                    "type": "string",
+                    "pattern": "^https?://\\S+$"
+                  }
+                },
+                "required": [
+                  "source"
+                ]
+              }
+            },
+            {
+              "if": {
+                "properties": {
+                  "cell": {
+                    "const": "–"
+                  }
+                },
+                "required": [
+                  "cell"
+                ]
+              },
+              "then": {
+                "required": [
+                  "na_reason"
+                ]
+              }
+            }
+          ]
+        },
+        "L2": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "cell",
+            "link",
+            "note"
+          ],
+          "properties": {
+            "cell": {
+              "enum": [
+                "●",
+                "◐",
+                "○",
+                "?",
+                "–"
+              ]
+            },
+            "link": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^https?://\\S+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "note": {
+              "type": "string",
+              "minLength": 1
+            },
+            "source": {
+              "enum": [
+                "project-published",
+                "third-party-published",
+                "reproduced-by-reviewer"
+              ]
+            },
+            "evidence_ids": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^ev[0-9]+$"
+              },
+              "uniqueItems": true
+            },
+            "self_scored": {
+              "type": "boolean"
+            },
+            "na_reason": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐"
+                    ]
+                  }
+                },
+                "required": [
+                  "cell"
+                ]
+              },
+              "then": {
+                "properties": {
+                  "link": {
+                    "type": "string",
+                    "pattern": "^https?://\\S+$"
+                  }
+                },
+                "required": [
+                  "source"
+                ]
+              }
+            },
+            {
+              "if": {
+                "properties": {
+                  "cell": {
+                    "const": "–"
+                  }
+                },
+                "required": [
+                  "cell"
+                ]
+              },
+              "then": {
+                "required": [
+                  "na_reason"
+                ]
+              }
+            }
+          ]
+        },
+        "L3": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "cell",
+            "link",
+            "note"
+          ],
+          "properties": {
+            "cell": {
+              "enum": [
+                "●",
+                "◐",
+                "○",
+                "?",
+                "–"
+              ]
+            },
+            "link": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^https?://\\S+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "note": {
+              "type": "string",
+              "minLength": 1
+            },
+            "source": {
+              "enum": [
+                "project-published",
+                "third-party-published",
+                "reproduced-by-reviewer"
+              ]
+            },
+            "evidence_ids": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^ev[0-9]+$"
+              },
+              "uniqueItems": true
+            },
+            "self_scored": {
+              "type": "boolean"
+            },
+            "na_reason": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐"
+                    ]
+                  }
+                },
+                "required": [
+                  "cell"
+                ]
+              },
+              "then": {
+                "properties": {
+                  "link": {
+                    "type": "string",
+                    "pattern": "^https?://\\S+$"
+                  }
+                },
+                "required": [
+                  "source"
+                ]
+              }
+            },
+            {
+              "if": {
+                "properties": {
+                  "cell": {
+                    "const": "–"
+                  }
+                },
+                "required": [
+                  "cell"
+                ]
+              },
+              "then": {
+                "required": [
+                  "na_reason"
+                ]
+              }
+            }
+          ]
+        },
+        "L4": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "cell",
+            "link",
+            "note"
+          ],
+          "properties": {
+            "cell": {
+              "enum": [
+                "●",
+                "◐",
+                "○",
+                "?",
+                "–"
+              ]
+            },
+            "link": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^https?://\\S+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "note": {
+              "type": "string",
+              "minLength": 1
+            },
+            "source": {
+              "enum": [
+                "project-published",
+                "third-party-published",
+                "reproduced-by-reviewer"
+              ]
+            },
+            "evidence_ids": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^ev[0-9]+$"
+              },
+              "uniqueItems": true
+            },
+            "self_scored": {
+              "type": "boolean"
+            },
+            "na_reason": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐"
+                    ]
+                  }
+                },
+                "required": [
+                  "cell"
+                ]
+              },
+              "then": {
+                "properties": {
+                  "link": {
+                    "type": "string",
+                    "pattern": "^https?://\\S+$"
+                  }
+                },
+                "required": [
+                  "source"
+                ]
+              }
+            },
+            {
+              "if": {
+                "properties": {
+                  "cell": {
+                    "const": "–"
+                  }
+                },
+                "required": [
+                  "cell"
+                ]
+              },
+              "then": {
+                "required": [
+                  "na_reason"
+                ]
+              }
+            }
+          ]
+        },
+        "L5": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "cell",
+            "link",
+            "note"
+          ],
+          "properties": {
+            "cell": {
+              "enum": [
+                "●",
+                "◐",
+                "○",
+                "?",
+                "–"
+              ]
+            },
+            "link": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^https?://\\S+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "note": {
+              "type": "string",
+              "minLength": 1
+            },
+            "source": {
+              "enum": [
+                "project-published",
+                "third-party-published",
+                "reproduced-by-reviewer"
+              ]
+            },
+            "evidence_ids": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^ev[0-9]+$"
+              },
+              "uniqueItems": true
+            },
+            "self_scored": {
+              "type": "boolean"
+            },
+            "na_reason": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐"
+                    ]
+                  }
+                },
+                "required": [
+                  "cell"
+                ]
+              },
+              "then": {
+                "properties": {
+                  "link": {
+                    "type": "string",
+                    "pattern": "^https?://\\S+$"
+                  }
+                },
+                "required": [
+                  "source"
+                ]
+              }
+            },
+            {
+              "if": {
+                "properties": {
+                  "cell": {
+                    "const": "–"
+                  }
+                },
+                "required": [
+                  "cell"
+                ]
+              },
+              "then": {
+                "required": [
+                  "na_reason"
+                ]
+              }
+            }
+          ]
+        },
+        "L6": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "cell",
+            "link",
+            "note"
+          ],
+          "properties": {
+            "cell": {
+              "enum": [
+                "●",
+                "◐",
+                "○",
+                "?",
+                "–"
+              ]
+            },
+            "link": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^https?://\\S+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "note": {
+              "type": "string",
+              "minLength": 1
+            },
+            "source": {
+              "enum": [
+                "project-published",
+                "third-party-published",
+                "reproduced-by-reviewer"
+              ]
+            },
+            "evidence_ids": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^ev[0-9]+$"
+              },
+              "uniqueItems": true
+            },
+            "self_scored": {
+              "type": "boolean"
+            },
+            "na_reason": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐"
+                    ]
+                  }
+                },
+                "required": [
+                  "cell"
+                ]
+              },
+              "then": {
+                "properties": {
+                  "link": {
+                    "type": "string",
+                    "pattern": "^https?://\\S+$"
+                  }
+                },
+                "required": [
+                  "source"
+                ]
+              }
+            },
+            {
+              "if": {
+                "properties": {
+                  "cell": {
+                    "const": "–"
+                  }
+                },
+                "required": [
+                  "cell"
+                ]
+              },
+              "then": {
+                "required": [
+                  "na_reason"
+                ]
+              }
+            }
+          ]
+        },
+        "L7": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "cell",
+            "link",
+            "note"
+          ],
+          "properties": {
+            "cell": {
+              "enum": [
+                "●",
+                "◐",
+                "○",
+                "?",
+                "–"
+              ]
+            },
+            "link": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^https?://\\S+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "note": {
+              "type": "string",
+              "minLength": 1
+            },
+            "source": {
+              "enum": [
+                "project-published",
+                "third-party-published",
+                "reproduced-by-reviewer"
+              ]
+            },
+            "evidence_ids": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^ev[0-9]+$"
+              },
+              "uniqueItems": true
+            },
+            "self_scored": {
+              "type": "boolean"
+            },
+            "na_reason": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐"
+                    ]
+                  }
+                },
+                "required": [
+                  "cell"
+                ]
+              },
+              "then": {
+                "properties": {
+                  "link": {
+                    "type": "string",
+                    "pattern": "^https?://\\S+$"
+                  }
+                },
+                "required": [
+                  "source"
+                ]
+              }
+            },
+            {
+              "if": {
+                "properties": {
+                  "cell": {
+                    "const": "–"
+                  }
+                },
+                "required": [
+                  "cell"
+                ]
+              },
+              "then": {
+                "required": [
+                  "na_reason"
+                ]
+              }
+            }
+          ]
+        },
+        "L8": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "cell",
+            "link",
+            "note"
+          ],
+          "properties": {
+            "cell": {
+              "enum": [
+                "●",
+                "◐",
+                "○",
+                "?",
+                "–"
+              ]
+            },
+            "link": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^https?://\\S+$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "note": {
+              "type": "string",
+              "minLength": 1
+            },
+            "source": {
+              "enum": [
+                "project-published",
+                "third-party-published",
+                "reproduced-by-reviewer"
+              ]
+            },
+            "evidence_ids": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^ev[0-9]+$"
+              },
+              "uniqueItems": true
+            },
+            "self_scored": {
+              "type": "boolean"
+            },
+            "na_reason": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐"
+                    ]
+                  }
+                },
+                "required": [
+                  "cell"
+                ]
+              },
+              "then": {
+                "properties": {
+                  "link": {
+                    "type": "string",
+                    "pattern": "^https?://\\S+$"
+                  }
+                },
+                "required": [
+                  "source"
+                ]
+              }
+            },
+            {
+              "if": {
+                "properties": {
+                  "cell": {
+                    "const": "–"
+                  }
+                },
+                "required": [
+                  "cell"
+                ]
+              },
+              "then": {
+                "required": [
+                  "na_reason"
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "notable_feature": {
+      "type": "string",
+      "maxLength": 280
+    },
+    "known_limits": {
+      "type": "string"
+    },
+    "claims_checked": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "claim",
+          "source_url",
+          "status",
+          "date"
+        ],
+        "properties": {
+          "claim": {
+            "type": "string"
+          },
+          "source_url": {
+            "type": "string",
+            "pattern": "^https?://\\S+$"
+          },
+          "status": {
+            "enum": [
+              "confirmed",
+              "unconfirmed",
+              "contradicted"
+            ]
+          },
+          "date": {
+            "type": "string",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          },
+          "note": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "quotes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "text",
+          "source_url",
+          "date"
+        ],
+        "properties": {
+          "text": {
+            "type": "string"
+          },
+          "source_url": {
+            "type": "string",
+            "pattern": "^https?://\\S+$"
+          },
+          "date": {
+            "type": "string",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          }
+        }
+      }
+    },
+    "reviewed_by": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "handle",
+          "date",
+          "scope"
+        ],
+        "properties": {
+          "handle": {
+            "type": "string"
+          },
+          "date": {
+            "type": "string",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          },
+          "scope": {
+            "enum": [
+              "entry",
+              "tier-promotion"
+            ]
+          }
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^https?://\\S+$"
+      },
+      "description": "Every URL the entry relies on, at least the repo or docs page"
+    },
+    "added": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "checked_on": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "category": {
+            "const": "stack"
+          }
+        },
+        "required": [
+          "category"
+        ]
+      },
+      "then": {
+        "required": [],
+        "properties": {
+          "mode_axis": false,
+          "harness_kind": false
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "category": {
+            "const": "stack"
+          }
+        },
+        "required": [
+          "category"
+        ]
+      },
+      "then": {
+        "properties": {
+          "ledger": {
+            "properties": {
+              "L1": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?"
+                    ]
+                  }
+                }
+              },
+              "L2": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?"
+                    ]
+                  }
+                }
+              },
+              "L3": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?"
+                    ]
+                  }
+                }
+              },
+              "L4": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?"
+                    ]
+                  }
+                }
+              },
+              "L5": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?"
+                    ]
+                  }
+                }
+              },
+              "L6": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?"
+                    ]
+                  }
+                }
+              },
+              "L7": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?"
+                    ]
+                  }
+                }
+              },
+              "L8": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "category": {
+            "const": "skill"
+          }
+        },
+        "required": [
+          "category"
+        ]
+      },
+      "then": {
+        "required": [],
+        "properties": {
+          "mode_axis": false,
+          "harness_kind": false
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "category": {
+            "const": "skill"
+          }
+        },
+        "required": [
+          "category"
+        ]
+      },
+      "then": {
+        "properties": {
+          "ledger": {
+            "properties": {
+              "L1": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?"
+                    ]
+                  }
+                }
+              },
+              "L2": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?"
+                    ]
+                  }
+                }
+              },
+              "L3": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?",
+                      "–"
+                    ]
+                  }
+                }
+              },
+              "L4": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?",
+                      "–"
+                    ]
+                  }
+                }
+              },
+              "L5": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?"
+                    ]
+                  }
+                }
+              },
+              "L6": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?"
+                    ]
+                  }
+                }
+              },
+              "L7": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?",
+                      "–"
+                    ]
+                  }
+                }
+              },
+              "L8": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "category": {
+            "const": "plugin"
+          }
+        },
+        "required": [
+          "category"
+        ]
+      },
+      "then": {
+        "required": [],
+        "properties": {
+          "mode_axis": false,
+          "harness_kind": false
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "category": {
+            "const": "plugin"
+          }
+        },
+        "required": [
+          "category"
+        ]
+      },
+      "then": {
+        "properties": {
+          "ledger": {
+            "properties": {
+              "L1": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?"
+                    ]
+                  }
+                }
+              },
+              "L2": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?",
+                      "–"
+                    ]
+                  }
+                }
+              },
+              "L3": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?"
+                    ]
+                  }
+                }
+              },
+              "L4": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?",
+                      "–"
+                    ]
+                  }
+                }
+              },
+              "L5": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?"
+                    ]
+                  }
+                }
+              },
+              "L6": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?"
+                    ]
+                  }
+                }
+              },
+              "L7": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?",
+                      "–"
+                    ]
+                  }
+                }
+              },
+              "L8": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "category": {
+            "const": "prompt-mode"
+          }
+        },
+        "required": [
+          "category"
+        ]
+      },
+      "then": {
+        "required": [
+          "mode_axis"
+        ],
+        "properties": {
+          "harness_kind": false
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "category": {
+            "const": "prompt-mode"
+          }
+        },
+        "required": [
+          "category"
+        ]
+      },
+      "then": {
+        "properties": {
+          "ledger": {
+            "properties": {
+              "L1": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?"
+                    ]
+                  }
+                }
+              },
+              "L2": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?",
+                      "–"
+                    ]
+                  }
+                }
+              },
+              "L3": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?",
+                      "–"
+                    ]
+                  }
+                }
+              },
+              "L4": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?",
+                      "–"
+                    ]
+                  }
+                }
+              },
+              "L5": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?"
+                    ]
+                  }
+                }
+              },
+              "L6": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?"
+                    ]
+                  }
+                }
+              },
+              "L7": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?",
+                      "–"
+                    ]
+                  }
+                }
+              },
+              "L8": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "category": {
+            "const": "harness-tool"
+          }
+        },
+        "required": [
+          "category"
+        ]
+      },
+      "then": {
+        "required": [
+          "harness_kind"
+        ],
+        "properties": {
+          "mode_axis": false
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "category": {
+            "const": "harness-tool"
+          }
+        },
+        "required": [
+          "category"
+        ]
+      },
+      "then": {
+        "properties": {
+          "ledger": {
+            "properties": {
+              "L1": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?",
+                      "–"
+                    ]
+                  }
+                }
+              },
+              "L2": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?",
+                      "–"
+                    ]
+                  }
+                }
+              },
+              "L3": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?"
+                    ]
+                  }
+                }
+              },
+              "L4": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?"
+                    ]
+                  }
+                }
+              },
+              "L5": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?"
+                    ]
+                  }
+                }
+              },
+              "L6": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?"
+                    ]
+                  }
+                }
+              },
+              "L7": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?"
+                    ]
+                  }
+                }
+              },
+              "L8": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "category": {
+            "const": "subagent-pack"
+          }
+        },
+        "required": [
+          "category"
+        ]
+      },
+      "then": {
+        "required": [],
+        "properties": {
+          "mode_axis": false,
+          "harness_kind": false
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "category": {
+            "const": "subagent-pack"
+          }
+        },
+        "required": [
+          "category"
+        ]
+      },
+      "then": {
+        "properties": {
+          "ledger": {
+            "properties": {
+              "L1": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?"
+                    ]
+                  }
+                }
+              },
+              "L2": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?"
+                    ]
+                  }
+                }
+              },
+              "L3": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?",
+                      "–"
+                    ]
+                  }
+                }
+              },
+              "L4": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?"
+                    ]
+                  }
+                }
+              },
+              "L5": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?"
+                    ]
+                  }
+                }
+              },
+              "L6": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?"
+                    ]
+                  }
+                }
+              },
+              "L7": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?",
+                      "–"
+                    ]
+                  }
+                }
+              },
+              "L8": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "category": {
+            "const": "hook-pack"
+          }
+        },
+        "required": [
+          "category"
+        ]
+      },
+      "then": {
+        "required": [],
+        "properties": {
+          "mode_axis": false,
+          "harness_kind": false
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "category": {
+            "const": "hook-pack"
+          }
+        },
+        "required": [
+          "category"
+        ]
+      },
+      "then": {
+        "properties": {
+          "ledger": {
+            "properties": {
+              "L1": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?"
+                    ]
+                  }
+                }
+              },
+              "L2": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?",
+                      "–"
+                    ]
+                  }
+                }
+              },
+              "L3": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?"
+                    ]
+                  }
+                }
+              },
+              "L4": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?",
+                      "–"
+                    ]
+                  }
+                }
+              },
+              "L5": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?"
+                    ]
+                  }
+                }
+              },
+              "L6": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?"
+                    ]
+                  }
+                }
+              },
+              "L7": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?",
+                      "–"
+                    ]
+                  }
+                }
+              },
+              "L8": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "category": {
+            "const": "mcp-server"
+          }
+        },
+        "required": [
+          "category"
+        ]
+      },
+      "then": {
+        "required": [],
+        "properties": {
+          "mode_axis": false,
+          "harness_kind": false
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "category": {
+            "const": "mcp-server"
+          }
+        },
+        "required": [
+          "category"
+        ]
+      },
+      "then": {
+        "properties": {
+          "ledger": {
+            "properties": {
+              "L1": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?"
+                    ]
+                  }
+                }
+              },
+              "L2": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?",
+                      "–"
+                    ]
+                  }
+                }
+              },
+              "L3": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?"
+                    ]
+                  }
+                }
+              },
+              "L4": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?",
+                      "–"
+                    ]
+                  }
+                }
+              },
+              "L5": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?"
+                    ]
+                  }
+                }
+              },
+              "L6": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?"
+                    ]
+                  }
+                }
+              },
+              "L7": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?",
+                      "–"
+                    ]
+                  }
+                }
+              },
+              "L8": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "category": {
+            "const": "rules-template"
+          }
+        },
+        "required": [
+          "category"
+        ]
+      },
+      "then": {
+        "required": [],
+        "properties": {
+          "mode_axis": false,
+          "harness_kind": false
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "category": {
+            "const": "rules-template"
+          }
+        },
+        "required": [
+          "category"
+        ]
+      },
+      "then": {
+        "properties": {
+          "ledger": {
+            "properties": {
+              "L1": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?"
+                    ]
+                  }
+                }
+              },
+              "L2": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?",
+                      "–"
+                    ]
+                  }
+                }
+              },
+              "L3": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?",
+                      "–"
+                    ]
+                  }
+                }
+              },
+              "L4": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?",
+                      "–"
+                    ]
+                  }
+                }
+              },
+              "L5": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?"
+                    ]
+                  }
+                }
+              },
+              "L6": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?"
+                    ]
+                  }
+                }
+              },
+              "L7": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?",
+                      "–"
+                    ]
+                  }
+                }
+              },
+              "L8": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "●",
+                      "◐",
+                      "○",
+                      "?"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "evidence_tier": {
+            "const": "E0"
+          }
+        },
+        "required": [
+          "evidence_tier"
+        ]
+      },
+      "then": {
+        "properties": {
+          "ledger": {
+            "properties": {
+              "L1": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "◐",
+                      "○",
+                      "?",
+                      "–"
+                    ]
+                  }
+                }
+              },
+              "L2": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "◐",
+                      "○",
+                      "?",
+                      "–"
+                    ]
+                  }
+                }
+              },
+              "L4": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "◐",
+                      "○",
+                      "?",
+                      "–"
+                    ]
+                  }
+                }
+              },
+              "L5": {
+                "properties": {
+                  "cell": {
+                    "enum": [
+                      "◐",
+                      "○",
+                      "?",
+                      "–"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "evidence_tier": {
+            "const": "NR"
+          }
+        },
+        "required": [
+          "evidence_tier"
+        ]
+      },
+      "then": {
+        "properties": {
+          "disclosures": {
+            "contains": {
+              "const": "author-entry"
+            }
+          }
+        },
+        "required": [
+          "disclosures"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "evidence_tier": {
+            "const": "E2"
+          }
+        },
+        "required": [
+          "evidence_tier"
+        ]
+      },
+      "then": {
+        "properties": {
+          "evidence": {
+            "contains": {
+              "type": "object",
+              "properties": {
+                "meets_bar": {
+                  "const": true
+                }
+              },
+              "required": [
+                "meets_bar"
+              ]
+            }
+          },
+          "reviewed_by": {
+            "minItems": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "evidence_tier": {
+            "const": "E3"
+          }
+        },
+        "required": [
+          "evidence_tier"
+        ]
+      },
+      "then": {
+        "properties": {
+          "evidence": {
+            "contains": {
+              "type": "object",
+              "properties": {
+                "meets_bar": {
+                  "const": true
+                }
+              },
+              "required": [
+                "meets_bar"
+              ]
+            }
+          },
+          "reviewed_by": {
+            "minItems": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "evidence_tier": {
+            "const": "E3"
+          }
+        },
+        "required": [
+          "evidence_tier"
+        ]
+      },
+      "then": {
+        "properties": {
+          "evidence": {
+            "contains": {
+              "type": "object",
+              "properties": {
+                "kind": {
+                  "const": "reproduction"
+                },
+                "independent": {
+                  "const": true
+                },
+                "meets_bar": {
+                  "const": true
+                }
+              },
+              "required": [
+                "kind",
+                "independent",
+                "meets_bar"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "disclosures": {
+            "contains": {
+              "const": "author-entry"
+            }
+          }
+        },
+        "required": [
+          "disclosures"
+        ]
+      },
+      "then": {
+        "properties": {
+          "ledger": {
+            "properties": {
+              "L1": {
+                "properties": {
+                  "self_scored": {
+                    "const": true
+                  }
+                },
+                "required": [
+                  "self_scored"
+                ]
+              },
+              "L2": {
+                "properties": {
+                  "self_scored": {
+                    "const": true
+                  }
+                },
+                "required": [
+                  "self_scored"
+                ]
+              },
+              "L3": {
+                "properties": {
+                  "self_scored": {
+                    "const": true
+                  }
+                },
+                "required": [
+                  "self_scored"
+                ]
+              },
+              "L4": {
+                "properties": {
+                  "self_scored": {
+                    "const": true
+                  }
+                },
+                "required": [
+                  "self_scored"
+                ]
+              },
+              "L5": {
+                "properties": {
+                  "self_scored": {
+                    "const": true
+                  }
+                },
+                "required": [
+                  "self_scored"
+                ]
+              },
+              "L6": {
+                "properties": {
+                  "self_scored": {
+                    "const": true
+                  }
+                },
+                "required": [
+                  "self_scored"
+                ]
+              },
+              "L7": {
+                "properties": {
+                  "self_scored": {
+                    "const": true
+                  }
+                },
+                "required": [
+                  "self_scored"
+                ]
+              },
+              "L8": {
+                "properties": {
+                  "self_scored": {
+                    "const": true
+                  }
+                },
+                "required": [
+                  "self_scored"
+                ]
+              }
+            }
+          }
+        }
       }
     }
-  }
+  ]
 }

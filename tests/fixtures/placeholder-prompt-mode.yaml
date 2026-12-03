@@ -1,0 +1,45 @@
+# ILLUSTRATIVE PLACEHOLDER. Not a real project. Every value is fake and exists only to test the schema.
+schema_version: 1
+taxonomy_version: 1
+slug: placeholder-prompt-mode
+name: "Placeholder Prompt Mode"
+category: prompt-mode
+mode_axis: output-terseness
+one_line: "Illustrative placeholder entry used to test the schema; not a real project"
+url: "https://example.com/placeholder-prompt-mode"
+repo: null
+path: null
+author: "Placeholder Author"
+maintainer_handles: []
+license: unknown
+layers: [cross-cutting]
+shapes: [prompt-file]
+hosts: [unknown]
+postures: []
+use_cases: [cut-token-cost]
+primary_use_case: cut-token-cost
+repo_facts:
+  stars: {value: null, checked: null, scope: none}
+  last_commit: {date: null, branch: null, checked: null, scope: none}
+  archived: null
+disclosures: []
+evidence_tier: E0
+evidence_search:
+  date: 2026-12-03
+  checked: ["https://example.com/placeholder-prompt-mode"]
+  note: "Placeholder."
+evidence: []
+ledger:
+  L1: {cell: "?", link: null, note: "Not checked."}
+  L2: {cell: "–", link: null, note: "n/a", na_reason: "A prompt mode has no separate verifier."}
+  L3: {cell: "–", link: null, note: "n/a", na_reason: "A prompt mode does not block actions."}
+  L4: {cell: "–", link: null, note: "n/a", na_reason: "Not an unattended runner."}
+  L5: {cell: "○", link: null, note: "None found in the sources checked."}
+  L6: {cell: "?", link: null, note: "Not checked."}
+  L7: {cell: "–", link: null, note: "n/a", na_reason: "Not event-driven."}
+  L8: {cell: "?", link: null, note: "Not checked."}
+claims_checked: []
+sources: ["https://example.com/placeholder-prompt-mode"]
+added: 2026-12-03
+reviewed_by: []
+checked_on: 2026-12-03
