@@ -1,0 +1,15 @@
+{
+  "files": {
+    "examples/accept-seed-entries.sh": "40f5b0d4bffe4fc9f135842fc5376ea32b2f3d918b612acd36675fca902e64ea",
+    "examples/accept-valid-entry.sh": "5bf8d561ced33541fcb7864b24eef9d65b79e2cc8fca7ddd254744c52a2f5f03",
+    "examples/accept-vendored-selftest.sh": "494afae53fa8b719aefa7bf966adfe0fd8f6b466706d4c885d6f1c193b319d05",
+    "examples/fixture-stack.yaml": "45f1288ceef448b7b21fcd19383151e9dd14686fde02b28dc28cb10beba69a85",
+    "examples/lib.sh": "d44876263309d51b92fe14c8cdf8315b51d1143165eb41c0c6a7ffad2cf9a2f4",
+    "examples/reject-author-entry-self-promoted.sh": "3d1599ccb4d94e4c349a3baa1b71004b42d15a9ff2eb3b64246f42bb95051c8c",
+    "examples/reject-duplicate-repo.sh": "6b33ef14d98b9d8fc104739037dd7cdbec636a05d8bee9ee2f62ee7ebd4fab4c",
+    "examples/reject-filled-cell-without-link.sh": "fe9c46e0038a80a482ddd60a75e22ac6eb831da18db8a94cf284c27d4e46b202",
+    "examples/reject-slug-mismatch.sh": "094f1b42d71b13d1cf515cc86f9c972dc48ca576ef2c78b8941d13511bcd2f4c",
+    "examples/reject-unknown-layer.sh": "06fdb91d622df0e20614e5f2691193d11fa54cee1b8afd686b7bdd2bf01f23f7"
+  },
+  "schema": 1
+}
