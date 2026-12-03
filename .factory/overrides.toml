@@ -4,3 +4,7 @@
 # [checks]
 # test = ["python3 -m pytest -q"]
 # lint = []
+
+[checks]
+test = ["python3 -m pytest -q"]
+lint = []
