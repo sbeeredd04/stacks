@@ -1,0 +1,60 @@
+# ILLUSTRATIVE PLACEHOLDER. Not a real project. Every value is fake and exists only to test the schema.
+schema_version: 1
+taxonomy_version: 1
+slug: placeholder-stack-e2
+name: "Placeholder Stack"
+category: stack
+one_line: "Illustrative placeholder entry used to test the schema; not a real project"
+url: "https://example.com/placeholder-stack"
+repo: "https://github.com/example/placeholder-stack"
+path: null
+author: "Placeholder Author"
+maintainer_handles: [placeholder-author]
+license: MIT
+layers: [build-loop, review]
+shapes: [plugin]
+hosts: [claude-code, codex]
+postures: [evidence-gated]
+use_cases: [build-feature, review-code]
+primary_use_case: build-feature
+repo_facts:
+  stars: {value: 1, checked: 2026-12-03, scope: repo}
+  last_commit: {date: 2026-12-01, branch: main, checked: 2026-12-03, scope: default-branch}
+  archived: false
+disclosures: [vendor-submitted]
+disclosure_note: "Placeholder."
+evidence_tier: E2
+evidence_search:
+  date: 2026-12-03
+  checked: ["https://example.com/placeholder-stack"]
+evidence:
+  - id: ev1
+    kind: project-eval-report
+    url: "https://example.com/placeholder-stack/eval"
+    date: 2026-12-01
+    scopes: [vs-no-stack-baseline]
+    task_set: "placeholder task set"
+    n: 10
+    arms: "placeholder: with stack vs without"
+    model_or_host: "placeholder model, placeholder host version"
+    method_url: "https://example.com/placeholder-stack/method"
+    caveats_published: true
+    caveats_url: "https://example.com/placeholder-stack/eval#caveats"
+    losses_published: false
+    independent: false
+    meets_bar: true
+    note: "Placeholder."
+ledger:
+  L1: {cell: "●", link: "https://example.com/placeholder-stack/eval", source: project-published, evidence_ids: [ev1], note: "Placeholder."}
+  L2: {cell: "◐", link: "https://example.com/placeholder-stack/docs", source: project-published, note: "Placeholder."}
+  L3: {cell: "○", link: null, note: "None found."}
+  L4: {cell: "?", link: null, note: "Not checked."}
+  L5: {cell: "○", link: null, note: "None found."}
+  L6: {cell: "?", link: null, note: "Not checked."}
+  L7: {cell: "○", link: null, note: "None found."}
+  L8: {cell: "?", link: null, note: "Not checked."}
+claims_checked: []
+sources: ["https://example.com/placeholder-stack"]
+added: 2026-12-03
+reviewed_by: [{handle: placeholder-reviewer, date: 2026-12-03, scope: tier-promotion}]
+checked_on: 2026-12-03
