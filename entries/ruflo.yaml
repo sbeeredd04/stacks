@@ -1,0 +1,120 @@
+# Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
+schema_version: 1
+taxonomy_version: 1
+slug: ruflo
+name: Ruflo
+category: harness-tool
+category_note: Self-described 'agent meta-harness'; README read only in part.
+harness_kind: orchestrator
+one_line: Agent meta-harness for Claude Code and Codex, described as supporting swarms and coordinated workflows
+url: https://github.com/ruvnet/ruflo
+repo: https://github.com/ruvnet/ruflo
+author: ruvnet
+maintainer_handles: []
+license: MIT
+layers:
+- orchestration
+shapes:
+- cli
+hosts:
+- claude-code
+- codex
+hosts_note: 'Documented support (link per host, read 2026-12-03): claude-code: https://github.com/ruvnet/ruflo#readme;
+  codex: https://github.com/ruvnet/ruflo#readme'
+postures:
+- parallel-agents
+use_cases:
+- coordinate-agents
+primary_use_case: coordinate-agents
+repo_facts:
+  stars: {value: 82829, checked: 2026-12-03, scope: repo}
+  last_commit: {date: 2026-12-02, branch: main, checked: 2026-12-03, scope: default-branch}
+  archived: false
+related:
+- role: predecessor
+  url: https://github.com/ruvnet/claude-flow
+  note: 'github.com/ruvnet/claude-flow redirects to ruvnet/ruflo (checked 2026-12-03): Ruflo is the renamed claude-flow.'
+disclosures: []
+evidence_tier: E1
+evidence_search:
+  date: '2026-12-03'
+  checked:
+  - https://github.com/ruvnet/ruflo
+  - https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+  note: Searched README (opening only; heavy promotional content), HN 'claude-flow', web.
+evidence:
+- id: ev1
+  kind: third-party-measurement
+  url: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+  date: '2026-11-07'
+  scopes:
+  - vs-no-stack-baseline
+  - cost-footprint
+  task_set: One medium app built from one frozen precise spec; 62 hidden acceptance tests (52 API, 10 UI) plus a
+    quality score
+  n: 3
+  arms: tool vs the same Claude Code with no framework (instructed to plan, TDD and verify)
+  model_or_host: Claude Code 2.1.299 headless, Opus
+  method_url: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+  caveats_published: true
+  caveats_url: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+  finding: null-result
+  independent: true
+  meets_bar: false
+  note: 'Version 3.71.4. Run cost 2.44x baseline; quality 100.0/100; tests 1.72x baseline; author''s weighted score
+    6.7 vs baseline 9.2. Headline: on a precise spec plain Claude Code did as well as every tool (62/62). Author
+    limits: one app, 3 runs per tool, review gates played by the agent, one model. Entry research has not checked C1-C7;
+    reviewer to set meets_bar.'
+ledger:
+  L1:
+    cell: ◐
+    link: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+    note: 'Third-party: Kiruban baseline matched every tool; Ruflo quality 100.0 (ev1). Not reviewer-checked.'
+    source: third-party-published
+  L2:
+    cell: '?'
+    link: null
+    note: Claims not verified.
+  L3:
+    cell: '?'
+    link: null
+    note: Claims not verified.
+  L4:
+    cell: '?'
+    link: null
+    note: Claims not verified.
+  L5:
+    cell: ◐
+    link: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+    note: 'Third-party cost: 2.44x baseline run cost (Kiruban). Kiruban notes Ruflo published 25 versions in ten
+      days.'
+    source: third-party-published
+  L6:
+    cell: '?'
+    link: null
+    note: Install was not independently verified.
+  L7:
+    cell: '?'
+    link: null
+    note: Claims not verified.
+  L8:
+    cell: '?'
+    link: null
+    note: Claims not verified.
+notable_feature: Positions itself as a meta-harness for swarms and coordinated workflows on Claude Code and Codex.
+known_limits: The README is heavy with ads and links to a paid product (ruPro/cognitum). Description and star count
+  were verified; product and performance claims were not. Treat all unverified cells as '?'.
+claims_checked:
+- claim: Ruflo is an agent meta-harness for Claude Code and Codex.
+  source_url: https://github.com/ruvnet/ruflo
+  status: confirmed
+  date: '2026-12-03'
+  note: Opening description in the README. Further claims were not verified.
+reviewed_by: []
+sources:
+- https://github.com/ruvnet/ruflo
+- https://github.com/ruvnet/ruflo/blob/HEAD/README.md
+- https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+- https://github.com/ruvnet/ruflo#readme
+added: '2026-12-03'
+checked_on: '2026-12-03'

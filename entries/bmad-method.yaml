@@ -1,0 +1,149 @@
+# Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
+schema_version: 1
+taxonomy_version: 1
+slug: bmad-method
+name: BMad Method
+category: stack
+one_line: Agile AI-driven development with PRD, architecture, stories, and role agents
+url: https://github.com/bmad-code-org/BMAD-METHOD
+repo: https://github.com/bmad-code-org/BMAD-METHOD
+author: BMad Code, LLC
+maintainer_handles: []
+license: NOASSERTION
+layers:
+- planning
+- spec
+shapes:
+- framework
+hosts:
+- claude-code
+- codex
+- cursor
+- copilot
+hosts_note: 'Documented support (link per host, read 2026-12-03): claude-code: https://github.com/bmad-code-org/BMAD-METHOD#readme;
+  codex: https://github.com/bmad-code-org/BMAD-METHOD#readme; cursor: https://github.com/bmad-code-org/BMAD-METHOD#readme;
+  copilot: https://github.com/bmad-code-org/BMAD-METHOD#readme'
+postures:
+- human-in-loop
+use_cases:
+- write-specs
+- build-feature
+primary_use_case: write-specs
+repo_facts:
+  stars: {value: 56132, checked: 2026-12-03, scope: repo}
+  last_commit: {date: 2026-11-30, branch: main, checked: 2026-12-03, scope: default-branch}
+  archived: false
+disclosures: []
+evidence_tier: E1
+evidence_search:
+  date: '2026-12-03'
+  checked:
+  - https://github.com/bmad-code-org/BMAD-METHOD
+  - https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+  - https://uvik.net/blog/spec-driven-development-benchmark/
+  note: Searched README, HN, web. No project-published eval found.
+evidence:
+- id: ev1
+  kind: third-party-measurement
+  url: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+  date: '2026-11-07'
+  scopes:
+  - vs-no-stack-baseline
+  - cost-footprint
+  task_set: One medium app built from one frozen precise spec; 62 hidden acceptance tests (52 API, 10 UI) plus a
+    quality score
+  n: 3
+  arms: tool vs the same Claude Code with no framework (instructed to plan, TDD and verify)
+  model_or_host: Claude Code 2.1.299 headless, Opus
+  method_url: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+  caveats_published: true
+  caveats_url: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+  finding: null-result
+  independent: true
+  meets_bar: false
+  note: 'Version 6.12.4. Run cost 3.99x baseline; quality 100.0/100; tests 2.86x baseline; author''s weighted score
+    6.5 vs baseline 9.2. Headline: on a precise spec plain Claude Code did as well as every tool (62/62). Author
+    limits: one app, 3 runs per tool, review gates played by the agent, one model. Entry research has not checked C1-C7;
+    reviewer to set meets_bar.'
+- id: ev2
+  kind: third-party-measurement
+  url: https://uvik.net/blog/spec-driven-development-benchmark/
+  date: '2026-12-02'
+  scopes:
+  - vs-no-stack-baseline
+  - cost-footprint
+  task_set: 50 brownfield production Python tickets from 5 private client repos (task CSV published per the page)
+  n: 50
+  arms: Spec Kit, Kiro, BMAD, OpenSpec and a no-spec control in Claude Code (Kiro in its own IDE)
+  model_or_host: claude-sonnet-5; Claude Code 2026.09
+  method_url: https://uvik.net/blog/spec-driven-development-benchmark/
+  caveats_published: true
+  caveats_url: https://uvik.net/blog/spec-driven-development-benchmark/
+  finding: supports
+  independent: true
+  meets_bar: false
+  note: 41/50 merged, $4.23 per merged ticket; no-spec control 36/50 merged at $2.43. Spec arms paid back on feature
+    and data-pipeline tickets, not on bug fix, refactor or test writing. Publisher is a software agency; client
+    code is private. Date is the page's 'last updated' date. Entry research has not checked C1-C7.
+ledger:
+  L1:
+    cell: ◐
+    link: https://uvik.net/blog/spec-driven-development-benchmark/
+    note: 'Third-party: Uvik 41/50 merged vs 36/50 control (ev2); Kiruban baseline matched every tool, BMAD 3.99x
+      cost (ev1). Not reviewer-checked.'
+    source: third-party-published
+  L2:
+    cell: '?'
+    link: null
+    note: README read for description only; not searched for evals.
+  L3:
+    cell: '?'
+    link: null
+    note: README read for description only; not searched for evals.
+  L4:
+    cell: '?'
+    link: null
+    note: README read for description only; not searched for evals.
+  L5:
+    cell: ◐
+    link: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+    note: 'Third-party cost: 3.99x baseline (Kiruban); $4.23 per merged ticket, spec phase over 40% of tokens (Uvik).'
+    source: third-party-published
+  L6:
+    cell: '?'
+    link: null
+    note: README read for description only; install was not independently verified.
+  L7:
+    cell: '?'
+    link: null
+    note: README read for description only; not searched for evals.
+  L8:
+    cell: '?'
+    link: null
+    note: README read for description only; not searched for evals.
+notable_feature: README describes a 'Chief of Staff' front-door agent and modules that size themselves to the work.
+known_limits: Tier is E0 because published measurements were not checked beyond the README description. E0 here
+  means 'not found in what we checked,' not 'does not exist.'
+claims_checked:
+- claim: GitHub API license field reads NOASSERTION.
+  source_url: https://api.github.com/repos/bmad-code-org/BMAD-METHOD
+  status: confirmed
+  date: '2026-12-03'
+  note: API read 2026-12-03.
+- claim: BMad is MIT-licensed (README badge and 'MIT-licensed' line; LICENSE file opens with 'MIT License, Copyright
+    (c) 2025 BMad Code, LLC').
+  source_url: https://github.com/bmad-code-org/BMAD-METHOD/blob/main/LICENSE
+  status: confirmed
+  date: '2026-12-03'
+  note: LICENSE adds a contributor-attribution preamble, which is likely why GitHub's detector returns NOASSERTION.
+    license field keeps the API value per schema.
+reviewed_by: []
+sources:
+- https://github.com/bmad-code-org/BMAD-METHOD
+- https://github.com/bmad-code-org/BMAD-METHOD/blob/HEAD/README.md
+- https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+- https://uvik.net/blog/spec-driven-development-benchmark/
+- https://github.com/bmad-code-org/BMAD-METHOD/blob/main/LICENSE
+- https://github.com/bmad-code-org/BMAD-METHOD#readme
+added: '2026-12-03'
+checked_on: '2026-12-03'

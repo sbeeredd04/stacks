@@ -1,0 +1,110 @@
+# Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
+schema_version: 1
+taxonomy_version: 1
+slug: eve
+name: eve + Foreman template
+category: harness-tool
+category_note: 'Framework/runtime (harness-tool: runtime-framework); the Foreman template is a related stack.'
+harness_kind: runtime-framework
+one_line: Filesystem-first framework for durable AI agents, plus a Foreman template that plans, implements, reviews,
+  and opens a draft PR
+url: https://github.com/vercel/eve
+repo: https://github.com/vercel/eve
+author: Vercel
+maintainer_handles: []
+license: Apache-2.0
+layers:
+- platform
+- build-loop
+- review
+shapes:
+- framework
+- template
+- hosted
+hosts:
+- unknown
+postures:
+- unattended
+use_cases:
+- run-unattended
+- review-code
+primary_use_case: run-unattended
+repo_facts:
+  stars: {value: 6202, checked: 2026-12-03, scope: repo}
+  last_commit: {date: 2026-12-03, branch: main, checked: 2026-12-03, scope: default-branch}
+  archived: false
+related:
+- role: component
+  url: https://github.com/vercel-labs/eve-software-factory-template
+  note: Foreman / eve software factory template; 1203 stars (2026-12-03); last commit 2026-11-24 PT; license MIT
+disclosures: []
+evidence_tier: E0
+evidence_search:
+  date: '2026-12-03'
+  checked:
+  - https://github.com/vercel/eve
+  note: Read eve README and the Foreman template README. No eval searched beyond them; web search for eve evals
+    not done.
+evidence: []
+ledger:
+  L1:
+    cell: '?'
+    link: null
+    note: READMEs were read for description. Not searched for published evals of eve or Foreman as a workflow stack.
+  L2:
+    cell: ◐
+    link: https://github.com/vercel-labs/eve-software-factory-template
+    note: The Foreman template README describes a Reviewer that sees only the pushed branch, never the implementer's
+      reasoning. No measured false-pass or catch rate was found in that README pass.
+    source: project-published
+  L3:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L4:
+    cell: '?'
+    link: https://github.com/vercel-labs/eve-software-factory-template
+    note: Template README describes triggers (GitHub label, Linear, HTTP, red CI). Unattended quality was not measured
+      here.
+  L5:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L6:
+    cell: '?'
+    link: null
+    note: Install of the template or framework was not independently verified here.
+  L7:
+    cell: ◐
+    link: https://github.com/vercel-labs/eve-software-factory-template
+    note: Template README documents triggers including GitHub label, Linear delegation, HTTP, and red CI. An auditable-receipt
+      measurement was not recorded here.
+    source: project-published
+  L8:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+notable_feature: eve is a platform and framework, not a Claude Code skill pack, and should not be compared head-to-head
+  with skills packs. Foreman is an eve app that triages, plans, implements, reviews, and opens a draft PR, with
+  a reviewer isolated from the implementer's reasoning.
+known_limits: Two repos, two licenses. No published workflow-stack eval was recorded in this pass. Platform vs skills-pack
+  comparison is not apples-to-apples.
+claims_checked:
+- claim: Foreman's Reviewer sees only the pushed branch, never the implementer's reasoning.
+  source_url: https://github.com/vercel-labs/eve-software-factory-template
+  status: confirmed
+  date: '2026-12-03'
+  note: Confirmed against the template README fetched 2026-12-03.
+- claim: 'License: Apache-2.0 per the GitHub API.'
+  source_url: https://github.com/vercel/eve
+  status: confirmed
+  date: '2026-12-03'
+  note: vercel/eve is Apache-2.0. The Foreman template vercel-labs/eve-software-factory-template is MIT. Both checked
+    via the GitHub API on 2026-12-03.
+reviewed_by: []
+sources:
+- https://github.com/vercel/eve
+- https://github.com/vercel/eve/blob/HEAD/README.md
+- https://github.com/vercel-labs/eve-software-factory-template
+added: '2026-12-03'
+checked_on: '2026-12-03'

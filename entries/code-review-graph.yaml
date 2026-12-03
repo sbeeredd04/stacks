@@ -1,0 +1,91 @@
+# Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
+schema_version: 1
+taxonomy_version: 1
+slug: code-review-graph
+name: code-review-graph
+category: mcp-server
+one_line: Local code-intelligence graph for MCP and CLI so tools read only what matters
+url: https://github.com/tirth8205/code-review-graph
+repo: https://github.com/tirth8205/code-review-graph
+author: tirth8205
+maintainer_handles: []
+license: MIT
+layers:
+- review
+- cross-cutting
+shapes:
+- mcp-server
+- cli
+hosts:
+- unknown
+postures: []
+use_cases:
+- review-code
+- cut-token-cost
+primary_use_case: review-code
+repo_facts:
+  stars: {value: 33035, checked: 2026-12-03, scope: repo}
+  last_commit: {date: 2026-11-12, branch: staging, checked: 2026-12-03, scope: default-branch}
+  archived: false
+disclosures: []
+evidence_tier: E1
+evidence_search:
+  date: '2026-12-03'
+  checked:
+  - https://github.com/tirth8205/code-review-graph
+  - https://github.com/tirth8205/code-review-graph/blob/HEAD/README.md
+  - https://github.com/tirth8205/code-review-graph/blob/main/docs/REPRODUCING.md
+  note: README read for description and grepped for benchmark/eval sections; no web search for this entry.
+evidence:
+- id: ev1
+  kind: project-eval-report
+  url: https://github.com/tirth8205/code-review-graph/blob/main/docs/REPRODUCING.md
+  date: '2026-12-03'
+  scopes:
+  - cost-footprint
+  independent: false
+  meets_bar: false
+  note: 'README: median per-question token reduction ~63x across 6 repos (whole-corpus baseline vs graph query);
+    358x max on one repo. Date unknown; check date used. From the README only; method not reviewed against C1-C7.'
+ledger:
+  L1:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L2:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L3:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L4:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L5:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L6:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L7:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L8:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+claims_checked: []
+reviewed_by: []
+sources:
+- https://github.com/tirth8205/code-review-graph
+- https://github.com/tirth8205/code-review-graph/blob/HEAD/README.md
+- https://github.com/tirth8205/code-review-graph/blob/main/docs/REPRODUCING.md
+added: '2026-12-03'
+checked_on: '2026-12-03'
+hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/tirth8205/code-review-graph#readme'

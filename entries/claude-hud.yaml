@@ -1,0 +1,77 @@
+# Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
+schema_version: 1
+taxonomy_version: 1
+slug: claude-hud
+name: claude-hud
+category: harness-tool
+one_line: Claude Code plugin showing context usage, active tools, running agents and todo progress
+url: https://github.com/jarrodwatts/claude-hud
+repo: https://github.com/jarrodwatts/claude-hud
+author: Jarrod Watts
+maintainer_handles: []
+license: MIT
+layers:
+- cross-cutting
+shapes:
+- plugin
+hosts:
+- claude-code
+postures: []
+use_cases:
+- cut-token-cost
+primary_use_case: cut-token-cost
+repo_facts:
+  stars: {value: 29355, checked: 2026-12-03, scope: repo}
+  last_commit: {date: 2026-12-03, branch: main, checked: 2026-12-03, scope: default-branch}
+  archived: false
+disclosures: []
+evidence_tier: E0
+evidence_search:
+  date: '2026-12-03'
+  checked:
+  - https://github.com/jarrodwatts/claude-hud
+  - https://github.com/jarrodwatts/claude-hud/blob/HEAD/README.md
+  note: README read for description and grepped for benchmark/eval sections; no web search for this entry.
+evidence: []
+ledger:
+  L1:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L2:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L3:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L4:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L5:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L6:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L7:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L8:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+claims_checked: []
+reviewed_by: []
+sources:
+- https://github.com/jarrodwatts/claude-hud
+- https://github.com/jarrodwatts/claude-hud/blob/HEAD/README.md
+added: '2026-12-03'
+checked_on: '2026-12-03'
+harness_kind: observability
+hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/jarrodwatts/claude-hud#readme'

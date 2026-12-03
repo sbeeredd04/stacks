@@ -1,67 +1,217 @@
-# SEED entry, drafted 2026-12-03 by one person from the project's public README.
-# Nobody has reviewed it yet, so it carries no reviewed_by item and the README marks it as a seed.
+# Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
 schema_version: 1
 taxonomy_version: 1
 slug: superpowers
 name: Superpowers
 category: stack
-one_line: "Skills-based methodology: brainstorm, design sign-off, plan, then subagent-driven TDD."
+one_line: 'Skills-based methodology: brainstorm, design sign-off, plan, and subagent TDD'
 url: https://github.com/obra/superpowers
 repo: https://github.com/obra/superpowers
-path: null
 author: Jesse Vincent
+maintainer_handles:
+- obra
 license: MIT
-layers: [planning, build-loop, review]
-shapes: [skills-pack, plugin]
-hosts: [claude-code]
-hosts_note: The README documents a Claude Code plugin install and lists other hosts; only Claude Code was confirmed here, so only it is recorded.
+layers:
+- planning
+- build-loop
+- review
+shapes:
+- skills-pack
+- plugin
+hosts:
+- claude-code
+- codex
+- cursor
+- gemini-cli
+- copilot
+- opencode
+hosts_note: 'Documented support (link per host, read 2026-12-03): claude-code: https://github.com/obra/superpowers#readme;
+  codex: https://github.com/obra/superpowers#codex-cli; cursor: https://github.com/obra/superpowers#cursor; gemini-cli:
+  https://github.com/obra/superpowers#gemini-cli; copilot: https://github.com/obra/superpowers#github-copilot-cli;
+  opencode: https://github.com/obra/superpowers#opencode'
 postures: []
-use_cases: [ground-intent, build-feature, review-code]
+use_cases:
+- build-feature
 primary_use_case: build-feature
 repo_facts:
-  stars: {value: 332226, checked: 2026-12-03, scope: repo}
+  stars: {value: 332227, checked: 2026-12-03, scope: repo}
   last_commit: {date: 2026-11-03, branch: main, checked: 2026-12-03, scope: default-branch}
   archived: false
+related:
+- role: eval-repo
+  url: https://github.com/prime-radiant-inc/superpowers-evals
+  note: 156 stars (2026-12-03); last commit 2026-09-11 PT; license unknown; No LICENSE or LICENSE.md at the repo
+    root (404 on 2026-12-03). GitHub API license field was empty.; Separate evals lab. Last default-branch commit
+    2026-09-11 PT.
 disclosures: []
 evidence_tier: E1
 evidence_search:
-  date: 2026-12-03
+  date: '2026-12-03'
   checked:
-    - https://github.com/obra/superpowers
-    - https://github.com/prime-radiant-inc/superpowers-evals
-  note: README read; no headline result found there. The evals repo was confirmed to exist but not read in full.
-evidence:
-  - id: ev1
-    kind: eval-repo
-    url: https://github.com/prime-radiant-inc/superpowers-evals
-    date: 2026-12-03
-    scopes: [other]
-    independent: false
-    meets_bar: false
-    note: Separate evals lab that the Superpowers README points to. No LICENSE file at its root on 2026-12-03. Contents not read in full.
-ledger:
-  L1: {cell: "◐", link: https://github.com/prime-radiant-inc/superpowers-evals, source: project-published, note: "An evals lab exists. No headline result was found in the Superpowers README on 2026-12-03."}
-  L2: {cell: "?", link: null, note: "Not checked."}
-  L3: {cell: "?", link: null, note: "Not checked."}
-  L4: {cell: "?", link: null, note: "Not checked."}
-  L5: {cell: "?", link: null, note: "Not checked."}
-  L6: {cell: "?", link: https://github.com/obra/superpowers, note: "README documents a plugin install. A second-repo install was not verified here."}
-  L7: {cell: "?", link: null, note: "Not checked."}
-  L8: {cell: "?", link: null, note: "Not checked."}
-claims_checked:
-  - claim: A Superpowers evals lab exists at prime-radiant-inc/superpowers-evals.
-    source_url: https://github.com/prime-radiant-inc/superpowers-evals
-    status: confirmed
-    date: 2026-12-03
-    note: Repository exists and is public.
-  - claim: Superpowers publishes headline eval results.
-    source_url: https://github.com/obra/superpowers
-    status: unconfirmed
-    date: 2026-12-03
-    note: None seen in the README. The evals repo itself was not read in full.
-sources:
   - https://github.com/obra/superpowers
   - https://github.com/prime-radiant-inc/superpowers-evals
-added: 2026-12-03
+  - https://surgehq.ai/blog/benchmarking-coding-agent-harnesses
+  - https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+  - https://bartlomiejkrupa.dev/articles/does-superpowers-beat-no-plugin/
+  - https://github.com/bartek-890/superpowers-evals/blob/main/docs/METHODOLOGY.md
+  - https://github.com/meabs/experiments/blob/main/2026-10-skills-impact/REPORT.md
+evidence:
+- id: ev1
+  kind: eval-repo
+  url: https://github.com/prime-radiant-inc/superpowers-evals
+  date: '2026-06-09'
+  scopes:
+  - component-behavior
+  independent: false
+  meets_bar: false
+  note: 'Eval lab. Latest baseline read (docs/baselines/2026-06-09.md): scenario pass matrix, Claude 22 pass / 3
+    fail / 11 not run; a behavior matrix, not a vs-no-plugin comparison.'
+- id: ev2
+  kind: third-party-measurement
+  url: https://surgehq.ai/blog/benchmarking-coding-agent-harnesses
+  date: '2026-11-03'
+  scopes:
+  - vs-no-stack-baseline
+  - cost-footprint
+  task_set: 100 tasks from Surge's sudo L7 benchmark (expert rubrics, real codebases)
+  n: 100
+  arms: vanilla Claude Code vs Superpowers, Compound Engineering, built-in /goal + /code-review, and vanilla at
+    xhigh effort
+  model_or_host: Opus 5.5 in Claude Code, medium effort for harness arms
+  method_url: https://surgehq.ai/blog/benchmarking-coding-agent-harnesses
+  caveats_published: true
+  caveats_url: https://surgehq.ai/blog/benchmarking-coding-agent-harnesses
+  finding: supports
+  independent: true
+  meets_bar: false
+  note: Superpowers +2.4 points at about 1.1x cost vs vanilla; vanilla at xhigh effort +11.3 points. Page shows
+    two dates (November 3 and November 11, 2026); the earlier is used. Entry research has not checked C1-C7.
+- id: ev3
+  kind: third-party-measurement
+  url: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+  date: '2026-11-07'
+  scopes:
+  - vs-no-stack-baseline
+  - cost-footprint
+  task_set: One medium app built from one frozen precise spec; 62 hidden acceptance tests (52 API, 10 UI) plus a
+    quality score
+  n: 3
+  arms: tool vs the same Claude Code with no framework (instructed to plan, TDD and verify)
+  model_or_host: Claude Code 2.1.299 headless, Opus
+  method_url: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+  caveats_published: true
+  caveats_url: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+  finding: null-result
+  independent: true
+  meets_bar: false
+  note: 'Version 7.0.1. Run cost 2.57x baseline; quality 100.0/100; tests 1.98x baseline; author''s weighted score
+    6.7 vs baseline 9.2. Headline: on a precise spec plain Claude Code did as well as every tool (62/62). Author
+    limits: one app, 3 runs per tool, review gates played by the agent, one model. Entry research has not checked C1-C7;
+    reviewer to set meets_bar.'
+- id: ev4
+  kind: third-party-measurement
+  url: https://bartlomiejkrupa.dev/articles/does-superpowers-beat-no-plugin/
+  date: '2026-09-29'
+  scopes:
+  - vs-no-stack-baseline
+  - cost-footprint
+  task_set: 12 tiny Node projects (7 positive, 4 negative, 1 control)
+  n: 192
+  arms: superpowers v6.4.2 vs no plugin, 8 runs per arm per case
+  model_or_host: claude-sonnet-5-5, Claude Code 2.1.284, `claude plugin eval`
+  method_url: https://github.com/bartek-890/superpowers-evals/blob/main/docs/METHODOLOGY.md
+  caveats_published: true
+  finding: mixed
+  independent: true
+  meets_bar: false
+  note: Better deliverable on 1 of 7 positive tasks (regression test 8/8 vs 4/8); 1.33x cost per task. Date taken
+    from the results folder timestamp; article has no visible date.
+- id: ev5
+  kind: third-party-measurement
+  url: https://github.com/meabs/experiments/blob/main/2026-10-skills-impact/REPORT.md
+  date: '2026-10-21'
+  scopes:
+  - vs-no-stack-baseline
+  task_set: 3 real change tasks in a Java e-commerce codebase, hidden tests
+  n: 162
+  arms: no skills, placebo, Superpowers, Matt Pocock skills, Cursor pstack
+  model_or_host: two cheap coding agents
+  method_url: https://github.com/meabs/experiments/blob/main/2026-10-skills-impact/REPORT.md
+  caveats_published: true
+  finding: null-result
+  independent: true
+  meets_bar: false
+  note: Superpowers 24/24 vs 22/24 with no skills on the two discriminating tasks (+8 points, 95% interval -7 to
+    +26). Preregistered.
+ledger:
+  L1:
+    cell: ◐
+    link: https://github.com/prime-radiant-inc/superpowers-evals
+    note: 'Third-party vs-no-plugin results: Surge +2.4 points at ~1.1x cost (ev2); Kiruban no outcome gain, 2.57x
+      cost (ev3); Krupa better on 1 of 7 tasks at 1.33x (ev4); meabs no demonstrated gain (ev5). None reviewer-checked
+      against C1-C7.'
+    source: third-party-published
+  L2:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L3:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L4:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L5:
+    cell: ◐
+    link: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+    note: 'Third-party cost: 2.57x baseline run cost (Kiruban), ~1.1x (Surge), 1.33x (Krupa).'
+    source: third-party-published
+  L6:
+    cell: '?'
+    link: https://github.com/obra/superpowers
+    note: README lists many hosts (16 in the README, per a 2026-12-03 research pass). A second-repo install was
+      not independently verified here.
+  L7:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L8:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+notable_feature: Auto-triggering skills and a separate evals lab. Documented as working across many coding-agent
+  hosts.
+known_limits: 'No headline benchmark was found in the README. The evals lab''s default branch has not been committed
+  to since 2026-09-11. Superpowers itself is tagged slow: no main commit since 2026-11-03, even though the repo
+  was pushed later.'
+claims_checked:
+- claim: A Superpowers evals lab exists at prime-radiant-inc/superpowers-evals.
+  source_url: https://github.com/prime-radiant-inc/superpowers-evals
+  status: confirmed
+  date: '2026-12-03'
+  note: Repo exists (156 stars, last commit on main 2026-09-11 PT).
+- claim: Published headline eval results for Superpowers.
+  source_url: https://github.com/obra/superpowers
+  status: unconfirmed
+  date: '2026-12-03'
+  note: No headline result was seen in the README. The evals repo itself was not fully read.
 reviewed_by: []
-checked_on: 2026-12-03
+sources:
+- https://github.com/obra/superpowers
+- https://github.com/obra/superpowers/blob/HEAD/README.md
+- https://github.com/prime-radiant-inc/superpowers-evals
+- https://surgehq.ai/blog/benchmarking-coding-agent-harnesses
+- https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+- https://bartlomiejkrupa.dev/articles/does-superpowers-beat-no-plugin/
+- https://github.com/bartek-890/superpowers-evals/blob/main/docs/METHODOLOGY.md
+- https://github.com/meabs/experiments/blob/main/2026-10-skills-impact/REPORT.md
+- https://github.com/obra/superpowers#readme
+- https://github.com/obra/superpowers#codex-cli
+- https://github.com/obra/superpowers#cursor
+- https://github.com/obra/superpowers#gemini-cli
+- https://github.com/obra/superpowers#github-copilot-cli
+- https://github.com/obra/superpowers#opencode
+added: '2026-12-03'
+checked_on: '2026-12-03'

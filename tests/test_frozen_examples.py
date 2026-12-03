@@ -22,8 +22,10 @@ SUPERSEDED = {
 }
 
 
-def _closed(ticket: str) -> bool:
-    if ticket in SUPERSEDED:
+def _skip_example(script: Path) -> bool:
+    """Skip a closed ticket, a superseded ticket, or a single superseded example (`ticket/stem`)."""
+    ticket = script.parts[-3]
+    if ticket in SUPERSEDED or f"{ticket}/{script.stem}" in SUPERSEDED:
         return True
     record = ROOT / ".factory" / "runs" / f"{ticket}.json"
     return record.is_file() and json.loads(record.read_text()).get("phase") == "closed"
@@ -35,7 +37,7 @@ HAS_SPEC_FOLDER = (ROOT.parent / "spec").is_dir()
 
 EXAMPLES = sorted(
     p for p in TICKETS.glob("*/examples/*.sh")
-    if p.name.startswith(("accept-", "reject-")) and not _closed(p.parts[-3])
+    if p.name.startswith(("accept-", "reject-")) and not _skip_example(p)
 )
 
 

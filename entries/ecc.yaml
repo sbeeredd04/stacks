@@ -1,0 +1,125 @@
+# Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
+schema_version: 1
+taxonomy_version: 1
+slug: ecc
+name: Everything Claude Code / ECC
+category: stack
+category_note: 'Uncertain: README only skimmed; could also be plugin or rules-template.'
+one_line: Agent-harness performance optimization system of skills, memory, security, and research-first development,
+  per its README
+url: https://github.com/affaan-m/ECC
+repo: https://github.com/affaan-m/ECC
+author: affaan-m
+maintainer_handles: []
+license: MIT
+layers:
+- memory
+- orchestration
+shapes:
+- skills-pack
+- plugin
+hosts:
+- claude-code
+- codex
+- cursor
+- opencode
+- copilot
+hosts_note: 'Documented support (link per host, read 2026-12-03): claude-code: https://github.com/affaan-m/ECC#readme;
+  codex: https://github.com/affaan-m/ECC#readme; cursor: https://github.com/affaan-m/ECC#readme; opencode: https://github.com/affaan-m/ECC#readme;
+  copilot: https://github.com/affaan-m/ECC#readme'
+postures: []
+use_cases:
+- build-feature
+- carry-memory
+primary_use_case: build-feature
+repo_facts:
+  stars: {value: 315894, checked: 2026-12-03, scope: repo}
+  last_commit: {date: 2026-11-20, branch: main, checked: 2026-12-03, scope: default-branch}
+  archived: false
+disclosures: []
+evidence_tier: E1
+evidence_search:
+  date: '2026-12-03'
+  checked:
+  - https://github.com/affaan-m/ECC
+  - https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+  note: Searched README (118 KB, skimmed for eval/benchmark sections), web. No project-published eval with method
+    found.
+evidence:
+- id: ev1
+  kind: third-party-measurement
+  url: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+  date: '2026-11-07'
+  scopes:
+  - vs-no-stack-baseline
+  - cost-footprint
+  task_set: One medium app built from one frozen precise spec; 62 hidden acceptance tests (52 API, 10 UI) plus a
+    quality score
+  n: 3
+  arms: tool vs the same Claude Code with no framework (instructed to plan, TDD and verify)
+  model_or_host: Claude Code 2.1.299 headless, Opus
+  method_url: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+  caveats_published: true
+  caveats_url: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+  finding: null-result
+  independent: true
+  meets_bar: false
+  note: 'Version 2.2.3. Run cost 4.45x baseline; quality 99.7/100; tests 7.82x baseline; author''s weighted score
+    5.7 vs baseline 9.2. Headline: on a precise spec plain Claude Code did as well as every tool (62/62). Author
+    limits: one app, 3 runs per tool, review gates played by the agent, one model. Entry research has not checked C1-C7;
+    reviewer to set meets_bar.'
+ledger:
+  L1:
+    cell: ◐
+    link: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+    note: 'Third-party: Kiruban baseline matched every tool; ECC quality 99.7, 7.82x tests (ev1). Not reviewer-checked.'
+    source: third-party-published
+  L2:
+    cell: '?'
+    link: null
+    note: Claims not verified.
+  L3:
+    cell: '?'
+    link: null
+    note: Claims not verified.
+  L4:
+    cell: '?'
+    link: null
+    note: Claims not verified.
+  L5:
+    cell: ◐
+    link: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+    note: 'Third-party cost: 4.45x baseline run cost, 6.01x time (Kiruban).'
+    source: third-party-published
+  L6:
+    cell: '?'
+    link: null
+    note: Install was not independently verified.
+  L7:
+    cell: '?'
+    link: null
+    note: Claims not verified.
+  L8:
+    cell: '?'
+    link: null
+    note: Claims not verified.
+notable_feature: Positions itself as an agent-harness performance optimization system covering skills, memory, security,
+  and research-first development.
+known_limits: Star count was verified by API. The README was only skimmed, and descriptive claims were not verified.
+  Last default-branch commit was 2026-11-19, which is still within 30 days of 2026-12-03 (active, not slow). Use
+  cases chosen from the repo description ('skills, instincts, memory, security, and research-first development');
+  reviewer may refine.
+claims_checked:
+- claim: GitHub star count.
+  source_url: https://github.com/affaan-m/ECC
+  status: confirmed
+  date: '2026-12-03'
+  note: 315,875 stars via the public GitHub REST API on 2026-12-03.
+reviewed_by: []
+sources:
+- https://github.com/affaan-m/ECC
+- https://github.com/affaan-m/ECC/blob/HEAD/README.md
+- https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+- https://github.com/affaan-m/ECC#readme
+added: '2026-12-03'
+checked_on: '2026-12-03'

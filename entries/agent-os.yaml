@@ -1,0 +1,103 @@
+# Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
+schema_version: 1
+taxonomy_version: 1
+slug: agent-os
+name: Agent OS
+category: stack
+one_line: Injects codebase standards and writes specs for spec-driven development
+url: https://github.com/buildermethods/agent-os
+repo: https://github.com/buildermethods/agent-os
+author: Builder Methods
+maintainer_handles: []
+license: MIT
+layers:
+- spec
+- planning
+shapes:
+- skills-pack
+hosts:
+- unknown
+postures:
+- spec-first
+use_cases:
+- write-specs
+- onboard-codebase
+primary_use_case: write-specs
+repo_facts:
+  stars: {value: 5671, checked: 2026-12-03, scope: repo}
+  last_commit: {date: 2026-10-07, branch: main, checked: 2026-12-03, scope: default-branch}
+  archived: false
+disclosures: []
+evidence_tier: E1
+evidence_search:
+  date: '2026-12-03'
+  checked:
+  - https://github.com/buildermethods/agent-os
+  - https://github.com/buildermethods/agent-os/blob/HEAD/README.md
+  - https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+  note: README read for description and grepped for benchmark/eval sections; no web search for this entry.
+evidence:
+- id: ev1
+  kind: third-party-measurement
+  url: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+  date: '2026-11-07'
+  scopes:
+  - vs-no-stack-baseline
+  - cost-footprint
+  task_set: One medium app built from one frozen precise spec; 62 hidden acceptance tests (52 API, 10 UI) plus a
+    quality score
+  n: 3
+  arms: tool vs the same Claude Code with no framework (instructed to plan, TDD and verify)
+  model_or_host: Claude Code 2.1.299 headless, Opus
+  method_url: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+  caveats_published: true
+  caveats_url: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+  finding: null-result
+  independent: true
+  meets_bar: false
+  note: 'Version 3.0.0+e892e61. Run cost 1.15x baseline; quality 99.7/100; tests 1.34x baseline; author''s weighted
+    score 8.6 vs baseline 9.2. Headline: on a precise spec plain Claude Code did as well as every tool (62/62).
+    Author limits: one app, 3 runs per tool, review gates played by the agent, one model. entry research has not checked
+    C1-C7; reviewer to set meets_bar.'
+ledger:
+  L1:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L2:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L3:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L4:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L5:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L6:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L7:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L8:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+claims_checked: []
+reviewed_by: []
+sources:
+- https://github.com/buildermethods/agent-os
+- https://github.com/buildermethods/agent-os/blob/HEAD/README.md
+- https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+added: '2026-12-03'
+checked_on: '2026-12-03'
+hosts_note: Hosts not established in this hunt.

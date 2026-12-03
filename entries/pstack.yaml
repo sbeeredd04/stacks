@@ -1,0 +1,171 @@
+# Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
+schema_version: 1
+taxonomy_version: 1
+slug: pstack
+name: pstack
+category: stack
+category_note: Skills pack plus playbooks in a multi-plugin repo; could be skill or stack.
+one_line: Rigorous-engineering skills for Cursor and Claude Code; /poteto-mode picks a playbook. Stars shown are
+  the parent repo cursor/plugins'
+url: https://github.com/cursor/plugins/tree/main/pstack
+repo: https://github.com/cursor/plugins
+path: pstack
+author: Lauren Tan (poteto)
+maintainer_handles:
+- poteto
+license: MIT
+layers:
+- build-loop
+- verify
+- orchestration
+shapes:
+- skills-pack
+- plugin
+hosts:
+- cursor
+- claude-code
+postures:
+- unattended
+use_cases:
+- fix-bugs
+- verify-work
+primary_use_case: fix-bugs
+repo_facts:
+  stars: {value: 21357, checked: 2026-12-03, scope: parent-repo}
+  last_commit: {date: 2026-11-30, branch: main, checked: 2026-12-03, scope: path}
+  archived: false
+related:
+- role: port
+  url: https://github.com/michael-denyer/pstack-claude
+  note: Community port; own repo and stars.
+- role: port
+  url: https://github.com/backnotprop/pstack
+  note: Community port; own repo and stars.
+disclosures: []
+evidence_tier: E1
+evidence_search:
+  date: '2026-12-03'
+  checked:
+  - https://github.com/cursor/plugins/tree/main/pstack
+  - https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+  - https://github.com/meabs/experiments/blob/main/2026-10-skills-impact/REPORT.md
+evidence:
+- id: ev1
+  kind: eval-repo
+  url: https://github.com/cursor/plugins/tree/main/pstack
+  date: '2026-11-30'
+  scopes:
+  - other
+  independent: false
+  meets_bar: false
+  note: Upstream README documents a blinded eval playbook for skill or prompt changes; no published pstack results
+    found.
+- id: ev2
+  kind: third-party-measurement
+  url: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+  date: '2026-11-07'
+  scopes:
+  - vs-no-stack-baseline
+  - cost-footprint
+  task_set: One medium app built from one frozen precise spec; 62 hidden acceptance tests (52 API, 10 UI) plus a
+    quality score
+  n: 3
+  arms: tool vs the same Claude Code with no framework (instructed to plan, TDD and verify)
+  model_or_host: Claude Code 2.1.299 headless, Opus
+  method_url: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+  caveats_published: true
+  caveats_url: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+  finding: null-result
+  independent: true
+  meets_bar: false
+  note: 'Version 0.9.112. Run cost 4.7x baseline; quality 98.3/100; tests 0.78x baseline; author''s weighted score
+    4.4 vs baseline 9.2. Headline: on a precise spec plain Claude Code did as well as every tool (62/62). Author
+    limits: one app, 3 runs per tool, review gates played by the agent, one model. Tested via the community port
+    michael-denyer/pstack-claude, not upstream cursor/plugins. Entry research has not checked C1-C7; reviewer to set meets_bar.'
+- id: ev3
+  kind: third-party-measurement
+  url: https://github.com/meabs/experiments/blob/main/2026-10-skills-impact/REPORT.md
+  date: '2026-10-21'
+  scopes:
+  - vs-no-stack-baseline
+  task_set: 3 real change tasks in a Java e-commerce codebase, hidden tests
+  n: 162
+  arms: no skills, placebo skill, Superpowers, Matt Pocock skills, Cursor pstack
+  model_or_host: two cheap coding agents (Codex and Cursor per report)
+  method_url: https://github.com/meabs/experiments/blob/main/2026-10-skills-impact/REPORT.md
+  caveats_published: true
+  finding: null-result
+  independent: true
+  meets_bar: false
+  note: 'Preregistered; ''Correctness: no gain was demonstrated, and the data cannot rule one out.'' Repo has 0
+    stars. Entry research has not checked C1-C7.'
+ledger:
+  L1:
+    cell: ◐
+    link: https://github.com/cursor/plugins/tree/main/pstack/skills/poteto-mode/playbooks/eval.md
+    note: Upstream README documents a blinded eval playbook for skill or prompt changes. No published pstack headline
+      results were found in the README read on 2026-12-03.
+    source: project-published
+  L2:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L3:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L4:
+    cell: '?'
+    link: null
+    note: README describes unattended / autopilot-style playbooks. Measurement was not checked here.
+  L5:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L6:
+    cell: '?'
+    link: https://github.com/cursor/plugins/tree/main/pstack
+    note: Install instructions for Cursor and Claude Code are in the README. A second-repo install was not independently
+      verified here.
+  L7:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L8:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+notable_feature: /poteto-mode plus playbooks (bug fix, hillclimb, autopilot, shipping) and a blinded eval playbook.
+  Canonical source is cursor/plugins, with the README signed by poteto.
+known_limits: Stars are the parent repo cursor/plugins' (21,354 on 2026-12-03), not pstack's own; never compare
+  them head-to-head with single-purpose repos. Lives in a multi-plugin repo, so star counts are for the parent.
+  Community ports exist and have their own stars; they are not the upstream. No published pstack eval results were
+  found in the upstream README.
+claims_checked:
+- claim: pstack includes a blinded eval playbook for testing skill or prompt changes.
+  source_url: https://github.com/cursor/plugins/blob/main/pstack/README.md
+  status: confirmed
+  date: '2026-12-03'
+  note: Confirmed against the upstream README playbook table.
+- claim: Published benchmark results for pstack itself.
+  source_url: https://github.com/cursor/plugins/blob/main/pstack/README.md
+  status: unconfirmed
+  date: '2026-12-03'
+  note: No headline results were seen in the README. This is not a complete search of every playbook file.
+- claim: 'License: MIT per the GitHub API.'
+  source_url: https://github.com/cursor/plugins/tree/main/pstack
+  status: confirmed
+  date: '2026-12-03'
+  note: No LICENSE file at the cursor/plugins repo root (GitHub API license field empty, 2026-12-03). pstack/LICENSE
+    is MIT, Copyright (c) 2026 Lauren Tan, fetched 2026-12-03.
+reviewed_by: []
+sources:
+- https://github.com/cursor/plugins/tree/main/pstack
+- https://github.com/cursor/plugins
+- https://github.com/cursor/plugins/blob/HEAD/README.md
+- https://github.com/cursor/plugins/blob/main/pstack/README.md
+- https://github.com/cursor/plugins/tree/main/pstack/skills/poteto-mode/playbooks/eval.md
+- https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+- https://github.com/meabs/experiments/blob/main/2026-10-skills-impact/REPORT.md
+added: '2026-12-03'
+checked_on: '2026-12-03'

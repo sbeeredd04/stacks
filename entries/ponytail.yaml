@@ -1,0 +1,182 @@
+# Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
+schema_version: 1
+taxonomy_version: 1
+slug: ponytail
+name: Ponytail
+category: prompt-mode
+mode_axis: build-minimalism
+one_line: '''Lazy senior dev'' skill: smallest complete change, with review and audit commands; one core prompt
+  adapted to many agents'
+url: https://github.com/DietrichGebert/ponytail
+repo: https://github.com/DietrichGebert/ponytail
+author: Dietrich Gebert
+maintainer_handles:
+- DietrichGebert
+license: MIT
+layers:
+- review
+- build-loop
+shapes:
+- skills-pack
+- plugin
+hosts:
+- claude-code
+- codex
+- cursor
+- copilot
+hosts_note: 'Documented support (link per host, read 2026-12-03): claude-code: https://github.com/DietrichGebert/ponytail/blob/main/benchmarks/results/2026-10-07-agentic.md;
+  codex: https://github.com/DietrichGebert/ponytail#readme; cursor: https://github.com/DietrichGebert/ponytail#readme;
+  copilot: https://github.com/DietrichGebert/ponytail#readme'
+postures: []
+use_cases:
+- keep-changes-small
+- review-code
+primary_use_case: keep-changes-small
+repo_facts:
+  stars: {value: 204280, checked: 2026-12-03, scope: repo}
+  last_commit: {date: 2026-11-22, branch: main, checked: 2026-12-03, scope: default-branch}
+  archived: false
+disclosures: []
+evidence_tier: E1
+evidence_search:
+  date: '2026-12-03'
+  checked:
+  - https://github.com/DietrichGebert/ponytail
+  - https://github.com/DietrichGebert/ponytail/blob/main/benchmarks/results/2026-10-07-agentic.md
+  - https://github.com/DietrichGebert/ponytail/tree/main/benchmarks/agentic
+  - https://blog.jetbrains.com/ai/2026/07/ponytail-skill-claude-tested/
+evidence:
+- id: ev1
+  kind: project-eval-report
+  url: https://github.com/DietrichGebert/ponytail/blob/main/benchmarks/results/2026-10-07-agentic.md
+  date: '2026-10-07'
+  scopes:
+  - vs-no-stack-baseline
+  - cost-footprint
+  task_set: '39 tasks: 12 FastAPI+React feature tickets, 18 hidden-check tasks, 9 open-scope tasks'
+  n: 585
+  arms: Ponytail 5 vs Ponytail v4.13 vs no skill, 5 runs per task and arm
+  model_or_host: Opus 5.5 default effort, Claude Code CLI 2.1.288, headless, Bash disabled
+  method_url: https://github.com/DietrichGebert/ponytail/tree/main/benchmarks/agentic
+  caveats_published: true
+  caveats_url: https://github.com/DietrichGebert/ponytail/blob/main/benchmarks/results/2026-10-07-agentic.md
+  losses_published: true
+  independent: false
+  meets_bar: false
+  note: 'Read in full 2026-12-03. Ponytail 5 vs no skill: lines -53%, output tokens -45%, cost -26% [-36..-16],
+    time -41%; hidden checks 87/90 vs 86/90; test where logic needs one 98% vs 68%. Also published: injected bugs
+    caught where a test exists 69% vs 77% for no skill, and Ponytail 5 replies lost the blind judge to no skill
+    82:106 (p=0.09). Bash disabled by design.'
+- id: ev2
+  kind: third-party-measurement
+  url: https://blog.jetbrains.com/ai/2026/07/ponytail-skill-claude-tested/
+  date: '2026-07-28'
+  scopes:
+  - vs-no-stack-baseline
+  - cost-footprint
+  task_set: SkillsBench, 80 paired tasks, auto-graded 0-1
+  n: 80
+  arms: stock Claude Code vs ponytail v4.8.4 ruleset injected (close emulation of the plugin, 3 documented differences)
+  model_or_host: Claude Code 2.1.201 headless, claude-sonnet-5 medium, Harbor 0.18
+  method_url: https://blog.jetbrains.com/ai/2026/07/ponytail-skill-claude-tested/
+  caveats_published: true
+  finding: contradicts
+  independent: true
+  meets_bar: false
+  note: 'Advertised (v4 README): -54% code, -22% tokens, -20% cost, -27% time. Measured: -15.4% code (p=0.088),
+    -10.3% cost (p=0.004; bootstrap CI on the median just touches zero), -11% time; quality 6 better / 9 worse /
+    65 identical. Direction holds, magnitude is a quarter to a half of advertised. Ponytail 5 was not tested.'
+ledger:
+  L1:
+    cell: ◐
+    link: https://github.com/DietrichGebert/ponytail/blob/main/benchmarks/results/2026-10-07-agentic.md
+    note: 'Project (ev1): hidden checks 87/90 vs 86/90 no skill, cost -26%, n=5 runs x 39 tasks; JetBrains (ev2):
+      -10.3% cost, quality unchanged on v4.8.4. No reviewer has set meets_bar.'
+    source: project-published
+  L2:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L3:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L4:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L5:
+    cell: ◐
+    link: https://github.com/DietrichGebert/ponytail/blob/main/benchmarks/results/2026-10-07-agentic.md
+    note: 'Mean cost per session: no skill $0.200, Ponytail 5 $0.142 (list price, ev1).'
+    source: project-published
+  L6:
+    cell: ◐
+    link: https://github.com/DietrichGebert/ponytail/blob/main/INSTALL.md
+    note: README badge says 'works with 20 agents'; INSTALL.md gives per-agent steps for Claude Code, Codex and
+      others. A second-repo install was not independently verified.
+    source: project-published
+  L7:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L8:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+notable_feature: One prompt (skills/ponytail/SKILL.md) with levels lite/full/ultra; /ponytail-review and /ponytail-audit;
+  says it never cuts validation, error handling, security or accessibility. Every reply ends with what was skipped
+  or unchecked.
+known_limits: 'Benchmark is project-run, on one model (Opus 5.5) and the project''s own task set. Hooks need Node.js
+  on PATH per INSTALL.md. The Claude Code ''band'' needs Claude Code 2.1.290 or later and does not show in the VS
+  Code chat panel, cloud sessions or claude -p (README). Tier note: was E2 in the v0 seed; no reviewer yet, so E1.'
+claims_checked:
+- claim: 'Benchmarked in Claude Code, same agent with and without the skill: 39 tasks, Opus 5.5, 5 runs each.'
+  source_url: https://github.com/DietrichGebert/ponytail#numbers
+  status: confirmed
+  date: '2026-12-03'
+  note: README text read 2026-12-03 (that the README states this). The results file exists (HTTP 200) but was not
+    read in full; numbers not reproduced.
+- claim: 98% of risky logic ships with a test with the skill vs 68% without.
+  source_url: https://github.com/DietrichGebert/ponytail#numbers
+  status: unconfirmed
+  date: '2026-12-03'
+  note: Stated in the README (confirmed as a statement); not checked against the results file.
+- claim: 'License: MIT per the GitHub API.'
+  source_url: https://github.com/DietrichGebert/ponytail
+  status: confirmed
+  date: '2026-12-03'
+  note: README badge and skills/ponytail/SKILL.md frontmatter say MIT; GitHub API license field MIT, 2026-12-03.
+- claim: 'Ponytail v4 README: about 54% less code, 22% fewer tokens, 20% lower cost and 27% less time than no skill.'
+  source_url: https://blog.jetbrains.com/ai/2026/07/ponytail-skill-claude-tested/
+  status: contradicted
+  date: '2026-12-03'
+  note: JetBrains (re-read 2026-12-03) measured -15.4% code, -10.3% cost, -11% time on 80 SkillsBench tasks with
+    v4.8.4. Savings are real but smaller. The current v5 README claims (-53% code, -26% cost) were not tested by
+    JetBrains.
+- claim: 'Ponytail 5 headline: -53% code, -41% time, -26% cost, -45% tokens; 98% vs 68% of risky logic ships with
+    a test.'
+  source_url: https://github.com/DietrichGebert/ponytail/blob/main/benchmarks/results/2026-10-07-agentic.md
+  status: confirmed
+  date: '2026-12-03'
+  note: Numbers match the results file, read in full 2026-12-03. Not reproduced in entry research.
+reviewed_by: []
+sources:
+- https://github.com/DietrichGebert/ponytail
+- https://github.com/DietrichGebert/ponytail/blob/main/README.md
+- https://github.com/DietrichGebert/ponytail/blob/main/INSTALL.md
+- https://github.com/DietrichGebert/ponytail/blob/main/benchmarks/results/2026-10-07-agentic.md
+- https://github.com/DietrichGebert/ponytail/blob/HEAD/skills/ponytail/SKILL.md
+- https://github.com/DietrichGebert/ponytail/blob/main/docs/agent-portability.md
+- https://github.com/DietrichGebert/ponytail/tree/main/benchmarks/agentic
+- https://blog.jetbrains.com/ai/2026/07/ponytail-skill-claude-tested/
+- https://github.com/DietrichGebert/ponytail#readme
+added: '2026-12-03'
+checked_on: '2026-12-03'
+contested:
+  claim: Ponytail v4's headline claim of about 54% less code, 22% fewer tokens, 20% lower cost and 27% less time
+    than the same agent without the skill.
+  sources:
+  - url: https://blog.jetbrains.com/ai/2026/07/ponytail-skill-claude-tested/
+    evidence_id: ev2
+    note: 'JetBrains, 80 paired SkillsBench tasks on v4.8.4: -15.4% code, -10.3% cost, -11% time; quality unchanged.'

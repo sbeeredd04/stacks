@@ -1,0 +1,223 @@
+# Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
+schema_version: 1
+taxonomy_version: 1
+slug: caveman
+name: Caveman
+category: prompt-mode
+category_note: Skill plus a separate local proxy; README also promotes a desktop app. Primary mode axis is output-terseness.
+mode_axis: output-terseness
+one_line: Output-brevity skill plus a local proxy that shrinks tool output the agent reads; install works across
+  30+ agents per its README
+url: https://github.com/JuliusBrussee/caveman
+repo: https://github.com/JuliusBrussee/caveman
+author: Julius Brussee
+maintainer_handles:
+- JuliusBrussee
+license: Apache-2.0
+layers:
+- cross-cutting
+shapes:
+- skills-pack
+- plugin
+- cli
+hosts:
+- claude-code
+- codex
+- cursor
+- copilot
+hosts_note: 'Documented support (link per host, read 2026-12-03): claude-code: https://github.com/JuliusBrussee/caveman/blob/main/INSTALL.md;
+  codex: https://github.com/JuliusBrussee/caveman/blob/main/INSTALL.md#codex; cursor: https://github.com/JuliusBrussee/caveman/blob/main/INSTALL.md#cursor;
+  copilot: https://github.com/JuliusBrussee/caveman/blob/main/INSTALL.md#github-copilot-cli'
+postures: []
+use_cases:
+- cut-token-cost
+primary_use_case: cut-token-cost
+repo_facts:
+  stars: {value: 124710, checked: 2026-12-03, scope: repo}
+  last_commit: {date: 2026-11-30, branch: main, checked: 2026-12-03, scope: default-branch}
+  archived: false
+disclosures: []
+evidence_tier: E1
+evidence_search:
+  date: '2026-12-03'
+  checked:
+  - https://github.com/JuliusBrussee/caveman
+  - https://github.com/JuliusBrussee/caveman/blob/main/benchmarks/trim2-bench/results/claude-REPORT.md
+  - https://github.com/JuliusBrussee/caveman/blob/main/benchmarks/trim2-bench/README.md
+  - https://blog.jetbrains.com/ai/2026/07/speak-to-ai-agents-like-cavemen-tosave-tokens/
+  - https://www.maxtaylor.me/articles/i-benchmarked-caveman-against-two-words
+  - https://github.com/max-taylor/cc-compression-bench
+evidence:
+- id: ev1
+  kind: project-eval-report
+  url: https://github.com/JuliusBrussee/caveman/blob/main/benchmarks/trim2-bench/results/claude-REPORT.md
+  date: '2026-11-30'
+  scopes:
+  - cost-footprint
+  task_set: 32 coding and ops tasks incl. a fail-closed control
+  n: 32
+  arms: direct (no compression) vs Caveman trim-2 proxy, 1 trial per task
+  model_or_host: claude-sonnet-5-5, wrapped Claude Code, build e3c0b656
+  method_url: https://github.com/JuliusBrussee/caveman/blob/main/benchmarks/trim2-bench/README.md
+  caveats_published: true
+  caveats_url: https://github.com/JuliusBrussee/caveman/blob/main/docs/HONEST-NUMBERS.md
+  losses_published: true
+  independent: false
+  meets_bar: false
+  note: 'Report read in full 2026-12-03: 32/32 exact quality both arms; input tokens 2,447,108 -> 2,047,020 (-16.3%,
+    95% CI 5.1-26.6%); cost $1.6615 -> $0.9482 (42.9%). Losing rows kept (legal -80%, finance -85% tokens; fail-closed
+    -2.5% cost). Measures the read-less proxy, not the voice skill. Trials=1. Not reproduced in entry research (needs paid
+    API runs).'
+- id: ev2
+  kind: third-party-measurement
+  url: https://blog.jetbrains.com/ai/2026/07/speak-to-ai-agents-like-cavemen-tosave-tokens/
+  date: '2026-07-16'
+  scopes:
+  - output-size
+  - vs-no-stack-baseline
+  task_set: SkillsBench 86 of 87 tasks, auto-graded 0-1
+  n: 82
+  arms: stock Claude Code vs Caveman forced on
+  model_or_host: Claude Code 2.1.200 headless, claude-sonnet-5 low effort, Harbor 0.17
+  method_url: https://blog.jetbrains.com/ai/2026/07/speak-to-ai-agents-like-cavemen-tosave-tokens/
+  caveats_published: true
+  finding: contradicts
+  independent: true
+  meets_bar: false
+  note: Advertised 65% output saving vs measured -8.5% (592k -> 542k output tokens over 82 paired tasks); quality
+    no detectable difference (p=0.82). Page shows no date; 2026-07-16 is the date of the earliest dated coverage
+    found (TechTimes) and JetBrains' July 20 rtk post calls this Part 1.
+- id: ev3
+  kind: third-party-measurement
+  url: https://www.maxtaylor.me/articles/i-benchmarked-caveman-against-two-words
+  date: '2026-04-29'
+  scopes:
+  - output-size
+  task_set: 24 prompts in 6 categories with per-prompt rubrics
+  n: 24
+  arms: baseline, 'be brief.', caveman lite/full/ultra
+  model_or_host: claude -p on claude-opus-4-7, judged by claude-sonnet-4-6
+  method_url: https://github.com/max-taylor/cc-compression-bench
+  caveats_published: true
+  finding: mixed
+  independent: true
+  meets_bar: false
+  note: Mean tokens 636 / 419 / 401 / 404 / 449; quality within 1.5% for all arms. 'be brief.' matched caveman on
+    tokens and quality. Single-shot; long-session persistence not tested.
+ledger:
+  L1:
+    cell: ◐
+    link: https://blog.jetbrains.com/ai/2026/07/speak-to-ai-agents-like-cavemen-tosave-tokens/
+    note: 'No reviewer-checked vs-baseline item. JetBrains (ev2): -8.5% output tokens, no quality change (p=0.82).
+      Project''s 32-task proxy report (ev1) is cost-footprint scope.'
+    source: third-party-published
+  L2:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L3:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L4:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L5:
+    cell: ◐
+    link: https://github.com/JuliusBrussee/caveman/blob/main/benchmarks/trim2-bench/results/claude-REPORT.md
+    note: 'Project report (ev1): 42.9% lower session cost, -16.3% input tokens, n=1 per task, proxy only. README:
+      rules add about 1,160 input tokens.'
+    source: project-published
+  L6:
+    cell: ◐
+    link: https://github.com/JuliusBrussee/caveman/blob/HEAD/INSTALL.md
+    note: README and caveman.so list 30+ supported agents and install commands (npx skills add JuliusBrussee/caveman
+      -g; Claude Code plugin marketplace). A second-repo install was not independently verified.
+    source: project-published
+  L7:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L8:
+    cell: ◐
+    link: https://github.com/JuliusBrussee/caveman#readme
+    note: README says 'Nothing rounded up. Red rows stay red.' and links a page of cases where Caveman loses; its
+      own tables include a -2.5% cost row. No record of removing features was checked.
+    source: project-published
+notable_feature: Voice skill (/caveman, /ultracave) cuts reply length; a separate proxy folds logs and tool output
+  before the model reads them. Docs say the two are independent installs touching output and input respectively.
+known_limits: 'Per the project''s own docs: the skill reduces output tokens only, not input or context; against
+  a plain ''Answer concisely.'' baseline the gain is small (3% median, n=10); the instructions add about 1,160 input
+  tokens; no gain under per-request billing. The 42.9% result is n=1 per task on one model and is a controlled benchmark,
+  not production billing. Several headline figures in the README come from the project''s own runs. Tier note: was
+  E2 in the v0 seed; no reviewer yet, so E1.'
+claims_checked:
+- claim: '32-task paired benchmark: 32/32 passed on both arms, cost $1.6615 vs $0.9482 (42.9% saved), input tokens
+    -16.3%.'
+  source_url: https://github.com/JuliusBrussee/caveman/blob/HEAD/benchmarks/trim2-bench/results/claude-REPORT.md
+  status: confirmed
+  date: '2026-12-03'
+  note: Report file fetched and the summary table read 2026-12-03. Numbers were not reproduced by us.
+- claim: Skill reduces output tokens only, not input/context tokens.
+  source_url: https://caveman.so/skill
+  status: confirmed
+  date: '2026-12-03'
+  note: Stated on the project's own site. Search-result excerpt read 2026-12-03.
+- claim: 'License: Apache-2.0 per the GitHub API.'
+  source_url: https://github.com/JuliusBrussee/caveman
+  status: confirmed
+  date: '2026-12-03'
+  note: GitHub API license field Apache-2.0, 2026-12-03. README license section says Apache-2.0 for the whole repo.
+- claim: 'Caveman''s earlier headline: about 65% fewer output tokens on every reply.'
+  source_url: https://blog.jetbrains.com/ai/2026/07/speak-to-ai-agents-like-cavemen-tosave-tokens/
+  status: contradicted
+  date: '2026-12-03'
+  note: JetBrains measured -8.5% on agentic SkillsBench tasks with the skill forced on (re-read 2026-12-03). The
+    current README no longer states 65%; docs/HONEST-NUMBERS.md says earlier stats releases applied a fixed 65%
+    ratio without a reviewed result and lists the JetBrains run.
+- claim: 'README: ''Cited by Adobe Research'' and ''1.4 to 2.4x cheaper with caveman-style output''.'
+  source_url: https://arxiv.org/abs/2606.24083
+  status: confirmed
+  date: '2026-12-03'
+  note: arXiv 2606.24083 (Adeyemi independent; Rossi and Dernoncourt, Adobe Research) reports 1.4-2.4x lower cost
+    from OUTPUT compression per API model and says input compression raises net cost. It evaluates the caveman style
+    generally across 8 models, not the caveman skill; it cites Brussee 2026.
+- claim: 'README: ''Remade for Elasticsearch on Elasticsearch Labs'', 63.6% fewer response tokens.'
+  source_url: https://www.elastic.co/search-labs/blog/elastic-caveman-ai-token-reduction
+  status: confirmed
+  date: '2026-12-03'
+  note: 'Elastic post (2026-04-29) measures elastic-caveman, a separate Elastic skill, on 8 MCP scenarios: 1,284
+    -> 467 tokens (63.6%). Its own live Claude test showed 1.8k -> 1.6k output tokens ($0.12 -> $0.11). Not a test
+    of caveman itself.'
+- claim: 32-task report read in full; numbers match README.
+  source_url: https://github.com/JuliusBrussee/caveman/blob/main/benchmarks/trim2-bench/results/claude-REPORT.md
+  status: confirmed
+  date: '2026-12-03'
+  note: Report generated 2026-11-30; trials=1; all losing rows included.
+reviewed_by: []
+sources:
+- https://github.com/JuliusBrussee/caveman
+- https://github.com/JuliusBrussee/caveman/blob/HEAD/README.md
+- https://github.com/JuliusBrussee/caveman/blob/HEAD/benchmarks/trim2-bench/results/claude-REPORT.md
+- https://caveman.so/skill
+- https://caveman.so/guides/coding-agent-setup
+- https://docs.caveman.so/caveman
+- https://github.com/JuliusBrussee/caveman/blob/main/benchmarks/trim2-bench/results/claude-REPORT.md
+- https://github.com/JuliusBrussee/caveman/blob/main/benchmarks/trim2-bench/README.md
+- https://blog.jetbrains.com/ai/2026/07/speak-to-ai-agents-like-cavemen-tosave-tokens/
+- https://www.maxtaylor.me/articles/i-benchmarked-caveman-against-two-words
+- https://github.com/max-taylor/cc-compression-bench
+- https://github.com/JuliusBrussee/caveman/blob/main/INSTALL.md
+- https://github.com/JuliusBrussee/caveman/blob/main/INSTALL.md#codex
+- https://github.com/JuliusBrussee/caveman/blob/main/INSTALL.md#cursor
+- https://github.com/JuliusBrussee/caveman/blob/main/INSTALL.md#github-copilot-cli
+added: '2026-12-03'
+checked_on: '2026-12-03'
+contested:
+  claim: Caveman's former headline claim of about 65% fewer output tokens per reply (not stated in the README as
+    of 2026-12-03).
+  sources:
+  - url: https://blog.jetbrains.com/ai/2026/07/speak-to-ai-agents-like-cavemen-tosave-tokens/
+    evidence_id: ev2
+    note: 'JetBrains, SkillsBench paired A/B: -8.5% output tokens with the skill forced on; quality unchanged.'

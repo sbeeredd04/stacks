@@ -1,0 +1,78 @@
+# Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
+schema_version: 1
+taxonomy_version: 1
+slug: hallmark
+name: hallmark
+category: skill
+one_line: Design skill for Claude Code, Cursor and Codex aimed at avoiding generic AI-looking UI
+url: https://github.com/Nutlope/hallmark
+repo: https://github.com/Nutlope/hallmark
+author: Nutlope
+maintainer_handles: []
+license: MIT
+layers:
+- build-loop
+shapes:
+- skills-pack
+hosts:
+- claude-code
+- cursor
+- codex
+postures: []
+use_cases:
+- build-feature
+primary_use_case: build-feature
+repo_facts:
+  stars: {value: 66181, checked: 2026-12-03, scope: repo}
+  last_commit: {date: 2026-11-11, branch: main, checked: 2026-12-03, scope: default-branch}
+  archived: false
+disclosures: []
+evidence_tier: E0
+evidence_search:
+  date: '2026-12-03'
+  checked:
+  - https://github.com/Nutlope/hallmark
+  - https://github.com/Nutlope/hallmark/blob/HEAD/README.md
+  note: README read for description and grepped for benchmark/eval sections; no web search for this entry.
+evidence: []
+ledger:
+  L1:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L2:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L3:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L4:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L5:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L6:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L7:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L8:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+claims_checked: []
+reviewed_by: []
+sources:
+- https://github.com/Nutlope/hallmark
+- https://github.com/Nutlope/hallmark/blob/HEAD/README.md
+added: '2026-12-03'
+checked_on: '2026-12-03'
+hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/Nutlope/hallmark#readme'

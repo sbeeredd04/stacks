@@ -1,0 +1,120 @@
+# Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
+schema_version: 1
+taxonomy_version: 1
+slug: compound-engineering
+name: Compound Engineering
+category: stack
+one_line: 38-skill plugin built around brainstorm, plan, build, review, and capturing what you learned
+url: https://github.com/EveryInc/compound-engineering-plugin
+repo: https://github.com/EveryInc/compound-engineering-plugin
+author: Every
+maintainer_handles: []
+license: MIT
+layers:
+- build-loop
+- memory
+shapes:
+- plugin
+hosts:
+- claude-code
+- cursor
+- codex
+- copilot
+- opencode
+- other-host
+hosts_note: 'Documented support (link per host, read 2026-12-03): claude-code: https://github.com/EveryInc/compound-engineering-plugin#claude-code;
+  cursor: https://github.com/EveryInc/compound-engineering-plugin#cursor; codex: https://github.com/EveryInc/compound-engineering-plugin#codex-cli;
+  copilot: https://github.com/EveryInc/compound-engineering-plugin#github-copilot; opencode: https://github.com/EveryInc/compound-engineering-plugin#opencode;
+  other-host = Kimi Code CLI, Cline, Grok Build CLI, Devin CLI, Factory Droid, Qwen Code, Pi, oh-my-pi, Antigravity
+  (README ''More Install Options''; README says 14 hosts)'
+postures: []
+use_cases:
+- build-feature
+- carry-memory
+primary_use_case: build-feature
+repo_facts:
+  stars: {value: 26330, checked: 2026-12-03, scope: repo}
+  last_commit: {date: 2026-12-03, branch: main, checked: 2026-12-03, scope: default-branch}
+  archived: false
+disclosures: []
+evidence_tier: E1
+evidence_search:
+  date: '2026-12-03'
+  checked:
+  - https://github.com/EveryInc/compound-engineering-plugin
+  - https://surgehq.ai/blog/benchmarking-coding-agent-harnesses
+  note: Searched README, HN (https://news.ycombinator.com/item?id=46237139), web. No project-published eval found.
+evidence:
+- id: ev1
+  kind: third-party-measurement
+  url: https://surgehq.ai/blog/benchmarking-coding-agent-harnesses
+  date: '2026-11-03'
+  scopes:
+  - vs-no-stack-baseline
+  - cost-footprint
+  task_set: 100 tasks from Surge's sudo L7 benchmark (expert rubrics, real codebases)
+  n: 100
+  arms: vanilla Claude Code vs Superpowers, Compound Engineering, built-in /goal + /code-review, and vanilla at
+    xhigh effort
+  model_or_host: Opus 5.5 in Claude Code, medium effort for harness arms
+  method_url: https://surgehq.ai/blog/benchmarking-coding-agent-harnesses
+  caveats_published: true
+  caveats_url: https://surgehq.ai/blog/benchmarking-coding-agent-harnesses
+  finding: null-result
+  independent: true
+  meets_bar: false
+  note: Compound Engineering cost 8x vanilla 'without a statistically clear improvement'; anecdote of 17 spawned
+    agents missing the core business requirement. Page shows two dates (November 3 and November 11, 2026); the earlier
+    is used. Entry research has not checked C1-C7.
+ledger:
+  L1:
+    cell: ◐
+    link: https://surgehq.ai/blog/benchmarking-coding-agent-harnesses
+    note: 'Third-party: Surge found no statistically clear improvement vs vanilla Claude Code (ev1). Not reviewer-checked.'
+    source: third-party-published
+  L2:
+    cell: '?'
+    link: null
+    note: README read for description only; not searched for evals.
+  L3:
+    cell: '?'
+    link: null
+    note: README read for description only; not searched for evals.
+  L4:
+    cell: '?'
+    link: null
+    note: README read for description only; not searched for evals.
+  L5:
+    cell: ◐
+    link: https://surgehq.ai/blog/benchmarking-coding-agent-harnesses
+    note: 'Third-party cost: about 8x vanilla (Surge).'
+    source: third-party-published
+  L6:
+    cell: '?'
+    link: https://github.com/EveryInc/compound-engineering-plugin
+    note: README describes multi-host install (14 hosts, per a 2026-12-03 research pass). A second-repo install
+      was not independently verified here.
+  L7:
+    cell: '?'
+    link: null
+    note: README read for description only; not searched for evals.
+  L8:
+    cell: '?'
+    link: null
+    note: The 'compound' step writes lessons for the next change. Whether unsuccessful rules are deleted was not
+      checked.
+notable_feature: The compound step writes down lessons for the next change.
+known_limits: Published measurements were not checked beyond the README description.
+claims_checked: []
+reviewed_by: []
+sources:
+- https://github.com/EveryInc/compound-engineering-plugin
+- https://github.com/EveryInc/compound-engineering-plugin/blob/HEAD/README.md
+- https://surgehq.ai/blog/benchmarking-coding-agent-harnesses
+- https://github.com/EveryInc/compound-engineering-plugin#claude-code
+- https://github.com/EveryInc/compound-engineering-plugin#cursor
+- https://github.com/EveryInc/compound-engineering-plugin#codex-cli
+- https://github.com/EveryInc/compound-engineering-plugin#github-copilot
+- https://github.com/EveryInc/compound-engineering-plugin#opencode
+added: '2026-12-03'
+checked_on: '2026-12-03'

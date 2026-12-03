@@ -1,2 +1,5 @@
 # Tickets whose frozen examples describe a replaced design. Their run record is done, not closed, so list them here.
 entry-schema-validation
+
+# The 3-seed count was replaced by import-hunter-phase1 (50 entries).
+adopt-locked-v1/accept-seed-entries

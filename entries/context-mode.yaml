@@ -1,0 +1,90 @@
+# Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
+schema_version: 1
+taxonomy_version: 1
+slug: context-mode
+name: context-mode
+category: mcp-server
+one_line: Local plugin that keeps tool output out of the context window via a sandbox and SQLite FTS5 search
+url: https://github.com/mksglu/context-mode
+repo: https://github.com/mksglu/context-mode
+author: mksglu
+maintainer_handles: []
+license: NOASSERTION
+layers:
+- cross-cutting
+- memory
+shapes:
+- plugin
+- mcp-server
+hosts:
+- claude-code
+postures: []
+use_cases:
+- cut-token-cost
+primary_use_case: cut-token-cost
+repo_facts:
+  stars: {value: 34724, checked: 2026-12-03, scope: repo}
+  last_commit: {date: 2026-12-03, branch: main, checked: 2026-12-03, scope: default-branch}
+  archived: false
+disclosures: []
+evidence_tier: E1
+evidence_search:
+  date: '2026-12-03'
+  checked:
+  - https://github.com/mksglu/context-mode
+  - https://github.com/mksglu/context-mode/blob/HEAD/README.md
+  - https://github.com/mksglu/context-mode#benchmarks
+  note: README read for description and grepped for benchmark/eval sections; no web search for this entry.
+evidence:
+- id: ev1
+  kind: project-eval-report
+  url: https://github.com/mksglu/context-mode#benchmarks
+  date: '2026-12-03'
+  scopes:
+  - cost-footprint
+  independent: false
+  meets_bar: false
+  note: 'README Benchmarks: byte reductions, median of 5 runs per row, ctx_bytes vs raw_bytes. Date unknown; check
+    date used. From the README only; method not reviewed against C1-C7.'
+ledger:
+  L1:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L2:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L3:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L4:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L5:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L6:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L7:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L8:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+claims_checked: []
+reviewed_by: []
+sources:
+- https://github.com/mksglu/context-mode
+- https://github.com/mksglu/context-mode/blob/HEAD/README.md
+- https://github.com/mksglu/context-mode#benchmarks
+added: '2026-12-03'
+checked_on: '2026-12-03'
+hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/mksglu/context-mode#readme'

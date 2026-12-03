@@ -1,0 +1,121 @@
+# Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
+schema_version: 1
+taxonomy_version: 1
+slug: anthropic-official-plugins
+name: Anthropic official plugins
+category: plugin
+one_line: Anthropic-managed plugin directory, including first-party plugins such as feature-dev, code-review, and
+  ralph-loop
+url: https://github.com/anthropics/claude-plugins-official
+repo: https://github.com/anthropics/claude-plugins-official
+author: Anthropic
+maintainer_handles: []
+license: Apache-2.0
+layers:
+- review
+- build-loop
+shapes:
+- plugin
+hosts:
+- claude-code
+postures: []
+use_cases:
+- find-and-install
+- review-code
+primary_use_case: find-and-install
+repo_facts:
+  stars: {value: 49080, checked: 2026-12-03, scope: repo}
+  last_commit: {date: 2026-12-02, branch: main, checked: 2026-12-03, scope: default-branch}
+  archived: false
+disclosures: []
+evidence_tier: E1
+evidence_search:
+  date: '2026-12-03'
+  checked:
+  - https://github.com/anthropics/claude-plugins-official
+  - https://surgehq.ai/blog/benchmarking-coding-agent-harnesses
+  note: Searched README and plugins listing, web. No Anthropic-published eval of the directory found.
+evidence:
+- id: ev1
+  kind: third-party-measurement
+  url: https://surgehq.ai/blog/benchmarking-coding-agent-harnesses
+  date: '2026-11-03'
+  scopes:
+  - vs-no-stack-baseline
+  - cost-footprint
+  task_set: 100 tasks from Surge's sudo L7 benchmark (expert rubrics, real codebases)
+  n: 100
+  arms: vanilla Claude Code vs Superpowers, Compound Engineering, built-in /goal + /code-review, and vanilla at
+    xhigh effort
+  model_or_host: Opus 5.5 in Claude Code, medium effort for harness arms
+  method_url: https://surgehq.ai/blog/benchmarking-coding-agent-harnesses
+  caveats_published: true
+  caveats_url: https://surgehq.ai/blog/benchmarking-coding-agent-harnesses
+  finding: supports
+  independent: true
+  meets_bar: false
+  note: 'Built-in /goal followed by /code-review: +3.3 points at 1.8x cost vs vanilla (code-review is an official
+    plugin; /goal not checked as plugin vs built-in). Page shows two dates (November 3 and November 11, 2026); the
+    earlier is used. Entry research has not checked C1-C7.'
+ledger:
+  L1:
+    cell: ◐
+    link: https://surgehq.ai/blog/benchmarking-coding-agent-harnesses
+    note: 'Third-party: /goal + /code-review +3.3 points at 1.8x cost (Surge). Covers one combination only, not
+      the directory.'
+    source: third-party-published
+  L2:
+    cell: '?'
+    link: null
+    note: Not checked for official-plugin measurements.
+  L3:
+    cell: '?'
+    link: null
+    note: Not checked for official-plugin measurements.
+  L4:
+    cell: '?'
+    link: https://code.claude.com/docs/en/routines
+    note: Scheduled tasks exist as a Claude Code feature. This is a platform capability, not a measured result for
+      these plugins.
+  L5:
+    cell: '?'
+    link: null
+    note: Not checked for official-plugin measurements.
+  L6:
+    cell: '?'
+    link: https://github.com/anthropics/claude-plugins-official
+    note: First-party install path. Not independently re-verified here.
+  L7:
+    cell: '?'
+    link: https://code.claude.com/docs/en/routines
+    note: Scheduled tasks and GitHub-event cloud tasks are documented as a Claude Code research preview. Not recorded
+      as a measured plugin result.
+  L8:
+    cell: '?'
+    link: null
+    note: Not checked for official-plugin measurements.
+notable_feature: First-party plugins. The README says third-party submissions moved to claude.ai/directory/manage.
+  This entry is the source of the now-built-in tag for features that used to live only in community stacks.
+known_limits: A directory of official plugins is not itself a workflow methodology. Ledger cells for this entry
+  are mostly unchecked. Individual plugin evals were not reviewed.
+claims_checked:
+- claim: The official directory includes feature-dev, code-review, pr-review-toolkit, ralph-loop, hookify, and code-simplifier.
+  source_url: https://github.com/anthropics/claude-plugins-official
+  status: confirmed
+  date: '2026-12-03'
+  note: Confirmed against the plugins/ listing in a 2026-12-03 research pass of this repo.
+- claim: 'License: Apache-2.0 per the GitHub API.'
+  source_url: https://github.com/anthropics/claude-plugins-official
+  status: confirmed
+  date: '2026-12-03'
+  note: Repo license is Apache-2.0 (GitHub API, 2026-12-03). The README says to see each linked plugin for its own
+    LICENSE.
+reviewed_by: []
+sources:
+- https://github.com/anthropics/claude-plugins-official
+- https://github.com/anthropics/claude-plugins-official/blob/HEAD/README.md
+- https://code.claude.com/docs/en/plugin-evals
+- https://code.claude.com/docs/en/routines
+- https://surgehq.ai/blog/benchmarking-coding-agent-harnesses
+added: '2026-12-03'
+checked_on: '2026-12-03'

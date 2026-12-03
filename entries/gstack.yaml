@@ -1,95 +1,184 @@
-# SEED entry, drafted 2026-12-03 by one person from the project's public README and docs.
-# Nobody has reviewed it yet, so it carries no reviewed_by item and the README marks it as a seed.
+# Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
 schema_version: 1
 taxonomy_version: 1
 slug: gstack
 name: gstack
 category: stack
-one_line: Role-based skills for review, QA and shipping, plus a destructive-command guard, for Claude Code and Codex.
+one_line: Role-based software factory of review, QA, ship, and retro skills, plus a destructive-command guard
 url: https://github.com/garrytan/gstack
 repo: https://github.com/garrytan/gstack
 path: null
 author: Garry Tan
+maintainer_handles:
+- garrytan
 license: MIT
-layers: [build-loop, review, ship]
-shapes: [skills-pack, plugin]
-hosts: [claude-code, codex]
-postures: [evidence-gated]
-use_cases: [review-code, enforce-guardrails, ship-changes]
+layers:
+- build-loop
+- review
+- ship
+shapes:
+- skills-pack
+hosts:
+- claude-code
+- codex
+hosts_note: 'Documented support (link per host, read 2026-12-03): claude-code: https://github.com/garrytan/gstack#readme;
+  codex: https://github.com/garrytan/gstack#readme'
+postures:
+- evidence-gated
+use_cases:
+- review-code
+- ship-changes
+- enforce-guardrails
 primary_use_case: review-code
 repo_facts:
-  stars: {value: 143382, checked: 2026-12-03, scope: repo}
+  stars: {value: 143384, checked: 2026-12-03, scope: repo}
   last_commit: {date: 2026-12-03, branch: main, checked: 2026-12-03, scope: default-branch}
   archived: false
+related:
+- role: eval-repo
+  url: https://github.com/garrytan/gstack-evals
+  note: 6 stars (2026-12-03); last commit 2026-12-03 PT; Public eval repo, including losses
 disclosures: []
 evidence_tier: E1
 evidence_search:
-  date: 2026-12-03
+  date: '2026-12-03'
   checked:
-    - https://github.com/garrytan/gstack
-    - https://github.com/garrytan/gstack-evals
-    - https://github.com/garrytan/gstack/blob/main/docs/cut-skills.md
-  note: Read the README Measured section and the linked result pages. Tier is E1 only because no reviewer has signed the E2 check yet; see ev1.
-evidence:
-  - id: ev1
-    kind: project-eval-report
-    url: https://github.com/garrytan/gstack/blob/main/docs/evals/ship-panel-plain-reads-results.md
-    date: 2026-11-23
-    scopes: [component-vs-alternative, cost-footprint]
-    task_set: 30 real gstack pull requests with planted bugs, 3 trials each
-    n: 90
-    arms: /gstack-ship review panel vs one plain review prompt, per arm 90 runs
-    model_or_host: Claude Opus 5.5 (a second model, GPT-6.2 Sol, was also run)
-    method_url: https://github.com/garrytan/gstack/blob/main/docs/evals/ship-panel-plain-reads-prereg.md
-    caveats_published: true
-    caveats_url: https://github.com/garrytan/gstack
-    losses_published: true
-    independent: false
-    meets_bar: false
-    note: >-
-      Published numbers: 78.9% (71 of 90) vs 42.2% (38 of 90) planted bugs caught on Claude Opus 5.5,
-      at $1.60 vs $0.66 per run (about 2.4x). It reads as meeting C1-C7, but a reviewer has not
-      confirmed it, so meets_bar stays false. The README says the preregistered primary test was not
-      met and the GPT-6.2 Sol interval crossed zero.
-  - id: ev2
-    kind: eval-repo
-    url: https://github.com/garrytan/gstack-evals
-    date: 2026-12-03
-    scopes: [component-behavior]
-    caveats_published: true
-    losses_published: true
-    independent: false
-    meets_bar: false
-    note: Public repo with eval plans and results, including the destructive-guard replay (930 of 948 destructive commands caught, 98.1%) and removal evidence.
-ledger:
-  L1: {cell: "◐", link: https://github.com/garrytan/gstack/blob/main/docs/evals/ship-panel-plain-reads-results.md, source: project-published, evidence_ids: [ev1], note: "The measurement compares the review panel with one plain review, not the whole stack with no stack, so it is not a vs-no-stack lift. Published: 78.9% vs 42.2% planted bugs caught, $1.60 vs $0.66 per run."}
-  L2: {cell: "◐", link: https://github.com/garrytan/gstack/blob/main/docs/evals/ship-panel-plain-reads-results.md, source: project-published, evidence_ids: [ev1], note: "Catch rate of the review panel is published, but the README's review flow can also fix issues, so the step is not shown to be unable to edit the work."}
-  L3: {cell: "◐", link: https://github.com/garrytan/gstack-evals/blob/main/wiki/board/2026-11-21-geva-560-destructive-guard-before-after/README.md, source: project-published, note: "Destructive-command guard with a published replay: 930 of 948 destructive commands caught (98.1%) in 254,322 commands; the README notes confirmation prompts become warnings in headless runs."}
-  L4: {cell: "?", link: null, note: "Not checked as an unattended run with a stop rule and a cost cap."}
-  L5: {cell: "◐", link: https://github.com/garrytan/gstack/blob/main/docs/context-bill.md, source: project-published, evidence_ids: [ev1], note: "README reports about 2,185 tokens of passive frontmatter for the Core-10 skills with a CI-checked table; the panel study reports about 2.4x the cost of one plain read."}
-  L6: {cell: "?", link: https://github.com/garrytan/gstack/blob/main/docs/install.md, note: "Install docs and a hosts page exist. A second-repo install was not verified here."}
-  L7: {cell: "?", link: https://github.com/garrytan/gstack/blob/main/docs/pr-receipt.md, note: "An opt-in PR receipt footer is documented. Whether runs start from a schedule, GitHub event or CI failure was not checked."}
-  L8: {cell: "●", link: https://github.com/garrytan/gstack/blob/main/docs/cut-skills.md, source: project-published, note: "Public cut list of skills removed after evals: /cso (2026-11-25) and /investigate (2026-11-07), each with the test, the numbers and the limits."}
-claims_checked:
-  - claim: The /gstack-ship review panel caught 78.9% of planted bugs vs 42.2% for one plain read on Claude Opus 5.5 (n=90 per arm), at about 2.4x the cost.
-    source_url: https://github.com/garrytan/gstack
-    status: confirmed
-    date: 2026-12-03
-    note: Read in the README Measured section on 2026-12-03. A planted-bug review comparison, not a general coding baseline.
-  - claim: The guard caught 98.1% of destructive commands in a 254,322-command replay.
-    source_url: https://github.com/garrytan/gstack
-    status: confirmed
-    date: 2026-12-03
-    note: Read in the README on 2026-12-03 with its caveats.
-  - claim: gstack deletes skills that lose evals.
-    source_url: https://github.com/garrytan/gstack/blob/main/docs/cut-skills.md
-    status: confirmed
-    date: 2026-12-03
-    note: The cut list names /cso and /investigate with removal dates.
-sources:
   - https://github.com/garrytan/gstack
+  - https://github.com/garrytan/gstack/blob/main/docs/evals/ship-panel-plain-reads-results.md
+  - https://github.com/garrytan/gstack-evals/blob/main/wiki/board/2026-11-21-geva-560-destructive-guard-before-after/README.md
   - https://github.com/garrytan/gstack-evals
-  - https://github.com/garrytan/gstack/blob/main/docs/cut-skills.md
-added: 2026-12-03
+evidence:
+- id: ev1
+  kind: project-eval-report
+  url: https://github.com/garrytan/gstack/blob/main/docs/evals/ship-panel-plain-reads-results.md
+  date: '2026-11-23'
+  scopes:
+  - component-vs-alternative
+  - cost-footprint
+  task_set: Planted bugs from gstack PRs
+  n: 90
+  arms: /gstack-ship review panel vs one plain read
+  model_or_host: Claude Opus 5.5
+  method_url: https://github.com/garrytan/gstack/blob/main/docs/evals/ship-panel-plain-reads-results.md
+  caveats_published: true
+  caveats_url: https://github.com/garrytan/gstack
+  losses_published: true
+  independent: false
+  meets_bar: false
+  note: 'README: 78.9% vs 42.2% planted bugs caught, $1.60 vs $0.66 per run, n=90 per arm. entry research pre-read only;
+    reviewer to decide meets_bar.'
+- id: ev2
+  kind: project-eval-report
+  url: https://github.com/garrytan/gstack-evals/blob/main/wiki/board/2026-11-21-geva-560-destructive-guard-before-after/README.md
+  date: '2026-11-21'
+  scopes:
+  - component-behavior
+  task_set: Replay of 254,322 agent commands
+  n: 948
+  arms: destructive-command guard before/after
+  model_or_host: replay (no live model)
+  caveats_published: true
+  independent: false
+  meets_bar: false
+  note: 'Guard caught 930 of 948 destructive commands (98.1%). README caveat: exploratory replay; 98% of destructive
+    calls were Terminal-Bench 2 sysadmin work.'
+- id: ev3
+  kind: eval-repo
+  url: https://github.com/garrytan/gstack-evals
+  date: '2026-12-03'
+  scopes:
+  - other
+  independent: false
+  meets_bar: false
+  note: Public eval repo (6 stars, 2026-12-03), including losses.
+ledger:
+  L1:
+    cell: ◐
+    link: https://github.com/garrytan/gstack/blob/main/docs/evals/ship-panel-plain-reads-results.md
+    note: 'Was ● in the v0 seed; under v1.1 a ● in L1-L5 needs an evidence item with meets_bar (reviewer''s verdict),
+      none yet. Published planted-bug study of the /gstack-ship review panel vs one plain read, not a general coding-task
+      lift vs a no-stack baseline. n=90/arm, Claude Opus 5.5, 2026-11-23: 78.9% vs 42.2% at $1.60 vs $0.66/run.
+      Method and preregistration are linked from the README.'
+    source: project-published
+  L2:
+    cell: ◐
+    link: https://github.com/garrytan/gstack-evals
+    note: Catch rate of the review panel is published, but the README's /review flow can auto-fix issues, so this
+      is not a verifier that cannot edit the work.
+    source: project-published
+  L3:
+    cell: ◐
+    link: https://github.com/garrytan/gstack-evals/blob/main/wiki/board/2026-11-21-geva-560-destructive-guard-before-after/README.md
+    note: 'Guard replay: 930 of 948 destructive commands caught (98.1%, 2026-11-21, ev2). ◐ because no reviewer
+      has set meets_bar and no enforcement-test item is recorded. Was ● in the v0 seed; under v1.1 a ● in L1-L5
+      needs an evidence item with meets_bar (reviewer''s verdict), none yet. Destructive-command guard caught 930
+      of 948 destructive commands (98.1%) in a 254,322-command replay (2026-11-21). README caveats: exploratory
+      replay; 98% of destructive calls were Ter'
+    source: project-published
+  L4:
+    cell: '?'
+    link: null
+    note: Not checked here as an unattended run with a stop rule and cost cap. The README also describes Capy crew
+      measurements; those were not reviewed for this cell.
+  L5:
+    cell: ◐
+    link: https://github.com/garrytan/gstack/blob/main/docs/context-bill.md
+    note: Was ● in the v0 seed; under v1.1 a ● in L1-L5 needs an evidence item with meets_bar (reviewer's verdict),
+      none yet. The planted-bug study reports ~2.4x cost vs one plain read ($1.60 vs $0.66 on Opus 5.5). A context-bill
+      page is linked from the README. /review follow-up notes an 8.9x session cost in that experiment.
+    source: project-published
+  L6:
+    cell: '?'
+    link: https://github.com/garrytan/gstack/blob/main/docs/install.md
+    note: Install docs and a hosts page exist. A second-repo install was not independently verified here.
+  L7:
+    cell: '?'
+    link: https://github.com/garrytan/gstack/blob/main/docs/pr-receipt.md
+    note: An opt-in PR receipt footer is documented. Whether runs start from a schedule, GitHub event, or CI failure
+      was not checked here.
+  L8:
+    cell: ●
+    link: https://github.com/garrytan/gstack/blob/main/docs/cut-skills.md
+    note: 'README states ''We delete what loses,'' links a cut list, and points at the public evals repo including
+      losses. Examples named in the README: /investigate and /cso were removed after evals.'
+    source: project-published
+notable_feature: Publishes measured results with method, caveats, and losses in a public evals repo, and a cut list
+  of deleted skills.
+known_limits: 'README caveats on the 2026-11-23 panel study: planted bugs come from gstack PRs; the preregistered
+  primary test (panel vs two plain reads plus a second-model reviewer) was not met; GPT-6.2 Sol confidence interval
+  crossed zero; results were measured before the 2026-12-02 Core-10 and lean-preamble default and the Dec 1–2 /review
+  reliability fixes, which have not been re-measured. /review study (2026-11-04) notes home-field bias and an unreliable
+  Nov 27 follow-up pilot. Tier note: was E2 in the v0 seed; v1.1 rubric needs a reviewer in reviewed_by for E2,
+  none yet, so E1 pending review.'
+claims_checked:
+- claim: /gstack-ship review panel caught 78.9% of planted bugs vs 42.2% for one plain read on Claude Opus 5.5 (n=90/arm,
+    Nov 23, 2026), at ~2.4x cost.
+  source_url: https://github.com/garrytan/gstack
+  status: confirmed
+  date: '2026-12-03'
+  note: Confirmed against the README Measured section fetched 2026-12-03. The claim is a planted-bug review comparison,
+    not a general coding baseline.
+- claim: The guard caught 98.1% of destructive commands (Nov 21, 2026).
+  source_url: https://github.com/garrytan/gstack
+  status: confirmed
+  date: '2026-12-03'
+  note: Confirmed against the README Measured section, including the listed caveats.
+- claim: gstack deletes skills that lose.
+  source_url: https://github.com/garrytan/gstack/blob/main/docs/cut-skills.md
+  status: confirmed
+  date: '2026-12-03'
+  note: Cut-list page is linked from the README. Individual cut justifications were not re-read in full.
 reviewed_by: []
-checked_on: 2026-12-03
+sources:
+- https://github.com/garrytan/gstack
+- https://github.com/garrytan/gstack/blob/HEAD/README.md
+- https://github.com/garrytan/gstack/blob/main/docs/cut-skills.md
+- https://github.com/garrytan/gstack/blob/main/docs/evals/ship-panel-plain-reads-results.md
+- https://github.com/garrytan/gstack-evals
+- https://github.com/garrytan/gstack-evals/blob/main/wiki/board/2026-11-21-geva-560-destructive-guard-before-after/README.md
+- https://github.com/garrytan/gstack/blob/main/docs/context-bill.md
+- https://github.com/garrytan/gstack/blob/main/docs/install.md
+- https://github.com/garrytan/gstack/blob/main/docs/pr-receipt.md
+- https://github.com/garrytan/gstack#readme
+added: '2026-12-03'
+checked_on: '2026-12-03'

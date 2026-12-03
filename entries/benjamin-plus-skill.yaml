@@ -1,0 +1,91 @@
+# Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
+schema_version: 1
+taxonomy_version: 1
+slug: benjamin-plus-skill
+name: Benjamin-Plus
+category: prompt-mode
+one_line: Token-efficiency skill for coding agents from JetBrains' own paired benchmark series
+url: https://github.com/JetBrains/benjamin-plus-skill
+repo: https://github.com/JetBrains/benjamin-plus-skill
+author: JetBrains
+maintainer_handles: []
+license: MIT
+layers:
+- cross-cutting
+shapes:
+- prompt-file
+hosts:
+- claude-code
+postures: []
+use_cases:
+- cut-token-cost
+primary_use_case: cut-token-cost
+repo_facts:
+  stars: {value: 341, checked: 2026-12-03, scope: repo}
+  last_commit: {date: 2026-08-25, branch: main, checked: 2026-12-03, scope: default-branch}
+  archived: false
+disclosures: []
+evidence_tier: E1
+evidence_search:
+  date: '2026-12-03'
+  checked:
+  - https://github.com/JetBrains/benjamin-plus-skill
+  - https://github.com/JetBrains/benjamin-plus-skill/blob/HEAD/README.md
+  - https://github.com/JetBrains/benjamin-plus-skill/blob/main/EXPECTED-RESULTS.md
+  note: README read for description and grepped for benchmark/eval sections; no web search for this entry.
+evidence:
+- id: ev1
+  kind: project-eval-report
+  url: https://github.com/JetBrains/benjamin-plus-skill/blob/main/EXPECTED-RESULTS.md
+  date: '2026-08-16'
+  scopes:
+  - cost-footprint
+  independent: false
+  meets_bar: false
+  note: 'Repo: 80 paired SkillsBench tasks, Sonnet 5 low effort, Claude Code 2.1.201: cost -17.9% median paired
+    (p=0.005), -16.7% on totals; quality 7 better / 5 worse / 68 tie (p=0.77). File''s own honesty note: v5 the
+    day before measured -10.0% (p=0.169) and the control arm drifted between days. From the README only; method
+    not reviewed against C1-C7.'
+ledger:
+  L1:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L2:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L3:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L4:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L5:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L6:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L7:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L8:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+claims_checked: []
+reviewed_by: []
+sources:
+- https://github.com/JetBrains/benjamin-plus-skill
+- https://github.com/JetBrains/benjamin-plus-skill/blob/HEAD/README.md
+- https://github.com/JetBrains/benjamin-plus-skill/blob/main/EXPECTED-RESULTS.md
+added: '2026-12-03'
+checked_on: '2026-12-03'
+mode_axis: output-terseness
+hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/JetBrains/benjamin-plus-skill#readme'

@@ -1,0 +1,144 @@
+# Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
+schema_version: 1
+taxonomy_version: 1
+slug: wshobson-agents
+name: wshobson/agents
+category: plugin
+one_line: Plugin, agent, and skill marketplace for several coding-agent hosts, with 93 plugins per its README
+url: https://github.com/wshobson/agents
+repo: https://github.com/wshobson/agents
+author: wshobson
+maintainer_handles:
+- wshobson
+license: MIT
+layers:
+- cross-cutting
+shapes:
+- plugin
+hosts:
+- claude-code
+- codex
+- cursor
+- opencode
+- copilot
+- other-host
+hosts_note: 'Documented support (link per host, read 2026-12-03): claude-code: https://github.com/wshobson/agents#readme;
+  codex: https://github.com/wshobson/agents#readme; cursor: https://github.com/wshobson/agents#readme; opencode:
+  https://github.com/wshobson/agents#readme; copilot: https://github.com/wshobson/agents#readme; other-host = Antigravity
+  CLI, Pi (README host table)'
+postures: []
+use_cases:
+- find-and-install
+primary_use_case: find-and-install
+repo_facts:
+  stars: {value: 43195, checked: 2026-12-03, scope: repo}
+  last_commit: {date: 2026-12-02, branch: main, checked: 2026-12-03, scope: default-branch}
+  archived: false
+disclosures: []
+disclosure_note: Verified is a paid product sold by Major7 Apps, which the repo's maintainer founded (README and
+  docs/verified).
+evidence_tier: E1
+evidence_search:
+  date: '2026-12-03'
+  checked:
+  - https://github.com/wshobson/agents
+  - https://github.com/wshobson/agents/blob/main/docs/verified/README.md
+  - https://github.com/wshobson/agents/tree/main/tools/verified
+  note: Opened README and docs/verified/README.md (scorecards).
+evidence:
+- id: ev1
+  kind: project-eval-report
+  url: https://github.com/wshobson/agents/blob/main/docs/verified/README.md
+  date: '2026-11-23'
+  scopes:
+  - component-behavior
+  - cost-footprint
+  task_set: 6 fixture repos (3 public, 3 private), deterministic judge
+  n: 30
+  arms: paid Verified workflows debug and ship-feature v0.1.1; no free-workflow baseline
+  model_or_host: Claude Code 2.1.330, claude-haiku-5-5
+  method_url: https://github.com/wshobson/agents/blob/main/docs/verified/README.md
+  caveats_published: true
+  caveats_url: https://github.com/wshobson/agents/blob/main/docs/verified/README.md
+  independent: false
+  meets_bar: false
+  note: debug 29/30 (97%, Wilson 83-99%), $0.00370 per run; ship-feature 20/30 (67%, 49-81%), $0.00274 per run.
+    Measures the PAID Verified layer, not the free MIT catalog; per-run records and half the cases are private;
+    page says the free workflows are not yet measured as baselines.
+- id: ev2
+  kind: eval-repo
+  url: https://github.com/wshobson/agents/tree/main/tools/verified
+  date: '2026-11-23'
+  scopes:
+  - other
+  independent: false
+  meets_bar: false
+  note: Public runner and plugin-eval static scorer; README says the LLM-judge layers are experimental and not validated
+    against human labels.
+ledger:
+  L1:
+    cell: ○
+    link: https://github.com/wshobson/agents/blob/main/docs/verified/README.md
+    note: No free-catalog vs no-plugin measurement; the Verified page states the free workflows have yet to be measured
+      as baselines.
+  L2:
+    cell: ◐
+    link: https://github.com/wshobson/agents/blob/main/docs/verified/README.md
+    note: Deterministic judge (no model grades) checks protected files, deleted/skipped tests, hook bypass and hidden
+      tests. It is an eval judge, not a step in the shipped workflow.
+    source: project-published
+  L3:
+    cell: '?'
+    link: null
+    note: Scorecards and eval docs were not opened.
+  L4:
+    cell: '?'
+    link: null
+    note: Scorecards and eval docs were not opened.
+  L5:
+    cell: ◐
+    link: https://github.com/wshobson/agents/blob/main/docs/verified/README.md
+    note: Mean cost per run published for the paid Verified workflows only (ev1).
+    source: project-published
+  L6:
+    cell: '?'
+    link: https://github.com/wshobson/agents
+    note: README describes adapters for several hosts. Install was not independently verified here.
+  L7:
+    cell: '?'
+    link: null
+    note: Scorecards and eval docs were not opened.
+  L8:
+    cell: '?'
+    link: null
+    note: Scorecards and eval docs were not opened.
+notable_feature: A large multi-host plugin marketplace. Announces Verified scorecards from a deterministic judge
+  on two workflows.
+known_limits: Verified is a paid product from Major7 Apps, founded by this repository's maintainer (disclosed in
+  the README). The scorecards were not opened here, so they are not treated as a verified E2 result. The README
+  also states that LLM-judge and Monte Carlo layers are experimental and not validated against human labels.
+claims_checked:
+- claim: The catalog contains 93 plugins, including 91 local plugins and 2 external entries.
+  source_url: https://github.com/wshobson/agents
+  status: confirmed
+  date: '2026-12-03'
+  note: Confirmed against the README text fetched 2026-12-03. Counts inside the repo were not re-tallied.
+- claim: A deterministic judge scored the Verified versions of two workflows, with published scorecards.
+  source_url: https://github.com/wshobson/agents/blob/main/docs/verified/README.md
+  status: unconfirmed
+  date: '2026-12-03'
+  note: The link exists in the README. The scorecards were not opened, so no numbers are recorded.
+- claim: 'Verified scorecards: debug 29/30, ship-feature 20/30 (Nov 23, 2026).'
+  source_url: https://github.com/wshobson/agents/blob/main/docs/verified/README.md
+  status: confirmed
+  date: '2026-12-03'
+  note: Read in full 2026-12-03. These describe the paid layer, not the free plugins.
+reviewed_by: []
+sources:
+- https://github.com/wshobson/agents
+- https://github.com/wshobson/agents/blob/HEAD/README.md
+- https://github.com/wshobson/agents/blob/main/docs/verified/README.md
+- https://github.com/wshobson/agents/tree/main/tools/verified
+- https://github.com/wshobson/agents#readme
+added: '2026-12-03'
+checked_on: '2026-12-03'

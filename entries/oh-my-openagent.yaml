@@ -1,0 +1,77 @@
+# Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
+schema_version: 1
+taxonomy_version: 1
+slug: oh-my-openagent
+name: oh-my-openagent (OmO)
+category: harness-tool
+one_line: Agent harness add-on triggered by keywords in the prompt
+url: https://github.com/code-yeongyu/oh-my-openagent
+repo: https://github.com/code-yeongyu/oh-my-openagent
+author: code-yeongyu
+maintainer_handles: []
+license: NOASSERTION
+layers:
+- orchestration
+shapes:
+- plugin
+hosts:
+- opencode
+postures: []
+use_cases:
+- coordinate-agents
+primary_use_case: coordinate-agents
+repo_facts:
+  stars: {value: 71313, checked: 2026-12-03, scope: repo}
+  last_commit: {date: 2026-12-03, branch: dev, checked: 2026-12-03, scope: default-branch}
+  archived: false
+disclosures: []
+evidence_tier: E0
+evidence_search:
+  date: '2026-12-03'
+  checked:
+  - https://github.com/code-yeongyu/oh-my-openagent
+  - https://github.com/code-yeongyu/oh-my-openagent/blob/HEAD/README.md
+  note: README read for description and grepped for benchmark/eval sections; no web search for this entry.
+evidence: []
+ledger:
+  L1:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L2:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L3:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L4:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L5:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L6:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L7:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L8:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+claims_checked: []
+reviewed_by: []
+sources:
+- https://github.com/code-yeongyu/oh-my-openagent
+- https://github.com/code-yeongyu/oh-my-openagent/blob/HEAD/README.md
+added: '2026-12-03'
+checked_on: '2026-12-03'
+harness_kind: orchestrator
+hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/code-yeongyu/oh-my-openagent#readme'

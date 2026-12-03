@@ -1,0 +1,128 @@
+# Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
+schema_version: 1
+taxonomy_version: 1
+slug: gsd-core
+name: GSD Core
+category: stack
+one_line: Context-engineering and spec-driven system that uses a fresh context per phase to fight context rot
+url: https://github.com/open-gsd/gsd-core
+repo: https://github.com/open-gsd/gsd-core
+author: open-gsd
+maintainer_handles: []
+license: MIT
+layers:
+- spec
+- build-loop
+- memory
+shapes:
+- cli
+- skills-pack
+hosts:
+- claude-code
+- opencode
+- codex
+- copilot
+- cursor
+- other-host
+hosts_note: 'Documented support (link per host, read 2026-12-03): claude-code: https://github.com/open-gsd/gsd-core#readme;
+  opencode: https://github.com/open-gsd/gsd-core#readme; codex: https://github.com/open-gsd/gsd-core#readme; copilot:
+  https://github.com/open-gsd/gsd-core#readme; cursor: https://github.com/open-gsd/gsd-core#readme; other-host =
+  Antigravity CLI, Kimi CLI, Kilo, Windsurf (README installer list)'
+postures: []
+use_cases:
+- carry-memory
+- build-feature
+primary_use_case: carry-memory
+repo_facts:
+  stars: {value: 12036, checked: 2026-12-03, scope: repo}
+  last_commit: {date: 2026-12-03, branch: next, checked: 2026-12-03, scope: default-branch}
+  archived: false
+related:
+- role: predecessor
+  url: https://github.com/gsd-build/get-shit-done
+  note: Archived (GitHub API archived=true, 2026-12-03); README redirects to open-gsd/gsd-core. 64,090 stars, last
+    commit 2026-05-31.
+- role: predecessor
+  url: https://github.com/gsd-build/gsd-2
+  note: Archived (API, 2026-12-03); 7,721 stars, last commit 2026-05-22.
+disclosures: []
+evidence_tier: E1
+evidence_search:
+  date: '2026-12-03'
+  checked:
+  - https://github.com/open-gsd/gsd-core
+  - https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+  note: Searched README, HN, web. No project-published eval found.
+evidence:
+- id: ev1
+  kind: third-party-measurement
+  url: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+  date: '2026-11-07'
+  scopes:
+  - vs-no-stack-baseline
+  - cost-footprint
+  task_set: One medium app built from one frozen precise spec; 62 hidden acceptance tests (52 API, 10 UI) plus a
+    quality score
+  n: 3
+  arms: tool vs the same Claude Code with no framework (instructed to plan, TDD and verify)
+  model_or_host: Claude Code 2.1.299 headless, Opus
+  method_url: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+  caveats_published: true
+  caveats_url: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+  finding: null-result
+  independent: true
+  meets_bar: false
+  note: 'Version 1.19.0. Run cost 11.57x baseline; quality 98.3/100; tests 4.89x baseline; author''s weighted score
+    4.6 vs baseline 9.2. Headline: on a precise spec plain Claude Code did as well as every tool (62/62). Author
+    limits: one app, 3 runs per tool, review gates played by the agent, one model. Entry research has not checked C1-C7;
+    reviewer to set meets_bar.'
+ledger:
+  L1:
+    cell: ◐
+    link: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+    note: 'Third-party: Kiruban baseline matched every tool; GSD Core quality 98.3, 4.89x tests (ev1). Not reviewer-checked.'
+    source: third-party-published
+  L2:
+    cell: '?'
+    link: null
+    note: README read for description only; not searched for evals.
+  L3:
+    cell: '?'
+    link: null
+    note: README read for description only; not searched for evals.
+  L4:
+    cell: '?'
+    link: null
+    note: README read for description only; not searched for evals.
+  L5:
+    cell: ◐
+    link: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+    note: 'Third-party cost: 11.57x baseline run cost, 14.07x time, 23.2x input tokens (Kiruban), the highest of
+      18 tools.'
+    source: third-party-published
+  L6:
+    cell: '?'
+    link: null
+    note: Install was not independently verified here.
+  L7:
+    cell: '?'
+    link: null
+    note: README read for description only; not searched for evals.
+  L8:
+    cell: '?'
+    link: null
+    note: README read for description only; not searched for evals.
+notable_feature: Phase loop that does heavy work in fresh contexts. This repo is the successor of the earlier Get
+  Shit Done project.
+known_limits: The earlier GSD repository was reported archived, with this repo as the continuation. The archive
+  date circulating in secondary write-ups was not re-checked here and is not recorded as a verified fact. Published
+  measurements were not checked beyond the README description. Default branch is next.
+claims_checked: []
+reviewed_by: []
+sources:
+- https://github.com/open-gsd/gsd-core
+- https://github.com/open-gsd/gsd-core/blob/HEAD/README.md
+- https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+- https://github.com/open-gsd/gsd-core#readme
+added: '2026-12-03'
+checked_on: '2026-12-03'

@@ -1,0 +1,91 @@
+# Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
+schema_version: 1
+taxonomy_version: 1
+slug: planning-with-files
+name: planning-with-files
+category: skill
+one_line: File-based persistent planning for coding agents; plans on disk survive /clear, compaction or crashes
+url: https://github.com/OthmanAdi/planning-with-files
+repo: https://github.com/OthmanAdi/planning-with-files
+author: OthmanAdi
+maintainer_handles: []
+license: MIT
+layers:
+- planning
+- memory
+shapes:
+- skills-pack
+hosts:
+- unknown
+postures: []
+use_cases:
+- carry-memory
+- run-unattended
+primary_use_case: carry-memory
+repo_facts:
+  stars: {value: 28351, checked: 2026-12-03, scope: repo}
+  last_commit: {date: 2026-12-03, branch: master, checked: 2026-12-03, scope: default-branch}
+  archived: false
+disclosures: []
+evidence_tier: E1
+evidence_search:
+  date: '2026-12-03'
+  checked:
+  - https://github.com/OthmanAdi/planning-with-files
+  - https://github.com/OthmanAdi/planning-with-files/blob/HEAD/README.md
+  - https://github.com/OthmanAdi/planning-with-files/blob/master/docs/evals.md
+  note: README read for description and grepped for benchmark/eval sections; no web search for this entry.
+evidence:
+- id: ev1
+  kind: project-eval-report
+  url: https://github.com/OthmanAdi/planning-with-files/blob/master/docs/evals.md
+  date: '2026-12-03'
+  scopes:
+  - component-behavior
+  independent: false
+  meets_bar: false
+  note: 'README badge: 96.7% assertion pass (29/30) with the skill; ''plan on disk turned a 13.3-turn re-orientation
+    into 5.0 turns''. Date unknown; check date used. From the README only; method not reviewed against C1-C7.'
+ledger:
+  L1:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L2:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L3:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L4:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L5:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L6:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L7:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L8:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+claims_checked: []
+reviewed_by: []
+sources:
+- https://github.com/OthmanAdi/planning-with-files
+- https://github.com/OthmanAdi/planning-with-files/blob/HEAD/README.md
+- https://github.com/OthmanAdi/planning-with-files/blob/master/docs/evals.md
+added: '2026-12-03'
+checked_on: '2026-12-03'
+hosts_note: README links per-host docs (codex, cursor, copilot, gemini, kiro and more) not individually checked
+  in this hunt.

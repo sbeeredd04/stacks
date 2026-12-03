@@ -1,0 +1,81 @@
+# Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
+schema_version: 1
+taxonomy_version: 1
+slug: skillsbench
+name: SkillsBench
+category: harness-tool
+one_line: Benchmark that evaluates how well skills work and how effectively agents use them
+url: https://github.com/benchflow-ai/skillsbench
+repo: https://github.com/benchflow-ai/skillsbench
+author: BenchFlow
+maintainer_handles: []
+license: Apache-2.0
+layers:
+- evaluation
+shapes:
+- framework
+hosts:
+- claude-code
+postures: []
+use_cases:
+- evaluate-agents
+primary_use_case: evaluate-agents
+repo_facts:
+  stars: {value: 1946, checked: 2026-12-03, scope: repo}
+  last_commit: {date: 2026-12-01, branch: main, checked: 2026-12-03, scope: default-branch}
+  archived: false
+disclosures: []
+evidence_tier: E0
+evidence_search:
+  date: '2026-12-03'
+  checked:
+  - https://github.com/benchflow-ai/skillsbench
+  - https://github.com/benchflow-ai/skillsbench/blob/HEAD/README.md
+  note: README read for description and grepped for benchmark/eval sections; no web search for this entry.
+evidence: []
+ledger:
+  L1:
+    cell: –
+    link: null
+    note: n/a
+    na_reason: Eval harness; it is the measuring tool, not a stack measured against a baseline.
+  L2:
+    cell: –
+    link: null
+    note: n/a
+    na_reason: Eval harness has no separate verifier step.
+  L3:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L4:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L5:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L6:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L7:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L8:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+claims_checked: []
+reviewed_by: []
+sources:
+- https://github.com/benchflow-ai/skillsbench
+- https://github.com/benchflow-ai/skillsbench/blob/HEAD/README.md
+added: '2026-12-03'
+checked_on: '2026-12-03'
+harness_kind: eval-harness
+hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/benchflow-ai/skillsbench#readme'
+notable_feature: Used by JetBrains for its paired A/B tests of caveman, rtk and ponytail (blog.jetbrains.com/ai,
+  July 2026).

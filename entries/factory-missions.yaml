@@ -1,0 +1,133 @@
+# Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
+schema_version: 1
+taxonomy_version: 1
+slug: factory-missions
+name: Factory (Missions / Droids)
+category: stack
+category_note: Closed hosted product; shape is hosted.
+one_line: Hosted agent product whose Missions plan and orchestrate multi-feature work with milestones and validation
+url: https://docs.factory.ai/cli/features/missions
+repo: null
+author: Factory.ai
+maintainer_handles: []
+license: unknown
+layers:
+- orchestration
+shapes:
+- hosted
+- plugin
+hosts:
+- vendor-locked
+postures:
+- human-in-loop
+use_cases:
+- coordinate-agents
+primary_use_case: coordinate-agents
+repo_facts:
+  stars:
+    value: null
+    checked: null
+    scope: none
+  last_commit:
+    date: null
+    branch: null
+    checked: null
+    scope: none
+  archived: null
+related:
+- role: component
+  url: https://github.com/Factory-AI/factory-plugins
+  note: 'Public plugin repo: 133 stars, last commit 2026-11-05 (2026-12-03).'
+disclosures: []
+evidence_tier: E1
+evidence_search:
+  date: '2026-12-03'
+  checked:
+  - https://docs.factory.ai/cli/features/missions
+  - https://factory.com/news/missions
+  - https://factory.com/news/frontier-harness
+  - https://docs.factory.ai/cli/features/missions
+  - https://github.com/Factory-AI/factory-plugins
+  note: Searched docs, factory.com news, web search 'Factory Droids Missions benchmark'. No Missions-specific eval
+    found.
+evidence:
+- id: ev1
+  kind: anecdote
+  url: https://factory.com/news/missions
+  date: '2026-02-26'
+  scopes:
+  - other
+  independent: false
+  meets_bar: false
+  note: Launch post gives usage distributions (median mission ~2 hours; 14% over 24 hours; median 12x tokens of
+    a normal session) but no quality measurement.
+- id: ev2
+  kind: project-eval-report
+  url: https://factory.com/news/frontier-harness
+  date: '2026-10-29'
+  scopes:
+  - other
+  task_set: Terminal-Bench 4, all tasks, 3 trials per task
+  n: 3
+  arms: Droid vs Codex, Claude Code, Cursor, OpenCode, Devin (one at a time, same model)
+  model_or_host: Claude Opus 5.5 and GPT-6.1 Sol, high reasoning
+  method_url: https://factory.com/news/frontier-harness
+  caveats_published: true
+  independent: false
+  meets_bar: false
+  note: Measures the Droid harness, not Missions. With Opus 5.5 Droid +3.0 to +7.6 points vs other harnesses; scoring
+    adjustments (Devin ask-tool rule, Cursor token estimate) are listed by Factory.
+ledger:
+  L1:
+    cell: '?'
+    link: null
+    note: Product docs were fetched 2026-12-03 for description. Not a complete search for published evals.
+  L2:
+    cell: '?'
+    link: https://docs.factory.ai/cli/features/missions
+    note: Docs describe validation as part of Missions. Measurement was not checked.
+  L3:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L4:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L5:
+    cell: ◐
+    link: https://factory.com/news/missions
+    note: Factory reports a median mission uses 12x the tokens of a normal session (usage statistic, not a per-task
+      cost).
+    source: project-published
+  L6:
+    cell: '?'
+    link: null
+    note: Vendor-hosted product. Portability was not checked.
+  L7:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L8:
+    cell: '?'
+    link: https://docs.factory.ai/cli/features/missions
+    note: Docs state open questions (is parallelism worth it? cost vs quality?) rather than claimed wins. Not scored
+      beyond that observation.
+notable_feature: Mission Control orchestration. Docs list open questions about parallelism and cost vs quality,
+  and say a repo should be at 'Agent Readiness Level 4' for best results.
+known_limits: Closed-source product; no public star count. Plugin repo is not the product. Claims beyond the docs
+  fetch were not verified. Status/health is computed from the plugin repo's last commit.
+claims_checked:
+- claim: 'License: unknown per the GitHub API.'
+  source_url: https://docs.factory.ai/cli/features/missions
+  status: confirmed
+  date: '2026-12-03'
+  note: Closed-source product. Public plugin repo Factory-AI/factory-plugins had no LICENSE or LICENSE.md at the
+    root, and an empty GitHub API license field, on 2026-12-03.
+reviewed_by: []
+sources:
+- https://docs.factory.ai/cli/features/missions
+- https://factory.com/news/missions
+- https://factory.com/news/frontier-harness
+added: '2026-12-03'
+checked_on: '2026-12-03'

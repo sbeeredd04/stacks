@@ -1,0 +1,90 @@
+# Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
+schema_version: 1
+taxonomy_version: 1
+slug: graphify
+name: graphify
+category: skill
+one_line: Turns a codebase and its docs into a queryable knowledge graph via a /graphify skill
+url: https://github.com/Graphify-Labs/graphify
+repo: https://github.com/Graphify-Labs/graphify
+author: Graphify Labs
+maintainer_handles: []
+license: Apache-2.0
+layers:
+- cross-cutting
+shapes:
+- skills-pack
+hosts:
+- claude-code
+- cursor
+postures: []
+use_cases:
+- onboard-codebase
+- cut-token-cost
+primary_use_case: onboard-codebase
+repo_facts:
+  stars: {value: 156683, checked: 2026-12-03, scope: repo}
+  last_commit: {date: 2026-12-03, branch: v8, checked: 2026-12-03, scope: default-branch}
+  archived: false
+disclosures: []
+evidence_tier: E1
+evidence_search:
+  date: '2026-12-03'
+  checked:
+  - https://github.com/Graphify-Labs/graphify
+  - https://github.com/Graphify-Labs/graphify/blob/HEAD/README.md
+  - https://github.com/Graphify-Labs/graphify#benchmarks-0497-recall10-0-llm-credits
+  note: README read for description and grepped for benchmark/eval sections; no web search for this entry.
+evidence:
+- id: ev1
+  kind: project-eval-report
+  url: https://github.com/Graphify-Labs/graphify#benchmarks-0497-recall10-0-llm-credits
+  date: '2026-12-03'
+  scopes:
+  - other
+  independent: false
+  meets_bar: false
+  note: 'README: 0.497 recall@10 with 0 LLM credits; judge blind-validated against a second judge (90.6% agreement,
+    kappa 0.81). Date unknown; check date used. From the README only; method not reviewed against C1-C7.'
+ledger:
+  L1:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L2:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L3:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L4:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L5:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L6:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L7:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L8:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+claims_checked: []
+reviewed_by: []
+sources:
+- https://github.com/Graphify-Labs/graphify
+- https://github.com/Graphify-Labs/graphify/blob/HEAD/README.md
+- https://github.com/Graphify-Labs/graphify#benchmarks-0497-recall10-0-llm-credits
+added: '2026-12-03'
+checked_on: '2026-12-03'
+hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/Graphify-Labs/graphify#readme'

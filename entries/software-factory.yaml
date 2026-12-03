@@ -1,0 +1,119 @@
+# Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
+schema_version: 1
+taxonomy_version: 1
+slug: software-factory
+name: Software Factory
+category: stack
+one_line: Claude Code plugin with an intent log, a per-ticket loop, frozen acceptance cases, and a read-only verifier
+url: https://github.com/sbeeredd04/software-factory
+repo: https://github.com/sbeeredd04/software-factory
+author: Sri (sbeeredd04)
+maintainer_handles:
+- sbeeredd04
+license: MIT
+layers:
+- build-loop
+- verify
+shapes:
+- plugin
+hosts:
+- claude-code
+postures:
+- evidence-gated
+use_cases:
+- verify-work
+- build-feature
+primary_use_case: verify-work
+repo_facts:
+  stars: {value: 0, checked: 2026-12-03, scope: repo}
+  last_commit: {date: 2026-10-16, branch: main, checked: 2026-12-03, scope: default-branch}
+  archived: false
+disclosures:
+- author-entry
+evidence_tier: NR
+evidence_search:
+  date: '2026-12-03'
+  checked:
+  - https://github.com/sbeeredd04/software-factory
+  note: Author entry. Public repo README only. No numbers recorded (pilot results not cited).
+evidence: []
+ledger:
+  L1:
+    cell: ◐
+    link: https://github.com/sbeeredd04/software-factory/tree/feat/factory-v2
+    note: Self-scored. Public v2 README (feat/factory-v2) describes an A/B bench in bench/ (Claude Code alone vs
+      Claude Code with the factory, five tasks, one fresh Docker container per trial). It states that the dry run
+      (no model calls) passes and that 'No real trial has run yet, so cost and results are unknown.' Skill evals
+      are written but not yet run. Re-check against the branch README before launch.
+    source: project-published
+    self_scored: true
+  L2:
+    cell: ◐
+    link: https://github.com/sbeeredd04/software-factory/tree/feat/factory-v2
+    note: Self-scored. Public v2 README describes acceptance examples frozen before build, with a hook that stops
+      the builder editing them, and a verifier agent with no write tools. No measured false-done or catch rate is
+      published.
+    source: project-published
+    self_scored: true
+  L3:
+    cell: ◐
+    link: https://github.com/sbeeredd04/software-factory/tree/feat/factory-v2
+    note: Self-scored. Public v2 README describes hooks, a kernel CLI covered by pytest, and scripts/check.sh. Live-session
+      hook behavior and plugin install are listed as 'not yet verified.'
+    source: project-published
+    self_scored: true
+  L4:
+    cell: ○
+    link: https://github.com/sbeeredd04/software-factory/tree/feat/factory-v2
+    note: Self-scored. Public v2 README lists a zero-prompt full ticket and an unattended multi-ticket loop as 'not
+      yet verified,' and event triggers as not built. No published unattended result.
+    self_scored: true
+  L5:
+    cell: ○
+    link: https://github.com/sbeeredd04/software-factory/tree/feat/factory-v2
+    note: Self-scored. Public v2 README says cost and results are unknown because no real bench trial had been published
+      there. Re-check against the branch README before launch.
+    self_scored: true
+  L6:
+    cell: ○
+    link: https://github.com/sbeeredd04/software-factory/tree/feat/factory-v2
+    note: Self-scored. Public v2 README lists plugin install, claude plugin validate, SessionStart hook output,
+      and bin/ on PATH as 'not yet verified.' The main-branch v0.1.0 README also lists some installer paths as unverified.
+    self_scored: true
+  L7:
+    cell: ○
+    link: https://github.com/sbeeredd04/software-factory/tree/feat/factory-v2
+    note: Self-scored. Public v2 README says event triggers and GitHub Action wiring are not built.
+    self_scored: true
+  L8:
+    cell: ◐
+    link: https://github.com/sbeeredd04/software-factory/tree/feat/factory-v2
+    note: Self-scored. The public v2 README is explicit about what is not yet run or verified. There is no published
+      evidence yet of removing features that did not help.
+    source: project-published
+    self_scored: true
+notable_feature: Acceptance examples frozen before build, with a hook; a verifier that has no write tools. Unranked
+  author entry.
+known_limits: 'Public v2 README status, self-reported: evals written but not yet run; A/B bench dry-run only, with
+  no published trial results on that README; plugin install, validate, and a zero-prompt ticket not yet verified;
+  event triggers and GitHub Action wiring not built. v2 is on branch feat/factory-v2 and is not the default branch.
+  0 stars as of 2026-12-03. main last commit 2026-10-16 (slow).'
+claims_checked:
+- claim: The public repository has 0 GitHub stars.
+  source_url: https://github.com/sbeeredd04/software-factory
+  status: confirmed
+  date: '2026-12-03'
+  note: Confirmed via the public GitHub REST API on 2026-12-03.
+- claim: Evals are written but not yet run, and the A/B bench has had no real trial published on the v2 README.
+  source_url: https://github.com/sbeeredd04/software-factory/tree/feat/factory-v2
+  status: confirmed
+  date: '2026-12-03'
+  note: Confirmed against the public feat/factory-v2 README status section, as recorded in the 2026-12-03 research
+    notes. Re-check before launch.
+reviewed_by: []
+sources:
+- https://github.com/sbeeredd04/software-factory
+- https://github.com/sbeeredd04/software-factory/blob/HEAD/README.md
+- https://github.com/sbeeredd04/software-factory/tree/feat/factory-v2
+added: '2026-12-03'
+checked_on: '2026-12-03'
