@@ -1,0 +1,49 @@
+# SEED entry. Drafted 2026-12-03 from public READMEs and docs. Not yet reviewed by a second person.
+slug: superpowers
+name: Superpowers
+repo: https://github.com/obra/superpowers
+one_line: "Skills-based methodology: brainstorm, design sign-off, plan, then subagent-driven TDD."
+author: Jesse Vincent
+license: MIT
+tags: [planning, build-loop, review, skills-pack, plugin, multi-host]
+hosts: [multi-host]
+evidence_tier: E1
+ledger:
+  L1:
+    cell: "◐"
+    link: https://github.com/prime-radiant-inc/superpowers-evals
+    note: >-
+      An evals lab exists and the README points at it. No headline result was found in the
+      Superpowers README on 2026-12-03.
+  L2: {cell: "?", link: null}
+  L3: {cell: "?", link: null}
+  L4: {cell: "?", link: null}
+  L5: {cell: "?", link: null}
+  L6:
+    cell: "?"
+    link: https://github.com/obra/superpowers
+    note: The README lists many hosts. A second-repo install was not verified here.
+  L7: {cell: "?", link: null}
+  L8: {cell: "?", link: null}
+notable_feature: Auto-triggering skills, with the evals kept in a separate lab repository.
+known_limits: >-
+  No headline benchmark was found in the README. The evals lab repo has no LICENSE file at
+  its root as of 2026-12-03 and its default branch was last committed to on 2026-09-11.
+claims_checked:
+  - claim: A Superpowers evals lab exists at prime-radiant-inc/superpowers-evals.
+    source_url: https://github.com/prime-radiant-inc/superpowers-evals
+    status: confirmed
+    date: "2026-12-03"
+    note: Repository exists and is public.
+  - claim: Superpowers publishes headline eval results.
+    source_url: https://github.com/obra/superpowers
+    status: unconfirmed
+    date: "2026-12-03"
+    note: None seen in the README. The evals repo itself was not read in full.
+related:
+  - repo: https://github.com/prime-radiant-inc/superpowers-evals
+    note: Separate evals lab.
+disclosure: none
+reviewed_by: []
+seed: true
+seed_note: Seed entry from a single-person pass on 2026-12-03. Needs a second reviewer before launch.

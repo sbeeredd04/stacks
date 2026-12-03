@@ -1,0 +1,57 @@
+# The eight ledger cells. Each cell is a fact, not a score out of 10.
+# Symbols: ● measured and published (with a link) | ◐ documented mechanism, no measurement found | ○ none found | ? not checked
+# Drafted: 2026-12-03
+
+cells:
+  L1:
+    name: "Measured lift vs no-stack baseline"
+    baseline_criterion: 1
+    what_counts_for_filled: "Published task set, trials per arm, pass rate and cost, and a method link"
+  L2:
+    name: "Independent verification"
+    baseline_criterion: 2
+    what_counts_for_filled: "A verifier or review step that cannot edit the work, with a measured false-pass or catch rate"
+  L3:
+    name: "Deterministic enforcement"
+    baseline_criterion: 3
+    what_counts_for_filled: "Hooks, scripts, or CI that block, plus a test showing they block"
+  L4:
+    name: "Unattended run quality"
+    baseline_criterion: 4
+    what_counts_for_filled: "A documented headless run with a stop rule and a cost cap, and a result"
+  L5:
+    name: "Cost and context footprint"
+    baseline_criterion: 5
+    what_counts_for_filled: "Published tokens or dollars per task, or a published context bill"
+  L6:
+    name: "Install and portability"
+    baseline_criterion: 6
+    what_counts_for_filled: "Verified install on a second repo, and a list of supported hosts"
+  L7:
+    name: "Event-driven operation"
+    baseline_criterion: 7
+    what_counts_for_filled: "Runs from a schedule, GitHub event, or CI failure, and leaves an auditable receipt"
+  L8:
+    name: "Claims traceable, losers deleted"
+    baseline_criterion: 8
+    what_counts_for_filled: "Every public claim links to data, plus evidence of removing things that did not help"
+
+evidence_tiers:
+  E3:
+    meaning: "Reproduced by us or an independent party on a shared harness"
+    order: 3
+  E2:
+    meaning: "The project published its own measured evaluation with method and caveats"
+    order: 2
+  E1:
+    meaning: "An eval lab or mechanism exists, or only anecdotes or papers by others; no verified headline result is recorded here"
+    order: 1
+  E0:
+    meaning: "No measurement found in the sources we checked. This is not a claim that none exist."
+    order: 0
+  NR:
+    meaning: "Unranked. Used for the author's own entry until published numbers exist and a non-author reviewer signs off."
+    order: -1
+
+ordering_rule: "E3 > E2 > E1 > E0, then by number of ● cells, then alphabetical by name. Stars and recency are shown and never affect order. Author-entry / NR rows are listed separately and are not ordered with the others."
+performance_ranks: "Stage 1 (this draft) is ledger-only. There are no performance ranks and no harness-score column. Those wait for a reviewed, published comparable run."

@@ -1,0 +1,26 @@
+# SEED entry. Drafted 2026-12-03 from the public README only. Not yet reviewed by a second person.
+slug: spec-kit
+name: Spec Kit
+repo: https://github.com/github/spec-kit
+one_line: Toolkit for spec-driven development with process templates for building, bug fixing and idea assessment.
+author: GitHub
+license: MIT
+tags: [spec, planning, spec-first, multi-host]
+hosts: [multi-host]
+evidence_tier: E0
+ledger:
+  L1: {cell: "?", link: null, note: "README read for description only. E0 means nothing found in what was checked, not that none exists."}
+  L2: {cell: "?", link: null}
+  L3: {cell: "?", link: null}
+  L4: {cell: "?", link: null}
+  L5: {cell: "?", link: null}
+  L6: {cell: "?", link: https://github.com/github/spec-kit, note: "The README describes an agent-agnostic toolkit. Install was not verified here."}
+  L7: {cell: "?", link: null}
+  L8: {cell: "?", link: null}
+notable_feature: A "choose your process" model (spec-driven development, bug fixing, idea assessment) that is agent-agnostic.
+known_limits: Published measurements were not searched for beyond the README description.
+claims_checked: []
+disclosure: none
+reviewed_by: []
+seed: true
+seed_note: Seed entry from a single-person pass on 2026-12-03. Needs a second reviewer before launch.
