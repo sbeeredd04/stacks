@@ -37,6 +37,9 @@ evidence_search:
   - https://github.com/headroomlabs-ai/headroom#proof-measured-token-savings
   - https://arxiv.org/abs/2607.12161
   - https://www.reddit.com/r/ClaudeAI/comments/1w3hxt1/i_tested_3_claude_code_plugins_to_reduce_costs/
+  - https://github.com/headroomlabs-ai/headroom/issues/4260
+  - https://github.com/mekala540/skilllab/tree/main/docs/results/2026-10-17-project-tier
+  - https://github.com/headroomlabs-ai/headroom/issues/4918
   note: 'Phase 2: README read and grepped for benchmark/eval sections; GitHub description read.'
 evidence:
 - id: ev1
@@ -73,11 +76,55 @@ evidence:
   meets_bar: false
   note: 'Reddit r/ClaudeAI post, 2026-08-31 08:57 PT, score 21: tested ponytail, caveman and headroom on own sessions.
     Headroom''s token mode cut cache reads by about 10% but broke the cache prefix.'
+- id: ev4
+  kind: third-party-measurement
+  url: https://github.com/headroomlabs-ai/headroom/issues/4260
+  date: '2026-10-18'
+  scopes:
+  - vs-no-stack-baseline
+  - cost-footprint
+  n: 36
+  task_set: 12 coding tasks, hidden tests
+  arms: Headroom proxy vs no proxy (plus no-op control arm)
+  model_or_host: Claude Code headless, claude-haiku-5-5, Headroom 0.41.0
+  method_url: https://github.com/mekala540/skilllab/tree/main/docs/results/2026-10-17-project-tier
+  caveats_published: true
+  caveats_url: https://github.com/headroomlabs-ai/headroom/issues/4260
+  independent: true
+  finding: mixed
+  meets_bar: false
+  note: 'Issue by mekala540, builder of the skilllab harness (disclosed in the issue). Claude Code headless, claude-haiku-5-5,
+    Headroom 0.41.0 proxy with --no-cache (response cache off), 12 tasks x 3 runs per arm, hidden tests. 2026-10-17
+    run: cost -12% (90% range -17% to -7%), pass 32/36 vs 32/36; median input tokens -15% (no-op control -4%); most
+    of the saving came from deferred tool definitions; the issue says the proxy''s own ''$10.61 saved'' counter
+    looked overstated against about $0.05-0.08 measured. 2026-11-21 rerun with cache split recorded (Claude Code
+    2.1.302 to 2.1.330): cost +1.0% [-6.4, +9.1], 35/36 vs 34/36 passed, tool-search savings 0. Issue open; labelled
+    question; author calls it preliminary. Entry research has not checked C1-C7.'
+- id: ev5
+  kind: anecdote
+  url: https://github.com/headroomlabs-ai/headroom/issues/4918
+  date: '2026-11-18'
+  scopes:
+  - output-size
+  - cost-footprint
+  independent: true
+  meets_bar: false
+  note: 'Issue by SvenMeyer on his own setup (Headroom 0.44.0, Claude Code with Opus 5.5 / Sonnet 5.5 and Codex
+    CLI, --mode token): saved/forwarded input 0.93% to 2.55% per week over 2026-10-21 to 2026-11-18 (Codex 0.006%);
+    offline replay of six real Claude Code sessions saved 1.4% (3.3% with aggressive settings). Not a controlled
+    test. A commenter (account Parideboy; role not established) replied that about 1-3% is expected for this workload,
+    that the headline percentage is over all forwarded input, that the profile''s default is cache mode and --mode
+    token overrode it, and listed reporting bugs. Issue open.'
 ledger:
   L1:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/headroomlabs-ai/headroom/issues/4260
+    note: 'Measurement exists but is not reviewed against C1-C7 (third-party-measurement, finding mixed): Issue
+      by mekala540, builder of the skilllab harness (disclosed in the issue). Claude Code headless, claude-haiku-5-5,
+      Headroom 0.41.0 proxy with --no-cache (response cache off), 12 tasks x 3 runs per arm, hidden tests. 2026-10-17...'
+    source: third-party-published
+    evidence_ids:
+    - ev4
   L2:
     cell: '?'
     link: null
@@ -91,13 +138,20 @@ ledger:
     link: null
     note: Not checked in the 2026-12-03 first hunt.
   L5:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/headroomlabs-ai/headroom/issues/4260
+    note: 'Measurement exists but is not reviewed against C1-C7 (third-party-measurement, finding mixed): Issue
+      by mekala540, builder of the skilllab harness (disclosed in the issue). Claude Code headless, claude-haiku-5-5,
+      Headroom 0.41.0 proxy with --no-cache (response cache off), 12 tasks x 3 runs per arm, hidden tests. 2026-10-17...'
+    source: third-party-published
+    evidence_ids:
+    - ev4
   L6:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/headroomlabs-ai/headroom#readme
+    note: 'Public install steps in the README and documented support for: claude-code, codex, copilot. Docs only;
+      no published install test or matrix found.'
+    source: project-published
   L7:
     cell: '?'
     link: null
@@ -111,7 +165,9 @@ claims_checked:
   source_url: https://arxiv.org/abs/2607.12161
   status: unconfirmed
   date: '2026-12-03'
-  note: PointFive measured billed cost (+48.4%) rather than token count; the token claim itself was not tested there.
+  note: 'PointFive measured billed cost (+48.4%) rather than token count; the token claim itself was not tested
+    there. Phase 3: issue #4260 median input tokens -15% on 12 tasks (cost -12%, then +1.0% on rerun); issue #4918
+    ~1% of forwarded input on one user''s real traffic. Different workloads and bases, so unconfirmed, not contradicted.'
 reviewed_by: []
 sources:
 - https://github.com/headroomlabs-ai/headroom
@@ -119,6 +175,10 @@ sources:
 - https://github.com/headroomlabs-ai/headroom#proof-measured-token-savings
 - https://arxiv.org/abs/2607.12161
 - https://www.reddit.com/r/ClaudeAI/comments/1w3hxt1/i_tested_3_claude_code_plugins_to_reduce_costs/
+- https://github.com/headroomlabs-ai/headroom/issues/4260
+- https://github.com/mekala540/skilllab/tree/main/docs/results/2026-10-17-project-tier
+- https://github.com/mekala540/skilllab/tree/main/docs/results/2026-11-21-caveman-voice
+- https://github.com/headroomlabs-ai/headroom/issues/4918
 added: '2026-12-03'
 checked_on: '2026-12-03'
 harness_kind: observability

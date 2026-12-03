@@ -18,7 +18,10 @@ layers:
 shapes:
 - skills-pack
 hosts:
-- unknown
+- claude-code
+- codex
+- cursor
+- gemini-cli
 postures: []
 use_cases:
 - build-feature
@@ -61,13 +64,21 @@ evidence:
     tool. Author limits: one app, 3 runs per tool, one model. Entry research has not checked C1-C7.'
 ledger:
   L1:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+    note: 'Measurement exists but is not reviewed against C1-C7 (third-party-measurement, finding null-result):
+      Version main@43b69e4. Acceptance 62/62/62; run cost 4.88x baseline; quality 100.0/100; tests 1.17x baseline;
+      author''s weighted score 5.5 vs baseline 9.2. Headline: on a precise spec plain Claude Code did as well as
+      every tool. Aut...'
+    source: third-party-published
+    evidence_ids:
+    - ev1
   L2:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/jsmastery-pro/skills#readme
+    note: 'README: ''/check review reads the code on a second model''; ''/check verify runs the real app''. No catch
+      rate found.'
+    source: project-published
   L3:
     cell: '?'
     link: null
@@ -82,9 +93,11 @@ ledger:
     note: 'Third-party cost: 4.88x baseline run cost (Kiruban).'
     source: third-party-published
   L6:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/jsmastery-pro/skills#readme
+    note: 'Public install steps in the README and documented support for: claude-code, codex, cursor, gemini-cli.
+      Docs only; no published install test or matrix found.'
+    source: project-published
   L7:
     cell: '?'
     link: null
@@ -99,6 +112,8 @@ sources:
 - https://github.com/jsmastery-pro/skills
 - https://github.com/jsmastery-pro/skills/blob/HEAD/README.md
 - https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+- https://github.com/jsmastery-pro/skills#readme
 added: '2026-12-03'
 checked_on: '2026-12-03'
-hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/jsmastery-pro/skills#readme'
+hosts_note: 'README (https://github.com/jsmastery-pro/skills#readme), read 2026-12-03: install block for Claude
+  Code and generic .agents/skills; ''works on any Agent Skills client (Claude Code, Cursor, Codex, Gemini CLI...)''.'

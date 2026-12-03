@@ -69,22 +69,32 @@ ledger:
     link: null
     note: Not checked for official-plugin measurements.
   L3:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked for official-plugin measurements.
+    note: 'README read 2026-12-03 (4742 bytes): no mention of hooks, scripts or CI that block; project docs sites
+      not read.'
   L4:
-    cell: '?'
-    link: https://code.claude.com/docs/en/routines
-    note: Scheduled tasks exist as a Claude Code feature. This is a platform capability, not a measured result for
-      these plugins.
-  L5:
-    cell: '?'
+    cell: –
     link: null
-    note: Not checked for official-plugin measurements.
+    note: n/a
+    na_reason: 'Category plugin: a documented headless or unattended run does not apply; the README (read 2026-12-03,
+      4742 bytes) describes none.'
+  L5:
+    cell: ◐
+    link: https://surgehq.ai/blog/benchmarking-coding-agent-harnesses
+    note: 'Measurement exists but is not reviewed against C1-C7 (third-party-measurement, finding supports): Built-in
+      /goal followed by /code-review: +3.3 points at 1.8x cost vs vanilla (code-review is an official plugin; /goal
+      not checked as plugin vs built-in). Page shows two dates (November 3 and November 11, 2026); the earlier is
+      use...'
+    source: third-party-published
+    evidence_ids:
+    - ev1
   L6:
-    cell: '?'
-    link: https://github.com/anthropics/claude-plugins-official
-    note: First-party install path. Not independently re-verified here.
+    cell: ◐
+    link: https://github.com/anthropics/claude-plugins-official#readme
+    note: 'Public install steps in the README and documented support for: claude-code. Docs only; no published install
+      test or matrix found.'
+    source: project-published
   L7:
     cell: '?'
     link: https://code.claude.com/docs/en/routines

@@ -126,10 +126,11 @@ ledger:
     note: 'Third-party cost: about 8x vanilla (Surge).'
     source: third-party-published
   L6:
-    cell: '?'
-    link: https://github.com/EveryInc/compound-engineering-plugin
-    note: README describes multi-host install (14 hosts, per a 2026-12-03 research pass). A second-repo install
-      was not independently verified here.
+    cell: ◐
+    link: https://github.com/EveryInc/compound-engineering-plugin#readme
+    note: 'Public install steps in the README and documented support for: claude-code, cursor, codex, copilot, opencode.
+      Docs only; no published install test or matrix found.'
+    source: project-published
   L7:
     cell: '?'
     link: null

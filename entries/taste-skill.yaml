@@ -16,7 +16,8 @@ layers:
 shapes:
 - skills-pack
 hosts:
-- unknown
+- claude-code
+- codex
 postures: []
 use_cases:
 - build-feature
@@ -51,9 +52,14 @@ evidence:
     briefs. Entry research has not checked C1-C7.'
 ledger:
   L1:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://ddewhurst.com/blog/hallmark-vs-impeccable-vs-taste-skill/
+    note: 'Measurement exists but is not reviewed against C1-C7 (third-party-measurement, finding mixed): ddewhurst,
+      Taste Skill at 9b4bf93: weakest of the three skills in the author''s comparison. Five AI judges ranked Impeccable
+      > Hallmark > Taste Skill. Disclosure: the blog itself was designed with Impeccable. Three briefs. entry research h...'
+    source: third-party-published
+    evidence_ids:
+    - ev1
   L2:
     cell: '?'
     link: null
@@ -67,13 +73,15 @@ ledger:
     link: null
     note: Not checked in the 2026-12-03 first hunt.
   L5:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: The sources listed in evidence_search were read and show no published tokens or dollars per task.
   L6:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/Leonxlnx/taste-skill#readme
+    note: 'Public install steps in the README and documented support for: claude-code, codex. Docs only; no published
+      install test or matrix found.'
+    source: project-published
   L7:
     cell: '?'
     link: null
@@ -88,6 +96,8 @@ sources:
 - https://github.com/Leonxlnx/taste-skill
 - https://github.com/Leonxlnx/taste-skill/blob/HEAD/README.md
 - https://ddewhurst.com/blog/hallmark-vs-impeccable-vs-taste-skill/
+- https://github.com/Leonxlnx/taste-skill#readme
 added: '2026-12-03'
 checked_on: '2026-12-03'
-hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/Leonxlnx/taste-skill#readme'
+hosts_note: 'README (https://github.com/Leonxlnx/taste-skill#readme), read 2026-12-03: Claude Code plugin and Codex
+  plugin sections.'

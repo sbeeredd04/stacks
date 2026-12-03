@@ -17,7 +17,10 @@ shapes:
 - template
 - prompt-file
 hosts:
-- unknown
+- claude-code
+- codex
+- opencode
+- other-host
 postures:
 - spec-first
 use_cases:
@@ -40,29 +43,35 @@ evidence_search:
 evidence: []
 ledger:
   L1:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: Only the README was read for this entry (no web search) and it reports no a measured lift vs a no-stack
+      baseline.
   L2:
     cell: '?'
     link: null
     note: Not checked in the 2026-12-03 first hunt.
   L3:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README read 2026-12-03 (7062 bytes): no mention of hooks, scripts or CI that block; project docs sites
+      not read.'
   L4:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README read 2026-12-03 (7062 bytes): no mention of a documented headless or unattended run; project docs
+      sites not read.'
   L5:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: Only the README was read for this entry (no web search) and it reports no published tokens or dollars
+      per task.
   L6:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/sdi2200262/agentic-project-management#readme
+    note: 'Public install steps in the README and documented support for: claude-code, codex, opencode. Docs only;
+      no published install test or matrix found.'
+    source: project-published
   L7:
     cell: '?'
     link: null
@@ -76,6 +85,9 @@ reviewed_by: []
 sources:
 - https://github.com/sdi2200262/agentic-project-management
 - https://github.com/sdi2200262/agentic-project-management/blob/HEAD/README.md
+- https://github.com/sdi2200262/agentic-project-management#readme
 added: '2026-12-03'
 checked_on: '2026-12-03'
-hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/sdi2200262/agentic-project-management#readme'
+hosts_note: 'README (https://github.com/sdi2200262/agentic-project-management#readme), read 2026-12-03: ''APM works
+  with Claude Code and any agents that use AGENTS.md and .agents/skills/, such as Codex, OpenCode and Antigravity''.
+  other-host = Antigravity; any agent reading AGENTS.md and .agents/skills/.'

@@ -41,33 +41,44 @@ evidence_search:
 evidence: []
 ledger:
   L1:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: Only the README was read for this entry (no web search) and it reports no a measured lift vs a no-stack
+      baseline.
   L2:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README read 2026-12-03 (1840 bytes): no mention of an independent review or verification step; project
+      docs sites not read.'
   L3:
-    cell: '?'
+    cell: –
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: n/a
+    na_reason: 'Category skill: hooks, scripts or CI that block does not apply; the README (read 2026-12-03, 1840
+      bytes) describes none.'
   L4:
-    cell: '?'
+    cell: –
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: n/a
+    na_reason: 'Category skill: a documented headless or unattended run does not apply; the README (read 2026-12-03,
+      1840 bytes) describes none.'
   L5:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: Only the README was read for this entry (no web search) and it reports no published tokens or dollars
+      per task.
   L6:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/openai/skills#readme
+    note: 'Public install steps in the README and documented support for: codex. Docs only; no published install
+      test or matrix found.'
+    source: project-published
   L7:
-    cell: '?'
+    cell: –
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: n/a
+    na_reason: 'Category skill: a schedule, GitHub-event or CI trigger does not apply; the README (read 2026-12-03,
+      1840 bytes) describes none.'
   L8:
     cell: '?'
     link: null

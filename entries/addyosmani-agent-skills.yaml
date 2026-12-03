@@ -20,7 +20,12 @@ layers:
 shapes:
 - skills-pack
 hosts:
-- unknown
+- claude-code
+- codex
+- cursor
+- copilot
+- gemini-cli
+- opencode
 postures: []
 use_cases:
 - build-feature
@@ -89,13 +94,21 @@ evidence:
     repo has 0 stars. Entry research has not checked C1-C7.'
 ledger:
   L1:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+    note: 'Measurement exists but is not reviewed against C1-C7 (third-party-measurement, finding null-result):
+      Version 0.6.13. Run cost 2.85x baseline; quality 97.4/100; tests 1.97x baseline; author''s weighted score
+      5.8 vs baseline 9.2. Headline: on a precise spec plain Claude Code did as well as every tool (62/62). Author
+      limits: one app,...'
+    source: third-party-published
+    evidence_ids:
+    - ev1
   L2:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/addyosmani/agent-skills#readme
+    note: 'README table: ''doubt-driven-development: Adversarial fresh-context review of every non-trivial...''
+      Mechanism documented; no catch rate found.'
+    source: project-published
   L3:
     cell: '?'
     link: null
@@ -105,13 +118,21 @@ ledger:
     link: null
     note: Not checked in the 2026-12-03 first hunt.
   L5:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+    note: 'Measurement exists but is not reviewed against C1-C7 (third-party-measurement, finding null-result):
+      Version 0.6.13. Run cost 2.85x baseline; quality 97.4/100; tests 1.97x baseline; author''s weighted score
+      5.8 vs baseline 9.2. Headline: on a precise spec plain Claude Code did as well as every tool (62/62). Author
+      limits: one app,...'
+    source: third-party-published
+    evidence_ids:
+    - ev1
   L6:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/addyosmani/agent-skills#readme
+    note: 'Public install steps in the README and documented support for: claude-code, codex, cursor, copilot, gemini-cli,
+      opencode. Docs only; no published install test or matrix found.'
+    source: project-published
   L7:
     cell: '?'
     link: null
@@ -129,6 +150,8 @@ sources:
 - https://github.com/simonether/skill-placebo
 - https://github.com/simonether/skill-placebo/blob/main/METHOD.md
 - https://www.reddit.com/r/ClaudeAI/comments/1wz4rfz/i_gave_the_9_most_popular_claude_code_skills_a/
+- https://github.com/addyosmani/agent-skills#readme
 added: '2026-12-03'
 checked_on: '2026-12-03'
-hosts_note: Hosts not established in this hunt.
+hosts_note: 'README (https://github.com/addyosmani/agent-skills#readme), read 2026-12-03: install sections for Claude
+  Code, Gemini CLI and OpenCode plus a skills-CLI path covering the others.'

@@ -17,7 +17,10 @@ layers:
 shapes:
 - skills-pack
 hosts:
-- unknown
+- claude-code
+- codex
+- copilot
+- gemini-cli
 postures: []
 use_cases:
 - build-feature
@@ -85,9 +88,15 @@ evidence:
     repo has 0 stars. Entry research has not checked C1-C7.'
 ledger:
   L1:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+    note: 'Measurement exists but is not reviewed against C1-C7 (third-party-measurement, finding null-result):
+      Version 1.3.1. Run cost 3.16x baseline; quality 97.7/100; tests 2.69x baseline; author''s weighted score 6.0
+      vs baseline 9.2. Headline: on a precise spec plain Claude Code did as well as every tool (62/62). Author limits:
+      one app,...'
+    source: third-party-published
+    evidence_ids:
+    - ev1
   L2:
     cell: '?'
     link: null
@@ -106,9 +115,11 @@ ledger:
     note: 'Third-party cost: 3.16x baseline run cost (Kiruban).'
     source: third-party-published
   L6:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/mattpocock/skills#readme
+    note: 'Public install steps in the README and documented support for: claude-code, codex, copilot, gemini-cli.
+      Docs only; no published install test or matrix found.'
+    source: project-published
   L7:
     cell: '?'
     link: null
@@ -126,6 +137,7 @@ sources:
 - https://github.com/simonether/skill-placebo
 - https://github.com/simonether/skill-placebo/blob/main/METHOD.md
 - https://www.reddit.com/r/ClaudeAI/comments/1wz4rfz/i_gave_the_9_most_popular_claude_code_skills_a/
+- https://github.com/mattpocock/skills#readme
 added: '2026-12-03'
 checked_on: '2026-12-03'
-hosts_note: README says the skills 'work with any model'; specific hosts not established in this hunt.
+hosts_note: 'README (https://github.com/mattpocock/skills#readme), read 2026-12-03: per-host install sections.'

@@ -38,57 +38,81 @@ evidence:
 - id: ev1
   kind: project-eval-report
   url: https://github.com/zilliztech/claude-context/tree/master/evaluation
-  date: '2026-12-03'
+  date: '2025-08-26'
   scopes:
   - cost-footprint
   independent: false
   meets_bar: false
-  note: 'README ''Evaluation'': about 40% token reduction at equivalent retrieval quality in the project''s controlled
-    evaluation; method in the evaluation directory. Date is the read date.'
+  note: 'Self-reported: evaluation/README.md (read in full 2026-12-03; last commit to it 2025-08-26 PT). Average
+    F1 0.40 vs 0.40 (comparable); tokens 73,373 vs 44,449 (-39.4%); tool calls 8.3 vs 5.3 (-36.3%). It scores file
+    retrieval, not whether the issue was fixed; one small model and an early MCP version; no independent run found.'
+  n: 30
+  task_set: 30 SWE-bench Verified instances (15-60 minute difficulty, exactly 2 files modified); retrieval/localization
+    task
+  arms: baseline agent (read, grep, edit) vs the same agent plus Claude Context MCP; 3 runs each
+  model_or_host: GPT-4o-mini via LangGraph ReAct; claude-context-mcp@0.1.0
+  method_url: https://github.com/zilliztech/claude-context/blob/master/evaluation/README.md
+  caveats_published: true
+  caveats_url: https://github.com/zilliztech/claude-context/blob/master/evaluation/README.md
 ledger:
   L1:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: The sources listed in evidence_search were read and show no a measured lift vs a no-stack baseline.
   L2:
-    cell: '?'
+    cell: –
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: n/a
+    na_reason: 'Category mcp-server: an independent review or verification step does not apply; the README (read
+      2026-12-03, 23203 bytes) describes none.'
   L3:
     cell: '?'
     link: null
     note: Not checked in the 2026-12-03 first hunt.
   L4:
-    cell: '?'
+    cell: –
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: n/a
+    na_reason: 'Category mcp-server: a documented headless or unattended run does not apply; the README (read 2026-12-03,
+      23203 bytes) describes none.'
   L5:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/zilliztech/claude-context/tree/master/evaluation
+    note: 'Measurement exists but is not reviewed against C1-C7 (project-eval-report): Self-reported: evaluation/README.md
+      (read in full 2026-12-03; last commit to it 2025-08-26 PT). Average F1 0.40 vs 0.40 (comparable); tokens 73,373
+      vs 44,449 (-39.4%); tool calls 8.3 vs 5.3 (-36.3%). It scores file retrieval, not...'
+    source: project-published
+    evidence_ids:
+    - ev1
   L6:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/zilliztech/claude-context#readme
+    note: 'Public install steps in the README and documented support for: claude-code. Docs only; no published install
+      test or matrix found.'
+    source: project-published
   L7:
-    cell: '?'
+    cell: –
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: n/a
+    na_reason: 'Category mcp-server: a schedule, GitHub-event or CI trigger does not apply; the README (read 2026-12-03,
+      23203 bytes) describes none.'
   L8:
     cell: '?'
     link: null
     note: Not checked in the 2026-12-03 first hunt.
 claims_checked:
-- claim: About 40% token reduction under equivalent retrieval quality.
+- claim: 'README: about 40% token reduction at equivalent retrieval quality.'
   source_url: https://github.com/zilliztech/claude-context/tree/master/evaluation
   status: unconfirmed
   date: '2026-12-03'
-  note: Project's own evaluation; not independently checked.
+  note: Self-reported. evaluation/README.md reports -39.4% tokens, F1 0.40 vs 0.40 on 30 SWE-bench Verified instances
+    with GPT-4o-mini and claude-context-mcp@0.1.0; retrieval only; not independently checked.
 reviewed_by: []
 sources:
 - https://github.com/zilliztech/claude-context
 - https://github.com/zilliztech/claude-context/blob/HEAD/README.md
 - https://github.com/zilliztech/claude-context/tree/master/evaluation
+- https://github.com/zilliztech/claude-context/blob/master/evaluation/README.md
 added: '2026-12-03'
 checked_on: '2026-12-03'
 hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/zilliztech/claude-context#readme'

@@ -16,7 +16,10 @@ layers:
 shapes:
 - mcp-server
 hosts:
-- unknown
+- claude-code
+- codex
+- cursor
+- opencode
 postures:
 - spec-first
 use_cases:
@@ -38,9 +41,10 @@ evidence_search:
 evidence: []
 ledger:
   L1:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: Only the README was read for this entry (no web search) and it reports no a measured lift vs a no-stack
+      baseline.
   L2:
     cell: '?'
     link: null
@@ -50,17 +54,22 @@ ledger:
     link: null
     note: Not checked in the 2026-12-03 first hunt.
   L4:
-    cell: '?'
+    cell: –
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: n/a
+    na_reason: 'Category mcp-server: a documented headless or unattended run does not apply; the README (read 2026-12-03,
+      11227 bytes) describes none.'
   L5:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: Only the README was read for this entry (no web search) and it reports no published tokens or dollars
+      per task.
   L6:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/Pimzino/spec-workflow-mcp#readme
+    note: 'Public install steps in the README and documented support for: claude-code, codex, cursor, opencode.
+      Docs only; no published install test or matrix found.'
+    source: project-published
   L7:
     cell: '?'
     link: null
@@ -74,6 +83,7 @@ reviewed_by: []
 sources:
 - https://github.com/Pimzino/spec-workflow-mcp
 - https://github.com/Pimzino/spec-workflow-mcp/blob/HEAD/README.md
+- https://github.com/Pimzino/spec-workflow-mcp#readme
 added: '2026-12-03'
 checked_on: '2026-12-03'
-hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/Pimzino/spec-workflow-mcp#readme'
+hosts_note: 'README (https://github.com/Pimzino/spec-workflow-mcp#readme), read 2026-12-03: per-client setup sections.'

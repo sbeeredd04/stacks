@@ -1,0 +1,124 @@
+# Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
+schema_version: 1
+taxonomy_version: 1
+slug: killer-saas
+name: killer-saas
+category: stack
+one_line: Agentic pipeline from PRD and stories to per-story research, plan, execute, fresh-context review and ship
+url: https://github.com/MikeCodeur/killer-saas
+repo: https://github.com/MikeCodeur/killer-saas
+author: Mike Codeur
+maintainer_handles: []
+license: unknown
+layers:
+- spec
+- planning
+- build-loop
+- review
+- ship
+shapes:
+- skills-pack
+- cli
+hosts:
+- claude-code
+- codex
+postures:
+- spec-first
+use_cases:
+- write-specs
+- build-feature
+primary_use_case: build-feature
+repo_facts:
+  stars: {value: 91, checked: 2026-12-03, scope: repo}
+  last_commit: {date: 2026-10-01, branch: main, checked: 2026-12-03, scope: default-branch}
+  archived: false
+disclosures: []
+evidence_tier: E1
+evidence_search:
+  date: '2026-12-03'
+  checked:
+  - https://github.com/MikeCodeur/killer-saas
+  - https://github.com/MikeCodeur/killer-saas/blob/HEAD/README.md
+  - https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+  note: 'Phase 3: README read in full 2026-12-03; included because Kiruban''s 18-tool benchmark measured it; no
+    web search beyond that study.'
+evidence:
+- id: ev1
+  kind: third-party-measurement
+  url: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+  date: '2026-11-07'
+  scopes:
+  - vs-no-stack-baseline
+  - cost-footprint
+  task_set: One medium app built from one frozen precise spec; 62 hidden acceptance tests (52 API, 10 UI) plus a
+    quality score
+  n: 3
+  arms: tool vs the same Claude Code with no framework (instructed to plan, TDD and verify)
+  model_or_host: Claude Code 2.1.299 headless, Opus
+  method_url: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+  caveats_published: true
+  caveats_url: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+  finding: null-result
+  independent: true
+  meets_bar: false
+  note: 'Version main@c0a811e. Acceptance 62/62/62; run cost 4.85x baseline; quality 99.9/100; tests 1.1x baseline;
+    author''s weighted score 5.2 vs baseline 9.2. Headline: on a precise spec plain Claude Code did as well as every
+    tool. Author limits: one app, 3 runs per tool, one model. Entry research has not checked C1-C7.'
+ledger:
+  L1:
+    cell: ◐
+    link: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+    note: 'Measurement exists but is not reviewed against C1-C7 (third-party-measurement, finding null-result):
+      Version main@c0a811e. Acceptance 62/62/62; run cost 4.85x baseline; quality 99.9/100; tests 1.1x baseline;
+      author''s weighted score 5.2 vs baseline 9.2. Headline: on a precise spec plain Claude Code did as well as
+      every tool. Autho...'
+    source: third-party-published
+    evidence_ids:
+    - ev1
+  L2:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L3:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L4:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L5:
+    cell: ◐
+    link: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+    note: 'Third-party cost: 4.85x baseline run cost (Kiruban).'
+    source: third-party-published
+  L6:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L7:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+  L8:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-03 first hunt.
+claims_checked:
+- claim: License.
+  source_url: https://github.com/MikeCodeur/killer-saas
+  status: confirmed
+  date: '2026-12-03'
+  note: GitHub API license field is null (2026-12-03); matches Kiruban's 'no licence'.
+reviewed_by: []
+sources:
+- https://github.com/MikeCodeur/killer-saas
+- https://github.com/MikeCodeur/killer-saas/blob/HEAD/README.md
+- https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+added: '2026-12-03'
+checked_on: '2026-12-03'
+hosts_note: 'README (https://github.com/MikeCodeur/killer-saas#readme, read 2026-12-03): install.sh targets Claude
+  Code (default) and Codex (--target codex); ''all'' installs both.'
+known_limits: 'No license: the GitHub API shows none and the Kiruban benchmark says ''no licence (all rights reserved)''.
+  README says the main context has no Write/Edit/Bash in the pipeline (per Kiruban); small copy fixes can use a
+  documented Quick Fix exception.'

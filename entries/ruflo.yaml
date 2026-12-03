@@ -90,9 +90,11 @@ ledger:
       days.'
     source: third-party-published
   L6:
-    cell: '?'
-    link: null
-    note: Install was not independently verified.
+    cell: ◐
+    link: https://github.com/ruvnet/ruflo#readme
+    note: 'Public install steps in the README and documented support for: claude-code, codex. Docs only; no published
+      install test or matrix found.'
+    source: project-published
   L7:
     cell: '?'
     link: null

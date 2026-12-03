@@ -50,13 +50,21 @@ evidence:
     review gate blocks when Codex fails. Entry research has not checked C1-C7.'
 ledger:
   L1:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://gittested.com/reviews/codex-plugin-cc/
+    note: 'Measurement exists but is not reviewed against C1-C7 (third-party-measurement, finding mixed): GitTested
+      at commit db52e28 (v1.0.6): /codex:adversarial-review found 10 of 42 real bugs (6 of 13 material) vs 23 (8)
+      for a fresh Claude review; /codex:review found 6 (3) and gave an all-clear on 9 of 18 reviews. The review
+      gate b...'
+    source: third-party-published
+    evidence_ids:
+    - ev1
   L2:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/openai/codex-plugin-cc#readme
+    note: 'README: ''/codex:review'' is a ''normal read-only Codex review''; /codex:adversarial-review also exists.
+      GitTested measured catch rates (see evidence).'
+    source: project-published
   L3:
     cell: '?'
     link: null
@@ -66,13 +74,16 @@ ledger:
     link: null
     note: Not checked in the 2026-12-03 first hunt.
   L5:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: Only the README was read for this entry (no web search) and it reports no published tokens or dollars
+      per task.
   L6:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/openai/codex-plugin-cc#readme
+    note: 'Public install steps in the README and documented support for: claude-code. Docs only; no published install
+      test or matrix found.'
+    source: project-published
   L7:
     cell: '?'
     link: null

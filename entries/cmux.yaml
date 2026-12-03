@@ -15,7 +15,13 @@ layers:
 shapes:
 - cli
 hosts:
-- unknown
+- claude-code
+- codex
+- cursor
+- copilot
+- gemini-cli
+- opencode
+- other-host
 postures:
 - parallel-agents
 use_cases:
@@ -37,9 +43,11 @@ evidence_search:
 evidence: []
 ledger:
   L1:
-    cell: '?'
+    cell: –
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: n/a
+    na_reason: 'Harness tool: not a workflow stack with a lift-vs-no-stack measurement; no such measurement found
+      in the sources read (README only).'
   L2:
     cell: '?'
     link: null
@@ -49,17 +57,21 @@ ledger:
     link: null
     note: Not checked in the 2026-12-03 first hunt.
   L4:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README read 2026-12-03 (27936 bytes): no mention of a documented headless or unattended run; project
+      docs sites not read.'
   L5:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: Only the README was read for this entry (no web search) and it reports no published tokens or dollars
+      per task.
   L6:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/manaflow-ai/cmux#readme
+    note: 'Public install steps in the README and documented support for: claude-code, codex, cursor, copilot, gemini-cli,
+      opencode. Docs only; no published install test or matrix found.'
+    source: project-published
   L7:
     cell: '?'
     link: null
@@ -73,7 +85,9 @@ reviewed_by: []
 sources:
 - https://github.com/manaflow-ai/cmux
 - https://github.com/manaflow-ai/cmux/blob/HEAD/README.md
+- https://github.com/manaflow-ai/cmux#readme
 added: '2026-12-03'
 checked_on: '2026-12-03'
 harness_kind: orchestrator
-hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/manaflow-ai/cmux#readme'
+hosts_note: 'README (https://github.com/manaflow-ai/cmux#readme), read 2026-12-03: FAQ: any terminal agent works
+  out of the box. other-host = any agent that runs in a terminal.'

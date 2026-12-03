@@ -87,9 +87,10 @@ ledger:
     link: null
     note: README read for description only; not searched for evals.
   L3:
-    cell: '?'
+    cell: ○
     link: null
-    note: README read for description only; not searched for evals.
+    note: 'README read 2026-12-03 (5845 bytes): no mention of hooks, scripts or CI that block; project docs sites
+      not read.'
   L4:
     cell: '?'
     link: null
@@ -101,9 +102,11 @@ ledger:
       18 tools.'
     source: third-party-published
   L6:
-    cell: '?'
-    link: null
-    note: Install was not independently verified here.
+    cell: ◐
+    link: https://github.com/open-gsd/gsd-core#readme
+    note: 'Public install steps in the README and documented support for: claude-code, opencode, codex, copilot,
+      cursor. Docs only; no published install test or matrix found.'
+    source: project-published
   L7:
     cell: '?'
     link: null

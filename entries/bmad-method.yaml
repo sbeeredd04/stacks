@@ -110,9 +110,11 @@ ledger:
     note: 'Third-party cost: 3.99x baseline (Kiruban); $4.23 per merged ticket, spec phase over 40% of tokens (Uvik).'
     source: third-party-published
   L6:
-    cell: '?'
-    link: null
-    note: README read for description only; install was not independently verified.
+    cell: ◐
+    link: https://github.com/bmad-code-org/BMAD-METHOD#readme
+    note: 'Public install steps in the README and documented support for: claude-code, codex, cursor, copilot. Docs
+      only; no published install test or matrix found.'
+    source: project-published
   L7:
     cell: '?'
     link: null

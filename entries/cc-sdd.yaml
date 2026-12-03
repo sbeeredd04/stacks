@@ -66,29 +66,46 @@ evidence:
     reviewer to set meets_bar.'
 ledger:
   L1:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+    note: 'Measurement exists but is not reviewed against C1-C7 (third-party-measurement, finding null-result):
+      Version 3.1.0. Run cost 4.27x baseline; quality 100.0/100; tests 2.42x baseline; author''s weighted score
+      5.8 vs baseline 9.2. Headline: on a precise spec plain Claude Code did as well as every tool (62/62). Author
+      limits: one app,...'
+    source: third-party-published
+    evidence_ids:
+    - ev1
   L2:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/gotalab/cc-sdd#readme
+    note: 'README: installs a workflow with ''autonomous implementation and per-task review''. Mechanism documented;
+      no catch rate found.'
+    source: project-published
   L3:
     cell: '?'
     link: null
     note: Not checked in the 2026-12-03 first hunt.
   L4:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/gotalab/cc-sdd#readme
+    note: 'README: ''autonomous implementation'' described; stop rule and cost cap not established from the README.'
+    source: project-published
   L5:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+    note: 'Measurement exists but is not reviewed against C1-C7 (third-party-measurement, finding null-result):
+      Version 3.1.0. Run cost 4.27x baseline; quality 100.0/100; tests 2.42x baseline; author''s weighted score
+      5.8 vs baseline 9.2. Headline: on a precise spec plain Claude Code did as well as every tool (62/62). Author
+      limits: one app,...'
+    source: third-party-published
+    evidence_ids:
+    - ev1
   L6:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/gotalab/cc-sdd#readme
+    note: 'Public install steps in the README and documented support for: claude-code, codex, cursor. Docs only;
+      no published install test or matrix found.'
+    source: project-published
   L7:
     cell: '?'
     link: null

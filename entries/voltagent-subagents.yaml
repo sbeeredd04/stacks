@@ -32,6 +32,7 @@ evidence_search:
   - https://github.com/VoltAgent/awesome-claude-code-subagents
   - https://github.com/VoltAgent/awesome-claude-code-subagents/blob/HEAD/README.md
   - https://aiparabellum.com/awesome-claude-code-subagents-best-ones-tested/
+  - https://doi.org/10.5753/se4as.2026.32976
   note: README read for description and grepped for benchmark/eval sections; no web search for this entry.
 evidence:
 - id: ev1
@@ -44,11 +45,32 @@ evidence:
   meets_bar: false
   note: 'AI Parabellum, commit ed74d11, Claude Code v2.1.318: 166 agent files, 106 with the full six-tool set; security-auditor,
     debugger and code-reviewer found the planted issues on a tiny demo. Small n.'
+- id: ev2
+  kind: paper
+  url: https://doi.org/10.5753/se4as.2026.32976
+  date: '2026-09-08'
+  scopes:
+  - component-behavior
+  independent: true
+  n: 3
+  task_set: three sub-agents, one task each
+  caveats_published: true
+  caveats_url: https://doi.org/10.5753/se4as.2026.32976
+  meets_bar: false
+  note: 'Souza and Lima (UFCG), SE4AS 2026 workshop (published 2026-09-08 per Crossref), ''System Prompts as Specifications''.
+    Read the PDF 2026-12-03. Analysed all 153 specs in the repo for structure (95 of 153 contain every structural
+    element); extracted 60 behavioural claims from three agents (prompt-engineer, rails-expert, test-automator);
+    only 11 (18.3%) were objectively verifiable. Running the three agents once each (2026-07-01, Claude Code CLI):
+    87% of applicable verifiable claims were satisfied; one failed (''Document conventions and patterns'': no docs
+    written), three not applicable. Authors'' limits: 3 agents, one task each, one configuration, claims extracted
+    with Claude Sonnet 5 and judged by two authors; funded by Kunumi Institute. Measures conformance to the prompts''
+    own claims, not task outcomes.'
 ledger:
   L1:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: Only the README was read for this entry (no web search) and it reports no a measured lift vs a no-stack
+      baseline.
   L2:
     cell: '?'
     link: null
@@ -62,13 +84,16 @@ ledger:
     link: null
     note: Not checked in the 2026-12-03 first hunt.
   L5:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: Only the README was read for this entry (no web search) and it reports no published tokens or dollars
+      per task.
   L6:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/VoltAgent/awesome-claude-code-subagents#readme
+    note: 'Public install steps in the README and documented support for: claude-code. Docs only; no published install
+      test or matrix found.'
+    source: project-published
   L7:
     cell: '?'
     link: null
@@ -77,12 +102,20 @@ ledger:
     cell: '?'
     link: null
     note: Not checked in the 2026-12-03 first hunt.
-claims_checked: []
+claims_checked:
+- claim: Subagent prompts state behaviours the agents then follow.
+  source_url: https://doi.org/10.5753/se4as.2026.32976
+  status: unconfirmed
+  date: '2026-12-03'
+  note: 'SE4AS paper: of 60 claims extracted from 3 of the repo''s agents only 11 were objectively verifiable; 87%
+    of the applicable verifiable ones held in single runs. Small n; not a task-outcome test.'
 reviewed_by: []
 sources:
 - https://github.com/VoltAgent/awesome-claude-code-subagents
 - https://github.com/VoltAgent/awesome-claude-code-subagents/blob/HEAD/README.md
 - https://aiparabellum.com/awesome-claude-code-subagents-best-ones-tested/
+- https://doi.org/10.5753/se4as.2026.32976
+- https://cbsoft.sbc.org.br/2026/data/papers/workshops/System%20Prompts%20as%20Specifications%20Assessing%20the%20Verifiability%20of%20Claude%20Code%20Sub-Agent%20Behavioral%20Claims.pdf
 added: '2026-12-03'
 checked_on: '2026-12-03'
 hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/VoltAgent/awesome-claude-code-subagents#readme'

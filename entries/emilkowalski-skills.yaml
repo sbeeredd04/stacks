@@ -15,7 +15,7 @@ layers:
 shapes:
 - skills-pack
 hosts:
-- unknown
+- claude-code
 postures: []
 use_cases:
 - build-feature
@@ -36,29 +36,37 @@ evidence_search:
 evidence: []
 ledger:
   L1:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: Only the README was read for this entry (no web search) and it reports no a measured lift vs a no-stack
+      baseline.
   L2:
     cell: '?'
     link: null
     note: Not checked in the 2026-12-03 first hunt.
   L3:
-    cell: '?'
+    cell: –
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: n/a
+    na_reason: 'Category skill: hooks, scripts or CI that block does not apply; the README (read 2026-12-03, 6391
+      bytes) describes none.'
   L4:
-    cell: '?'
+    cell: –
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: n/a
+    na_reason: 'Category skill: a documented headless or unattended run does not apply; the README (read 2026-12-03,
+      6391 bytes) describes none.'
   L5:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: Only the README was read for this entry (no web search) and it reports no published tokens or dollars
+      per task.
   L6:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/emilkowalski/skills#readme
+    note: 'Public install steps in the README and documented support for: claude-code. Docs only; no published install
+      test or matrix found.'
+    source: project-published
   L7:
     cell: '?'
     link: null
@@ -72,6 +80,8 @@ reviewed_by: []
 sources:
 - https://github.com/emilkowalski/skills
 - https://github.com/emilkowalski/skills/blob/HEAD/README.md
+- https://github.com/emilkowalski/skills#readme
 added: '2026-12-03'
 checked_on: '2026-12-03'
-hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/emilkowalski/skills#readme'
+hosts_note: 'README (https://github.com/emilkowalski/skills#readme), read 2026-12-03: Claude Code plugin install
+  line; a generic ''npx skills add'' line does not name hosts.'

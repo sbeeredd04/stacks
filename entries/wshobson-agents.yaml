@@ -92,18 +92,22 @@ ledger:
     link: null
     note: Scorecards and eval docs were not opened.
   L4:
-    cell: '?'
+    cell: –
     link: null
-    note: Scorecards and eval docs were not opened.
+    note: n/a
+    na_reason: 'Category plugin: a documented headless or unattended run does not apply; the README (read 2026-12-03,
+      11307 bytes) describes none.'
   L5:
     cell: ◐
     link: https://github.com/wshobson/agents/blob/main/docs/verified/README.md
     note: Mean cost per run published for the paid Verified workflows only (ev1).
     source: project-published
   L6:
-    cell: '?'
-    link: https://github.com/wshobson/agents
-    note: README describes adapters for several hosts. Install was not independently verified here.
+    cell: ◐
+    link: https://github.com/wshobson/agents#readme
+    note: 'Public install steps in the README and documented support for: claude-code, codex, cursor, opencode,
+      copilot. Docs only; no published install test or matrix found.'
+    source: project-published
   L7:
     cell: '?'
     link: null

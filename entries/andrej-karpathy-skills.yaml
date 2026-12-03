@@ -105,29 +105,45 @@ evidence:
     not checked C1-C7.'
 ledger:
   L1:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/simonether/skill-placebo
+    note: 'Measurement exists but is not reviewed against C1-C7 (third-party-measurement, finding null-result):
+      andrej-karpathy-skills: cost 1.09x placebo; verdict ''no better than placebo''. Placebo alone moved cost +2%
+      to +16% vs no skill; none of the nine skills was cheaper than no skill. Preregistered; 30 trials per arm;
+      measured 2026-09-...'
+    source: third-party-published
+    evidence_ids:
+    - ev1
   L2:
     cell: '?'
     link: null
     note: Not checked in the 2026-12-03 first hunt.
   L3:
-    cell: '?'
+    cell: –
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: n/a
+    na_reason: 'Category rules-template: hooks, scripts or CI that block does not apply; the README (read 2026-12-03,
+      6162 bytes) describes none.'
   L4:
     cell: '?'
     link: null
     note: Not checked in the 2026-12-03 first hunt.
   L5:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/simonether/skill-placebo
+    note: 'Measurement exists but is not reviewed against C1-C7 (third-party-measurement, finding null-result):
+      andrej-karpathy-skills: cost 1.09x placebo; verdict ''no better than placebo''. Placebo alone moved cost +2%
+      to +16% vs no skill; none of the nine skills was cheaper than no skill. Preregistered; 30 trials per arm;
+      measured 2026-09-...'
+    source: third-party-published
+    evidence_ids:
+    - ev1
   L6:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/multica-ai/andrej-karpathy-skills#readme
+    note: 'Public install steps in the README and documented support for: claude-code. Docs only; no published install
+      test or matrix found.'
+    source: project-published
   L7:
     cell: '?'
     link: null

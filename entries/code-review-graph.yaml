@@ -17,7 +17,10 @@ shapes:
 - mcp-server
 - cli
 hosts:
-- unknown
+- claude-code
+- codex
+- gemini-cli
+- other-host
 postures: []
 use_cases:
 - review-code
@@ -49,9 +52,10 @@ evidence:
     358x max on one repo. Date unknown; check date used. From the README only; method not reviewed against C1-C7.'
 ledger:
   L1:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: Only the README was read for this entry (no web search) and it reports no a measured lift vs a no-stack
+      baseline.
   L2:
     cell: '?'
     link: null
@@ -65,13 +69,20 @@ ledger:
     link: null
     note: Not checked in the 2026-12-03 first hunt.
   L5:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/tirth8205/code-review-graph/blob/main/docs/REPRODUCING.md
+    note: 'Measurement exists but is not reviewed against C1-C7 (project-eval-report): README: median per-question
+      token reduction ~63x across 6 repos (whole-corpus baseline vs graph query); 358x max on one repo. Date unknown;
+      check date used. From the README only; method not reviewed against C1-C7.'
+    source: project-published
+    evidence_ids:
+    - ev1
   L6:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/tirth8205/code-review-graph#readme
+    note: 'Public install steps in the README and documented support for: claude-code, codex, gemini-cli. Docs only;
+      no published install test or matrix found.'
+    source: project-published
   L7:
     cell: '?'
     link: null
@@ -86,6 +97,8 @@ sources:
 - https://github.com/tirth8205/code-review-graph
 - https://github.com/tirth8205/code-review-graph/blob/HEAD/README.md
 - https://github.com/tirth8205/code-review-graph/blob/main/docs/REPRODUCING.md
+- https://github.com/tirth8205/code-review-graph#readme
 added: '2026-12-03'
 checked_on: '2026-12-03'
-hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/tirth8205/code-review-graph#readme'
+hosts_note: 'README (https://github.com/tirth8205/code-review-graph#readme), read 2026-12-03: install section names
+  the platforms. other-host = CodeBuddy and the other platforms its installer sets up.'

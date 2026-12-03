@@ -16,7 +16,13 @@ layers:
 shapes:
 - skills-pack
 hosts:
-- unknown
+- claude-code
+- cursor
+- codex
+- copilot
+- gemini-cli
+- opencode
+- other-host
 postures: []
 use_cases:
 - build-feature
@@ -53,33 +59,51 @@ evidence:
     Three briefs. Entry research has not checked C1-C7.'
 ledger:
   L1:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://ddewhurst.com/blog/hallmark-vs-impeccable-vs-taste-skill/
+    note: 'Measurement exists but is not reviewed against C1-C7 (third-party-measurement, finding supports): ddewhurst,
+      Impeccable at c3bb418: about $6 and 21 minutes per page; most original page in all three tests. Five AI judges
+      ranked Impeccable > Hallmark > Taste Skill. Disclosure: the blog itself was designed with Impeccable. Three...'
+    source: third-party-published
+    evidence_ids:
+    - ev1
   L2:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/pbakaus/impeccable#readme
+    note: 'README: ''A reviewer. critique scores the design against usability heuristics ... audit checks accessibility''.
+      No catch rate found.'
+    source: project-published
   L3:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/pbakaus/impeccable#readme
+    note: 'README: 62 deterministic detection rules; GitHub code scanning ''fails only on findings that are new'';
+      an optional design hook scans edited UI files. Block test not checked.'
+    source: project-published
   L4:
     cell: '?'
     link: null
     note: Not checked in the 2026-12-03 first hunt.
   L5:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://ddewhurst.com/blog/hallmark-vs-impeccable-vs-taste-skill/
+    note: 'Measurement exists but is not reviewed against C1-C7 (third-party-measurement, finding supports): ddewhurst,
+      Impeccable at c3bb418: about $6 and 21 minutes per page; most original page in all three tests. Five AI judges
+      ranked Impeccable > Hallmark > Taste Skill. Disclosure: the blog itself was designed with Impeccable. Three...'
+    source: third-party-published
+    evidence_ids:
+    - ev1
   L6:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/pbakaus/impeccable#readme
+    note: 'Public install steps in the README and documented support for: claude-code, cursor, codex, copilot, gemini-cli,
+      opencode. Docs only; no published install test or matrix found.'
+    source: project-published
   L7:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/pbakaus/impeccable#readme
+    note: 'README: ''npx impeccable detect --github src/'' emits GitHub Actions annotations; code scanning keeps
+      alerts on the pull request.'
+    source: project-published
   L8:
     cell: '?'
     link: null
@@ -90,6 +114,8 @@ sources:
 - https://github.com/pbakaus/impeccable
 - https://github.com/pbakaus/impeccable/blob/HEAD/README.md
 - https://ddewhurst.com/blog/hallmark-vs-impeccable-vs-taste-skill/
+- https://github.com/pbakaus/impeccable#readme
 added: '2026-12-03'
 checked_on: '2026-12-03'
-hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/pbakaus/impeccable#readme'
+hosts_note: 'README (https://github.com/pbakaus/impeccable#readme), read 2026-12-03: ''Works with'' line. other-host
+  = Devin, Replit Agent, Grok Build and others in the README''s ''Works with'' line.'

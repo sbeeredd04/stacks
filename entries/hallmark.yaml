@@ -71,9 +71,15 @@ evidence:
     was designed with Impeccable. Three briefs. Entry research has not checked C1-C7.'
 ledger:
   L1:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/Nutlope/hallmark/issues/74
+    note: 'Measurement exists but is not reviewed against C1-C7 (third-party-measurement, finding mixed): ktlesr
+      ablation (claude-haiku-4-5): pure black/white 40/40 without the skill vs 14/28 with; 12 of 40 skill attempts
+      stopped at the design-context gate; skill activated 0/12 unless named; ''transition: all'' 16/28 vs 14/40.
+      Report: h...'
+    source: third-party-published
+    evidence_ids:
+    - ev1
   L2:
     cell: '?'
     link: null
@@ -83,17 +89,27 @@ ledger:
     link: null
     note: Not checked in the 2026-12-03 first hunt.
   L4:
-    cell: '?'
+    cell: –
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: n/a
+    na_reason: 'Category skill: a documented headless or unattended run does not apply; the README (read 2026-12-03,
+      8731 bytes) describes none.'
   L5:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://ddewhurst.com/blog/hallmark-vs-impeccable-vs-taste-skill/
+    note: 'Measurement exists but is not reviewed against C1-C7 (third-party-measurement, finding mixed): ddewhurst,
+      Hallmark at 407fa68: about $3.60 and 10 minutes per page; stayed closest to the brief; passed its own lint
+      each time. Five AI judges ranked Impeccable > Hallmark > Taste Skill. Disclosure: the blog itself was designed
+      w...'
+    source: third-party-published
+    evidence_ids:
+    - ev2
   L6:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/Nutlope/hallmark#readme
+    note: 'Public install steps in the README and documented support for: claude-code, cursor, codex. Docs only;
+      no published install test or matrix found.'
+    source: project-published
   L7:
     cell: '?'
     link: null

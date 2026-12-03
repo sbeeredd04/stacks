@@ -54,9 +54,14 @@ evidence:
     the window is higher, not lower. From the README only; method not reviewed against C1-C7.'
 ledger:
   L1:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/colbymchenry/codegraph#benchmark-results
+    note: 'Measurement exists but is not reviewed against C1-C7 (project-eval-report): README: 7 open-source codebases,
+      headless Claude Code with vs without, median of 4 runs per arm, re-measured 2026-08-05: 88% fewer tool calls,
+      53% faster, 62% fewer tokens, 44% cheaper. README caveat: context left in the window is...'
+    source: project-published
+    evidence_ids:
+    - ev1
   L2:
     cell: '?'
     link: null
@@ -70,13 +75,20 @@ ledger:
     link: null
     note: Not checked in the 2026-12-03 first hunt.
   L5:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/colbymchenry/codegraph#benchmark-results
+    note: 'Measurement exists but is not reviewed against C1-C7 (project-eval-report): README: 7 open-source codebases,
+      headless Claude Code with vs without, median of 4 runs per arm, re-measured 2026-08-05: 88% fewer tool calls,
+      53% faster, 62% fewer tokens, 44% cheaper. README caveat: context left in the window is...'
+    source: project-published
+    evidence_ids:
+    - ev1
   L6:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/colbymchenry/codegraph#readme
+    note: 'Public install steps in the README and documented support for: claude-code, codex, cursor, opencode,
+      copilot, gemini-cli. Docs only; no published install test or matrix found.'
+    source: project-published
   L7:
     cell: '?'
     link: null

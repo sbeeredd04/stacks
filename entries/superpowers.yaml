@@ -204,10 +204,11 @@ ledger:
     note: 'Third-party cost: 2.57x baseline run cost (Kiruban), ~1.1x (Surge), 1.33x (Krupa).'
     source: third-party-published
   L6:
-    cell: '?'
-    link: https://github.com/obra/superpowers
-    note: README lists many hosts (16 in the README, per a 2026-12-03 research pass). A second-repo install was
-      not independently verified here.
+    cell: ◐
+    link: https://github.com/obra/superpowers#readme
+    note: 'Public install steps in the README and documented support for: claude-code, codex, cursor, gemini-cli,
+      copilot, opencode. Docs only; no published install test or matrix found.'
+    source: project-published
   L7:
     cell: '?'
     link: null

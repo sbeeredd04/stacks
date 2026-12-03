@@ -15,7 +15,12 @@ layers:
 shapes:
 - mcp-server
 hosts:
-- unknown
+- claude-code
+- codex
+- cursor
+- copilot
+- gemini-cli
+- other-host
 postures: []
 use_cases:
 - verify-work
@@ -56,9 +61,14 @@ evidence:
     86K), $2.10 for 38 tasks. Entry research has not checked C1-C7.'
 ledger:
   L1:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://doccraft.dev/blog/playwright-mcp-vs-devtools-mcp-vs-agent-browser
+    note: 'Measurement exists but is not reviewed against C1-C7 (third-party-measurement, finding mixed): Doccraft
+      (Satyam Tripathi): all setups 38/38 correct; Playwright MCP median 31K input tokens per task (max 86K), $2.10
+      for 38 tasks. Entry research has not checked C1-C7.'
+    source: third-party-published
+    evidence_ids:
+    - ev1
   L2:
     cell: '?'
     link: null
@@ -72,13 +82,20 @@ ledger:
     link: null
     note: Not checked in the 2026-12-03 first hunt.
   L5:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://doccraft.dev/blog/playwright-mcp-vs-devtools-mcp-vs-agent-browser
+    note: 'Measurement exists but is not reviewed against C1-C7 (third-party-measurement, finding mixed): Doccraft
+      (Satyam Tripathi): all setups 38/38 correct; Playwright MCP median 31K input tokens per task (max 86K), $2.10
+      for 38 tasks. Entry research has not checked C1-C7.'
+    source: third-party-published
+    evidence_ids:
+    - ev1
   L6:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/microsoft/playwright-mcp#readme
+    note: 'Public install steps in the README and documented support for: claude-code, codex, cursor, copilot, gemini-cli.
+      Docs only; no published install test or matrix found.'
+    source: project-published
   L7:
     cell: '?'
     link: null
@@ -93,6 +110,8 @@ sources:
 - https://github.com/microsoft/playwright-mcp
 - https://github.com/microsoft/playwright-mcp/blob/HEAD/README.md
 - https://doccraft.dev/blog/playwright-mcp-vs-devtools-mcp-vs-agent-browser
+- https://github.com/microsoft/playwright-mcp#readme
 added: '2026-12-03'
 checked_on: '2026-12-03'
-hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/microsoft/playwright-mcp#readme'
+hosts_note: 'README (https://github.com/microsoft/playwright-mcp#readme), read 2026-12-03: per-client setup sections.
+  other-host = VS Code, Windsurf, Claude Desktop, Goose, Grok, Junie, any MCP client.'

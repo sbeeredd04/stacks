@@ -32,6 +32,7 @@ evidence_search:
   - https://github.com/thedotmack/claude-mem
   - https://github.com/thedotmack/claude-mem/blob/HEAD/README.md
   - https://hackernoon.com/claude-mem-tested-perfect-recall-but-at-a-cost-of-5200-tokens-per-request
+  - https://github.com/vshulcz/coding-agent-memory-benchmark
   note: README read for description and grepped for benchmark/eval sections; no web search for this entry.
 evidence:
 - id: ev1
@@ -50,11 +51,41 @@ evidence:
   note: 'OpenCode 1.19, claude-mem 15.18.1, 3 runs per arm: with memory 3/3 recalled the rule (126,307 context tokens);
     no memory 0/3; re-explaining the rule 3/3 at 65,739 tokens. Full install adds +5,231 tokens to the first request.
     Entry research has not checked C1-C7.'
+- id: ev2
+  kind: third-party-measurement
+  url: https://github.com/vshulcz/coding-agent-memory-benchmark
+  date: '2026-11-21'
+  scopes:
+  - component-behavior
+  - cost-footprint
+  task_set: 'Day-zero cold start: 19,195 LongMemEval-S sessions written to disk in native transcript layouts, 100
+    questions; MCP tools/list schema tokens (tiktoken o200k_base); end-to-end Go task, 11 runs per arm'
+  n: 100
+  arms: 'each memory tool installed and queried; for task cost: nothing wired vs the tool'
+  model_or_host: local Claude Code / Codex transcript layouts; tool versions as listed in the note
+  method_url: https://github.com/vshulcz/coding-agent-memory-benchmark
+  caveats_published: true
+  caveats_url: https://github.com/vshulcz/coding-agent-memory-benchmark
+  losses_published: true
+  independent: true
+  finding: mixed
+  meets_bar: false
+  note: 'claude-mem 13.25.3: MCP schema overhead 2,307 tokens (15 tools); hit@1 / hit@5 / found@50 = 0 / 0 / 0 of
+    100 on history already on disk. The benchmark itself says claude-mem captures forward-only via hooks, so pre-existing
+    history is ''intentionally outside its model''; the 0 is by design, not a retrieval failure. Disclosure: the
+    benchmark was run and published by the maintainer of deja-vu, a competing memory tool (README disclosure); repo
+    created 2026-11-17, 0 stars on 2026-12-03, MIT, Zenodo DOI 10.5281/zenodo.24416712. Corpus is personal-assistant
+    dialogue, not source code. Entry research has not checked C1-C7.'
 ledger:
   L1:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://hackernoon.com/claude-mem-tested-perfect-recall-but-at-a-cost-of-5200-tokens-per-request
+    note: 'Measurement exists but is not reviewed against C1-C7 (third-party-measurement, finding mixed): OpenCode
+      1.19, claude-mem 15.18.1, 3 runs per arm: with memory 3/3 recalled the rule (126,307 context tokens); no memory
+      0/3; re-explaining the rule 3/3 at 65,739 tokens. Full install adds +5,231 tokens to the first request. Hunte...'
+    source: third-party-published
+    evidence_ids:
+    - ev1
   L2:
     cell: '?'
     link: null
@@ -68,13 +99,20 @@ ledger:
     link: null
     note: Not checked in the 2026-12-03 first hunt.
   L5:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://hackernoon.com/claude-mem-tested-perfect-recall-but-at-a-cost-of-5200-tokens-per-request
+    note: 'Measurement exists but is not reviewed against C1-C7 (third-party-measurement, finding mixed): OpenCode
+      1.19, claude-mem 15.18.1, 3 runs per arm: with memory 3/3 recalled the rule (126,307 context tokens); no memory
+      0/3; re-explaining the rule 3/3 at 65,739 tokens. Full install adds +5,231 tokens to the first request. Hunte...'
+    source: third-party-published
+    evidence_ids:
+    - ev1
   L6:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/thedotmack/claude-mem#readme
+    note: 'Public install steps in the README and documented support for: claude-code. Docs only; no published install
+      test or matrix found.'
+    source: project-published
   L7:
     cell: '?'
     link: null
@@ -94,6 +132,7 @@ sources:
 - https://github.com/thedotmack/claude-mem
 - https://github.com/thedotmack/claude-mem/blob/HEAD/README.md
 - https://hackernoon.com/claude-mem-tested-perfect-recall-but-at-a-cost-of-5200-tokens-per-request
+- https://github.com/vshulcz/coding-agent-memory-benchmark
 added: '2026-12-03'
 checked_on: '2026-12-03'
 hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/thedotmack/claude-mem#readme'

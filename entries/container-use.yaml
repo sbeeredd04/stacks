@@ -16,7 +16,9 @@ shapes:
 - cli
 - mcp-server
 hosts:
-- unknown
+- claude-code
+- cursor
+- other-host
 postures:
 - parallel-agents
 use_cases:
@@ -39,29 +41,36 @@ evidence_search:
 evidence: []
 ledger:
   L1:
-    cell: '?'
+    cell: –
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: n/a
+    na_reason: 'Harness tool: not a workflow stack with a lift-vs-no-stack measurement; no such measurement found
+      in the sources read (README only).'
   L2:
     cell: '?'
     link: null
     note: Not checked in the 2026-12-03 first hunt.
   L3:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README read 2026-12-03 (3629 bytes): no mention of hooks, scripts or CI that block; project docs sites
+      not read.'
   L4:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README read 2026-12-03 (3629 bytes): no mention of a documented headless or unattended run; project docs
+      sites not read.'
   L5:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: Only the README was read for this entry (no web search) and it reports no published tokens or dollars
+      per task.
   L6:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/dagger/container-use#readme
+    note: 'Public install steps in the README and documented support for: claude-code, cursor. Docs only; no published
+      install test or matrix found.'
+    source: project-published
   L7:
     cell: '?'
     link: null
@@ -75,7 +84,9 @@ reviewed_by: []
 sources:
 - https://github.com/dagger/container-use
 - https://github.com/dagger/container-use/blob/HEAD/README.md
+- https://github.com/dagger/container-use#readme
 added: '2026-12-03'
 checked_on: '2026-12-03'
 harness_kind: sandbox
-hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/dagger/container-use#readme'
+hosts_note: 'README (https://github.com/dagger/container-use#readme), read 2026-12-03: ''works as a CLI tool with
+  Claude Code, Cursor, and other MCP-compatible agents''. other-host = other MCP-compatible agents.'

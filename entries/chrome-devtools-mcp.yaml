@@ -15,7 +15,12 @@ layers:
 shapes:
 - mcp-server
 hosts:
-- unknown
+- claude-code
+- codex
+- cursor
+- copilot
+- gemini-cli
+- other-host
 postures: []
 use_cases:
 - verify-work
@@ -56,9 +61,14 @@ evidence:
     (max 251K), $2.32 for 38 tasks. Entry research has not checked C1-C7.'
 ledger:
   L1:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://doccraft.dev/blog/playwright-mcp-vs-devtools-mcp-vs-agent-browser
+    note: 'Measurement exists but is not reviewed against C1-C7 (third-party-measurement, finding mixed): Doccraft
+      (Satyam Tripathi): all setups 38/38 correct; Chrome DevTools MCP median 46K input tokens per task (max 251K),
+      $2.32 for 38 tasks. Entry research has not checked C1-C7.'
+    source: third-party-published
+    evidence_ids:
+    - ev1
   L2:
     cell: '?'
     link: null
@@ -72,13 +82,20 @@ ledger:
     link: null
     note: Not checked in the 2026-12-03 first hunt.
   L5:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://doccraft.dev/blog/playwright-mcp-vs-devtools-mcp-vs-agent-browser
+    note: 'Measurement exists but is not reviewed against C1-C7 (third-party-measurement, finding mixed): Doccraft
+      (Satyam Tripathi): all setups 38/38 correct; Chrome DevTools MCP median 46K input tokens per task (max 251K),
+      $2.32 for 38 tasks. Entry research has not checked C1-C7.'
+    source: third-party-published
+    evidence_ids:
+    - ev1
   L6:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/ChromeDevTools/chrome-devtools-mcp#readme
+    note: 'Public install steps in the README and documented support for: claude-code, codex, cursor, copilot, gemini-cli.
+      Docs only; no published install test or matrix found.'
+    source: project-published
   L7:
     cell: '?'
     link: null
@@ -93,6 +110,8 @@ sources:
 - https://github.com/ChromeDevTools/chrome-devtools-mcp
 - https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/HEAD/README.md
 - https://doccraft.dev/blog/playwright-mcp-vs-devtools-mcp-vs-agent-browser
+- https://github.com/ChromeDevTools/chrome-devtools-mcp#readme
 added: '2026-12-03'
 checked_on: '2026-12-03'
-hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/ChromeDevTools/chrome-devtools-mcp#readme'
+hosts_note: 'README (https://github.com/ChromeDevTools/chrome-devtools-mcp#readme), read 2026-12-03: setup lines
+  for Codex and Gemini CLI plus the agent list in the intro. other-host = Antigravity, VS Code.'

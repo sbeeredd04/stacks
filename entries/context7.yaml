@@ -16,7 +16,10 @@ shapes:
 - mcp-server
 - hosted
 hosts:
-- unknown
+- claude-code
+- cursor
+- opencode
+- other-host
 postures: []
 use_cases:
 - connect-tools
@@ -69,29 +72,44 @@ evidence:
     of 89 tasks despite an AGENTS.md directive; none of those 6 changed outcome. Entry research has not checked C1-C7.'
 ledger:
   L1:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://thegdsks.com/blog/context7-six-libraries-coding-agent-benchmark
+    note: 'Measurement exists but is not reviewed against C1-C7 (third-party-measurement, finding mixed): Six libraries
+      changed in 2026, Claude Code headless (sonnet): told to use Context7 44/45 vs 35/45 plain; installed but not
+      told, it was barely called (0.6 calls/run) and scored like plain. Tokens up where the model already knew th...'
+    source: third-party-published
+    evidence_ids:
+    - ev1
   L2:
     cell: '?'
     link: null
     note: Not checked in the 2026-12-03 first hunt.
   L3:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README read 2026-12-03 (12850 bytes): no mention of hooks, scripts or CI that block; project docs sites
+      not read.'
   L4:
-    cell: '?'
+    cell: –
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: n/a
+    na_reason: 'Category mcp-server: a documented headless or unattended run does not apply; the README (read 2026-12-03,
+      12850 bytes) describes none.'
   L5:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://thegdsks.com/blog/context7-six-libraries-coding-agent-benchmark
+    note: 'Measurement exists but is not reviewed against C1-C7 (third-party-measurement, finding mixed): Six libraries
+      changed in 2026, Claude Code headless (sonnet): told to use Context7 44/45 vs 35/45 plain; installed but not
+      told, it was barely called (0.6 calls/run) and scored like plain. Tokens up where the model already knew th...'
+    source: third-party-published
+    evidence_ids:
+    - ev1
   L6:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/upstash/context7#readme
+    note: 'Public install steps in the README and documented support for: claude-code, cursor, opencode. Docs only;
+      no published install test or matrix found.'
+    source: project-published
   L7:
     cell: '?'
     link: null
@@ -107,8 +125,10 @@ sources:
 - https://github.com/upstash/context7/blob/HEAD/README.md
 - https://thegdsks.com/blog/context7-six-libraries-coding-agent-benchmark
 - https://marginlab.ai/blog/do-mcps-improve-coding-agents-part-1/
+- https://github.com/upstash/context7#readme
 added: '2026-12-03'
 checked_on: '2026-12-03'
-hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/upstash/context7#readme'
+hosts_note: 'README (https://github.com/upstash/context7#readme), read 2026-12-03: ''ctx7 setup'' flags --claude,
+  --cursor, --opencode plus manual MCP setup for other clients. other-host = any MCP client.'
 known_limits: thegdsks notes CVE-2026-75130 (prompt injection via Custom AI Instructions), fixed in context7-mcp
   2.1.3; pin a local server to 2.1.3 or later.

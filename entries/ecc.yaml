@@ -75,13 +75,16 @@ ledger:
     note: 'Third-party: Kiruban baseline matched every tool; ECC quality 99.7, 7.82x tests (ev1). Not reviewer-checked.'
     source: third-party-published
   L2:
-    cell: '?'
-    link: null
-    note: Claims not verified.
+    cell: ◐
+    link: https://github.com/affaan-m/ECC#readme
+    note: 'README: ''/code-review for a fresh-context review''. Mechanism documented; no catch rate found.'
+    source: project-published
   L3:
-    cell: '?'
-    link: null
-    note: Claims not verified.
+    cell: ◐
+    link: https://github.com/affaan-m/ECC#readme
+    note: 'README file tree: hooks.json holds ''All hooks config (PreToolUse, PostToolUse, Stop, etc.)''. Block
+      behaviour and tests not checked.'
+    source: project-published
   L4:
     cell: '?'
     link: null
@@ -92,13 +95,17 @@ ledger:
     note: 'Third-party cost: 4.45x baseline run cost, 6.01x time (Kiruban).'
     source: third-party-published
   L6:
-    cell: '?'
-    link: null
-    note: Install was not independently verified.
+    cell: ◐
+    link: https://github.com/affaan-m/ECC#readme
+    note: 'Public install steps in the README and documented support for: claude-code, codex, cursor, opencode,
+      copilot. Docs only; no published install test or matrix found.'
+    source: project-published
   L7:
-    cell: '?'
-    link: null
-    note: Claims not verified.
+    cell: ◐
+    link: https://github.com/affaan-m/ECC#readme
+    note: 'README: run /security-scan or ''add to CI with the GitHub Action'' (affaan-m/agentshield). Receipt example
+      not checked.'
+    source: project-published
   L8:
     cell: '?'
     link: null

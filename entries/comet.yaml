@@ -17,7 +17,13 @@ shapes:
 - cli
 - framework
 hosts:
-- unknown
+- claude-code
+- codex
+- cursor
+- copilot
+- gemini-cli
+- opencode
+- other-host
 postures: []
 use_cases:
 - evaluate-agents
@@ -50,9 +56,9 @@ evidence:
     date.'
 ledger:
   L1:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: The sources listed in evidence_search were read and show no a measured lift vs a no-stack baseline.
   L2:
     cell: '?'
     link: null
@@ -66,13 +72,15 @@ ledger:
     link: null
     note: Not checked in the 2026-12-03 first hunt.
   L5:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: The sources listed in evidence_search were read and show no published tokens or dollars per task.
   L6:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/rpamis/comet#readme
+    note: 'Public install steps in the README and documented support for: claude-code, codex, cursor, copilot, gemini-cli,
+      opencode. Docs only; no published install test or matrix found.'
+    source: project-published
   L7:
     cell: '?'
     link: null
@@ -87,7 +95,10 @@ sources:
 - https://github.com/rpamis/comet
 - https://github.com/rpamis/comet/blob/HEAD/README.md
 - https://docs.comet.rpamis.com/en/eval/applications
+- https://github.com/rpamis/comet#readme
 added: '2026-12-03'
 checked_on: '2026-12-03'
 harness_kind: eval-harness
-hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/rpamis/comet#readme'
+hosts_note: 'README (https://github.com/rpamis/comet#readme), read 2026-12-03: ''comet init supports 39 AI coding
+  platforms'' table. other-host = 39 AI coding platforms in the ''comet init'' table (Cline, RooCode, Continue and
+  others).'

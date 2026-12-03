@@ -119,18 +119,21 @@ ledger:
     link: null
     note: README read for description only; not searched for evals.
   L4:
-    cell: '?'
+    cell: ○
     link: null
-    note: README read for description only; not searched for evals.
+    note: 'README read 2026-12-03 (10599 bytes): no mention of a documented headless or unattended run; project
+      docs sites not read.'
   L5:
     cell: ◐
     link: https://uvik.net/blog/spec-driven-development-benchmark/
     note: 'Third-party cost: $2.71 per merged ticket vs $2.43 control (Uvik); 1.63x run cost (Kiruban).'
     source: third-party-published
   L6:
-    cell: '?'
-    link: null
-    note: Install was not independently verified here.
+    cell: ◐
+    link: https://github.com/Fission-AI/OpenSpec#readme
+    note: 'Public install steps in the README and documented support for: claude-code, codex, cursor, copilot, gemini-cli,
+      opencode. Docs only; no published install test or matrix found.'
+    source: project-published
   L7:
     cell: '?'
     link: null

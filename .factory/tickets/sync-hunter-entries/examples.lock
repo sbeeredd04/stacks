@@ -1,6 +1,6 @@
 {
   "files": {
-    "examples/accept-current-tree-after-sync.sh": "bb1dcf56f43774b520dd6950707abe23c9cac90e761f09336a468304dd2c1e56",
+    "examples/accept-current-tree-after-sync.sh": "6555270e95626530e1b40ff6a4e222a4d06d3c0e355481f8db5ebc2c8d22fab0",
     "examples/accept-freeze-guard.sh": "504b7802f00d9385c106f73bd2d6faa31f29293195c09629f5f5c00eef16d3cb",
     "examples/accept-leak-guard.sh": "08d45787fb3ce1a3e569a3812d2ea31a5a7a7244078d9e6afb3c0b2f0504b1ee",
     "examples/accept-preserves-overlay-and-noop.sh": "24522203035cbcf8b276164d2409f991c463f48573ffc3aa10ba83ca172c6454",

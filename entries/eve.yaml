@@ -59,9 +59,10 @@ evidence:
     observability gaps.'
 ledger:
   L1:
-    cell: '?'
+    cell: ○
     link: null
-    note: READMEs were read for description. Not searched for published evals of eve or Foreman as a workflow stack.
+    note: Only the README was read for this entry (no web search) and it reports no a measured lift vs a no-stack
+      baseline.
   L2:
     cell: ◐
     link: https://github.com/vercel-labs/eve-software-factory-template
@@ -78,9 +79,10 @@ ledger:
     note: Template README describes triggers (GitHub label, Linear, HTTP, red CI). Unattended quality was not measured
       here.
   L5:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: Only the README was read for this entry (no web search) and it reports no published tokens or dollars
+      per task.
   L6:
     cell: '?'
     link: null

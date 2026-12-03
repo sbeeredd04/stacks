@@ -16,7 +16,8 @@ layers:
 shapes:
 - plugin
 hosts:
-- unknown
+- claude-code
+- codex
 postures: []
 use_cases:
 - review-code
@@ -38,13 +39,15 @@ evidence_search:
 evidence: []
 ledger:
   L1:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: Only the README was read for this entry (no web search) and it reports no a measured lift vs a no-stack
+      baseline.
   L2:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/google/elephant-goldfish-model#readme
+    note: 'README: ''/egm:egm-review <doc>'' review command. Whether the reviewer can edit the work is not established.'
+    source: project-published
   L3:
     cell: '?'
     link: null
@@ -54,13 +57,16 @@ ledger:
     link: null
     note: Not checked in the 2026-12-03 first hunt.
   L5:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: Only the README was read for this entry (no web search) and it reports no published tokens or dollars
+      per task.
   L6:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/google/elephant-goldfish-model#readme
+    note: 'Public install steps in the README and documented support for: claude-code, codex. Docs only; no published
+      install test or matrix found.'
+    source: project-published
   L7:
     cell: '?'
     link: null
@@ -74,6 +80,8 @@ reviewed_by: []
 sources:
 - https://github.com/google/elephant-goldfish-model
 - https://github.com/google/elephant-goldfish-model/blob/HEAD/README.md
+- https://github.com/google/elephant-goldfish-model#readme
 added: '2026-12-03'
 checked_on: '2026-12-03'
-hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/google/elephant-goldfish-model#readme'
+hosts_note: 'README (https://github.com/google/elephant-goldfish-model#readme), read 2026-12-03: install sections
+  for Claude Code and ChatGPT/Codex desktop.'

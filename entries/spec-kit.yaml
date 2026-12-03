@@ -108,18 +108,21 @@ ledger:
     link: null
     note: README read for description only; not searched for evals.
   L4:
-    cell: '?'
+    cell: ○
     link: null
-    note: README read for description only; not searched for evals.
+    note: 'README read 2026-12-03 (14291 bytes): no mention of a documented headless or unattended run; project
+      docs sites not read.'
   L5:
     cell: ◐
     link: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
     note: 'Third-party cost: 1.57x baseline run cost (Kiruban); $3.33 per merged ticket vs $2.43 control (Uvik).'
     source: third-party-published
   L6:
-    cell: '?'
-    link: null
-    note: README describes an agent-agnostic toolkit. Install was not independently verified here.
+    cell: ◐
+    link: https://github.com/github/spec-kit#readme
+    note: 'Public install steps in the README and documented support for: claude-code, codex, cursor, copilot, gemini-cli.
+      Docs only; no published install test or matrix found.'
+    source: project-published
   L7:
     cell: '?'
     link: null

@@ -16,7 +16,13 @@ shapes:
 - mcp-server
 - cli
 hosts:
-- unknown
+- claude-code
+- codex
+- cursor
+- copilot
+- gemini-cli
+- opencode
+- other-host
 postures: []
 use_cases:
 - onboard-codebase
@@ -45,14 +51,29 @@ evidence:
   - cost-footprint
   independent: false
   meets_bar: false
-  note: 'Project''s own preprint (arXiv 2603.27277, ''Codebase-Memory'', submitted 2026-03-28): README reports 10x
-    lower token use and 2.1x fewer tool calls vs file-by-file exploration across 31 repositories. Numbers taken
-    from the README, paper not read in full.'
+  note: 'Self-reported: the project''s own preprint (arXiv 2603.27277, Vogel et al., submitted 2026-03-28), read
+    2026-12-03 (Table 6). MCP agent vs explorer: answer quality 0.83 vs 0.92, about 1,000 vs 10,000 tokens per question
+    (10x fewer), 2.3 vs 4.8 tool calls (2.1x fewer), query latency <1 ms vs 10-30 s. Matches or beats the explorer
+    on graph-native queries in 19 of 31 languages; weakest on macro-heavy C (0.58 vs 1.00). Paper''s limits: one
+    LLM backend, responses graded by the first author. The README states the 10x and 2.1x figures without the quality
+    drop.'
+  n: 31
+  task_set: 12 question categories across 31 repositories (one per language)
+  arms: MCP graph agent vs file-exploration agent
+  model_or_host: Claude Opus 4.6
+  caveats_published: true
+  caveats_url: https://arxiv.org/abs/2603.27277
+  losses_published: true
 ledger:
   L1:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://arxiv.org/abs/2603.27277
+    note: 'Measurement exists but is not reviewed against C1-C7 (paper): Self-reported: the project''s own preprint
+      (arXiv 2603.27277, Vogel et al., submitted 2026-03-28), read 2026-12-03 (Table 6). MCP agent vs explorer:
+      answer quality 0.83 vs 0.92, about 1,000 vs 10,000 tokens per question (10x fewer)...'
+    source: project-published
+    evidence_ids:
+    - ev1
   L2:
     cell: '?'
     link: null
@@ -66,13 +87,20 @@ ledger:
     link: null
     note: Not checked in the 2026-12-03 first hunt.
   L5:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://arxiv.org/abs/2603.27277
+    note: 'Measurement exists but is not reviewed against C1-C7 (paper): Self-reported: the project''s own preprint
+      (arXiv 2603.27277, Vogel et al., submitted 2026-03-28), read 2026-12-03 (Table 6). MCP agent vs explorer:
+      answer quality 0.83 vs 0.92, about 1,000 vs 10,000 tokens per question (10x fewer)...'
+    source: project-published
+    evidence_ids:
+    - ev1
   L6:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/DeusData/codebase-memory-mcp#readme
+    note: 'Public install steps in the README and documented support for: claude-code, codex, cursor, copilot, gemini-cli,
+      opencode. Docs only; no published install test or matrix found.'
+    source: project-published
   L7:
     cell: '?'
     link: null
@@ -82,16 +110,21 @@ ledger:
     link: null
     note: Not checked in the 2026-12-03 first hunt.
 claims_checked:
-- claim: 10x lower token use and 2.1x fewer tool calls than file-by-file exploration.
+- claim: 'README: 10x lower token use and 2.1x fewer tool calls than file-by-file exploration.'
   source_url: https://arxiv.org/abs/2603.27277
   status: unconfirmed
   date: '2026-12-03'
-  note: Project's own preprint; no independent measurement found.
+  note: Self-reported. Numbers match Table 6 of the project's own preprint, which also shows quality 0.83 vs 0.92
+    (one model, first-author grading); the README sentence leaves the quality gap out. No independent measurement
+    found.
 reviewed_by: []
 sources:
 - https://github.com/DeusData/codebase-memory-mcp
 - https://github.com/DeusData/codebase-memory-mcp/blob/HEAD/README.md
 - https://arxiv.org/abs/2603.27277
+- https://arxiv.org/pdf/2603.27277
+- https://github.com/DeusData/codebase-memory-mcp#readme
 added: '2026-12-03'
 checked_on: '2026-12-03'
-hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/DeusData/codebase-memory-mcp#readme'
+hosts_note: 'README (https://github.com/DeusData/codebase-memory-mcp#readme), read 2026-12-03: integration table.
+  other-host = 46 automatic or conditional client integrations in the README table.'

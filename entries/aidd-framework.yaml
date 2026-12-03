@@ -18,7 +18,11 @@ shapes:
 - plugin
 - skills-pack
 hosts:
-- unknown
+- claude-code
+- codex
+- cursor
+- copilot
+- opencode
 postures:
 - spec-first
 use_cases:
@@ -62,9 +66,15 @@ evidence:
     Author limits: one app, 3 runs per tool, one model. Entry research has not checked C1-C7.'
 ledger:
   L1:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+    note: 'Measurement exists but is not reviewed against C1-C7 (third-party-measurement, finding null-result):
+      Version 5.13.0. Acceptance 62/62/62; run cost 5.0x baseline; quality 99.7/100; tests 3.04x baseline; author''s
+      weighted score 5.7 vs baseline 9.2. Headline: on a precise spec plain Claude Code did as well as every tool.
+      Author limi...'
+    source: third-party-published
+    evidence_ids:
+    - ev1
   L2:
     cell: '?'
     link: null
@@ -83,9 +93,11 @@ ledger:
     note: 'Third-party cost: 5.0x baseline run cost (Kiruban).'
     source: third-party-published
   L6:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/ai-driven-dev/framework#readme
+    note: 'Public install steps in the README and documented support for: claude-code, codex, cursor, copilot, opencode.
+      Docs only; no published install test or matrix found.'
+    source: project-published
   L7:
     cell: '?'
     link: null
@@ -100,6 +112,8 @@ sources:
 - https://github.com/ai-driven-dev/framework
 - https://github.com/ai-driven-dev/framework/blob/HEAD/README.md
 - https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+- https://github.com/ai-driven-dev/framework#readme
 added: '2026-12-03'
 checked_on: '2026-12-03'
-hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/ai-driven-dev/framework#readme'
+hosts_note: 'README (https://github.com/ai-driven-dev/framework#readme), read 2026-12-03: support table: tool by
+  CLI, plugin marketplace and flat files (OpenCode has a gap in one column).'

@@ -139,9 +139,11 @@ ledger:
       page is linked from the README. /review follow-up notes an 8.9x session cost in that experiment.
     source: project-published
   L6:
-    cell: '?'
-    link: https://github.com/garrytan/gstack/blob/main/docs/install.md
-    note: Install docs and a hosts page exist. A second-repo install was not independently verified here.
+    cell: ◐
+    link: https://github.com/garrytan/gstack#readme
+    note: 'Public install steps in the README and documented support for: claude-code, codex. Docs only; no published
+      install test or matrix found.'
+    source: project-published
   L7:
     cell: '?'
     link: https://github.com/garrytan/gstack/blob/main/docs/pr-receipt.md

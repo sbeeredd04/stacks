@@ -63,29 +63,44 @@ evidence:
     C1-C7; reviewer to set meets_bar.'
 ledger:
   L1:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+    note: 'Measurement exists but is not reviewed against C1-C7 (third-party-measurement, finding null-result):
+      Version 0.4.1+6e8f9a8. Run cost 1.47x baseline; quality 99.7/100; tests 1.06x baseline; author''s weighted
+      score 7.3 vs baseline 9.2. Headline: on a precise spec plain Claude Code did as well as every tool (62/62).
+      Author limits: o...'
+    source: third-party-published
+    evidence_ids:
+    - ev1
   L2:
     cell: '?'
     link: null
     note: Not checked in the 2026-12-03 first hunt.
   L3:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README read 2026-12-03 (12960 bytes): no mention of hooks, scripts or CI that block; project docs sites
+      not read.'
   L4:
     cell: '?'
     link: null
     note: Not checked in the 2026-12-03 first hunt.
   L5:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+    note: 'Measurement exists but is not reviewed against C1-C7 (third-party-measurement, finding null-result):
+      Version 0.4.1+6e8f9a8. Run cost 1.47x baseline; quality 99.7/100; tests 1.06x baseline; author''s weighted
+      score 7.3 vs baseline 9.2. Headline: on a precise spec plain Claude Code did as well as every tool (62/62).
+      Author limits: o...'
+    source: third-party-published
+    evidence_ids:
+    - ev1
   L6:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/gemini-cli-extensions/conductor#readme
+    note: 'Public install steps in the README and documented support for: claude-code. Docs only; no published install
+      test or matrix found.'
+    source: project-published
   L7:
     cell: '?'
     link: null

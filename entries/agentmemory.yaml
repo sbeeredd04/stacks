@@ -15,7 +15,13 @@ layers:
 shapes:
 - mcp-server
 hosts:
-- unknown
+- claude-code
+- copilot
+- cursor
+- gemini-cli
+- codex
+- opencode
+- other-host
 postures: []
 use_cases:
 - carry-memory
@@ -32,6 +38,7 @@ evidence_search:
   - https://github.com/rohitg00/agentmemory
   - https://github.com/rohitg00/agentmemory/blob/HEAD/README.md
   - https://github.com/rohitg00/agentmemory/blob/main/benchmark/COMPARISON.md
+  - https://github.com/vshulcz/coding-agent-memory-benchmark
   note: README read for description and grepped for benchmark/eval sections; no web search for this entry.
 evidence:
 - id: ev1
@@ -45,11 +52,37 @@ evidence:
   note: 'README: 12.6 points higher complete-source retrieval than a lexical baseline, 500 questions per adapter,
     measured 2026-10-28; says competitor scores are not a head-to-head ranking. From the README only; method not
     reviewed against C1-C7.'
+- id: ev2
+  kind: third-party-measurement
+  url: https://github.com/vshulcz/coding-agent-memory-benchmark
+  date: '2026-11-21'
+  scopes:
+  - component-behavior
+  - cost-footprint
+  task_set: 'Day-zero cold start: 19,195 LongMemEval-S sessions written to disk in native transcript layouts, 100
+    questions; MCP tools/list schema tokens (tiktoken o200k_base); end-to-end Go task, 11 runs per arm'
+  n: 100
+  arms: 'each memory tool installed and queried; for task cost: nothing wired vs the tool'
+  model_or_host: local Claude Code / Codex transcript layouts; tool versions as listed in the note
+  method_url: https://github.com/vshulcz/coding-agent-memory-benchmark
+  caveats_published: true
+  caveats_url: https://github.com/vshulcz/coding-agent-memory-benchmark
+  losses_published: true
+  independent: true
+  finding: mixed
+  meets_bar: false
+  note: 'agentmemory 0.9.29: MCP schema overhead 745 tokens (7 tools); day-zero hit@1 14, hit@5 34, found@50 65
+    of 100 (deja-vu: 19/36/65). End-to-end task, 11 runs per arm: nothing wired median 126,222 tokens / mean 119,140;
+    agentmemory median 104,974 / mean 124,960 (mean higher), mean tool calls 15.9 vs 17.9. Disclosure: the benchmark
+    was run and published by the maintainer of deja-vu, a competing memory tool (README disclosure); repo created
+    2026-11-17, 0 stars on 2026-12-03, MIT, Zenodo DOI 10.5281/zenodo.24416712. Corpus is personal-assistant dialogue,
+    not source code. Entry research has not checked C1-C7.'
 ledger:
   L1:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: Only the README was read for this entry (no web search) and it reports no a measured lift vs a no-stack
+      baseline.
   L2:
     cell: '?'
     link: null
@@ -63,13 +96,21 @@ ledger:
     link: null
     note: Not checked in the 2026-12-03 first hunt.
   L5:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/vshulcz/coding-agent-memory-benchmark
+    note: 'Measurement exists but is not reviewed against C1-C7 (third-party-measurement, finding mixed): agentmemory
+      0.9.29: MCP schema overhead 745 tokens (7 tools); day-zero hit@1 14, hit@5 34, found@50 65 of 100 (deja-vu:
+      19/36/65). End-to-end task, 11 runs per arm: nothing wired median 126,222 tokens / mean 119,140; agentmemory
+      m...'
+    source: third-party-published
+    evidence_ids:
+    - ev2
   L6:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/rohitg00/agentmemory#readme
+    note: 'Public install steps in the README and documented support for: claude-code, copilot, cursor, gemini-cli,
+      codex, opencode. Docs only; no published install test or matrix found.'
+    source: project-published
   L7:
     cell: '?'
     link: null
@@ -84,6 +125,9 @@ sources:
 - https://github.com/rohitg00/agentmemory
 - https://github.com/rohitg00/agentmemory/blob/HEAD/README.md
 - https://github.com/rohitg00/agentmemory/blob/main/benchmark/COMPARISON.md
+- https://github.com/vshulcz/coding-agent-memory-benchmark
+- https://github.com/rohitg00/agentmemory#readme
 added: '2026-12-03'
 checked_on: '2026-12-03'
-hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/rohitg00/agentmemory#readme'
+hosts_note: 'README (https://github.com/rohitg00/agentmemory#readme), read 2026-12-03: opening line lists the agents;
+  per-agent plugin folders. other-host = Hermes, OpenClaw, pi, Oh My Pi, DeepSeek Harness, any MCP client.'

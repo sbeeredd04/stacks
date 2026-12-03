@@ -17,7 +17,11 @@ layers:
 shapes:
 - skills-pack
 hosts:
-- unknown
+- codex
+- claude-code
+- copilot
+- opencode
+- other-host
 postures:
 - spec-first
 use_cases:
@@ -61,13 +65,21 @@ evidence:
     Author limits: one app, 3 runs per tool, one model. Entry research has not checked C1-C7.'
 ledger:
   L1:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+    note: 'Measurement exists but is not reviewed against C1-C7 (third-party-measurement, finding null-result):
+      Version 1.13.0. Acceptance 62/62/59; run cost 3.18x baseline; quality 98.3/100; tests 1.88x baseline; author''s
+      weighted score 5.9 vs baseline 9.2. Headline: on a precise spec plain Claude Code did as well as every tool.
+      Author lim...'
+    source: third-party-published
+    evidence_ids:
+    - ev1
   L2:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/aiblueprinthq/ai-blueprint#readme
+    note: 'README: ''Independent review when it matters. A fresh reviewer session can inspect...''; also a read-only
+      explain step. Mechanism documented; catch rate not measured.'
+    source: project-published
   L3:
     cell: '?'
     link: null
@@ -82,9 +94,11 @@ ledger:
     note: 'Third-party cost: 3.18x baseline run cost (Kiruban).'
     source: third-party-published
   L6:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/aiblueprinthq/ai-blueprint#readme
+    note: 'Public install steps in the README and documented support for: codex, claude-code, copilot, opencode.
+      Docs only; no published install test or matrix found.'
+    source: project-published
   L7:
     cell: '?'
     link: null
@@ -99,6 +113,9 @@ sources:
 - https://github.com/aiblueprinthq/ai-blueprint
 - https://github.com/aiblueprinthq/ai-blueprint/blob/HEAD/README.md
 - https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+- https://github.com/aiblueprinthq/ai-blueprint#readme
 added: '2026-12-03'
 checked_on: '2026-12-03'
-hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/aiblueprinthq/ai-blueprint#readme'
+hosts_note: 'README (https://github.com/aiblueprinthq/ai-blueprint#readme), read 2026-12-03: ''Supported adapters
+  include Codex, Claude Code, and GitHub Copilot. Google Antigravity and OpenCode are supported too''. other-host
+  = Google Antigravity.'

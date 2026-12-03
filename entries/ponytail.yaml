@@ -207,9 +207,11 @@ ledger:
       others. A second-repo install was not independently verified.
     source: project-published
   L7:
-    cell: '?'
+    cell: –
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: n/a
+    na_reason: 'Category prompt-mode: a schedule, GitHub-event or CI trigger does not apply; the README (read 2026-12-03,
+      15052 bytes) describes none.'
   L8:
     cell: '?'
     link: null

@@ -41,9 +41,11 @@ evidence_search:
 evidence: []
 ledger:
   L1:
-    cell: '?'
+    cell: –
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: n/a
+    na_reason: 'Harness tool: not a workflow stack with a lift-vs-no-stack measurement; no such measurement found
+      in the sources read (README only).'
   L2:
     cell: '?'
     link: null
@@ -53,21 +55,26 @@ ledger:
     link: null
     note: Not checked in the 2026-12-03 first hunt.
   L4:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README read 2026-12-03 (21595 bytes): no mention of a documented headless or unattended run; project
+      docs sites not read.'
   L5:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: Only the README was read for this entry (no web search) and it reports no published tokens or dollars
+      per task.
   L6:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/stablyai/orca#readme
+    note: 'Public install steps in the README and documented support for: claude-code, codex. Docs only; no published
+      install test or matrix found.'
+    source: project-published
   L7:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/stablyai/orca#readme
+    note: 'README: ''Bot Schedules & Triggers: run a bot every weekday at 9, or when...'' (https://orca.dev/docs/bots).'
+    source: project-published
   L8:
     cell: '?'
     link: null

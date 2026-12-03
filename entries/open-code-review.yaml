@@ -15,7 +15,9 @@ layers:
 shapes:
 - cli
 hosts:
-- unknown
+- claude-code
+- codex
+- cursor
 postures: []
 use_cases:
 - review-code
@@ -32,6 +34,8 @@ evidence_search:
   - https://github.com/alibaba/open-code-review
   - https://github.com/alibaba/open-code-review/blob/HEAD/README.md
   - https://github.com/alibaba/open-code-review#benchmark
+  - https://arxiv.org/abs/2601.19494
+  - https://huggingface.co/datasets/Alibaba-Aone/aacr-bench
   note: 'Phase 2: README read and grepped for benchmark/eval sections; GitHub description read.'
 evidence:
 - id: ev1
@@ -43,49 +47,99 @@ evidence:
   - cost-footprint
   independent: false
   meets_bar: false
-  note: 'README benchmark on AACR-Bench (50 repos, 200 real PRs, 1,505 annotated issues): higher precision and F1
-    than Claude Code with the same model, about 1/9 of the tokens, lower recall (stated as a deliberate trade-off).
-    Numbers only in an image. Date is the read date.'
+  note: 'Self-reported. Numbers read in entry research from the README leaderboard image (imgs/benchmark-en.png, 2026-12-03;
+    image has no date). Same-model pairs, OCR vs Claude Code: Claude-4.8-Opus F1 17.90% vs 14.13%, precision 37.80%
+    vs 15.93%, recall 11.70% vs 12.70%, 1m6s vs 5m38s, 352K vs 2,062K tokens; Claude-4.6-Opus F1 25.10% vs 11.57%,
+    precision 33.90% vs 7.23%, recall 20.00% vs 28.90%, 385K vs 5,664K tokens; Qwen3.7-Max, GLM-5.1 and DeepSeek-V4-Pro
+    show the same pattern (OCR higher F1 and precision, lower recall, 5x-14x fewer tokens). The README''s ''~1/9
+    of the tokens'' is an aggregate; the per-model ratios in the image range from about 5x to 15x. Run by the project;
+    method and run counts not published in the README.'
+  caveats_published: true
+  caveats_url: https://github.com/alibaba/open-code-review#benchmark
+  losses_published: true
+  task_set: 'AACR-Bench: 200 real PRs, 50 repos, 10 languages, 1,505 expert-verified issues'
+  arms: Open Code Review v1.3.1 vs Claude Code v2.1.169 (and Codex v0.140.0) with the same model
+  model_or_host: several models; leaderboard image in the README
+- id: ev2
+  kind: eval-repo
+  url: https://arxiv.org/abs/2601.19494
+  date: '2026-01-27'
+  scopes:
+  - component-vs-alternative
+  independent: false
+  meets_bar: false
+  note: 'The benchmark behind the leaderboard: AACR-Bench (arXiv 2601.19494, submitted 2026-01-27, from Alibaba;
+    dataset Alibaba-Aone/aacr-bench on Hugging Face, Apache-2.0, last modified 2026-11-10; repo github.com/alibaba/aacr-bench).
+    The paper evaluates LLMs and review methods generally; the Open Code Review leaderboard numbers are the project''s
+    own run, not in the paper as far as read (abstract and overview only).'
 ledger:
   L1:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/alibaba/open-code-review#benchmark
+    note: 'Measurement exists but is not reviewed against C1-C7 (project-eval-report): Self-reported. Numbers read
+      in entry research from the README leaderboard image (imgs/benchmark-en.png, 2026-12-03; image has no date). Same-model
+      pairs, OCR vs Claude Code: Claude-4.8-Opus F1 17.90% vs 14.13%, precision 37.80% vs 15.93%,...'
+    source: project-published
+    evidence_ids:
+    - ev1
   L2:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/alibaba/open-code-review#readme
+    note: 'README comparison table: ''Who reviews? OCR''s specialized review agent and pipeline''. It is a review
+      tool; its F1/precision/recall are the project''s own (see evidence).'
+    source: project-published
   L3:
     cell: '?'
     link: null
     note: Not checked in the 2026-12-03 first hunt.
   L4:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README read 2026-12-03 (16749 bytes): no mention of a documented headless or unattended run; project
+      docs sites not read.'
   L5:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/alibaba/open-code-review#benchmark
+    note: 'Measurement exists but is not reviewed against C1-C7 (project-eval-report): Self-reported. Numbers read
+      in entry research from the README leaderboard image (imgs/benchmark-en.png, 2026-12-03; image has no date). Same-model
+      pairs, OCR vs Claude Code: Claude-4.8-Opus F1 17.90% vs 14.13%, precision 37.80% vs 15.93%,...'
+    source: project-published
+    evidence_ids:
+    - ev1
   L6:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/alibaba/open-code-review#readme
+    note: 'Public install steps in the README and documented support for: claude-code, codex, cursor. Docs only;
+      no published install test or matrix found.'
+    source: project-published
   L7:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/alibaba/open-code-review#readme
+    note: 'README: ''CI/CD Integration: GitHub Actions, GitLab CI, GitFlic CI, and Gerrit'' (https://open-codereview.ai/docs/cicd).
+      Receipt example not checked.'
+    source: project-published
   L8:
     cell: '?'
     link: null
     note: Not checked in the 2026-12-03 first hunt.
-claims_checked: []
+claims_checked:
+- claim: Same model, higher precision and F1 than Claude Code, about 1/9 of the tokens, lower recall.
+  source_url: https://github.com/alibaba/open-code-review#benchmark
+  status: unconfirmed
+  date: '2026-12-03'
+  note: Self-reported leaderboard image; direction and the lower recall match what the image shows for each model
+    pair; the 1/9 is an aggregate (per-model ratios about 5x to 15x). No independent run found.
 reviewed_by: []
 sources:
 - https://github.com/alibaba/open-code-review
 - https://github.com/alibaba/open-code-review/blob/HEAD/README.md
 - https://github.com/alibaba/open-code-review#benchmark
+- https://arxiv.org/abs/2601.19494
+- https://huggingface.co/datasets/Alibaba-Aone/aacr-bench
+- https://github.com/alibaba/aacr-bench
+- https://github.com/alibaba/open-code-review#readme
 added: '2026-12-03'
 checked_on: '2026-12-03'
 harness_kind: orchestrator
-hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/alibaba/open-code-review#readme'
+hosts_note: 'README (https://github.com/alibaba/open-code-review#readme), read 2026-12-03: README badges say ''supported''
+  for Claude Code, Codex and Cursor; the linked #supported-agents section was not found in the README.'

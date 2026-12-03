@@ -15,7 +15,7 @@ layers:
 shapes:
 - skills-pack
 hosts:
-- unknown
+- claude-code
 postures: []
 use_cases:
 - cut-token-cost
@@ -59,33 +59,53 @@ evidence:
     repo has 0 stars. Entry research has not checked C1-C7.'
 ledger:
   L1:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/simonether/skill-placebo
+    note: 'Measurement exists but is not reviewed against C1-C7 (third-party-measurement, finding null-result):
+      i-have-adhd: cost 0.92x placebo; verdict ''no better than placebo'' (Holm p=0.095). Placebo alone moved cost
+      +2% to +16% vs no skill; none of the nine skills was cheaper than no skill. Preregistered; 30 trials per arm;
+      measured 2026...'
+    source: third-party-published
+    evidence_ids:
+    - ev1
   L2:
     cell: '?'
     link: null
     note: Not checked in the 2026-12-03 first hunt.
   L3:
-    cell: '?'
+    cell: –
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: n/a
+    na_reason: 'Category prompt-mode: hooks, scripts or CI that block does not apply; the README (read 2026-12-03,
+      3806 bytes) describes none.'
   L4:
-    cell: '?'
+    cell: –
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: n/a
+    na_reason: 'Category prompt-mode: a documented headless or unattended run does not apply; the README (read 2026-12-03,
+      3806 bytes) describes none.'
   L5:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/simonether/skill-placebo
+    note: 'Measurement exists but is not reviewed against C1-C7 (third-party-measurement, finding null-result):
+      i-have-adhd: cost 0.92x placebo; verdict ''no better than placebo'' (Holm p=0.095). Placebo alone moved cost
+      +2% to +16% vs no skill; none of the nine skills was cheaper than no skill. Preregistered; 30 trials per arm;
+      measured 2026...'
+    source: third-party-published
+    evidence_ids:
+    - ev1
   L6:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/ayghri/i-have-adhd#readme
+    note: 'Public install steps in the README and documented support for: claude-code. Docs only; no published install
+      test or matrix found.'
+    source: project-published
   L7:
-    cell: '?'
+    cell: –
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: n/a
+    na_reason: 'Category prompt-mode: a schedule, GitHub-event or CI trigger does not apply; the README (read 2026-12-03,
+      3806 bytes) describes none.'
   L8:
     cell: '?'
     link: null
@@ -98,7 +118,9 @@ sources:
 - https://github.com/simonether/skill-placebo
 - https://github.com/simonether/skill-placebo/blob/main/METHOD.md
 - https://www.reddit.com/r/ClaudeAI/comments/1wz4rfz/i_gave_the_9_most_popular_claude_code_skills_a/
+- https://github.com/ayghri/i-have-adhd#readme
 added: '2026-12-03'
 checked_on: '2026-12-03'
 mode_axis: output-terseness
-hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/ayghri/i-have-adhd#readme'
+hosts_note: 'README (https://github.com/ayghri/i-have-adhd#readme), read 2026-12-03: README shows ''claude plugin''
+  install and uninstall commands; other hosts not named.'
