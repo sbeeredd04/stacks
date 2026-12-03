@@ -20,7 +20,7 @@ the refresh and open a PR. Serves I1, I8.
 
 ## Scope
 
-- In: `scripts/refresh.py` (`--api-base --as-of --dry-run --jobs`, paths), `scripts/check_links.py`
+- In: `scripts/refresh.py` (`--api-base --as-of --dry-run`, paths), `scripts/check_links.py`
   (`--offline --strict --site`, paths), `scripts/check.sh` (the one gate).
 - Out: the workflow file, CONTRIBUTING.md.
 - Touches: `scripts/`, `tests/`, `entries/*.yaml` (repo_facts block only), `README.md` (regenerated).

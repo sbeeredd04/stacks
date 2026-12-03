@@ -19,9 +19,9 @@ postures: []
 use_cases: [ground-intent, build-feature, review-code]
 primary_use_case: build-feature
 repo_facts:
-  stars: {value: null, checked: null, scope: none}
-  last_commit: {date: null, branch: null, checked: null, scope: none}
-  archived: null
+  stars: {value: 332226, checked: 2026-12-03, scope: repo}
+  last_commit: {date: 2026-11-03, branch: main, checked: 2026-12-03, scope: default-branch}
+  archived: false
 disclosures: []
 evidence_tier: E1
 evidence_search:

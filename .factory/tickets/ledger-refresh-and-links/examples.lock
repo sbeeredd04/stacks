@@ -11,7 +11,7 @@
     "examples/accept-refresh-skips-non-github.sh": "1c9a64453894f67b15769a063708e567f4fe84d530b2640ee87c2845ceeb2680",
     "examples/accept-token-never-leaks.sh": "b62436064ec60e1b8f5a7966e892ed64742b0cec9013c13e8626a2b52209770b",
     "examples/fakeserver.py": "79637f01aa09c74f90ceb360a3a35fff343b5a411366730f504f34edf2e5fcf9",
-    "examples/lib.sh": "bb7f6a0dcf608fefcd6a40e517ec2d2ee4ae8b09a27e4bd12f91404cbb29bb1c",
+    "examples/lib.sh": "940f633f826f2f333a23da53ece111f2b52bb831d8c5d6157ae8fb19f6c73dc2",
     "examples/reject-check-gate-fails-on-stale-readme.sh": "2e61e09bd544e72e5d03364be96891c1d160e0168a1ae0f5a542b0bcbaaf3dd4",
     "examples/reject-links-404.sh": "33ca516f195a0df4e2b69fefce104d81327ece904c9364464a1c77d5d698137b",
     "examples/reject-refresh-api-error.sh": "cf876ec4e86084c4ac04418e9de494b75fe004309996db78d8e326102a03538a"

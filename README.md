@@ -38,9 +38,9 @@ Facts were read on the dates shown. Statuses are computed as of 2026-12-03; a `C
 
 | Name | Tier | L1 | L2 | L3 | L4 | L5 | L6 | L7 | L8 | Stars | Last commit | Status | Checked |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [gstack](https://github.com/garrytan/gstack) · seed | E1 | ◐ | ◐ | ◐ | ? | ◐ | ? | ? | ● | not refreshed | not refreshed | unknown | 2026-12-03 |
-| [Superpowers](https://github.com/obra/superpowers) · seed | E1 | ◐ | ? | ? | ? | ? | ? | ? | ? | not refreshed | not refreshed | unknown | 2026-12-03 |
-| [Spec Kit](https://github.com/github/spec-kit) · seed | E0 | ? | ? | ? | ? | ? | ? | ? | ? | not refreshed | not refreshed | unknown | 2026-12-03 |
+| [gstack](https://github.com/garrytan/gstack) · seed | E1 | ◐ | ◐ | ◐ | ? | ◐ | ? | ? | ● | 143,382 | 2026-12-03 | active | 2026-12-03 |
+| [Superpowers](https://github.com/obra/superpowers) · seed | E1 | ◐ | ? | ? | ? | ? | ? | ? | ? | 332,226 | 2026-11-03 | active | 2026-12-03 |
+| [Spec Kit](https://github.com/github/spec-kit) · seed | E0 | ? | ? | ? | ? | ? | ? | ? | ? | 153,681 | 2026-12-03 | active | 2026-12-03 |
 
 ## Entry details
 

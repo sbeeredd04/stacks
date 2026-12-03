@@ -19,9 +19,9 @@ postures: [spec-first]
 use_cases: [write-specs, build-feature]
 primary_use_case: write-specs
 repo_facts:
-  stars: {value: null, checked: null, scope: none}
-  last_commit: {date: null, branch: null, checked: null, scope: none}
-  archived: null
+  stars: {value: 153681, checked: 2026-12-03, scope: repo}
+  last_commit: {date: 2026-12-03, branch: main, checked: 2026-12-03, scope: default-branch}
+  archived: false
 disclosures: []
 evidence_tier: E0
 evidence_search:

@@ -22,6 +22,7 @@ t = re.sub(r"^name: .*$", f"name: {slug}", t, flags=re.M)
 t = re.sub(r"^repo: .*$", f"repo: {repo}", t, flags=re.M)
 t = re.sub(r"^url: .*$", f"url: {repo}", t, flags=re.M)
 t = re.sub(r"^path: .*$", f"path: {path}" if path else "path: null", t, flags=re.M)
+t = re.sub(r"^(\s*- )https://github\.com/garrytan/gstack$", lambda m: m.group(1) + repo, t, flags=re.M)
 open(dst, "w", encoding="utf-8").write(t)
 PY
 }
