@@ -1,11 +1,58 @@
 #!/usr/bin/env bash
-# Copy Product's locked files into this repo, then run the gate. Only meaningful inside the
-# Stacks Ledger working folder, where ../spec exists. Not used by CI.
+# Copy Product's locked spec into this repo and re-apply the three LOCAL edits to the vendored
+# validator and self-test. Only meaningful inside the Stacks Ledger working folder, where ../spec
+# exists. CI does not use it. Run from anywhere: bash scripts/sync_from_spec.sh
 set -euo pipefail
 cd "$(dirname "$0")/.."
 SPEC="${SPEC:-../spec}"
 cp "$SPEC/entry.schema.json" schema/entry.schema.json
 cp "$SPEC/taxonomy.yaml" data/taxonomy.yaml
+mkdir -p tests/fixtures
 cp "$SPEC/tools/fixtures/"*.yaml tests/fixtures/
-echo "synced schema, taxonomy and fixtures from $SPEC"
-echo "validator and selftest are vendored with LOCAL edits: diff them by hand against $SPEC/tools/"
+cp "$SPEC/tools/validate_entries.py" scripts/validate.py
+cp "$SPEC/tools/selftest.py" scripts/selftest.py
+python3 - <<'PY'
+import re
+from pathlib import Path
+
+p = Path("scripts/validate.py"); s = p.read_text()
+head = ('"""VENDORED from the Stacks Ledger spec (Product, locked): spec/tools/validate_entries.py.\n'
+        "Local edits, marked LOCAL: schema path, a duplicate repo/url check, a main() guard.\n"
+        'Re-sync with scripts/sync_from_spec.sh; do not edit the locked rules here.\n\n')
+assert s.startswith('"""Validate'), "validator header changed upstream; update the sync script"
+s = head + s[3:]
+s = s.replace("python3 tools/validate_entries.py", "python3 scripts/validate.py", 1)
+a = 'SPEC = pathlib.Path(__file__).resolve().parent.parent\nSCHEMA = json.loads((SPEC / "entry.schema.json").read_text())'
+assert a in s, "schema path line changed upstream"
+s = s.replace(a, 'ROOT = pathlib.Path(__file__).resolve().parent.parent\nSCHEMA = json.loads((ROOT / "schema" / "entry.schema.json").read_text())  # LOCAL: synced copy')
+b = "    E = W = 0; slugs = {}; names = {}"
+assert b in s, "main loop changed upstream"
+s = s.replace(b, b + "; repos = {}  # LOCAL: repos", 1)
+c = "    for s, fs in slugs.items():"
+assert c in s, "duplicate slug loop changed upstream"
+local = '''    # LOCAL: two entries for the same repo (or the same url when there is no repo) are one stack listed twice.
+    for f in files:
+        try:
+            d = yaml.safe_load(f.read_text())
+            link = d.get("repo") or d.get("url")
+            if not link: continue
+            key = link.strip().lower().rstrip("/")
+            key = key[:-4] if key.endswith(".git") else key
+            key = key.rstrip("/") + (f"#{d['path']}" if d.get("path") else "")
+            if key in repos:
+                print("ERROR duplicate repo", link, f.name, repos[key]); E += 1
+            repos.setdefault(key, f.name)
+        except Exception: pass
+'''
+s = s.replace(c, local + c, 1)
+s = re.sub(r"\nmain\(\)\s*$", '\nif __name__ == "__main__":\n    main()\n', s)
+p.write_text(s)
+
+p = Path("scripts/selftest.py"); s = p.read_text()
+assert 'FIX = HERE / "fixtures"' in s, "selftest fixture path changed upstream"
+s = s.replace('FIX = HERE / "fixtures"', 'FIX = HERE.parent / "tests" / "fixtures"  # LOCAL: fixtures live under tests/')
+s = s.replace("validate_entries.py", "validate.py")
+s = '# VENDORED from the Stacks Ledger spec (Product, locked): spec/tools/selftest.py. LOCAL: paths only.\n' + s
+p.write_text(s)
+PY
+echo "synced from $SPEC and re-applied local edits"

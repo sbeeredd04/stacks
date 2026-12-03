@@ -1,0 +1,11 @@
+{
+  "files": {
+    "examples/accept-resync-is-idempotent.sh": "9c69092ce7575c0aa17550901a3eb207fc754ec0bc9955d1005af3d968db60f4",
+    "examples/accept-valid-take.sh": "96cd5d16cd3ae568c990725fdbecbec210cf9847c6c314ea25371d68eb453e97",
+    "examples/fixture-stack.yaml": "45f1288ceef448b7b21fcd19383151e9dd14686fde02b28dc28cb10beba69a85",
+    "examples/lib.sh": "d44876263309d51b92fe14c8cdf8315b51d1143165eb41c0c6a7ffad2cf9a2f4",
+    "examples/reject-contradicts-without-contested.sh": "a30fbc0f393f61f2e1a02b017e805adfbbc8dcda2dc1d9f64d28d68c122b4e66",
+    "examples/reject-skip-but-uses-it.sh": "c51c219830907111a8436e7ef7c4f3ef2306e47b612e36294485d7ccc63a84c4"
+  },
+  "schema": 1
+}
