@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""VENDORED from the Stacks Ledger spec (Product, locked v1) on 2026-12-03: spec/tools/validate_entries.py.
-Local changes, marked LOCAL below: schema path, a duplicate repo/url check, a main() guard.
+"""VENDORED from the Stacks Ledger spec (Product, locked): spec/tools/validate_entries.py.
+Local edits, marked LOCAL: schema path, a duplicate repo/url check, a main() guard.
 Re-sync with scripts/sync_from_spec.sh; do not edit the locked rules here.
 
 Validate Stacks Ledger entries against entry.schema.json plus cross-reference rules (schema.md section 4).
@@ -69,6 +69,40 @@ def check(path, as_of):
         warns.append("author-entry normally stays NR until promoted (rubric.md)")
     if d["evidence_tier"] not in ("NR",) and "author-entry" in d["disclosures"] and t in ("E0", "E1"):
         errs.append("author-entry must be NR until a non-author reviewer promotes it to E2/E3")
+    # --- contested is DERIVED (LOCKED v1.1) ---
+    contradicting = [e for e in d["evidence"] if e.get("finding") == "contradicts"]
+    has_c = "contested" in d and d["contested"] is not None
+    if contradicting and not has_c:
+        errs.append("finding 'contradicts' on " + ", ".join(e["id"] for e in contradicting) + " requires a contested object (derived; see schema.md 2.6)")
+    if has_c and not contradicting:
+        errs.append("contested is present but no evidence item has finding 'contradicts'; remove contested or fix the finding")
+    if has_c and contradicting:
+        c = d["contested"]
+        ids = [src["evidence_id"] for src in c["sources"]]
+        urls = [src["url"] for src in c["sources"]]
+        expected_ids = {e["id"] for e in contradicting}
+        if set(ids) != expected_ids:
+            errs.append("contested.sources evidence_ids " + str(sorted(ids)) + " must equal the contradicting evidence ids " + str(sorted(expected_ids)))
+        for src in c["sources"]:
+            ev_item = ev.get(src["evidence_id"])
+            if ev_item and src["url"] != ev_item["url"]:
+                errs.append("contested source " + src["evidence_id"] + " url must equal that evidence item's url")
+        for e in contradicting:
+            if not any(cl["source_url"] == e["url"] and cl["status"] == "contradicted" for cl in d["claims_checked"]):
+                errs.append(e["id"] + ": contested requires a claims_checked entry with this url and status contradicted")
+        # Neutral wording: the claim field states the project's headline, not a verdict.
+        if any(w in c["claim"].lower() for w in ("debunked", "exposed", "lie", "fraud", "fake", "scam", "proves they")):
+            errs.append("contested.claim must be neutral: state the project's headline, not a verdict word")
+
+    # --- take is optional opinion and never feeds evidence (LOCKED v1.1) ---
+    if "take" in d and d["take"] is not None:
+        take = d["take"]
+        if take.get("verdict") == "daily-driver" and take.get("uses_it") is not True:
+            errs.append("take.verdict daily-driver requires uses_it: true")
+        if take.get("verdict") == "skip" and take.get("uses_it") is True:
+            errs.append("take.verdict skip cannot have uses_it: true")
+        # The field is ignored for tiers, cells and order. Only a warning if someone
+        # tries to treat it as evidence (no structural way to do that). Leave it so.
     if HYPE.search(d["one_line"]): warns.append("one_line contains marketing wording; edit to neutral")
     if d.get("repo") and d["repo"].startswith("https://github.com/") and d["repo_facts"]["stars"]["value"] is None:
         warns.append("GitHub repo but stars not recorded (fetch live and record the date)")
@@ -93,7 +127,7 @@ def main():
             if nm and nm in names: print("ERROR duplicate name", nm, f.name, names[nm]); E += 1
             names.setdefault(nm, f.name)
         except Exception: pass
-    # LOCAL: two entries for the same repo (or same url without a repo) are one stack listed twice.
+    # LOCAL: two entries for the same repo (or the same url when there is no repo) are one stack listed twice.
     for f in files:
         try:
             d = yaml.safe_load(f.read_text())

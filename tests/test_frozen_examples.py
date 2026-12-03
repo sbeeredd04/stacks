@@ -29,6 +29,10 @@ def _closed(ticket: str) -> bool:
     return record.is_file() and json.loads(record.read_text()).get("phase") == "closed"
 
 
+# These examples compare against ../spec, which exists only in the Stacks Ledger working folder.
+NEEDS_SPEC_FOLDER = {"accept-resync-is-idempotent"}
+HAS_SPEC_FOLDER = (ROOT.parent / "spec").is_dir()
+
 EXAMPLES = sorted(
     p for p in TICKETS.glob("*/examples/*.sh")
     if p.name.startswith(("accept-", "reject-")) and not _closed(p.parts[-3])
@@ -37,6 +41,8 @@ EXAMPLES = sorted(
 
 @pytest.mark.parametrize("script", EXAMPLES, ids=lambda p: f"{p.parts[-3]}/{p.stem}")
 def test_example(script: Path):
+    if script.stem in NEEDS_SPEC_FOLDER and not HAS_SPEC_FOLDER:
+        pytest.skip("needs the ../spec folder")
     result = subprocess.run(["bash", str(script)], cwd=ROOT, capture_output=True, text=True, timeout=180)
     assert result.returncode == 0, result.stdout + result.stderr
 

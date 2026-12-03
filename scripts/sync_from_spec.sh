@@ -19,8 +19,9 @@ p = Path("scripts/validate.py"); s = p.read_text()
 head = ('"""VENDORED from the Stacks Ledger spec (Product, locked): spec/tools/validate_entries.py.\n'
         "Local edits, marked LOCAL: schema path, a duplicate repo/url check, a main() guard.\n"
         'Re-sync with scripts/sync_from_spec.sh; do not edit the locked rules here.\n\n')
-assert s.startswith('"""Validate'), "validator header changed upstream; update the sync script"
-s = head + s[3:]
+i = s.find('"""Validate')
+assert i >= 0, "validator header changed upstream; update the sync script"
+s = s[:i] + head + s[i + 3:]
 s = s.replace("python3 tools/validate_entries.py", "python3 scripts/validate.py", 1)
 a = 'SPEC = pathlib.Path(__file__).resolve().parent.parent\nSCHEMA = json.loads((SPEC / "entry.schema.json").read_text())'
 assert a in s, "schema path line changed upstream"

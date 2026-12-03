@@ -1,6 +1,6 @@
+# VENDORED from the Stacks Ledger spec (Product, locked): spec/tools/selftest.py. LOCAL: paths only.
 #!/usr/bin/env python3
-"""VENDORED from the Stacks Ledger spec (Product, locked v1) 2026-12-03: spec/tools/selftest.py (LOCAL: paths).
-Self-test: fixtures must pass; each mutation must fail. Writes only to a temp dir."""
+"""Self-test: fixtures must pass; each mutation must fail. Writes only to a temp dir."""
 import copy, pathlib, subprocess, sys, tempfile, yaml
 HERE = pathlib.Path(__file__).resolve().parent
 FIX = HERE.parent / "tests" / "fixtures"  # LOCAL: fixtures live under tests/
@@ -8,6 +8,26 @@ def run(d):
     r = subprocess.run([sys.executable, str(HERE / "validate.py"), "--as-of", "2026-12-03", str(d)], capture_output=True, text=True)
     return r.returncode, r.stdout
 rc, out = run(FIX); assert rc == 0, out
+
+def pos(name, base, fn):
+    d = yaml.safe_load((FIX / f"{base}.yaml").read_text()); fn(d)
+    with tempfile.TemporaryDirectory() as t:
+        path = pathlib.Path(t) / f"{base}.yaml"; path.write_text(yaml.safe_dump(d, allow_unicode=True))
+        rc, out = run(path); print(("PASS " if rc == 0 else "FAIL ") + name + ("" if rc == 0 else "\n"+out)); return rc == 0
+
+def add_contradict(d, with_contested=True, with_claim=True, bad_url=False, extra_source=False, loaded_claim=False, missing_id_mismatch=False):
+    ev = {"id": "ev9", "kind": "third-party-measurement", "url": "https://example.com/jetbrains", "date": "2026-07-28",
+          "scopes": ["output-size"], "finding": "contradicts", "independent": True, "meets_bar": False}
+    d["evidence"].append(ev)
+    if with_claim:
+        d["claims_checked"].append({"claim": "Advertised token savings.", "source_url": "https://example.com/jetbrains", "status": "contradicted", "date": "2026-12-03", "note": "Illustrative placeholder."})
+    if with_contested:
+        src = {"url": ("https://example.com/WRONG" if bad_url else "https://example.com/jetbrains"), "evidence_id": "ev9", "note": "Illustrative placeholder."}
+        sources = [src]
+        if extra_source:
+            sources.append({"url": "https://example.com/other", "evidence_id": "ev1"})
+        d["contested"] = {"claim": ("The advertised savings are a fraud." if loaded_claim else "The project advertises a token-saving figure; a third-party test measured a smaller figure."), "sources": sources}
+
 def pos_third_party():
     d = yaml.safe_load((FIX / "placeholder-stack-e2.yaml").read_text())
     d["evidence_tier"] = "E1"; d["reviewed_by"] = []
@@ -54,5 +74,26 @@ tests = [
  ("one_line over 140 chars", "placeholder-stack-e2", lambda d: d.update(one_line="x" * 141)),
  ("slug not matching filename", "placeholder-stack-e2", lambda d: d.update(slug="other-name")),
 ]
-res = [mut(*t) for t in tests] + [pos_third_party()]
+take_and_contested_fail = [
+ ("contested without a contradicts finding", "placeholder-stack-e2", lambda d: d.update(contested={"claim": "x", "sources": [{"url": "https://example.com/placeholder-stack/eval", "evidence_id": "ev1"}]})),
+ ("contradicts finding without contested object", "placeholder-stack-e2", lambda d: add_contradict(d, with_contested=False, with_claim=True)),
+ ("contested source url does not match evidence url", "placeholder-stack-e2", lambda d: add_contradict(d, bad_url=True)),
+ ("contested sources do not cover every contradicts item", "placeholder-stack-e2", lambda d: add_contradict(d, extra_source=True)),
+ ("contested.claim uses a verdict word", "placeholder-stack-e2", lambda d: add_contradict(d, loaded_claim=True)),
+ ("take with unknown author", "placeholder-stack-e2", lambda d: d.update(take={"by": "someone-else", "verdict": "recommended", "uses_it": False, "line": "placeholder", "date": "2026-12-03"})),
+ ("take with unknown verdict", "placeholder-stack-e2", lambda d: d.update(take={"by": "sri", "verdict": "must-have", "uses_it": True, "line": "placeholder", "date": "2026-12-03"})),
+ ("take.line over 200 chars", "placeholder-stack-e2", lambda d: d.update(take={"by": "sri", "verdict": "recommended", "uses_it": False, "line": "x"*201, "date": "2026-12-03"})),
+ ("take daily-driver with uses_it false", "placeholder-stack-e2", lambda d: d.update(take={"by": "sri", "verdict": "daily-driver", "uses_it": False, "line": "placeholder", "date": "2026-12-03"})),
+ ("take skip with uses_it true", "placeholder-stack-e2", lambda d: d.update(take={"by": "sri", "verdict": "skip", "uses_it": True, "line": "placeholder", "date": "2026-12-03"})),
+]
+def pos_contested():
+    return pos("valid contested object with contradicts finding and contradicted claim (must NOT fail)", "placeholder-stack-e2", lambda d: add_contradict(d))
+def pos_take():
+    return pos("valid take object, clearly a placeholder (must NOT fail)", "placeholder-stack-e2",
+               lambda d: d.update(take={"by": "sri", "verdict": "situational", "uses_it": False, "line": "Illustrative placeholder take; not Sri's words.", "date": "2026-12-03", "why": ["Placeholder reason."]}))
+def pos_take_does_not_change_tier():
+    # A skip take on an E2 entry must still be E2; validator must accept it.
+    return pos("take is ignored for tiers: E2 entry with skip take stays valid E2 (must NOT fail)", "placeholder-stack-e2",
+               lambda d: d.update(take={"by": "sri", "verdict": "skip", "uses_it": False, "line": "Illustrative placeholder; take must not demote the tier.", "date": "2026-12-03"}))
+res = [mut(*t) for t in tests] + [mut(*t) for t in take_and_contested_fail] + [pos_third_party(), pos_contested(), pos_take(), pos_take_does_not_change_tier()]
 sys.exit(0 if all(res) else 1)
