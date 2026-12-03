@@ -75,17 +75,17 @@ ledger:
   L2:
     cell: ○
     link: null
-    note: 'README read 2026-12-03 (1607 bytes): no mention of an independent review or verification step; project
-      docs sites not read.'
+    note: 'README read 2026-12-03 (1607 bytes): no sign of an independent review or verification step; project docs
+      sites not read.'
   L3:
     cell: ○
     link: null
-    note: 'README read 2026-12-03 (1607 bytes): no mention of hooks, scripts or CI that block; project docs sites
-      not read.'
+    note: 'README read 2026-12-03 (1607 bytes): no sign of hooks, scripts or CI that block; project docs sites not
+      read.'
   L4:
     cell: ○
     link: null
-    note: 'README read 2026-12-03 (1607 bytes): no mention of a documented headless or unattended run; project docs
+    note: 'README read 2026-12-03 (1607 bytes): no sign of a documented headless or unattended run; project docs
       sites not read.'
   L5:
     cell: ◐
@@ -106,7 +106,7 @@ ledger:
   L7:
     cell: ○
     link: null
-    note: 'README read 2026-12-03 (1607 bytes): no mention of a schedule, GitHub-event or CI trigger; project docs
+    note: 'README read 2026-12-03 (1607 bytes): no sign of a schedule, GitHub-event or CI trigger; project docs
       sites not read.'
   L8:
     cell: '?'

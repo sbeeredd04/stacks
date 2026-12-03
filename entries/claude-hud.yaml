@@ -42,17 +42,20 @@ ledger:
     na_reason: 'Harness tool: not a workflow stack with a lift-vs-no-stack measurement; no such measurement found
       in the sources read (README only).'
   L2:
-    cell: '?'
+    cell: –
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: n/a
+    na_reason: 'Category harness-tool: an independent review or verification step does not apply here; a text search
+      of the README (read 2026-12-03, 4079 bytes) found no such mechanism.'
   L3:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README: Node''s permission model blocks the HUD''s own process from spawning programs; nothing that blocks
+      the agent''s work.'
   L4:
     cell: ○
     link: null
-    note: 'README read 2026-12-03 (4079 bytes): no mention of a documented headless or unattended run; project docs
+    note: 'README read 2026-12-03 (4079 bytes): no sign of a documented headless or unattended run; project docs
       sites not read.'
   L5:
     cell: ○

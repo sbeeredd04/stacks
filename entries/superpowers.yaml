@@ -187,17 +187,22 @@ ledger:
       against C1-C7.'
     source: third-party-published
   L2:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/obra/superpowers#readme
+    note: 'README: subagent-driven-development dispatches a fresh subagent per task with a review after each, or
+      one fresh review of the whole branch; ''two-stage review (spec compliance, then code quality)''. No catch
+      rate in the README; third-party studies in evidence.'
+    source: project-published
   L3:
     cell: '?'
     link: null
     note: Not checked in the 2026-12-03 first hunt.
   L4:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/obra/superpowers#readme
+    note: 'README: ''It''s not uncommon for your agent to work autonomously for a couple hours at a time without
+      deviating from the plan''. Stop rule and cost cap not established.'
+    source: project-published
   L5:
     cell: ◐
     link: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark

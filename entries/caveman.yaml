@@ -176,17 +176,21 @@ ledger:
       Project''s 32-task proxy report (ev1) is cost-footprint scope.'
     source: third-party-published
   L2:
-    cell: '?'
+    cell: –
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: n/a
+    na_reason: 'Category prompt-mode: an independent review or verification step does not apply here; a text search
+      of the README (read 2026-12-03, 28300 bytes) found no such mechanism.'
   L3:
     cell: '?'
     link: null
     note: Not checked in the 2026-12-03 first hunt.
   L4:
-    cell: '?'
+    cell: –
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: n/a
+    na_reason: 'Category prompt-mode: a documented headless or unattended run does not apply here; a text search
+      of the README (read 2026-12-03, 28300 bytes) found no such mechanism.'
   L5:
     cell: ◐
     link: https://github.com/JuliusBrussee/caveman/blob/main/benchmarks/trim2-bench/results/claude-REPORT.md
@@ -200,9 +204,11 @@ ledger:
       -g; Claude Code plugin marketplace). A second-repo install was not independently verified.
     source: project-published
   L7:
-    cell: '?'
+    cell: –
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: n/a
+    na_reason: 'Category prompt-mode: a schedule, GitHub-event or CI trigger does not apply here; a text search
+      of the README (read 2026-12-03, 28300 bytes) found no such mechanism.'
   L8:
     cell: ◐
     link: https://github.com/JuliusBrussee/caveman#readme

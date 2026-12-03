@@ -110,8 +110,8 @@ ledger:
   L4:
     cell: ○
     link: null
-    note: 'README read 2026-12-03 (14291 bytes): no mention of a documented headless or unattended run; project
-      docs sites not read.'
+    note: 'README read 2026-12-03 (14291 bytes): no sign of a documented headless or unattended run; project docs
+      sites not read.'
   L5:
     cell: ◐
     link: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark

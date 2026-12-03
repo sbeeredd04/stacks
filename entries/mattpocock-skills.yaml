@@ -102,13 +102,17 @@ ledger:
     link: null
     note: Not checked in the 2026-12-03 first hunt.
   L3:
-    cell: '?'
+    cell: –
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: n/a
+    na_reason: 'Category skill: hooks, scripts or CI that block does not apply here; a text search of the README
+      (read 2026-12-03, 16449 bytes) found no such mechanism.'
   L4:
-    cell: '?'
+    cell: –
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: n/a
+    na_reason: 'Category skill: a documented headless or unattended run does not apply here; a text search of the
+      README (read 2026-12-03, 16449 bytes) found no such mechanism.'
   L5:
     cell: ◐
     link: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark

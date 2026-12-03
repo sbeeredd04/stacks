@@ -97,9 +97,11 @@ ledger:
       Docs only; no published install test or matrix found.'
     source: project-published
   L7:
-    cell: '?'
+    cell: –
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: n/a
+    na_reason: 'Category mcp-server: a schedule, GitHub-event or CI trigger does not apply here; a text search of
+      the README (read 2026-12-03, 70758 bytes) found no such mechanism.'
   L8:
     cell: '?'
     link: null

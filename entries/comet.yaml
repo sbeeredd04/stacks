@@ -58,11 +58,13 @@ ledger:
   L1:
     cell: ○
     link: null
-    note: The sources listed in evidence_search were read and show no a measured lift vs a no-stack baseline.
+    note: The sources listed in evidence_search were read and show no measured lift vs a no-stack baseline.
   L2:
-    cell: '?'
+    cell: –
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: n/a
+    na_reason: 'Category harness-tool: an independent review or verification step does not apply here; a text search
+      of the README (read 2026-12-03, 23112 bytes) found no such mechanism.'
   L3:
     cell: '?'
     link: null

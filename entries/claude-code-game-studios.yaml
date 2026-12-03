@@ -41,12 +41,14 @@ ledger:
   L1:
     cell: ○
     link: null
-    note: Only the README was read for this entry (no web search) and it reports no a measured lift vs a no-stack
+    note: Only the README was read for this entry (no web search) and it reports no measured lift vs a no-stack
       baseline.
   L2:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/Donchitos/Claude-Code-Game-Studios#readme
+    note: 'README: ''review_mode: how many director agents review your work''. Mechanism documented; no catch rate
+      found.'
+    source: project-published
   L3:
     cell: ◐
     link: https://github.com/Donchitos/Claude-Code-Game-Studios#readme
@@ -69,9 +71,11 @@ ledger:
       test or matrix found.'
     source: project-published
   L7:
-    cell: '?'
+    cell: –
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: n/a
+    na_reason: 'Category subagent-pack: a schedule, GitHub-event or CI trigger does not apply here; a text search
+      of the README (read 2026-12-03, 29781 bytes) found no such mechanism.'
   L8:
     cell: '?'
     link: null

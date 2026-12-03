@@ -46,7 +46,7 @@ ledger:
   L1:
     cell: ○
     link: null
-    note: Only the README was read for this entry (no web search) and it reports no a measured lift vs a no-stack
+    note: Only the README was read for this entry (no web search) and it reports no measured lift vs a no-stack
       baseline.
   L2:
     cell: '?'

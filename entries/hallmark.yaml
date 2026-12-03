@@ -92,8 +92,8 @@ ledger:
     cell: –
     link: null
     note: n/a
-    na_reason: 'Category skill: a documented headless or unattended run does not apply; the README (read 2026-12-03,
-      8731 bytes) describes none.'
+    na_reason: 'Category skill: a documented headless or unattended run does not apply here; a text search of the
+      README (read 2026-12-03, 8731 bytes) found no such mechanism.'
   L5:
     cell: ◐
     link: https://ddewhurst.com/blog/hallmark-vs-impeccable-vs-taste-skill/

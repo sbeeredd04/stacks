@@ -89,8 +89,8 @@ ledger:
   L3:
     cell: ○
     link: null
-    note: 'README read 2026-12-03 (5845 bytes): no mention of hooks, scripts or CI that block; project docs sites
-      not read.'
+    note: 'README read 2026-12-03 (5845 bytes): no sign of hooks, scripts or CI that block; project docs sites not
+      read.'
   L4:
     cell: '?'
     link: null

@@ -73,18 +73,22 @@ ledger:
     evidence_ids:
     - ev1
   L2:
-    cell: '?'
+    cell: –
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: n/a
+    na_reason: 'Category plugin: an independent review or verification step does not apply here; a text search of
+      the README (read 2026-12-03, 12960 bytes) found no such mechanism.'
   L3:
     cell: ○
     link: null
-    note: 'README read 2026-12-03 (12960 bytes): no mention of hooks, scripts or CI that block; project docs sites
+    note: 'README read 2026-12-03 (12960 bytes): no sign of hooks, scripts or CI that block; project docs sites
       not read.'
   L4:
-    cell: '?'
+    cell: –
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: n/a
+    na_reason: 'Category plugin: a documented headless or unattended run does not apply here; a text search of the
+      README (read 2026-12-03, 12960 bytes) found no such mechanism.'
   L5:
     cell: ◐
     link: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
@@ -102,9 +106,11 @@ ledger:
       test or matrix found.'
     source: project-published
   L7:
-    cell: '?'
+    cell: –
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: n/a
+    na_reason: 'Category plugin: a schedule, GitHub-event or CI trigger does not apply here; a text search of the
+      README (read 2026-12-03, 12960 bytes) found no such mechanism.'
   L8:
     cell: '?'
     link: null

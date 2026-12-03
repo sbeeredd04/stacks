@@ -70,14 +70,15 @@ ledger:
     link: null
     note: Not checked in the 2026-12-03 first hunt.
   L4:
-    cell: '?'
+    cell: –
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: n/a
+    na_reason: 'Category plugin: a documented headless or unattended run does not apply here; a text search of the
+      README (read 2026-12-03, 10907 bytes) found no such mechanism.'
   L5:
     cell: ○
     link: null
-    note: Only the README was read for this entry (no web search) and it reports no published tokens or dollars
-      per task.
+    note: The sources listed in evidence_search were read and show no published tokens or dollars per task.
   L6:
     cell: ◐
     link: https://github.com/openai/codex-plugin-cc#readme
@@ -85,9 +86,11 @@ ledger:
       test or matrix found.'
     source: project-published
   L7:
-    cell: '?'
+    cell: –
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: n/a
+    na_reason: 'Category plugin: a schedule, GitHub-event or CI trigger does not apply here; a text search of the
+      README (read 2026-12-03, 10907 bytes) found no such mechanism.'
   L8:
     cell: '?'
     link: null

@@ -47,18 +47,20 @@ ledger:
     na_reason: 'Harness tool: not a workflow stack with a lift-vs-no-stack measurement; no such measurement found
       in the sources read (README only).'
   L2:
-    cell: '?'
+    cell: –
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: n/a
+    na_reason: 'Category harness-tool: an independent review or verification step does not apply here; a text search
+      of the README (read 2026-12-03, 3629 bytes) found no such mechanism.'
   L3:
     cell: ○
     link: null
-    note: 'README read 2026-12-03 (3629 bytes): no mention of hooks, scripts or CI that block; project docs sites
-      not read.'
+    note: 'README read 2026-12-03 (3629 bytes): no sign of hooks, scripts or CI that block; project docs sites not
+      read.'
   L4:
     cell: ○
     link: null
-    note: 'README read 2026-12-03 (3629 bytes): no mention of a documented headless or unattended run; project docs
+    note: 'README read 2026-12-03 (3629 bytes): no sign of a documented headless or unattended run; project docs
       sites not read.'
   L5:
     cell: ○
@@ -72,9 +74,10 @@ ledger:
       install test or matrix found.'
     source: project-published
   L7:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README read 2026-12-03: the keyword matches I checked are unrelated to this mechanism; no sign of a schedule,
+      GitHub-event or CI trigger; project docs sites not read.'
   L8:
     cell: '?'
     link: null

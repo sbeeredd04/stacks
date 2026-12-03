@@ -95,8 +95,8 @@ ledger:
   L4:
     cell: ○
     link: null
-    note: 'README read 2026-12-03 (16749 bytes): no mention of a documented headless or unattended run; project
-      docs sites not read.'
+    note: 'README read 2026-12-03 (16749 bytes): no sign of a documented headless or unattended run; project docs
+      sites not read.'
   L5:
     cell: ◐
     link: https://github.com/alibaba/open-code-review#benchmark
@@ -115,8 +115,9 @@ ledger:
   L7:
     cell: ◐
     link: https://github.com/alibaba/open-code-review#readme
-    note: 'README: ''CI/CD Integration: GitHub Actions, GitLab CI, GitFlic CI, and Gerrit'' (https://open-codereview.ai/docs/cicd).
-      Receipt example not checked.'
+    note: 'README: ''CI/CD Integration: GitHub Actions, GitLab CI, GitFlic CI, and Gerrit'' (README documentation
+      index, https://github.com/alibaba/open-code-review#readme; the linked docs page open-codereview.ai/docs/cicd
+      returned HTTP 404 on 2026-12-03, so it was not read). Receipt example not checked.'
     source: project-published
   L8:
     cell: '?'

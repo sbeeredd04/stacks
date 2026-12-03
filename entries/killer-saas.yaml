@@ -76,9 +76,11 @@ ledger:
     evidence_ids:
     - ev1
   L2:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/MikeCodeur/killer-saas#readme
+    note: 'README: per story, ''the same implementer, the same fresh-context reviewer, the same gates''. Mechanism
+      documented; Kiruban describes mutation proof by the reviewer. No catch rate found.'
+    source: project-published
   L3:
     cell: '?'
     link: null
@@ -93,9 +95,11 @@ ledger:
     note: 'Third-party cost: 4.85x baseline run cost (Kiruban).'
     source: third-party-published
   L6:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/MikeCodeur/killer-saas#readme
+    note: 'Public install steps in the README and documented support for: claude-code, codex. Docs only; no published
+      install test or matrix found.'
+    source: project-published
   L7:
     cell: '?'
     link: null

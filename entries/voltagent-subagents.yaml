@@ -69,12 +69,13 @@ ledger:
   L1:
     cell: ○
     link: null
-    note: Only the README was read for this entry (no web search) and it reports no a measured lift vs a no-stack
-      baseline.
+    note: The sources listed in evidence_search were read and show no measured lift vs a no-stack baseline.
   L2:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/VoltAgent/awesome-claude-code-subagents#readme
+    note: 'README example: ''Have the code-reviewer subagent analyze my latest commits''; the pack lists review
+      and security-reviewer agents. Whether they are read-only is not established; no catch rate found.'
+    source: project-published
   L3:
     cell: '?'
     link: null
@@ -86,8 +87,7 @@ ledger:
   L5:
     cell: ○
     link: null
-    note: Only the README was read for this entry (no web search) and it reports no published tokens or dollars
-      per task.
+    note: The sources listed in evidence_search were read and show no published tokens or dollars per task.
   L6:
     cell: ◐
     link: https://github.com/VoltAgent/awesome-claude-code-subagents#readme

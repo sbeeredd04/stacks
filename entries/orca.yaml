@@ -51,14 +51,15 @@ ledger:
     link: null
     note: Not checked in the 2026-12-03 first hunt.
   L3:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README read 2026-12-03: the keyword matches I checked are unrelated to this mechanism; no sign of hooks,
+      scripts or CI that block; project docs sites not read.'
   L4:
     cell: ○
     link: null
-    note: 'README read 2026-12-03 (21595 bytes): no mention of a documented headless or unattended run; project
-      docs sites not read.'
+    note: 'README read 2026-12-03 (21595 bytes): no sign of a documented headless or unattended run; project docs
+      sites not read.'
   L5:
     cell: ○
     link: null

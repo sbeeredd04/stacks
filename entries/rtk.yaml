@@ -96,9 +96,11 @@ ledger:
     evidence_ids:
     - ev1
   L2:
-    cell: '?'
+    cell: –
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: n/a
+    na_reason: 'Category hook-pack: an independent review or verification step does not apply here; a text search
+      of the README (read 2026-12-03, 23226 bytes) found no such mechanism.'
   L3:
     cell: '?'
     link: null
@@ -123,9 +125,11 @@ ledger:
       test or matrix found.'
     source: project-published
   L7:
-    cell: '?'
+    cell: –
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: n/a
+    na_reason: 'Category hook-pack: a schedule, GitHub-event or CI trigger does not apply here; a text search of
+      the README (read 2026-12-03, 23226 bytes) found no such mechanism.'
   L8:
     cell: '?'
     link: null

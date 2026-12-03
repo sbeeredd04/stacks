@@ -188,9 +188,11 @@ ledger:
     link: null
     note: Not checked in the 2026-12-03 first hunt.
   L3:
-    cell: '?'
+    cell: –
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: n/a
+    na_reason: 'Category prompt-mode: hooks, scripts or CI that block does not apply here; a text search of the
+      README (read 2026-12-03, 15052 bytes) found no such mechanism.'
   L4:
     cell: '?'
     link: null
@@ -210,8 +212,8 @@ ledger:
     cell: –
     link: null
     note: n/a
-    na_reason: 'Category prompt-mode: a schedule, GitHub-event or CI trigger does not apply; the README (read 2026-12-03,
-      15052 bytes) describes none.'
+    na_reason: 'Category prompt-mode: a schedule, GitHub-event or CI trigger does not apply here; a text search
+      of the README (read 2026-12-03, 15052 bytes) found no such mechanism.'
   L8:
     cell: '?'
     link: null
