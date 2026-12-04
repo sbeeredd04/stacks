@@ -1,5 +1,5 @@
-# LOCKED v1.1 (2026-12-03). Machine-readable closed sets for the Stacks Ledger.
-# Changelog: v1 (2026-12-03) initial lock. v1.1 (2026-12-03) adds take_authors, take_verdicts, and contested (derived) rules; taxonomy_version stays 1 (no enum renamed or removed).
+# LOCKED v1.2 (2026-12-04). Machine-readable closed sets for the Stacks Ledger.
+# Changelog: v1 (2026-12-03) initial lock. v1.1 (2026-12-03) adds take_authors, take_verdicts, and contested (derived) rules. v1.2 (2026-12-04) is a spec-version bump only (path fix and launch policy live in schema.md / rubric.md); taxonomy_version stays 1 (no enum added, renamed or removed).
 # This file is the single source of truth for every enum used in entries.
 # entry.schema.json is generated from it (tools/gen_schema.py). Do not hand-edit the schema enums.
 # Items marked "proposed: true" are Product additions beyond awesome-list-plan.md section 2.3 / draft criteria.yaml.

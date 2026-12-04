@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "stacks-ledger/entry.schema.json",
-  "title": "Stacks Ledger entry (LOCKED v1.1)",
+  "title": "Stacks Ledger entry (LOCKED v1.2)",
   "description": "Generated from taxonomy.yaml by tools/gen_schema.py. Cross-reference rules that JSON Schema cannot express are in tools/validate_entries.py and schema.md section 4.",
   "type": "object",
   "additionalProperties": false,
