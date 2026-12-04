@@ -52,10 +52,10 @@ No tokens or secrets belong in any file in this repository.
 ## Sri's picks and preview fixtures
 
 Real `take` fields belong only on entries, and only with `take.by: sri`. They are Sri's
-opinions. A layout preview of the picks section is generated from
-`tests/fixtures/picks-preview-takes.yaml` into `notes/readme-preview-with-picks.md`
-(or another path under `notes/`). Those fixtures, and any rendered preview, must stay under
-`tests/` or `notes/`. Never copy them into `entries/` or into the live `README.md`.
+opinions. Non-entry lines (daily setup, never-tried notes) live in `data/picks.yaml` and must
+quote his words. A leftover layout fixture is `tests/fixtures/picks-preview-takes.yaml`
+(illustrative only, withdrawn from `notes/`). Never copy fixture wording into `entries/` or
+the live `README.md`.
 
 `python3 scripts/check_picks_leak.py` (run by `scripts/check.sh`) fails if preview take
 lines appear in `entries/` or `README.md`, or if an entry has a `take` whose `by` is not

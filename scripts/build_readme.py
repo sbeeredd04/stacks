@@ -52,6 +52,7 @@ class Ctx:
     site: dict
     as_of: dt.date
     names: dict = field(default_factory=dict)
+    picks: dict = field(default_factory=dict)
 
 
 # --- derived facts ------------------------------------------------------------------------
@@ -180,13 +181,55 @@ def render_intro(ctx: Ctx) -> str:
     return "\n".join(out).rstrip()
 
 
+def is_author_entry(e: dict) -> bool:
+    return "author-entry" in (e.get("disclosures") or []) or e.get("evidence_tier") == "NR"
+
+
+def load_picks(path: Path | None = None) -> dict:
+    """Load and schema-check data/picks.yaml. Empty dict if the file is absent."""
+    import jsonschema
+    path = path or (lib.DATA_DIR / "picks.yaml")
+    if not path.exists():
+        return {}
+    data = lib.load_yaml(path) or {}
+    schema_path = lib.DATA_DIR / "picks.schema.json"
+    if schema_path.exists():
+        schema = lib.load_yaml(schema_path) if schema_path.suffix == ".yaml" else None
+        if schema is None:
+            import json
+            schema = json.loads(schema_path.read_text(encoding="utf-8"))
+        try:
+            jsonschema.validate(data, schema)
+        except jsonschema.ValidationError as err:
+            raise ValueError(f"invalid {path}: {err.message}") from err
+    return data
+
+
 def render_picks(ctx: Ctx) -> str:
-    """Sri's picks: short, opinionated, one line per pick. Omitted when no entry has a take."""
+    """Sri's picks: short, opinionated, one line per pick. Hidden when empty."""
     taken = [e for e in ctx.entries if isinstance(e.get("take"), dict)]
-    if not taken:
+    extras = ctx.picks or {}
+    daily = (extras.get("daily_setup") or {}).get("line")
+    never = extras.get("never_tried") or []
+    if not taken and not daily and not never:
         return ""
     out = ["## Sri's picks", "",
            "Sri's opinions. They do not change any tier, order, or evidence cell.", ""]
+    if daily:
+        out += [f"**Daily setup:** {daily}", ""]
+    if never:
+        by_slug = {e["slug"]: e for e in ctx.entries}
+        for item in never:
+            name = item.get("name") or item.get("slug") or ""
+            line = item.get("line") or ""
+            entry = by_slug.get(item.get("slug") or "")
+            # Keep the "{name}: {line}" phrase intact so lines like "gstack: never tried"
+            # stay verbatim; link the repo after if we have a matching entry.
+            if entry:
+                out.append(f"- {esc(name)}: {line} ([{esc(entry['name'])}]({entry['url']}))")
+            else:
+                out.append(f"- {esc(name)}: {line}")
+        out.append("")
     for verdict in TAKE_ORDER:
         group = sorted((e for e in taken if e["take"].get("verdict") == verdict), key=lambda e: e["name"].lower())
         if not group:
@@ -194,7 +237,8 @@ def render_picks(ctx: Ctx) -> str:
         out += [f"### {TAKE_LABEL[verdict]}", ""]
         for e in group:
             line = e["take"].get("line") or ""
-            out.append(f"- [{esc(e['name'])}]({e['url']}) — {line}")
+            mark = " *(author's own project)*" if is_author_entry(e) else ""
+            out.append(f"- [{esc(e['name'])}]({e['url']}) — {line}{mark}")
         out.append("")
     return "\n".join(out).rstrip()
 
@@ -315,7 +359,7 @@ def render_footer(ctx: Ctx) -> str:
 # Slot list: the order here is the order in the README. Picks comes right after the intro.
 SECTIONS: list[tuple[str, Callable[[Ctx], str]]] = [
     ("intro", render_intro),       # short title, trust line, links, draft/seed banners
-    ("picks", render_picks),       # Sri's picks; first heading when takes exist; hidden otherwise
+    ("picks", render_picks),       # Sri's picks; first heading when takes or extras exist
     ("ledger", render_ledger),     # one evidence table per category
     ("archive", render_archive),
     ("author", render_author),
@@ -324,15 +368,16 @@ SECTIONS: list[tuple[str, Callable[[Ctx], str]]] = [
 ]
 
 
-def render(entries: list[dict], taxonomy: dict, site: dict, as_of: dt.date) -> str:
-    ctx = Ctx(entries=entries, taxonomy=taxonomy, site=site, as_of=as_of)
+def render(entries: list[dict], taxonomy: dict, site: dict, as_of: dt.date, picks: dict | None = None) -> str:
+    ctx = Ctx(entries=entries, taxonomy=taxonomy, site=site, as_of=as_of, picks=picks if picks is not None else load_picks())
     blocks = [fn(ctx) for _, fn in SECTIONS]
     return "\n\n".join(b for b in blocks if b) + "\n"
 
 
-def render_docs(entries: list[dict], taxonomy: dict, site: dict, as_of: dt.date) -> tuple[str, str]:
-    ctx = Ctx(entries=entries, taxonomy=taxonomy, site=site, as_of=as_of)
-    return render(entries, taxonomy, site, as_of), render_methodology(ctx)
+def render_docs(entries: list[dict], taxonomy: dict, site: dict, as_of: dt.date, picks: dict | None = None) -> tuple[str, str]:
+    picks = picks if picks is not None else load_picks()
+    ctx = Ctx(entries=entries, taxonomy=taxonomy, site=site, as_of=as_of, picks=picks)
+    return render(entries, taxonomy, site, as_of, picks), render_methodology(ctx)
 
 
 PREVIEW_BANNER = """<!-- PREVIEW ONLY. Illustrative takes for layout. These are not Sri's published opinions. Do not copy them into entries/. -->
@@ -363,12 +408,18 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--check", action="store_true", help="exit 1 if README.md or METHODOLOGY.md differs from a fresh render")
     ap.add_argument("--skip-validate", action="store_true", help="tests only: skip the validator")
     ap.add_argument("--preview-takes", type=Path, help="YAML map of slug -> take; write a labelled preview to --out only")
+    ap.add_argument("--picks", type=Path, default=None, help="non-entry picks YAML (default: data/picks.yaml)")
     args = ap.parse_args(argv)
 
     taxonomy = lib.load_yaml(args.data / "taxonomy.yaml")
     site = lib.load_yaml(args.data / "site.yaml")
     entries = [e for _, e in lib.load_entries(args.entries)]
     as_of = dt.date.fromisoformat(args.as_of) if args.as_of else default_as_of(entries)
+    try:
+        picks = load_picks(args.picks if args.picks is not None else args.data / "picks.yaml")
+    except ValueError as err:
+        sys.stderr.write(str(err) + "\n")
+        return 1
 
     if not args.skip_validate:
         result = subprocess.run(
@@ -381,13 +432,13 @@ def main(argv: list[str] | None = None) -> int:
 
     if args.preview_takes:
         entries = apply_preview_takes(entries, args.preview_takes)
-        text, _ = render_docs(entries, taxonomy, site, as_of)
+        text, _ = render_docs(entries, taxonomy, site, as_of, picks)
         args.out.parent.mkdir(parents=True, exist_ok=True)
         args.out.write_text(PREVIEW_BANNER + text, encoding="utf-8")
         print(f"wrote preview {args.out} ({len(entries)} entries, as of {as_of}; illustrative takes)")
         return 0
 
-    text, methodology = render_docs(entries, taxonomy, site, as_of)
+    text, methodology = render_docs(entries, taxonomy, site, as_of, picks)
     if args.check:
         stale = []
         current = args.out.read_text(encoding="utf-8") if args.out.exists() else None

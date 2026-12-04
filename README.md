@@ -12,6 +12,31 @@ Scripts and other code are [MIT](LICENSE). Entries, data, schema, and the prose 
 
 Statuses and checked dates are as of 2026-12-03. A `Checked` date more than 45 days older is marked `(old)`.
 
+## Sri's picks
+
+Sri's opinions. They do not change any tier, order, or evidence cell.
+
+**Daily setup:** plain Claude Code, his software factory, Cursor
+
+- gstack: never tried ([gstack](https://github.com/garrytan/gstack))
+
+### Daily driver
+
+- [Software Factory](https://github.com/sbeeredd04/software-factory) — Daily driver. *(author's own project)*
+
+### Recommended
+
+- [Anthropic official plugins](https://github.com/anthropics/claude-plugins-official) — Love it.
+- [BMad Method](https://github.com/bmad-code-org/BMAD-METHOD) — Love it.
+- [Caveman](https://github.com/JuliusBrussee/caveman) — Love it.
+- [OpenSpec](https://github.com/Fission-AI/OpenSpec) — Love it.
+- [Ponytail](https://github.com/DietrichGebert/ponytail) — Love it.
+- [Spec Kit](https://github.com/github/spec-kit) — Love it.
+
+### Skip
+
+- [Superpowers](https://github.com/obra/superpowers) — Tried Superpowers, wasn't that great. BMad is a lot better.
+
 ## Stacks
 
 | Name | Tier | L1 | L2 | L3 | L4 | L5 | L6 | L7 | L8 | Stars | Last commit | Status | Checked |
@@ -260,6 +285,8 @@ Agile AI-driven development with PRD, architecture, stories, and role agents
 - Layers: planning, spec; shapes: framework; hosts: claude-code, codex, cursor, copilot
 - Primary use: write-specs; checked on 2026-12-03
 
+> Sri's take (Recommended, 2026-12-03): Love it.
+
 | Cell | Value | Source | Note |
 |---|---|---|---|
 | L1 | ◐ | [link](https://uvik.net/blog/spec-driven-development-benchmark/) | Third-party: Uvik 41/50 merged vs 36/50 control (ev2); Kiruban baseline matched every tool, BMAD 3.99x cost (ev1). Not reviewer-checked. |
@@ -431,6 +458,8 @@ Lightweight spec-driven development layer, described as fluid rather than rigid,
 - Layers: spec, planning; shapes: cli; hosts: claude-code, codex, cursor, copilot, gemini-cli, opencode, other-host
 - Primary use: onboard-codebase; checked on 2026-12-03
 
+> Sri's take (Recommended, 2026-12-03): Love it.
+
 | Cell | Value | Source | Note |
 |---|---|---|---|
 | L1 | ◐ | [link](https://uvik.net/blog/spec-driven-development-benchmark/) | Third-party: Uvik 42/50 merged vs 36/50 control, the highest of the arms (ev2); Kiruban baseline matched every tool, OpenSpec 1.63x cost (ev1). Not reviewer-checked. |
@@ -484,6 +513,8 @@ Spec-driven toolkit with process templates for build, bug fix, and idea assessme
 - Layers: spec, planning; shapes: cli, template; hosts: claude-code, codex, cursor, copilot, gemini-cli, other-host
 - Primary use: write-specs; checked on 2026-12-03
 
+> Sri's take (Recommended, 2026-12-03): Love it.
+
 | Cell | Value | Source | Note |
 |---|---|---|---|
 | L1 | ◐ | [link](https://uvik.net/blog/spec-driven-development-benchmark/) | Third-party: Uvik 40/50 merged vs 36/50 no-spec control (ev2); Kiruban baseline matched every tool, Spec Kit 1.57x cost (ev1). Not reviewer-checked. |
@@ -506,6 +537,8 @@ Skills-based methodology: brainstorm, design sign-off, plan, and subagent TDD
 - Category: stack; author: Jesse Vincent; license: MIT
 - Layers: planning, build-loop, review; shapes: skills-pack, plugin; hosts: claude-code, codex, cursor, gemini-cli, copilot, opencode
 - Primary use: build-feature; checked on 2026-12-03
+
+> Sri's take (Skip, 2026-12-03): Tried Superpowers, wasn't that great. BMad is a lot better.
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -899,6 +932,8 @@ Anthropic-managed plugin directory, including first-party plugins such as featur
 - Layers: review, build-loop; shapes: plugin; hosts: claude-code
 - Primary use: find-and-install; checked on 2026-12-03
 
+> Sri's take (Recommended, 2026-12-03): Love it.
+
 | Cell | Value | Source | Note |
 |---|---|---|---|
 | L1 | ◐ | [link](https://surgehq.ai/blog/benchmarking-coding-agent-harnesses) | Third-party: /goal + /code-review +3.3 points at 1.8x cost (Surge). Covers one combination only, not the directory. |
@@ -1121,6 +1156,8 @@ Output-brevity skill plus a local proxy that shrinks tool output the agent reads
 - Layers: cross-cutting; shapes: skills-pack, plugin, cli; hosts: claude-code, codex, cursor, copilot
 - Primary use: cut-token-cost; checked on 2026-12-03
 
+> Sri's take (Recommended, 2026-12-03): Love it.
+
 Contested: Caveman's former headline of about 65% fewer output tokens per reply. The project withdrew it: docs/HONEST-NUMBERS.md (commit 966a491, 2026-09-08) says the fixed 65% ratio had no reviewed result. The withdrawal counts in the project's favor. Sources: [ev2](https://blog.jetbrains.com/ai/2026/07/speak-to-ai-agents-like-cavemen-tosave-tokens/), [ev4](https://github.com/simonether/skill-placebo), [ev5](https://www.stet.sh/blog/gpt-56-token-saving-modes)
 
 | Cell | Value | Source | Note |
@@ -1183,6 +1220,8 @@ Evidence:
 - Category: prompt-mode; author: Dietrich Gebert; license: MIT
 - Layers: review, build-loop; shapes: skills-pack, plugin; hosts: claude-code, codex, cursor, copilot
 - Primary use: keep-changes-small; checked on 2026-12-03
+
+> Sri's take (Recommended, 2026-12-03): Love it.
 
 Contested: Ponytail v4's headline claim of about 54% less code, 22% fewer tokens, 20% lower cost and 27% less time than the same agent without the skill. Sources: [ev2](https://blog.jetbrains.com/ai/2026/07/ponytail-skill-claude-tested/), [ev4](https://www.stet.sh/blog/gpt-56-token-saving-modes)
 
@@ -2137,6 +2176,8 @@ Claude Code plugin with an intent log, a per-ticket loop, frozen acceptance case
 - Category: stack; author: Sri (sbeeredd04); license: MIT
 - Layers: build-loop, verify; shapes: plugin; hosts: claude-code
 - Primary use: verify-work; checked on 2026-12-03
+
+> Sri's take (Daily driver, 2026-12-03): Daily driver.
 
 | Cell | Value | Source | Note |
 |---|---|---|---|

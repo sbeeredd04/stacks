@@ -314,6 +314,12 @@ sources:
 - https://www.reddit.com/r/ClaudeAI/comments/1w3hxt1/i_tested_3_claude_code_plugins_to_reduce_costs/
 added: '2026-12-03'
 checked_on: '2026-12-03'
+take:
+  by: sri
+  verdict: recommended
+  uses_it: true
+  line: Love it.
+  date: '2026-12-03'
 contested:
   claim: 'Caveman''s former headline of about 65% fewer output tokens per reply. The project withdrew it: docs/HONEST-NUMBERS.md
     (commit 966a491, 2026-09-08) says the fixed 65% ratio had no reviewed result. The withdrawal counts in the project''s

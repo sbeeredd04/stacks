@@ -117,3 +117,9 @@ sources:
 - https://github.com/sbeeredd04/software-factory/tree/feat/factory-v2
 added: '2026-12-03'
 checked_on: '2026-12-03'
+take:
+  by: sri
+  verdict: daily-driver
+  uses_it: true
+  line: Daily driver.
+  date: '2026-12-03'

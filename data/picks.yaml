@@ -1,0 +1,12 @@
+# Non-entry lines shown in Sri's picks.
+# Source: notes/sri-takes-2026-12-03.md, Sri's own words, 2026-12-03.
+# Nothing here is invented. These are not entry takes and never change a tier or an order.
+schema_version: 1
+daily_setup:
+  # Raw answer: "Daily use: plain Claude Code, his software factory, Cursor"
+  line: "plain Claude Code, his software factory, Cursor"
+never_tried:
+  # Raw answer: "gstack: never tried". No verdict, no take on the entry.
+  - name: gstack
+    slug: gstack
+    line: never tried

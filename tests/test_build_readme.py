@@ -27,8 +27,14 @@ def test_render_is_deterministic(inputs):
     assert br.render(*inputs, AS_OF) == br.render(*inputs, AS_OF)
 
 
-def test_no_take_means_no_picks_section(inputs):
-    assert "Sri's picks" not in br.render(*inputs, AS_OF)
+def test_no_take_means_no_verdict_groups(inputs):
+    entries, tax, site = inputs
+    stripped = copy.deepcopy(entries)
+    for e in stripped:
+        e.pop("take", None)
+    out = br.render(stripped, tax, site, AS_OF, picks={})
+    assert "### " not in (out.split("## Stacks")[0] if "## Stacks" in out else out)
+    assert "### Daily driver" not in out and "### Recommended" not in out
 
 
 def test_take_adds_picks_without_changing_order(inputs):
@@ -71,14 +77,25 @@ def test_methodology_is_separate_doc(inputs):
     assert "## How to read this ledger" not in readme
     assert "| Cell | What it records |" not in readme
     assert "| Cell | What it records |" in meth and "| Tier | Meaning |" in meth
-    assert "Sri's picks" not in readme  # live data has no takes
+    assert "| Cell | What it records |" not in readme
 
 
-def test_preview_takes_do_not_change_live_order(inputs):
+def test_preview_takes_do_not_mutate_source_entries(inputs):
     entries, tax, site = inputs
-    overlay = {entries[0]["slug"]: {"by": "sri", "verdict": "recommended", "uses_it": True,
-                                    "line": "Illustrative.", "date": "2026-12-03"}}
+    before = [e.get("take") for e in entries]
     preview = br.apply_preview_takes(entries, __import__("pathlib").Path("tests/fixtures/picks-preview-takes.yaml"))
-    # overlay does not mutate the originals
-    assert all(not e.get("take") for e in entries)
-    assert any(e.get("take") for e in preview)
+    assert [e.get("take") for e in entries] == before
+    assert any(
+        isinstance(e.get("take"), dict) and str(e["take"].get("line") or "").startswith("Illustrative")
+        for e in preview
+    )
+
+
+def test_live_takes_do_not_change_table_order(inputs):
+    entries, tax, site = inputs
+    stripped = copy.deepcopy(entries)
+    for e in stripped:
+        e.pop("take", None)
+    def rows(text):
+        return [line for line in text.splitlines() if line.startswith("| [")]
+    assert rows(br.render(entries, tax, site, AS_OF)) == rows(br.render(stripped, tax, site, AS_OF))

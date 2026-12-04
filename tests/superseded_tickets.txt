@@ -13,3 +13,9 @@ import-hunter-phase1/accept-fifty-unique
 # Hard-coded 50-entry checks, replaced by sync-hunter-entries.
 import-hunter-phase1/accept-picks-hidden
 import-hunter-phase1/accept-categories-and-validate
+
+# Real takes now render in the README; the no-picks snapshot and the notes/ fixture preview are withdrawn.
+sync-hunter-entries/accept-current-tree-after-sync
+readme-taste-and-licenses/accept-preview-fixture
+# data/picks.yaml extras now show the section even with no takes; this example used --data data.
+readme-taste-and-licenses/accept-picks-lead
