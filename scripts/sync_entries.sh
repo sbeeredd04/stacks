@@ -94,7 +94,14 @@ fi
 
 # --- validate source first; do not touch dest on failure ---
 AS_OF_FLAG=()
-if [ -n "$AS_OF" ]; then AS_OF_FLAG=(--as-of "$AS_OF"); else AS_OF_FLAG=(--as-of "$TODAY"); fi
+if [ -n "$AS_OF" ]; then
+  AS_OF_FLAG=(--as-of "$AS_OF")
+else
+  # Let validate.py default to today for age checks, and build_readme.py use the
+  # newest checked_on in the entries. Stamping README as of today made --check
+  # (which uses default_as_of) fail on any sync after the last checked_on date.
+  AS_OF_FLAG=()
+fi
 val_out="$($PY "$ROOT/scripts/validate.py" "${AS_OF_FLAG[@]}" "$SOURCE")" || die "source is invalid; dest was not changed"$'\n'"$val_out"
 echo "$val_out" | grep -q "0 error(s)" || die "source is invalid; dest was not changed"$'\n'"$val_out"
 
