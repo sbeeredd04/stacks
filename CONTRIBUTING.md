@@ -13,14 +13,17 @@ including the maintainer, follows the same rules; see [DISCLOSURES.md](DISCLOSUR
    A `●` needs a link to a published measurement.
 4. Run the gate: `bash scripts/check.sh` (`--offline` skips the network link check).
 5. Regenerate the README and METHODOLOGY.md: `python3 scripts/build_readme.py`. Never edit either by hand.
-6. Open a pull request. A new entry starts as a seed until a reviewer who is not the author signs it.
+6. Open a pull request. Entries are seeded and checked by the author. There is no outside reviewer yet, so a new entry stays marked `seed`.
 
 Setup: `python3 -m venv .venv && . .venv/bin/activate && pip install -r requirements.txt`.
 
 ## The evidence bar
 
+At launch the highest assigned tier is E1. E2 and E3 are defined below for later use; they are
+not assigned to any entry, and there is no outside reviewer.
+
 - `E3` reproduced by an independent party on a shared harness; `E2` the project published its own
-  measured evaluation with method and caveats, signed by a reviewer who checked the bar;
+  measured evaluation with method and caveats;
   `E1` a lab, mechanism, anecdotes or others' papers, no verified headline result;
   `E0` no measurement found in the sources checked. `E0` is not a claim that none exist.
 - Stars, recency and popularity are shown but never rank anything.
@@ -35,7 +38,7 @@ wording and the sources listed. A contested entry keeps its tier until the evide
 ## Author entries
 
 If you author the project you add, set `disclosures: [author-entry]`, tier NR and `self_scored`
-on every cell. It is listed unranked. A non-author reviewer may promote it once published numbers exist.
+on every cell. It is listed unranked. At launch there is no outside reviewer, so it stays NR.
 
 ## Commands
 

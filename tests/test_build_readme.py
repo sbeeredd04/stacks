@@ -127,3 +127,18 @@ def test_license_note_lists_three_scopes(inputs):
     assert "[MIT](LICENSE)" in intro
     assert "[MIT](skills/retro/LICENSE)" in intro
     assert "Data and text" in intro and "Scripts" in intro and "Skills" in intro
+
+
+def test_launch_wording_from_site(inputs):
+    entries, tax, site = inputs
+    site = dict(site)
+    site["launch_max_tier"] = "E1"
+    site["outside_reviewer"] = False
+    site["author_check_line"] = "Entries are seeded and checked by the author. There is no outside reviewer yet."
+    readme, meth = br.render_docs(entries, tax, site, AS_OF)
+    assert "Entries are seeded and checked by the author. There is no outside reviewer yet." in readme
+    assert "until a reviewer signs an entry" not in readme
+    assert "highest assigned tier is E1" in meth
+    assert "E2 and E3 are defined but not used" in meth
+    assert "There is no outside reviewer. The author's entry stays NR." in meth
+    assert "until published numbers exist and a non-author reviewer signs off" not in meth

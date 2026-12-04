@@ -8,7 +8,7 @@ Data and text are [CC0 1.0](LICENSE-DATA). Scripts are [MIT](LICENSE). Skills in
 
 > Draft, local only. The repository [sbeeredd04/stacks](https://github.com/sbeeredd04/stacks) is not published yet.
 
-> Seed entries are unreviewed drafts: nobody except the person who drafted them has checked them. They are marked `seed` and stay marked until a reviewer signs an entry.
+> Entries are seeded and checked by the author. There is no outside reviewer yet. They are marked `seed` in the tables for that reason.
 
 Statuses and checked dates are as of 2026-12-03. A `Checked` date more than 45 days older is marked `(old)`.
 
@@ -175,7 +175,7 @@ Archived repositories, and entries with no commit for more than 180 days. Same o
 
 ## Author's entry
 
-Unranked (NR): the maintainer's own project. It stays out of the ranked tables until published numbers exist and a non-author reviewer promotes it.
+Unranked (NR): the maintainer's own project. It stays out of the ranked tables. At launch there is no outside reviewer to promote it.
 
 | Name | Tier | L1 | L2 | L3 | L4 | L5 | L6 | L7 | L8 | Stars | Last commit | Status | Checked |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|

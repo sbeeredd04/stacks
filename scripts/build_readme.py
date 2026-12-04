@@ -194,9 +194,15 @@ def render_intro(ctx: Ctx) -> str:
            license_note(ctx), ""]
     if not site.get("published"):
         out += [f"> Draft, local only. The repository [{site['repo']}]({url}) is not published yet.", ""]
-    if any(is_seed(e) for e in ctx.entries):
-        out += ["> Seed entries are unreviewed drafts: nobody except the person who drafted them has "
-                "checked them. They are marked `seed` and stay marked until a reviewer signs an entry.", ""]
+    # Launch wording comes from data/site.yaml so it stays honest and data-driven.
+    honest = (ctx.site or {}).get("author_check_line")
+    if honest:
+        if any(is_seed(e) for e in ctx.entries):
+            out += [f"> {honest} They are marked `seed` in the tables for that reason.", ""]
+        else:
+            out += [f"> {honest}", ""]
+    elif any(is_seed(e) for e in ctx.entries):
+        out += ["> Entries are marked `seed` when no reviewer has signed them.", ""]
     out += [f"Statuses and checked dates are as of {ctx.as_of}. A `Checked` date more than "
             f"{OLD_CHECK_DAYS} days older is marked `(old)`."]
     return "\n".join(out).rstrip()
@@ -309,9 +315,14 @@ def render_author(ctx: Ctx) -> str:
     _, _, mine = _grouped(ctx)
     if not mine:
         return ""
+    if (ctx.site or {}).get("outside_reviewer") is False:
+        blurb = ("Unranked (NR): the maintainer's own project. It stays out of the ranked tables. "
+                 "At launch there is no outside reviewer to promote it.")
+    else:
+        blurb = ("Unranked (NR): the maintainer's own project. It stays out of the ranked tables until published "
+                 "numbers exist and a non-author reviewer promotes it.")
     return "\n".join(["## Author's entry", "",
-                      "Unranked (NR): the maintainer's own project. It stays out of the ranked tables until published "
-                      "numbers exist and a non-author reviewer promotes it.", "",
+                      blurb, "",
                       table(sorted(mine, key=lambda e: e["name"].lower()), ctx)])
 
 
@@ -360,8 +371,7 @@ def render_methodology(ctx: Ctx) -> str:
            "## Order", "",
            "Entries are grouped by category. Inside a category the order is evidence tier "
            "(E3, then E2, E1, E0), then the number of `●` cells, then name. There is no order "
-           "across categories. Author entries (tier NR) have their own section and stay unranked "
-           "until published numbers exist and a non-author reviewer signs off.", "",
+           "across categories. Author entries (tier NR) have their own section and stay unranked.", "",
            f"Archived repositories, and entries with no commit for more than "
            f"{tax.get('archive_section_after_days', 180)} days, are listed under Archive, using the same order rule.", "",
            "## Cells", "",
@@ -370,7 +380,22 @@ def render_methodology(ctx: Ctx) -> str:
     out += ["", "| Cell | What it records |", "|---|---|"]
     out += [f"| {k} | {esc(desc(v))} |" for k, v in tax["ledger_cells"].items()]
     out += ["", "## Tiers", "", "| Tier | Meaning |", "|---|---|"]
-    out += [f"| {k} | {esc(desc(v))} |" for k, v in tax["evidence_tiers"].items()]
+    for k, v in tax["evidence_tiers"].items():
+        meaning = desc(v)
+        # Keep the locked taxonomy text in data/; show a launch-honest NR line when no reviewer exists.
+        if k == "NR" and (ctx.site or {}).get("outside_reviewer") is False:
+            meaning = ("Unranked. Used for the author's own entry. At launch it stays NR; "
+                       "there is no outside reviewer to promote it.")
+        out += [f"| {k} | {esc(meaning)} |"]
+    max_tier = (ctx.site or {}).get("launch_max_tier")
+    if max_tier or (ctx.site or {}).get("outside_reviewer") is False:
+        note = []
+        if max_tier:
+            note.append(f"At launch the highest assigned tier is {max_tier}. "
+                        "E2 and E3 are defined but not used.")
+        if (ctx.site or {}).get("outside_reviewer") is False:
+            note.append("There is no outside reviewer. The author's entry stays NR.")
+        out += ["", " ".join(note)]
     out += ["", "## Status", "",
             f"Statuses are computed from the last default-branch (or path) commit, as of the date "
             f"shown on the README ({ctx.as_of}):", ""]

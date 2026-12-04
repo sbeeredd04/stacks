@@ -3,3 +3,9 @@ title: Stacks Ledger
 repo: sbeeredd04/stacks          # decided by the owner; the repository is NOT created yet
 published: false                 # keep false until the repository exists and the owner says go
 maintainer: sbeeredd04
+
+# Launch policy (repo-specific; not part of the locked entry schema).
+# Assigned tiers go no higher than E1. There is no outside reviewer.
+launch_max_tier: E1
+outside_reviewer: false
+author_check_line: "Entries are seeded and checked by the author. There is no outside reviewer yet."

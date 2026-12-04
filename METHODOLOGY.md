@@ -4,7 +4,7 @@ This page is generated from `data/taxonomy.yaml`. It is the scoring and ordering
 
 ## Order
 
-Entries are grouped by category. Inside a category the order is evidence tier (E3, then E2, E1, E0), then the number of `●` cells, then name. There is no order across categories. Author entries (tier NR) have their own section and stay unranked until published numbers exist and a non-author reviewer signs off.
+Entries are grouped by category. Inside a category the order is evidence tier (E3, then E2, E1, E0), then the number of `●` cells, then name. There is no order across categories. Author entries (tier NR) have their own section and stay unranked.
 
 Archived repositories, and entries with no commit for more than 180 days, are listed under Archive, using the same order rule.
 
@@ -37,7 +37,9 @@ Each ledger cell is a fact with a link, not a score. Values:
 | E2 | The project published its own measured evaluation with method and caveats |
 | E1 | An eval lab or mechanism exists, or only anecdotes or papers by others; no verified headline result is recorded here |
 | E0 | No measurement found in the sources we checked. This is not a claim that none exist. |
-| NR | Unranked. Used for the author's own entry until published numbers exist and a non-author reviewer signs off. |
+| NR | Unranked. Used for the author's own entry. At launch it stays NR; there is no outside reviewer to promote it. |
+
+At launch the highest assigned tier is E1. E2 and E3 are defined but not used. There is no outside reviewer. The author's entry stays NR.
 
 ## Status
 

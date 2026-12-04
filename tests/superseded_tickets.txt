@@ -19,3 +19,6 @@ sync-hunter-entries/accept-current-tree-after-sync
 readme-taste-and-licenses/accept-preview-fixture
 # data/picks.yaml extras now show the section even with no takes; this example used --data data.
 readme-taste-and-licenses/accept-picks-lead
+# Launch policy is E1 max and no outside reviewer; these asserted the old sign-off wording.
+readme-from-entries/accept-seed-author
+contrib-docs-and-draft-workflow/accept-disclosures
