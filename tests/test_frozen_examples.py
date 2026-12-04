@@ -7,6 +7,8 @@ whose run record is `closed`, or that tests/superseded_tickets.txt lists, were s
 from __future__ import annotations
 
 import json
+import os
+import signal
 import subprocess
 from pathlib import Path
 
@@ -90,10 +92,36 @@ def test_example(script: Path):
     if script.stem in NEEDS_SPEC_FOLDER and not HAS_SPEC_FOLDER:
         pytest.skip("needs the ../spec folder")
     snap = _snapshot()
+    env = os.environ.copy()
+    # Frozen examples that call check.sh must not recurse into this suite.
+    env["LEDGER_CHECK_SKIP_PYTEST"] = "1"
+    proc = subprocess.Popen(
+        ["bash", str(script)],
+        cwd=ROOT,
+        stdout=subprocess.PIPE,
+        stderr=subprocess.PIPE,
+        text=True,
+        start_new_session=True,
+        env=env,
+    )
     try:
-        result = subprocess.run(["bash", str(script)], cwd=ROOT, capture_output=True, text=True, timeout=180)
-        assert result.returncode == 0, result.stdout + result.stderr
+        stdout, stderr = proc.communicate(timeout=180)
+        result = subprocess.CompletedProcess(proc.args, proc.returncode, stdout, stderr)
+        assert result.returncode == 0, (result.stdout or "") + (result.stderr or "")
+    except subprocess.TimeoutExpired:
+        try:
+            os.killpg(proc.pid, signal.SIGKILL)
+        except ProcessLookupError:
+            pass
+        proc.wait(timeout=5)
+        raise
     finally:
+        if proc.poll() is None:
+            try:
+                os.killpg(proc.pid, signal.SIGKILL)
+            except ProcessLookupError:
+                pass
+            proc.wait(timeout=5)
         _restore(snap)
 
 

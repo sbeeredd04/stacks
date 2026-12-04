@@ -11,7 +11,9 @@ LOCK="$TMP/ledger.lock"
 : > "$LOCK"
 exec 200>"$LOCK"
 flock 200 || { echo "could not hold the test lock"; exit 1; }
-out="$(LEDGER_LOCK="$LOCK" LEDGER_LOCK_TIMEOUT=1 bash scripts/check.sh --offline 2>&1)" && {
+# Drop an inherited LEDGER_LOCK_HELD (set when this runs under check.sh) so the
+# child actually tries this lock. pytest is already skipped via lib.sh.
+out="$(env -u LEDGER_LOCK_HELD LEDGER_LOCK="$LOCK" LEDGER_LOCK_TIMEOUT=1 bash scripts/check.sh --offline 2>&1)" && {
   echo "check.sh ran while the lock was held: $out"
   exit 1
 }

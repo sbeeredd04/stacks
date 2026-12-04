@@ -1,9 +1,9 @@
 {
   "files": {
     "examples/accept-check-defaults-to-live.sh": "b4ab0fbb61b2790a83a2acbd923e63c8808ba718244e70f538d7739f888ba228",
-    "examples/accept-lock-is-shared.sh": "0dbc69eba8b10cf2f6fcd085f19e5293da8c9e4c11b37e5a82560ed1d519092a",
+    "examples/accept-lock-is-shared.sh": "3080f00e8cf6d2ac49f54443c88fd1e38eb6cae3b76f972016601eaedbadb1d1",
     "examples/accept-methodology-follows-out.sh": "bb17aaeb1f697de74774b1571973815d8801e3055b24bb206874e5fb8ba17e84",
-    "examples/lib.sh": "d5dce367d35e5c96c19adc5ea2ddec4a9c1a877e0a131c1564e2c93baeec5d9b",
+    "examples/lib.sh": "6c74b52fcd79caa9423ccaf9195034699e6d8f54dce33caa7fd4dcc847821283",
     "examples/reject-duplicate-url-in-temp.sh": "93cc9a532259fae70441c20fc03bc470bcdb1fe7438bbb9e8b446aa2a137ce32"
   },
   "schema": 1
