@@ -25,3 +25,9 @@ contrib-docs-and-draft-workflow/accept-disclosures
 
 # Wrote live entries/gstack-copy.yaml; replaced by isolate-example-writes/reject-duplicate-url-in-temp.
 import-hunter-phase1/reject-duplicate-url
+
+# Closed tickets. Their run records are local-only and not in a clone, so list
+# them here so a fresh checkout skips their examples the same way.
+adopt-locked-v1-entries
+adopt-locked-v1-schema
+readme-generator

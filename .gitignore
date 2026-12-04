@@ -3,3 +3,9 @@ __pycache__/
 *.pyc
 .pytest_cache/
 .factory/ledger.lock
+
+# Local factory/tool state — not published
+.claude/settings.json
+.factory/installed.json
+.factory/runs/
+.factory/intent/

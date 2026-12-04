@@ -3,7 +3,7 @@
     "examples/accept-intro-and-methodology.sh": "7555b68856e634648b2b94dfc39f7c9873d9b11892a628d679e57439b715c3de",
     "examples/accept-licenses.sh": "ea2dd29bf0d360cd01af3bf7c8ac756a430af3ec7cdc5bbd9b4a9e0ef19d6a70",
     "examples/accept-picks-lead.sh": "870e9d2ce9e0b9d444a575f89557bc60ce4ea24269aa644546b3aec825fb60b1",
-    "examples/accept-preview-fixture.sh": "b232bc445514f61b3ee6f0d0a5c710b7637500962a828361267efba12abf6386",
+    "examples/accept-preview-fixture.sh": "eb46c37b36f737d62a7b426ff31ef5c32685ee73597b21f7bd062606bb1b2191",
     "examples/lib.sh": "7b928a11cde3b0beb622ceae6e72a646b0831b4525b98c04aaa91b70883d7fcb",
     "examples/reject-stale-readme-or-methodology.sh": "98f92791abefff7aeb4666bdbba3432bac7e987081874cc7f1a8d9a777d26831"
   },
