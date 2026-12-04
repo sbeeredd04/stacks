@@ -257,19 +257,6 @@ def render_picks(ctx: Ctx) -> str:
            "Sri's opinions. They do not change any tier, order, or evidence cell.", ""]
     if daily:
         out += [f"**Daily setup:** {daily}", ""]
-    if never:
-        by_slug = {e["slug"]: e for e in ctx.entries}
-        for item in never:
-            name = item.get("name") or item.get("slug") or ""
-            line = item.get("line") or ""
-            entry = by_slug.get(item.get("slug") or "")
-            # Keep the "{name}: {line}" phrase intact so lines like "gstack: never tried"
-            # stay verbatim; link the repo after if we have a matching entry.
-            if entry:
-                out.append(f"- {esc(name)}: {line} ([{esc(entry['name'])}]({entry['url']}))")
-            else:
-                out.append(f"- {esc(name)}: {line}")
-        out.append("")
     for verdict in TAKE_ORDER:
         group = sorted((e for e in taken if e["take"].get("verdict") == verdict), key=lambda e: e["name"].lower())
         if not group:
@@ -279,6 +266,20 @@ def render_picks(ctx: Ctx) -> str:
             line = e["take"].get("line") or ""
             mark = " *(author's own project)*" if is_author_entry(e) else ""
             out.append(f"- [{esc(e['name'])}]({e['url']}) — {line}{mark}")
+        out.append("")
+    if never:
+        # Non-entry "haven't used" lines. Keep "{name}: {line}" intact so
+        # "gstack: never tried" stays verbatim; link the repo after if present.
+        by_slug = {e["slug"]: e for e in ctx.entries}
+        out += ["### Haven't used", ""]
+        for item in never:
+            name = item.get("name") or item.get("slug") or ""
+            line = item.get("line") or ""
+            entry = by_slug.get(item.get("slug") or "")
+            if entry:
+                out.append(f"- {esc(name)}: {line} ([{esc(entry['name'])}]({entry['url']}))")
+            else:
+                out.append(f"- {esc(name)}: {line}")
         out.append("")
     if own:
         rendered = []

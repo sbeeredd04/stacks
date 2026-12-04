@@ -1,12 +1,23 @@
 # Non-entry lines shown in Sri's picks.
-# Source: notes/sri-takes-2026-12-03.md, Sri's own words, 2026-12-03.
+# Source: notes/sri-takes-2026-12-03.md,
+# especially "Evening corrections, 2026-12-03 ~5:34 PM PT".
 # Nothing here is invented. These are not entry takes and never change a tier or an order.
 schema_version: 1
 daily_setup:
   # Raw answer: "Daily use: plain Claude Code, his software factory, Cursor"
   line: "plain Claude Code, his software factory, Cursor"
 never_tried:
-  # Raw answer: "gstack: never tried". No verdict, no take on the entry.
+  # Evening corrections group Spec Kit, OpenSpec, pstack, and gstack under Haven't used.
+  # No entry take on any of these four. gstack's line stays Sri's earlier "never tried".
+  - name: Spec Kit
+    slug: spec-kit
+    line: haven't used
+  - name: OpenSpec
+    slug: openspec
+    line: haven't used
+  - name: pstack
+    slug: pstack
+    line: haven't used
   - name: gstack
     slug: gstack
     line: never tried

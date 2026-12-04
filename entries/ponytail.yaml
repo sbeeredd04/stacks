@@ -285,9 +285,9 @@ added: '2026-12-03'
 checked_on: '2026-12-03'
 take:
   by: sri
-  verdict: recommended
-  uses_it: true
-  line: Love it.
+  verdict: skip
+  uses_it: false
+  line: It was good, then I took it out.
   date: '2026-12-03'
 contested:
   claim: Ponytail v4's headline claim of about 54% less code, 22% fewer tokens, 20% lower cost and 27% less time

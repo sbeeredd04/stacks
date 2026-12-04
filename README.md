@@ -18,8 +18,6 @@ Sri's opinions. They do not change any tier, order, or evidence cell.
 
 **Daily setup:** plain Claude Code, his software factory, Cursor
 
-- gstack: never tried ([gstack](https://github.com/garrytan/gstack))
-
 ### Daily driver
 
 - [Software Factory](https://github.com/sbeeredd04/software-factory) — Daily driver. *(author's own project)*
@@ -29,13 +27,18 @@ Sri's opinions. They do not change any tier, order, or evidence cell.
 - [Anthropic official plugins](https://github.com/anthropics/claude-plugins-official) — Love it.
 - [BMad Method](https://github.com/bmad-code-org/BMAD-METHOD) — Love it.
 - [Caveman](https://github.com/JuliusBrussee/caveman) — Love it.
-- [OpenSpec](https://github.com/Fission-AI/OpenSpec) — Love it.
-- [Ponytail](https://github.com/DietrichGebert/ponytail) — Love it.
-- [Spec Kit](https://github.com/github/spec-kit) — Love it.
 
 ### Skip
 
+- [Ponytail](https://github.com/DietrichGebert/ponytail) — It was good, then I took it out.
 - [Superpowers](https://github.com/obra/superpowers) — Tried Superpowers, wasn't that great. BMad is a lot better.
+
+### Haven't used
+
+- Spec Kit: haven't used ([Spec Kit](https://github.com/github/spec-kit))
+- OpenSpec: haven't used ([OpenSpec](https://github.com/Fission-AI/OpenSpec))
+- pstack: haven't used ([pstack](https://github.com/cursor/plugins/tree/main/pstack))
+- gstack: never tried ([gstack](https://github.com/garrytan/gstack))
 
 **From Sri:** [retro](skills/retro/) — Sri's own skill. No take, no tier, and not in the ledger tables.
 
@@ -460,8 +463,6 @@ Lightweight spec-driven development layer, described as fluid rather than rigid,
 - Layers: spec, planning; shapes: cli; hosts: claude-code, codex, cursor, copilot, gemini-cli, opencode, other-host
 - Primary use: onboard-codebase; checked on 2026-12-03
 
-> Sri's take (Recommended, 2026-12-03): Love it.
-
 | Cell | Value | Source | Note |
 |---|---|---|---|
 | L1 | ◐ | [link](https://uvik.net/blog/spec-driven-development-benchmark/) | Third-party: Uvik 42/50 merged vs 36/50 control, the highest of the arms (ev2); Kiruban baseline matched every tool, OpenSpec 1.63x cost (ev1). Not reviewer-checked. |
@@ -514,8 +515,6 @@ Spec-driven toolkit with process templates for build, bug fix, and idea assessme
 - Category: stack; author: GitHub; license: MIT
 - Layers: spec, planning; shapes: cli, template; hosts: claude-code, codex, cursor, copilot, gemini-cli, other-host
 - Primary use: write-specs; checked on 2026-12-03
-
-> Sri's take (Recommended, 2026-12-03): Love it.
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -1223,7 +1222,7 @@ Evidence:
 - Layers: review, build-loop; shapes: skills-pack, plugin; hosts: claude-code, codex, cursor, copilot
 - Primary use: keep-changes-small; checked on 2026-12-03
 
-> Sri's take (Recommended, 2026-12-03): Love it.
+> Sri's take (Skip, 2026-12-03): It was good, then I took it out.
 
 Contested: Ponytail v4's headline claim of about 54% less code, 22% fewer tokens, 20% lower cost and 27% less time than the same agent without the skill. Sources: [ev2](https://blog.jetbrains.com/ai/2026/07/ponytail-skill-claude-tested/), [ev4](https://www.stet.sh/blog/gpt-56-token-saving-modes)
 
