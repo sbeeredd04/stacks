@@ -22,3 +22,6 @@ readme-taste-and-licenses/accept-picks-lead
 # Launch policy is E1 max and no outside reviewer; these asserted the old sign-off wording.
 readme-from-entries/accept-seed-author
 contrib-docs-and-draft-workflow/accept-disclosures
+
+# Wrote live entries/gstack-copy.yaml; replaced by isolate-example-writes/reject-duplicate-url-in-temp.
+import-hunter-phase1/reject-duplicate-url

@@ -15,6 +15,50 @@ import pytest
 ROOT = Path(__file__).resolve().parent.parent
 TICKETS = ROOT / ".factory" / "tickets"
 
+# Product files that a badly isolated example might write. Snapshot and restore
+# around each example so a leftover like entries/gstack-copy.yaml, or a live
+# README/METHODOLOGY.md write, cannot leak into later tests or the worktree.
+_WATCH_FILES = ("README.md", "METHODOLOGY.md")
+_WATCH_TREES = ("entries", "data", "schema", "skills", "scripts", "tests/fixtures")
+_SKIP_PARTS = {".git", "__pycache__", ".pytest_cache"}
+
+
+def _watched_files() -> list[Path]:
+    out = [ROOT / rel for rel in _WATCH_FILES]
+    for tree in _WATCH_TREES:
+        base = ROOT / tree
+        if not base.is_dir():
+            continue
+        for path in base.rglob("*"):
+            if not path.is_file():
+                continue
+            if any(part in _SKIP_PARTS or part.endswith(".pyc") for part in path.parts):
+                continue
+            out.append(path)
+    return out
+
+
+def _snapshot() -> dict[str, bytes | None]:
+    return {str(path.relative_to(ROOT)): path.read_bytes() if path.exists() else None
+            for path in _watched_files()}
+
+
+def _restore(snap: dict[str, bytes | None]) -> None:
+    current = {str(path.relative_to(ROOT)) for path in _watched_files()}
+    for rel in current - set(snap):
+        path = ROOT / rel
+        if path.is_file():
+            path.unlink()
+    for rel, body in snap.items():
+        path = ROOT / rel
+        if body is None:
+            if path.exists():
+                path.unlink()
+            continue
+        if not path.exists() or path.read_bytes() != body:
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_bytes(body)
+
 
 SUPERSEDED = {
     line.strip() for line in (ROOT / "tests" / "superseded_tickets.txt").read_text().splitlines()
@@ -45,8 +89,12 @@ EXAMPLES = sorted(
 def test_example(script: Path):
     if script.stem in NEEDS_SPEC_FOLDER and not HAS_SPEC_FOLDER:
         pytest.skip("needs the ../spec folder")
-    result = subprocess.run(["bash", str(script)], cwd=ROOT, capture_output=True, text=True, timeout=180)
-    assert result.returncode == 0, result.stdout + result.stderr
+    snap = _snapshot()
+    try:
+        result = subprocess.run(["bash", str(script)], cwd=ROOT, capture_output=True, text=True, timeout=180)
+        assert result.returncode == 0, result.stdout + result.stderr
+    finally:
+        _restore(snap)
 
 
 def test_examples_exist():

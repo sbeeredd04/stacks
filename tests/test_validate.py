@@ -29,6 +29,18 @@ def test_duplicate_repo_is_refused(run, tmp_path):
     assert result.returncode == 1 and "duplicate repo" in result.stdout
 
 
+def test_duplicate_url_is_refused(run, tmp_path):
+    """A leftover second copy of a seed (same name/repo/url, different slug) is refused."""
+    src = yaml.safe_load((FIXTURES / "placeholder-stack-e2.yaml").read_text())
+    for slug in ("one", "two"):
+        d = dict(src, slug=slug)
+        (tmp_path / f"{slug}.yaml").write_text(yaml.safe_dump(d, allow_unicode=True, sort_keys=False))
+    result = run("validate.py", "--as-of", "2026-12-03", str(tmp_path))
+    assert result.returncode == 1
+    text = result.stdout.lower()
+    assert "duplicate" in text
+
+
 def test_selftest_passes(run):
     result = run("selftest.py")
     assert result.returncode == 0, result.stdout + result.stderr

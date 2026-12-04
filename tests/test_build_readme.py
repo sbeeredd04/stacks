@@ -143,3 +143,24 @@ def test_launch_wording_from_site(inputs):
     assert "No entry is promoted to E2" in meth
     assert "Software Factory entry stays **NR**" in meth
     assert "until published numbers exist and a non-author reviewer signs off" not in meth
+
+
+def test_methodology_follows_out(tmp_path):
+    """An explicit --out without --methodology must not write the live METHODOLOGY.md."""
+    import shutil
+    entries = tmp_path / "entries"
+    entries.mkdir()
+    shutil.copy(lib.ENTRIES_DIR / "gstack.yaml", entries / "gstack.yaml")
+    live = br.METHODOLOGY.read_bytes()
+    out = tmp_path / "README.md"
+    rc = br.main(["--entries", str(entries), "--out", str(out), "--as-of", "2026-12-03", "--skip-validate"])
+    assert rc == 0
+    assert out.is_file() and (tmp_path / "METHODOLOGY.md").is_file()
+    assert br.METHODOLOGY.read_bytes() == live
+    rc = br.main(["--entries", str(entries), "--out", str(out), "--as-of", "2026-12-03", "--skip-validate", "--check"])
+    assert rc == 0
+
+
+def test_check_without_out_uses_live_paths():
+    rc = br.main(["--check", "--as-of", "2026-12-03"])
+    assert rc == 0

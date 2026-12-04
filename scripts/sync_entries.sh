@@ -21,6 +21,9 @@ set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$ROOT"
+# Serialize with check.sh via flock in scripts/ledger_lock.sh.
+# Nested check.sh at the end inherits LEDGER_LOCK_HELD.
+. "$ROOT/scripts/ledger_lock.sh"
 
 SOURCE="$ROOT/../entries"
 DEST="$ROOT/entries"

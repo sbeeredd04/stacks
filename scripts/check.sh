@@ -5,6 +5,10 @@
 # LEDGER_CHECK_SKIP_PYTEST=1 skips pytest (used by the frozen examples, which pytest itself runs).
 set -euo pipefail
 cd "$(dirname "$0")/.."
+ROOT="$(pwd)"
+# Serialize with sync_entries.sh via flock in scripts/ledger_lock.sh.
+# Nested check.sh (LEDGER_LOCK_HELD) is a no-op.
+. "$ROOT/scripts/ledger_lock.sh"
 PY="${PYTHON:-python3}"
 AS_OF="${AS_OF:-$($PY - <<'PYEOF'
 import sys; sys.path.insert(0, "scripts")

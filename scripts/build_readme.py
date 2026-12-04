@@ -476,14 +476,24 @@ def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--entries", type=Path, default=lib.ENTRIES_DIR)
     ap.add_argument("--data", type=Path, default=lib.DATA_DIR)
-    ap.add_argument("--out", type=Path, default=README)
-    ap.add_argument("--methodology", type=Path, default=METHODOLOGY)
+    ap.add_argument("--out", type=Path, default=None,
+                    help="README path (default: repo README.md)")
+    ap.add_argument("--methodology", type=Path, default=None,
+                    help="METHODOLOGY.md path (default: next to --out, or the repo file)")
     ap.add_argument("--as-of", help="YYYY-MM-DD; default: newest checked date in the entries")
     ap.add_argument("--check", action="store_true", help="exit 1 if README.md or METHODOLOGY.md differs from a fresh render")
     ap.add_argument("--skip-validate", action="store_true", help="tests only: skip the validator")
     ap.add_argument("--preview-takes", type=Path, help="YAML map of slug -> take; write a labelled preview to --out only")
     ap.add_argument("--picks", type=Path, default=None, help="non-entry picks YAML (default: data/picks.yaml)")
     args = ap.parse_args(argv)
+    # An explicit --out without --methodology must not write the live METHODOLOGY.md.
+    # Frozen examples that pass only --out rely on this (do not edit those scripts).
+    if args.out is None:
+        args.out = README
+        if args.methodology is None:
+            args.methodology = METHODOLOGY
+    elif args.methodology is None:
+        args.methodology = args.out.parent / "METHODOLOGY.md"
 
     taxonomy = lib.load_yaml(args.data / "taxonomy.yaml")
     site = lib.load_yaml(args.data / "site.yaml")
