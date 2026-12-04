@@ -54,7 +54,7 @@ evidence:
   meets_bar: false
   note: 'Six libraries changed in 2026, Claude Code headless (sonnet): told to use Context7 44/45 vs 35/45 plain;
     installed but not told, it was barely called (0.6 calls/run) and scored like plain. Tokens up where the model
-    already knew the API. Author wrote the tasks and picked changed libraries; repo thegdsks/docs-ab-bench. entry research
+    already knew the API. Author wrote the tasks and picked changed libraries; repo thegdsks/docs-ab-bench. Entry research
     has not checked C1-C7.'
 - id: ev2
   kind: third-party-measurement

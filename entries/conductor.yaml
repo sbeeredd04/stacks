@@ -59,7 +59,7 @@ evidence:
   meets_bar: false
   note: 'Version 0.4.1+6e8f9a8. Run cost 1.47x baseline; quality 99.7/100; tests 1.06x baseline; author''s weighted
     score 7.3 vs baseline 9.2. Headline: on a precise spec plain Claude Code did as well as every tool (62/62).
-    Author limits: one app, 3 runs per tool, review gates played by the agent, one model. entry research has not checked
+    Author limits: one app, 3 runs per tool, review gates played by the agent, one model. Entry research has not checked
     C1-C7; reviewer to set meets_bar.'
 ledger:
   L1:

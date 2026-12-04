@@ -66,7 +66,7 @@ evidence:
   losses_published: true
   independent: false
   meets_bar: false
-  note: 'README: 78.9% vs 42.2% planted bugs caught, $1.60 vs $0.66 per run, n=90 per arm. entry research pre-read only;
+  note: 'README: 78.9% vs 42.2% planted bugs caught, $1.60 vs $0.66 per run, n=90 per arm. Entry research pre-read only;
     reviewer to decide meets_bar.'
 - id: ev2
   kind: project-eval-report

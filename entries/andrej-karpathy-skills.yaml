@@ -101,7 +101,7 @@ evidence:
   independent: true
   finding: null-result
   meets_bar: false
-  note: 'Driftproof report: 19 cases, score 0.987 with vs 0.987 without; +2,105 input tokens per call. entry research has
+  note: 'Driftproof report: 19 cases, score 0.987 with vs 0.987 without; +2,105 input tokens per call. Entry research has
     not checked C1-C7.'
 ledger:
   L1:

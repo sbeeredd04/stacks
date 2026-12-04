@@ -204,7 +204,7 @@ Role-based software factory of review, QA, ship, and retro skills, plus a destru
 | L8 | ● | [link](https://github.com/garrytan/gstack/blob/main/docs/cut-skills.md) | README states 'We delete what loses,' links a cut list, and points at the public evals repo including losses. Examples named in the README: /investigate and /cso were removed after evals. |
 
 Evidence:
-- ev1 (project-eval-report, 2026-11-23): [link](https://github.com/garrytan/gstack/blob/main/docs/evals/ship-panel-plain-reads-results.md) README: 78.9% vs 42.2% planted bugs caught, $1.60 vs $0.66 per run, n=90 per arm. entry research pre-read only; reviewer to decide meets_bar.
+- ev1 (project-eval-report, 2026-11-23): [link](https://github.com/garrytan/gstack/blob/main/docs/evals/ship-panel-plain-reads-results.md) README: 78.9% vs 42.2% planted bugs caught, $1.60 vs $0.66 per run, n=90 per arm. Entry research pre-read only; reviewer to decide meets_bar.
 - ev2 (project-eval-report, 2026-11-21): [link](https://github.com/garrytan/gstack-evals/blob/main/wiki/board/2026-11-21-geva-560-destructive-guard-before-after/README.md) Guard caught 930 of 948 destructive commands (98.1%). README caveat: exploratory replay; 98% of destructive calls were Terminal-Bench 2 sysadmin work.
 - ev3 (eval-repo, 2026-12-03): [link](https://github.com/garrytan/gstack-evals) Public eval repo (6 stars, 2026-12-03), including losses.
 - ev4 (anecdote, 2026-08-16): [link](https://x.com/rhoml/status/2089101530578505823) X post by @rhoml: 'I stopped using gstack. Lots of goodness but over-engineered, token hungry, and not best outcomes.' Opinion, no data.
@@ -816,7 +816,7 @@ Agent skills for art direction, reference images and a browser check instead of 
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
-| L1 | ◐ | [link](https://ddewhurst.com/blog/hallmark-vs-impeccable-vs-taste-skill/) | Measurement exists but is not reviewed against C1-C7 (third-party-measurement, finding mixed): ddewhurst, Taste Skill at 9b4bf93: weakest of the three skills in the author's comparison. Five AI judges ranked Impeccable > Hallmark > Taste Skill. Disclosure: the blog itself was designed with Impeccable. Three briefs. entry research h... |
+| L1 | ◐ | [link](https://ddewhurst.com/blog/hallmark-vs-impeccable-vs-taste-skill/) | Measurement exists but is not reviewed against C1-C7 (third-party-measurement, finding mixed): ddewhurst, Taste Skill at 9b4bf93: weakest of the three skills in the author's comparison. Five AI judges ranked Impeccable > Hallmark > Taste Skill. Disclosure: the blog itself was designed with Impeccable. Three briefs. Entry research h... |
 | L2 | ○ |  | README read 2026-12-03: the keyword matches I checked are unrelated to this mechanism; no sign of an independent review or verification step; project docs sites not read. |
 | L3 | ? |  | Not checked in the 2026-12-03 first hunt. |
 | L4 | ? |  | Not checked in the 2026-12-03 first hunt. |
