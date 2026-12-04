@@ -202,6 +202,7 @@ def render_intro(ctx: Ctx) -> str:
            "What each project has published, with a link in every cell. No composite scores, no paid listings.", "",
            f"Maintained by {site['maintainer']}, who also authors Software Factory. "
            "An entry for the maintainer's own project is unranked and cannot be promoted by him. "
+           f"The repository is [{site['repo']}]({url}). "
            "[Disclosures](DISCLOSURES.md) · [Methodology](METHODOLOGY.md) · [Contributing](CONTRIBUTING.md)", "",
            license_note(ctx), ""]
     if not site.get("published"):

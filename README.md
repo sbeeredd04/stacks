@@ -2,7 +2,7 @@
 
 What each project has published, with a link in every cell. No composite scores, no paid listings.
 
-Maintained by sbeeredd04, who also authors Software Factory. An entry for the maintainer's own project is unranked and cannot be promoted by him. [Disclosures](DISCLOSURES.md) · [Methodology](METHODOLOGY.md) · [Contributing](CONTRIBUTING.md)
+Maintained by sbeeredd04, who also authors Software Factory. An entry for the maintainer's own project is unranked and cannot be promoted by him. The repository is [sbeeredd04/stacks](https://github.com/sbeeredd04/stacks). [Disclosures](DISCLOSURES.md) · [Methodology](METHODOLOGY.md) · [Contributing](CONTRIBUTING.md)
 
 Data and text are [CC0 1.0](LICENSE-DATA). Scripts are [MIT](LICENSE). Skills in `skills/` are [MIT](skills/retro/LICENSE).
 
