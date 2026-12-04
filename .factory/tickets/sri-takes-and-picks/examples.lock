@@ -1,0 +1,9 @@
+{
+  "files": {
+    "examples/accept-picks-render-real-takes.sh": "f5b7a9acc76464c441ef1556cedf992fee95fd301af43ebfc04d64099c34a8e1",
+    "examples/accept-takes-do-not-change-order.sh": "4c5aa744d12374fb8494bc04b5ec8bf8262f5daa571342f9befb488117959976",
+    "examples/lib.sh": "4d26bf083c2bba2f1b68f2e3faeed9352fce4a55cfb7aa6152365b8da62f1c62",
+    "examples/reject-invalid-picks-yaml.sh": "28359b7ffc7ad6f9c966c6a9d4d27d5f379bf4bf69841732ac02eece9a52b063"
+  },
+  "schema": 1
+}
