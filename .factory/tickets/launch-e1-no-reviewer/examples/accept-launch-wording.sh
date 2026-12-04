@@ -44,8 +44,11 @@ for name, text in ("README", readme), ("METHODOLOGY", meth), ("CONTRIBUTING", co
 
 assert "seeded and checked by the author" in readme.lower()
 assert "no outside reviewer yet" in readme.lower()
-assert "no outside reviewer" in meth.lower()
-assert "e1" in meth.lower() and "not used" in meth.lower() or "highest assigned" in meth.lower()
+assert "## Launch policy" in meth
+assert "maximum published tier is **E1**" in meth
+assert "No entry is promoted to E2" in meth
+assert "Software Factory entry stays **NR**" in meth
+assert "no non-author reviewer" in meth.lower()
 
 # Live tables do not assign E2 or E3
 for p, e in l.load_entries():

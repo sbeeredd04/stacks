@@ -39,7 +39,15 @@ Each ledger cell is a fact with a link, not a score. Values:
 | E0 | No measurement found in the sources we checked. This is not a claim that none exist. |
 | NR | Unranked. Used for the author's own entry. At launch it stays NR; there is no outside reviewer to promote it. |
 
-At launch the highest assigned tier is E1. E2 and E3 are defined but not used. There is no outside reviewer. The author's entry stays NR.
+## Launch policy
+
+At launch there is no non-author reviewer (Sri, Linear SRI-11, 2026-12-04, "go ahead with recommended"; matches his 2026-12-03 "no reviewer needed now"). Consequences for launch only:
+
+- The maximum published tier is **E1**. No entry is promoted to E2 (or E3).
+- The author's Software Factory entry stays **NR**.
+- The admission rules for E2 and E3 in sections 2.2–2.3 are unchanged. They simply cannot be applied until a reviewer is named.
+
+Source: rubric.md § 6 (LOCKED v1.2).
 
 ## Status
 

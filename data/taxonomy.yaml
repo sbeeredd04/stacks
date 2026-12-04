@@ -174,3 +174,18 @@ take_verdicts:  # NEW v1.1. Sri's opinion of the entry. Never feeds tiers, cells
   recommended:  "Sri would recommend it in the situations the line describes"
   situational:  "Useful in a narrow case that the line names"
   skip:         "Sri would not use it, for the reason in the line"
+
+# --- launch_policy (ported from rubric.md § 6; re-applied by scripts/sync_from_spec.sh) ---
+# Not an enum. taxonomy_version stays 1. Source: rubric.md section 6.
+launch_policy:
+  heading: Launch policy
+  source: "rubric.md § 6 (LOCKED v1.2)"
+  max_tier: E1
+  outside_reviewer: false
+  prose: >
+    At launch there is no non-author reviewer (Sri, Linear SRI-11, 2026-12-04, "go ahead with recommended"; matches his 2026-12-03 "no reviewer needed now"). Consequences for launch only:
+  bullets:
+    - "The maximum published tier is **E1**. No entry is promoted to E2 (or E3)."
+    - "The author's Software Factory entry stays **NR**."
+    - "The admission rules for E2 and E3 in sections 2.2–2.3 are unchanged. They simply cannot be applied until a reviewer is named."
+# --- end launch_policy ---

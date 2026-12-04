@@ -138,7 +138,8 @@ def test_launch_wording_from_site(inputs):
     readme, meth = br.render_docs(entries, tax, site, AS_OF)
     assert "Entries are seeded and checked by the author. There is no outside reviewer yet." in readme
     assert "until a reviewer signs an entry" not in readme
-    assert "highest assigned tier is E1" in meth
-    assert "E2 and E3 are defined but not used" in meth
-    assert "There is no outside reviewer. The author's entry stays NR." in meth
+    assert "## Launch policy" in meth
+    assert "maximum published tier is **E1**" in meth
+    assert "No entry is promoted to E2" in meth
+    assert "Software Factory entry stays **NR**" in meth
     assert "until published numbers exist and a non-author reviewer signs off" not in meth

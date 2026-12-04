@@ -12,7 +12,7 @@
 # Regenerates README.md and METHODOLOGY.md, runs the gate, and commits on dev
 # when something changed. A second run with no changes is a no-op.
 # Never deletes or overwrites skills/: dest must not be the repo root or anything
-# under skills/.
+# under skills/. Never writes data/picks.yaml. Never drops a dest take with by: sri.
 #
 # Freeze: refuses on or after 2026-12-13, or when .factory/FREEZE exists,
 # unless --force is passed. Tests may set LEDGER_TODAY=YYYY-MM-DD and
@@ -140,6 +140,26 @@ fi
 # --- stage the copy, then apply overlays and preserved repo_facts ---
 STAGE="$(mktemp -d)"
 trap 'rm -rf "$STAGE"' EXIT
+STAGE_PROTECTED_HASHES="$STAGE/.protected.sha256"
+PROTECTED_PICKS="$ROOT/data/picks.yaml"
+PROTECTED_SKILLS="$ROOT/skills"
+snapshot_protected() {
+  : > "$STAGE_PROTECTED_HASHES"
+  if [ -f "$PROTECTED_PICKS" ]; then sha256sum "$PROTECTED_PICKS" >> "$STAGE_PROTECTED_HASHES"; fi
+  if [ -d "$PROTECTED_SKILLS" ]; then find "$PROTECTED_SKILLS" -type f -print0 | sort -z | xargs -0 sha256sum >> "$STAGE_PROTECTED_HASHES"; fi
+}
+assert_protected_unchanged() {
+  local now
+  now="$(mktemp)"
+  if [ -f "$PROTECTED_PICKS" ]; then sha256sum "$PROTECTED_PICKS" >> "$now"; fi
+  if [ -d "$PROTECTED_SKILLS" ]; then find "$PROTECTED_SKILLS" -type f -print0 | sort -z | xargs -0 sha256sum >> "$now"; fi
+  if ! cmp -s "$STAGE_PROTECTED_HASHES" "$now"; then
+    rm -f "$now"
+    die "refusing to continue: data/picks.yaml or skills/ changed during the entries sync"
+  fi
+  rm -f "$now"
+}
+snapshot_protected
 cp "$SOURCE"/*.yaml "$STAGE/"
 
 $PY - "$STAGE" "$DEST" <<'PY'
@@ -184,6 +204,40 @@ for p, e in l.load_entries(stage):
             kept += 1
 if kept:
     print(f"preserved repo_facts for {kept} existing slug(s)")
+
+# Never drop a dest take with by: sri. If the source still has a sri take, the source wins.
+import yaml
+TAKE_BLOCK = re.compile(r"^take:[ \t]*\n(?:[ \t].*\n)*", re.M)
+
+def upsert_take(text, from_text):
+    src = TAKE_BLOCK.search(from_text)
+    if not src:
+        return text
+    block = src.group(0)
+    dst = TAKE_BLOCK.search(text)
+    if dst:
+        return text[: dst.start()] + block + text[dst.end():]
+    if not text.endswith("\n"):
+        text += "\n"
+    return text + block
+
+kept_takes = 0
+for pth, e in l.load_entries(stage):
+    if e["slug"] not in dest_facts:
+        continue
+    old_text, _ = dest_facts[e["slug"]]
+    old_entry = yaml.safe_load(old_text) or {}
+    old_take = old_entry.get("take") if isinstance(old_entry, dict) else None
+    new_take = e.get("take")
+    if not (isinstance(old_take, dict) and old_take.get("by") == "sri"):
+        continue
+    if isinstance(new_take, dict) and new_take.get("by") == "sri":
+        continue
+    pth.write_text(upsert_take(pth.read_text(encoding="utf-8"), old_text), encoding="utf-8")
+    kept_takes += 1
+    print(f"preserved take.by=sri on {e['slug']}")
+if kept_takes:
+    print(f"preserved {kept_takes} Sri take(s) the source would have dropped")
 PY
 
 # New or still-null GitHub slugs, for the refresh step
@@ -228,6 +282,7 @@ for f in "$DEST"/*.yaml; do
   fi
 done
 echo "plan applied: +$added ~$updated -$removed"
+assert_protected_unchanged
 
 # True no-op: dest YAML is already the desired set. Skip refresh, regenerate, gate, and commit.
 if [ "$added" -eq 0 ] && [ "$updated" -eq 0 ] && [ "$removed" -eq 0 ]; then

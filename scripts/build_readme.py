@@ -182,6 +182,18 @@ def license_note(ctx: Ctx) -> str:
     return " ".join(parts)
 
 
+
+def launch_flags(ctx: Ctx) -> dict:
+    """Launch policy from taxonomy.yaml (rubric § 6), with site.yaml as fallback."""
+    policy = (ctx.taxonomy or {}).get("launch_policy") or {}
+    site = ctx.site or {}
+    return {
+        "max_tier": policy.get("max_tier") or site.get("launch_max_tier"),
+        "outside_reviewer": policy.get("outside_reviewer") if "outside_reviewer" in policy else site.get("outside_reviewer"),
+        "policy": policy,
+    }
+
+
 def render_intro(ctx: Ctx) -> str:
     """Short opener: what this is, why to trust it, and the links. No rubric tables."""
     site = ctx.site
@@ -315,7 +327,7 @@ def render_author(ctx: Ctx) -> str:
     _, _, mine = _grouped(ctx)
     if not mine:
         return ""
-    if (ctx.site or {}).get("outside_reviewer") is False:
+    if launch_flags(ctx)["outside_reviewer"] is False:
         blurb = ("Unranked (NR): the maintainer's own project. It stays out of the ranked tables. "
                  "At launch there is no outside reviewer to promote it.")
     else:
@@ -380,22 +392,25 @@ def render_methodology(ctx: Ctx) -> str:
     out += ["", "| Cell | What it records |", "|---|---|"]
     out += [f"| {k} | {esc(desc(v))} |" for k, v in tax["ledger_cells"].items()]
     out += ["", "## Tiers", "", "| Tier | Meaning |", "|---|---|"]
+    flags = launch_flags(ctx)
     for k, v in tax["evidence_tiers"].items():
         meaning = desc(v)
-        # Keep the locked taxonomy text in data/; show a launch-honest NR line when no reviewer exists.
-        if k == "NR" and (ctx.site or {}).get("outside_reviewer") is False:
+        # Keep the locked enum text in data/; show a launch-honest NR line when no reviewer exists.
+        if k == "NR" and flags["outside_reviewer"] is False:
             meaning = ("Unranked. Used for the author's own entry. At launch it stays NR; "
                        "there is no outside reviewer to promote it.")
         out += [f"| {k} | {esc(meaning)} |"]
-    max_tier = (ctx.site or {}).get("launch_max_tier")
-    if max_tier or (ctx.site or {}).get("outside_reviewer") is False:
-        note = []
-        if max_tier:
-            note.append(f"At launch the highest assigned tier is {max_tier}. "
-                        "E2 and E3 are defined but not used.")
-        if (ctx.site or {}).get("outside_reviewer") is False:
-            note.append("There is no outside reviewer. The author's entry stays NR.")
-        out += ["", " ".join(note)]
+    policy = flags["policy"]
+    if policy:
+        heading = policy.get("heading") or "Launch policy"
+        out += ["", f"## {heading}", ""]
+        prose = (policy.get("prose") or "").strip()
+        if prose:
+            out += [prose, ""]
+        for bullet in policy.get("bullets") or []:
+            out.append(f"- {bullet}")
+        if policy.get("source"):
+            out += ["", f"Source: {policy['source']}."]
     out += ["", "## Status", "",
             f"Statuses are computed from the last default-branch (or path) commit, as of the date "
             f"shown on the README ({ctx.as_of}):", ""]

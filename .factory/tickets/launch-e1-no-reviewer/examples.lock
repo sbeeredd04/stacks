@@ -1,7 +1,7 @@
 {
   "files": {
     "examples/NO_REJECT.md": "64981f6a14aee77a54554ac948575c533b749b23063753ea961425aee23b55ed",
-    "examples/accept-launch-wording.sh": "3cc252fcd90ca371a941f06e86b6f27290bb154ba0bdd0d53e2164d9a0bdb9f0",
+    "examples/accept-launch-wording.sh": "74ca50fd820908f1dac7718a0cf90b82ba65314476f331a43ddec8995e981428",
     "examples/lib.sh": "5ebae8b91576c19b0e8276fd4d4920a1bbedb77d97cb2681653314e5b9cfff1d"
   },
   "schema": 1

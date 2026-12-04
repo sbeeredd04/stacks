@@ -74,3 +74,18 @@ with _tmp.TemporaryDirectory() as _t:
 if old in s:
     p.write_text(s.replace(old, new, 1))
 PY
+
+# Re-apply launch_policy from rubric.md § 6 so the taxonomy copy cannot drop it.
+python3 scripts/port_launch_policy.py --spec "$SPEC" --taxonomy data/taxonomy.yaml
+
+# This script must never modify entries/, data/picks.yaml, or skills/.
+python3 - <<'GUARD'
+import subprocess, sys
+protected = ["entries", "data/picks.yaml", "skills"]
+diff = subprocess.run(["git", "diff", "--name-only", "--"] + protected, capture_output=True, text=True)
+changed = [line for line in diff.stdout.splitlines() if line]
+if changed:
+    print("sync_from_spec: refused to leave changes in protected paths: " + ", ".join(changed), file=sys.stderr)
+    sys.exit(1)
+print("ok: sync_from_spec did not touch entries/, data/picks.yaml, or skills/")
+GUARD
