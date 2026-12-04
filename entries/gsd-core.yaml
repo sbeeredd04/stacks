@@ -83,18 +83,25 @@ ledger:
     note: 'Third-party: Kiruban baseline matched every tool; GSD Core quality 98.3, 4.89x tests (ev1). Not reviewer-checked.'
     source: third-party-published
   L2:
-    cell: '?'
-    link: null
-    note: README read for description only; not searched for evals.
+    cell: ◐
+    link: https://github.com/open-gsd/gsd-core/blob/main/docs/how-to/set-up-cross-ai-review.md
+    note: 'How-to set-up-cross-ai-review.md (read 2026-12-03): plan review can be routed to external reviewers (Claude
+      in a separate session, Codex CLI, CodeRabbit, OpenCode, others), each running the same prompt independently.
+      Whether reviewers are read-only is not stated; the claim that multi-reviewer consensus ''catches more issues''
+      has no measurement attached. No catch rate found.'
+    source: project-published
   L3:
     cell: ○
     link: null
     note: 'README read 2026-12-03 (5845 bytes): no sign of hooks, scripts or CI that block; project docs sites not
       read.'
   L4:
-    cell: '?'
-    link: null
-    note: README read for description only; not searched for evals.
+    cell: ◐
+    link: https://github.com/open-gsd/gsd-core/blob/main/docs/how-to/run-phases-autonomously.md
+    note: 'How-to run-phases-autonomously.md (read 2026-12-03): /gsd-autonomous runs discuss, plan and execute ''unattended'',
+      bounded with --from/--to/--only. Stop rules: pauses when verification is human_needed or gaps_found; stops and
+      offers fix, skip or stop if a step fails. No cost cap and no published result found.'
+    source: project-published
   L5:
     cell: ◐
     link: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark

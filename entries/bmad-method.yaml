@@ -93,17 +93,30 @@ ledger:
       cost (ev1). Not reviewer-checked.'
     source: third-party-published
   L2:
-    cell: '?'
-    link: null
-    note: README read for description only; not searched for evals.
+    cell: ◐
+    link: https://github.com/bmad-code-org/bmad-loop#readme
+    note: 'Optional module BMad Loop (bmad-code-org/bmad-loop README, read 2026-12-03): ''Fresh-context review. Review
+      runs as a separate session that never inherits the implementer''s context, optionally on a different CLI or
+      model. It is bounded.'' The review session re-invokes the build skill, so it can edit; it is not a read-only
+      verifier. No catch rate found.'
+    source: project-published
   L3:
-    cell: '?'
-    link: null
-    note: README read for description only; not searched for evals.
+    cell: ◐
+    link: https://github.com/bmad-code-org/bmad-loop#readme
+    note: 'Optional module BMad Loop README (read 2026-12-03): after each dev and review pass a VERIFY stage checks
+      spec status, baseline, non-empty diff, board sync and the project''s own [verify] commands; a failure feeds
+      a fix session, and the orchestrator commits only after the checks. Plain Python gates, no test showing a block
+      was found.'
+    source: project-published
   L4:
-    cell: '?'
-    link: null
-    note: README read for description only; not searched for evals.
+    cell: ◐
+    link: https://github.com/bmad-code-org/bmad-loop#readme
+    note: 'Optional module BMad Loop README (read 2026-12-03): ''runs BMAD stories unattended''. Stop rules documented:
+      [limits] max_dev_attempts and max_review_cycles (default 3); a story that exhausts its budget is deferred; CRITICAL
+      escalations pause the run. Cost: ''cost-weighted token budgets'' with session_budget_mode off|warn|enforce (the
+      README''s example config shows warn). No published result of an unattended run found; README marks the module
+      early open beta.'
+    source: project-published
   L5:
     cell: ◐
     link: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark

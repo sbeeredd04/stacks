@@ -74,9 +74,12 @@ ledger:
       opencode. Docs only; no published install test or matrix found.'
     source: project-published
   L7:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill#readme
+    note: 'README (read 2026-12-03): the catalog-refresh GitHub Actions workflow (refresh-catalogs.yml) is ''scheduled
+      for Mondays at 03:17 UTC and also available on demand'', has read-only repo permissions, and writes a review
+      artifact. This maintains the skill''s own data catalogs, not a user''s coding work; no sample artifact read.'
+    source: project-published
   L8:
     cell: '?'
     link: null

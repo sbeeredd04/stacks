@@ -88,9 +88,10 @@ ledger:
       tests. It is an eval judge, not a step in the shipped workflow.
     source: project-published
   L3:
-    cell: '?'
+    cell: ○
     link: null
-    note: Scorecards and eval docs were not opened.
+    note: 'README (read 2026-12-03): the only match is a ''deterministic judge'' that scored the Verified workflows''
+      scorecards (docs/verified); no hook or CI check that blocks is described. Scorecards not read here.'
   L4:
     cell: –
     link: null
@@ -109,9 +110,10 @@ ledger:
       copilot. Docs only; no published install test or matrix found.'
     source: project-published
   L7:
-    cell: '?'
+    cell: ○
     link: null
-    note: Scorecards and eval docs were not opened.
+    note: 'README (read 2026-12-03): the only matches for scheduling or CI triggers are plugin install commands; no
+      schedule, GitHub-event or CI trigger documented.'
   L8:
     cell: '?'
     link: null

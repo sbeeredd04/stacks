@@ -111,13 +111,20 @@ ledger:
       every tool, OpenSpec 1.63x cost (ev1). Not reviewer-checked.'
     source: third-party-published
   L2:
-    cell: '?'
-    link: null
-    note: README read for description only; not searched for evals.
+    cell: ◐
+    link: https://openspec.dev/docs/skills
+    note: 'Docs, skills reference (read 2026-12-03): openspec-verify-change ''checks that the implementation matches
+      the change proposal''s artifacts''; ''Verification is report-only'', it ''changes nothing and does not archive''.
+      The lifecycle-actions page suggests running it in a fresh agent session for a more independent review. No catch
+      rate found.'
+    source: project-published
   L3:
-    cell: '?'
+    cell: ○
     link: null
-    note: README read for description only; not searched for evals.
+    note: 'Docs (read 2026-12-03: README, /docs/skills, /docs/lifecycle-actions and the /llms.txt page index): lifecycle
+      actions and operations are instructions to the agent. The docs say to ''use CI or external automation for checks
+      and updates that must run reliably regardless of the agent''. No blocking hook or CI check documented. Other
+      docs pages not read.'
   L4:
     cell: ○
     link: null
@@ -135,9 +142,11 @@ ledger:
       opencode. Docs only; no published install test or matrix found.'
     source: project-published
   L7:
-    cell: '?'
+    cell: ○
     link: null
-    note: README read for description only; not searched for evals.
+    note: 'Docs (read 2026-12-03: README, /docs/skills, /docs/lifecycle-actions and the /llms.txt page index): no
+      schedule, GitHub-event or CI trigger is documented; the index lists no CI or automation page. Other docs pages
+      not read.'
   L8:
     cell: '?'
     link: null

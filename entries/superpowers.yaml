@@ -194,9 +194,10 @@ ledger:
       rate in the README; third-party studies in evidence.'
     source: project-published
   L3:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: hooks/hooks.json on main (read 2026-12-03) registers one hook, SessionStart (matcher startup|clear|compact);
+      no PreToolUse or Stop hook. The README's TDD 'enforces' wording is a skill instruction. Repo CI not read.
   L4:
     cell: ◐
     link: https://github.com/obra/superpowers#readme
@@ -215,9 +216,10 @@ ledger:
       copilot, opencode. Docs only; no published install test or matrix found.'
     source: project-published
   L7:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README and the repo root listing (read 2026-12-03): no schedule, GitHub-event or CI trigger for running
+      the workflow is documented; the GitHub API returned 404 for .github/workflows at the time of the check.'
   L8:
     cell: '?'
     link: null

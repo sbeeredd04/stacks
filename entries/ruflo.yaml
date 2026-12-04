@@ -76,13 +76,19 @@ ledger:
     link: null
     note: Claims not verified.
   L3:
-    cell: '?'
-    link: null
-    note: Claims not verified.
+    cell: ◐
+    link: https://github.com/ruvnet/ruflo/blob/main/plugins/ruflo-protector/README.md
+    note: 'Plugin README (read 2026-12-03): ruflo-protector has 13 narrow rules, ''the only thing that can ever block'';
+      in ''enforce'' mode a rule marked block denies the tool call. Default mode is learn and it ''never enables enforce
+      by itself''. README cites tests/corpus.test.ts (an attack trace per rule); the test file was not read.'
+    source: project-published
   L4:
-    cell: '?'
-    link: null
-    note: Claims not verified.
+    cell: ◐
+    link: https://github.com/ruvnet/ruflo/blob/main/plugins/ruflo-autopilot/README.md
+    note: 'Plugin README (read 2026-12-03): ruflo-autopilot drives iterative task completion with Claude Code''s /loop
+      and ScheduleWakeup. No stop rule or cost cap in this README; ruflo-protector is described elsewhere as an optional
+      watchdog for unattended agents. No published result found.'
+    source: project-published
   L5:
     cell: ◐
     link: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark

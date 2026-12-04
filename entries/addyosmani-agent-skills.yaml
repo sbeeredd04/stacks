@@ -114,9 +114,12 @@ ledger:
     link: null
     note: Not checked in the 2026-12-03 first hunt.
   L4:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/addyosmani/agent-skills#readme
+    note: 'README (read 2026-12-03): ''/build auto'' generates the plan and implements every task in a single approved
+      pass; the plan is approved once, then it runs autonomously, ''pauses on failures or risky steps'', with each
+      task test-driven and committed individually. No cost cap and no published result found.'
+    source: project-published
   L5:
     cell: ◐
     link: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark

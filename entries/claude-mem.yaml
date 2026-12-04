@@ -93,9 +93,10 @@ ledger:
     na_reason: 'Category plugin: an independent review or verification step does not apply here; a text search of
       the README (read 2026-12-03, 25756 bytes) found no such mechanism.'
   L3:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-03): hooks hand each tool call to a small local worker for memory capture; none is
+      described as blocking. The docs site hooks reference was not read.'
   L4:
     cell: '?'
     link: null

@@ -47,17 +47,17 @@ Sri's opinions. They do not change any tier, order, or evidence cell.
 | [Agent OS](https://github.com/buildermethods/agent-os) · seed | E1 | ◐ | ○ | ○ | ○ | ◐ | ◐ | ○ | ? | 5,671 | 2026-10-07 | slow | 2026-12-03 |
 | [AI Blueprint](https://github.com/aiblueprinthq/ai-blueprint) · seed | E1 | ◐ | ◐ | ? | ? | ◐ | ◐ | ? | ? | 529 | 2026-11-22 | active | 2026-12-03 |
 | [AIDD (AI-Driven Dev Framework)](https://github.com/ai-driven-dev/framework) · seed | E1 | ◐ | ? | ? | ? | ◐ | ◐ | ? | ? | 597 | 2026-11-30 | active | 2026-12-03 |
-| [BMad Method](https://github.com/bmad-code-org/BMAD-METHOD) · seed | E1 | ◐ | ? | ? | ? | ◐ | ◐ | ? | ? | 56,132 | 2026-11-30 | active | 2026-12-03 |
+| [BMad Method](https://github.com/bmad-code-org/BMAD-METHOD) · seed | E1 | ◐ | ◐ | ◐ | ◐ | ◐ | ◐ | ? | ? | 56,132 | 2026-11-30 | active | 2026-12-03 |
 | [cc-sdd](https://github.com/gotalab/cc-sdd) · seed | E1 | ◐ | ◐ | ? | ◐ | ◐ | ◐ | ? | ? | 3,791 | 2026-09-23 | slow | 2026-12-03 |
-| [Compound Engineering](https://github.com/EveryInc/compound-engineering-plugin) · seed | E1 | ◐ | ? | ? | ? | ◐ | ◐ | ? | ? | 26,330 | 2026-12-03 | active | 2026-12-03 |
+| [Compound Engineering](https://github.com/EveryInc/compound-engineering-plugin) · seed | E1 | ◐ | ◐ | ? | ◐ | ◐ | ◐ | ? | ? | 26,330 | 2026-12-03 | active | 2026-12-03 |
 | [Everything Claude Code / ECC](https://github.com/affaan-m/ECC) · seed | E1 | ◐ | ◐ | ◐ | ? | ◐ | ◐ | ◐ | ? | 315,894 | 2026-11-20 | active | 2026-12-03 |
 | [Factory (Missions / Droids)](https://docs.factory.ai/cli/features/missions) · seed | E1 | ? | ? | ? | ? | ◐ | ? | ? | ? | n/a (no repo) | not refreshed | unknown | 2026-12-03 |
-| [GSD Core](https://github.com/open-gsd/gsd-core) · seed | E1 | ◐ | ? | ○ | ? | ◐ | ◐ | ? | ? | 12,036 | 2026-12-03 | active | 2026-12-03 |
+| [GSD Core](https://github.com/open-gsd/gsd-core) · seed | E1 | ◐ | ◐ | ○ | ◐ | ◐ | ◐ | ? | ? | 12,036 | 2026-12-03 | active | 2026-12-03 |
 | [killer-saas](https://github.com/MikeCodeur/killer-saas) · seed | E1 | ◐ | ◐ | ? | ? | ◐ | ◐ | ? | ? | 91 | 2026-10-01 | slow | 2026-12-03 |
-| [OpenSpec](https://github.com/Fission-AI/OpenSpec) · seed | E1 | ◐ | ? | ? | ○ | ◐ | ◐ | ? | ? | 76,357 | 2026-12-03 | active | 2026-12-03 |
+| [OpenSpec](https://github.com/Fission-AI/OpenSpec) · seed | E1 | ◐ | ◐ | ○ | ○ | ◐ | ◐ | ○ | ? | 76,357 | 2026-12-03 | active | 2026-12-03 |
 | [pstack](https://github.com/cursor/plugins/tree/main/pstack) · seed | E1 | ◐ | ? | ? | ? | ? | ? | ? | ? | 21,357 (parent repo) | 2026-11-30 | active | 2026-12-03 |
-| [Spec Kit](https://github.com/github/spec-kit) · seed | E1 | ◐ | ? | ? | ○ | ◐ | ◐ | ? | ? | 153,681 | 2026-12-03 | active | 2026-12-03 |
-| [Superpowers](https://github.com/obra/superpowers) · seed | E1 | ◐ | ◐ | ? | ◐ | ◐ | ◐ | ? | ? | 332,227 | 2026-11-03 | active | 2026-12-03 |
+| [Spec Kit](https://github.com/github/spec-kit) · seed | E1 | ◐ | ◐ | ◐ | ○ | ◐ | ◐ | ? | ? | 153,681 | 2026-12-03 | active | 2026-12-03 |
+| [Superpowers](https://github.com/obra/superpowers) · seed | E1 | ◐ | ◐ | ○ | ◐ | ◐ | ◐ | ○ | ? | 332,227 | 2026-11-03 | active | 2026-12-03 |
 | [Agentic Project Management (APM)](https://github.com/sdi2200262/agentic-project-management) · seed | E0 | ○ | ? | ○ | ○ | ○ | ◐ | ? | ? | 2,458 | 2026-12-03 | active | 2026-12-03 |
 | [SuperClaude Framework](https://github.com/SuperClaude-Org/SuperClaude_Framework) · seed | E0 | ○ | ○ | ○ | ○ | ○ | ◐ | ○ | ? | 23,982 | 2026-12-03 | active | 2026-12-03 |
 
@@ -65,31 +65,31 @@ Sri's opinions. They do not change any tier, order, or evidence cell.
 
 | Name | Tier | L1 | L2 | L3 | L4 | L5 | L6 | L7 | L8 | Stars | Last commit | Status | Checked |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [Agent Skills (Addy Osmani)](https://github.com/addyosmani/agent-skills) · seed | E1 | ◐ | ◐ | ? | ? | ◐ | ◐ | ? | ? | 122,432 | 2026-12-03 | active | 2026-12-03 |
+| [Agent Skills (Addy Osmani)](https://github.com/addyosmani/agent-skills) · seed | E1 | ◐ | ◐ | ? | ◐ | ◐ | ◐ | ? | ? | 122,432 | 2026-12-03 | active | 2026-12-03 |
 | [Anthropic Agent Skills](https://github.com/anthropics/skills) · seed | E1 | ○ | ○ | – | – | ○ | ◐ | – | ? | 204,022 | 2026-12-01 | active | 2026-12-03 |
 | [claude-skills (alirezarezvani)](https://github.com/alirezarezvani/claude-skills) · seed | E1 | ○ | ? | ? | – | ○ | ◐ | ? | ? | 30,878 | 2026-12-03 | active | 2026-12-03 |
 | [graphify](https://github.com/Graphify-Labs/graphify) · seed | E1 | ○ | ○ | ? | ? | ○ | ◐ | – | ? | 156,683 | 2026-12-03 | active | 2026-12-03 |
 | [hallmark](https://github.com/Nutlope/hallmark) · seed | E1 | ◐ | ? | ? | – | ◐ | ◐ | ? | ? | 66,181 | 2026-11-11 | active | 2026-12-03 |
 | [Impeccable](https://github.com/pbakaus/impeccable) · seed | E1 | ◐ | ◐ | ◐ | ? | ◐ | ◐ | ◐ | ? | 121,539 | 2026-12-03 | active | 2026-12-03 |
 | [JS Mastery skills](https://github.com/jsmastery-pro/skills) · seed | E1 | ◐ | ◐ | – | – | ◐ | ◐ | – | ? | 1,678 | 2026-08-07 | stale | 2026-12-03 |
-| [Matt Pocock skills](https://github.com/mattpocock/skills) · seed | E1 | ◐ | ? | – | – | ◐ | ◐ | ? | ? | 338,582 | 2026-12-03 | active | 2026-12-03 |
+| [Matt Pocock skills](https://github.com/mattpocock/skills) · seed | E1 | ◐ | ? | – | – | ◐ | ◐ | ○ | ? | 338,582 | 2026-12-03 | active | 2026-12-03 |
 | [planning-with-files](https://github.com/OthmanAdi/planning-with-files) · seed | E1 | ◐ | ? | ? | ? | ◐ | ◐ | – | ? | 28,351 | 2026-12-03 | active | 2026-12-03 |
 | [Taste Skill](https://github.com/Leonxlnx/taste-skill) · seed | E1 | ◐ | ○ | ? | ? | ○ | ◐ | – | ? | 125,175 | 2026-11-26 | active | 2026-12-03 |
 | [Browser Harness](https://github.com/browser-use/browser-harness) · seed | E0 | ○ | ○ | – | – | ○ | ◐ | – | ? | 19,367 | 2026-11-30 | active | 2026-12-03 |
 | [Emil Kowalski skills](https://github.com/emilkowalski/skills) · seed | E0 | ○ | ◐ | – | – | ○ | ◐ | – | ? | 62,491 | 2026-12-02 | active | 2026-12-03 |
 | [OpenAI Codex skills catalog](https://github.com/openai/skills) · seed | E0 | ○ | ○ | – | – | ○ | ◐ | – | ? | 29,313 | 2026-06-24 | stale | 2026-12-03 |
-| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) · seed | E0 | ○ | ? | – | – | ○ | ◐ | ? | ? | 158,184 | 2026-12-03 | active | 2026-12-03 |
+| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) · seed | E0 | ○ | ? | – | – | ○ | ◐ | ◐ | ? | 158,184 | 2026-12-03 | active | 2026-12-03 |
 | [Understand Anything](https://github.com/Egonex-AI/Understand-Anything) · seed | E0 | ○ | ? | ? | – | ○ | ◐ | – | ? | 95,330 | 2026-11-25 | active | 2026-12-03 |
 
 ## Plugins
 
 | Name | Tier | L1 | L2 | L3 | L4 | L5 | L6 | L7 | L8 | Stars | Last commit | Status | Checked |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [Anthropic official plugins](https://github.com/anthropics/claude-plugins-official) · seed | E1 | ◐ | – | ○ | – | ◐ | ◐ | ? | ? | 49,080 | 2026-12-02 | active | 2026-12-03 |
-| [claude-mem](https://github.com/thedotmack/claude-mem) · seed | E1 | ◐ | – | ? | ? | ◐ | ◐ | ? | ? | 121,593 | 2026-12-03 | active | 2026-12-03 |
+| [Anthropic official plugins](https://github.com/anthropics/claude-plugins-official) · seed | E1 | ◐ | – | ○ | – | ◐ | ◐ | ○ | ? | 49,080 | 2026-12-02 | active | 2026-12-03 |
+| [claude-mem](https://github.com/thedotmack/claude-mem) · seed | E1 | ◐ | – | ○ | ? | ◐ | ◐ | ? | ? | 121,593 | 2026-12-03 | active | 2026-12-03 |
 | [Codex plugin for Claude Code](https://github.com/openai/codex-plugin-cc) · seed | E1 | ◐ | ◐ | ? | – | ○ | ◐ | – | ? | 35,673 | 2026-07-08 | stale | 2026-12-03 |
 | [Conductor](https://github.com/gemini-cli-extensions/conductor) · seed | E1 | ◐ | – | ○ | – | ◐ | ◐ | – | ? | 3,838 | 2026-09-01 | stale | 2026-12-03 |
-| [wshobson/agents](https://github.com/wshobson/agents) · seed | E1 | ○ | ◐ | ? | – | ◐ | ◐ | ? | ? | 43,195 | 2026-12-02 | active | 2026-12-03 |
+| [wshobson/agents](https://github.com/wshobson/agents) · seed | E1 | ○ | ◐ | ○ | – | ◐ | ◐ | ○ | ? | 43,195 | 2026-12-02 | active | 2026-12-03 |
 | [Claude Code Action](https://github.com/anthropics/claude-code-action) · seed | E0 | ○ | – | ? | – | ○ | ◐ | ◐ | ? | 10,192 | 2026-12-03 | active | 2026-12-03 |
 | [claude-code-templates](https://github.com/davila7/claude-code-templates) · seed | E0 | ○ | ? | ? | ◐ | ○ | ◐ | – | ? | 34,764 | 2026-12-03 | active | 2026-12-03 |
 | [Elephant Goldfish Model (EGM)](https://github.com/google/elephant-goldfish-model) · seed | E0 | ○ | ◐ | ○ | – | ○ | ◐ | ? | ? | 24,723 | 2026-12-03 | active | 2026-12-03 |
@@ -100,9 +100,9 @@ Sri's opinions. They do not change any tier, order, or evidence cell.
 | Name | Tier | L1 | L2 | L3 | L4 | L5 | L6 | L7 | L8 | Stars | Last commit | Status | Checked |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | [Benjamin-Plus](https://github.com/JetBrains/benjamin-plus-skill) · seed | E1 | ○ | ? | – | – | ◐ | ◐ | – | ? | 341 | 2026-08-25 | stale | 2026-12-03 |
-| [Caveman](https://github.com/JuliusBrussee/caveman) · seed · Contested | E1 | ◐ | – | ? | – | ◐ | ◐ | – | ◐ | 124,710 | 2026-11-30 | active | 2026-12-03 |
+| [Caveman](https://github.com/JuliusBrussee/caveman) · seed · Contested | E1 | ◐ | – | ○ | – | ◐ | ◐ | – | ◐ | 124,710 | 2026-11-30 | active | 2026-12-03 |
 | [i-have-adhd](https://github.com/ayghri/i-have-adhd) · seed | E1 | ◐ | – | – | – | ◐ | ◐ | – | ? | 64,003 | 2026-12-01 | active | 2026-12-03 |
-| [Ponytail](https://github.com/DietrichGebert/ponytail) · seed · Contested | E1 | ◐ | ? | – | ? | ◐ | ◐ | – | ? | 204,280 | 2026-11-22 | active | 2026-12-03 |
+| [Ponytail](https://github.com/DietrichGebert/ponytail) · seed · Contested | E1 | ◐ | ◐ | – | ? | ◐ | ◐ | – | ? | 204,280 | 2026-11-22 | active | 2026-12-03 |
 
 ## Harness tools
 
@@ -114,12 +114,12 @@ Sri's opinions. They do not change any tier, order, or evidence cell.
 | [Headroom](https://github.com/headroomlabs-ai/headroom) · seed | E1 | ◐ | – | ? | ? | ◐ | ◐ | ? | ? | 81,455 | 2026-12-02 | active | 2026-12-03 |
 | [oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) · seed | E1 | ◐ | – | ? | ◐ | ○ | ◐ | ? | ? | 41,186 | 2026-12-01 | active | 2026-12-03 |
 | [Open Code Review](https://github.com/alibaba/open-code-review) · seed | E1 | ◐ | ◐ | ? | ○ | ◐ | ◐ | ◐ | ? | 58,047 | 2026-12-03 | active | 2026-12-03 |
-| [Ruflo](https://github.com/ruvnet/ruflo) · seed | E1 | ◐ | ? | ? | ? | ◐ | ◐ | ? | ? | 82,829 | 2026-12-02 | active | 2026-12-03 |
+| [Ruflo](https://github.com/ruvnet/ruflo) · seed | E1 | ◐ | ? | ◐ | ◐ | ◐ | ◐ | ? | ? | 82,829 | 2026-12-02 | active | 2026-12-03 |
 | [SkillsBench](https://github.com/benchflow-ai/skillsbench) · seed | E1 | – | – | ○ | ○ | ○ | ◐ | ○ | ? | 1,946 | 2026-12-01 | active | 2026-12-03 |
 | [Archon](https://github.com/coleam00/Archon) · seed | E0 | – | – | ? | ? | ○ | ◐ | ◐ | ? | 24,056 | 2026-12-03 | active | 2026-12-03 |
 | [ccusage](https://github.com/ccusage/ccusage) · seed | E0 | ? | ? | ? | ? | ? | ? | ? | ? | 19,723 | 2026-12-03 | active | 2026-12-03 |
 | [Claude Squad](https://github.com/smtg-ai/claude-squad) · seed | E0 | – | – | ○ | ○ | ○ | ◐ | ○ | ? | 8,919 | 2026-11-13 | active | 2026-12-03 |
-| [claude-hud](https://github.com/jarrodwatts/claude-hud) · seed | E0 | – | – | ○ | ○ | ○ | ◐ | ? | ? | 29,355 | 2026-12-03 | active | 2026-12-03 |
+| [claude-hud](https://github.com/jarrodwatts/claude-hud) · seed | E0 | – | – | ○ | ○ | ○ | ◐ | ○ | ? | 29,355 | 2026-12-03 | active | 2026-12-03 |
 | [cmux](https://github.com/manaflow-ai/cmux) · seed | E0 | – | – | ○ | ○ | ○ | ◐ | ○ | ? | 29,080 | 2026-12-03 | active | 2026-12-03 |
 | [CodexBar](https://github.com/steipete/CodexBar) · seed | E0 | – | – | ○ | ○ | ○ | ◐ | ? | ? | 23,567 | 2026-11-21 | active | 2026-12-03 |
 | [container-use](https://github.com/dagger/container-use) · seed | E0 | – | – | ○ | ○ | ○ | ◐ | ○ | ? | 4,112 | 2026-12-03 | active | 2026-12-03 |
@@ -146,11 +146,11 @@ Sri's opinions. They do not change any tier, order, or evidence cell.
 
 | Name | Tier | L1 | L2 | L3 | L4 | L5 | L6 | L7 | L8 | Stars | Last commit | Status | Checked |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [agentmemory](https://github.com/rohitg00/agentmemory) · seed | E1 | ○ | – | ? | ? | ◐ | ◐ | ? | ? | 30,755 | 2026-11-30 | active | 2026-12-03 |
+| [agentmemory](https://github.com/rohitg00/agentmemory) · seed | E1 | ○ | – | ○ | ? | ◐ | ◐ | ? | ? | 30,755 | 2026-11-30 | active | 2026-12-03 |
 | [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) · seed | E1 | ◐ | – | ○ | ? | ◐ | ◐ | – | ? | 60,359 | 2026-12-03 | active | 2026-12-03 |
 | [Claude Context](https://github.com/zilliztech/claude-context) · seed | E1 | ○ | – | ○ | – | ◐ | ◐ | – | ? | 12,750 | 2026-11-24 | active | 2026-12-03 |
-| [code-review-graph](https://github.com/tirth8205/code-review-graph) · seed | E1 | ○ | ? | ? | ? | ◐ | ◐ | ? | ? | 33,035 | 2026-11-12 | active | 2026-12-03 |
-| [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) · seed | E1 | ◐ | ? | ? | ? | ◐ | ◐ | ? | ? | 49,565 | 2026-12-03 | active | 2026-12-03 |
+| [code-review-graph](https://github.com/tirth8205/code-review-graph) · seed | E1 | ○ | ? | ○ | ? | ◐ | ◐ | ? | ? | 33,035 | 2026-11-12 | active | 2026-12-03 |
+| [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) · seed | E1 | ◐ | ? | ○ | ? | ◐ | ◐ | ? | ? | 49,565 | 2026-12-03 | active | 2026-12-03 |
 | [CodeGraph](https://github.com/colbymchenry/codegraph) · seed | E1 | ◐ | – | ? | ? | ◐ | ◐ | ? | ? | 79,501 | 2026-12-03 | active | 2026-12-03 |
 | [context-mode](https://github.com/mksglu/context-mode) · seed | E1 | ◐ | – | ? | – | ◐ | ◐ | – | ? | 34,724 | 2026-12-03 | active | 2026-12-03 |
 | [Context7](https://github.com/upstash/context7) · seed | E1 | ◐ | – | ○ | – | ◐ | ◐ | – | ? | 65,845 | 2026-12-03 | active | 2026-12-03 |
@@ -167,7 +167,7 @@ Archived repositories, and entries with no commit for more than 180 days. Same o
 | Name | Tier | L1 | L2 | L3 | L4 | L5 | L6 | L7 | L8 | Stars | Last commit | Status | Checked |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | [Taskmaster AI](https://github.com/eyaltoledano/claude-task-master) · seed | E1 | ◐ | – | ○ | ? | ◐ | ◐ | ○ | ? | 28,601 | 2026-04-23 | stale | 2026-12-03 |
-| [Claude Code Hooks Mastery](https://github.com/disler/claude-code-hooks-mastery) · seed | E0 | ○ | ? | ◐ | – | ○ | ◐ | – | ? | 3,998 | 2026-02-01 | stale | 2026-12-03 |
+| [Claude Code Hooks Mastery](https://github.com/disler/claude-code-hooks-mastery) · seed | E0 | ○ | ◐ | ◐ | – | ○ | ◐ | – | ? | 3,998 | 2026-02-01 | stale | 2026-12-03 |
 | [andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) · seed | E1 | ◐ | – | – | – | ◐ | ◐ | – | ? | 238,295 | 2026-04-20 | stale | 2026-12-03 |
 | [agent-rules (steipete)](https://github.com/steipete/agent-rules) · seed | E0 | ? | ? | ? | ? | ? | ? | ? | ? | 5,662 | 2026-04-27 | archived | 2026-12-03 |
 | [awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules) · seed | E0 | ○ | – | ? | ? | ○ | ◐ | ? | ? | 41,208 | 2026-05-30 | stale | 2026-12-03 |
@@ -292,9 +292,9 @@ Agile AI-driven development with PRD, architecture, stories, and role agents
 | Cell | Value | Source | Note |
 |---|---|---|---|
 | L1 | ◐ | [link](https://uvik.net/blog/spec-driven-development-benchmark/) | Third-party: Uvik 41/50 merged vs 36/50 control (ev2); Kiruban baseline matched every tool, BMAD 3.99x cost (ev1). Not reviewer-checked. |
-| L2 | ? |  | README read for description only; not searched for evals. |
-| L3 | ? |  | README read for description only; not searched for evals. |
-| L4 | ? |  | README read for description only; not searched for evals. |
+| L2 | ◐ | [link](https://github.com/bmad-code-org/bmad-loop#readme) | Optional module BMad Loop (bmad-code-org/bmad-loop README, read 2026-12-03): 'Fresh-context review. Review runs as a separate session that never inherits the implementer's context, optionally on a different CLI or model. It is bounded.' The review session re-invokes the build skill, so it can edit; it is not a read-only verifier. No catch rate found. |
+| L3 | ◐ | [link](https://github.com/bmad-code-org/bmad-loop#readme) | Optional module BMad Loop README (read 2026-12-03): after each dev and review pass a VERIFY stage checks spec status, baseline, non-empty diff, board sync and the project's own [verify] commands; a failure feeds a fix session, and the orchestrator commits only after the checks. Plain Python gates, no test showing a block was found. |
+| L4 | ◐ | [link](https://github.com/bmad-code-org/bmad-loop#readme) | Optional module BMad Loop README (read 2026-12-03): 'runs BMAD stories unattended'. Stop rules documented: [limits] max_dev_attempts and max_review_cycles (default 3); a story that exhausts its budget is deferred; CRITICAL escalations pause the run. Cost: 'cost-weighted token budgets' with session_budget_mode off\|warn\|enforce (the README's example config shows warn). No published result of an unattended run found; README marks the module early open beta. |
 | L5 | ◐ | [link](https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark) | Third-party cost: 3.99x baseline (Kiruban); $4.23 per merged ticket, spec phase over 40% of tokens (Uvik). |
 | L6 | ◐ | [link](https://github.com/bmad-code-org/BMAD-METHOD#readme) | Public install steps in the README and documented support for: claude-code, codex, cursor, copilot. Docs only; no published install test or matrix found. |
 | L7 | ? |  | README read for description only; not searched for evals. |
@@ -341,9 +341,9 @@ Evidence:
 | Cell | Value | Source | Note |
 |---|---|---|---|
 | L1 | ◐ | [link](https://surgehq.ai/blog/benchmarking-coding-agent-harnesses) | Third-party: Surge found no statistically clear improvement vs vanilla Claude Code (ev1). Not reviewer-checked. |
-| L2 | ? |  | README read for description only; not searched for evals. |
+| L2 | ◐ | [link](https://github.com/EveryInc/compound-engineering-plugin/blob/main/docs/guides/ce-code-review.md) | Guide ce-code-review.md (read 2026-12-03): 'Review is report-only by default'; fixes need apply:local. A cross-model adversarial pass runs 'through one model provider different from the host, in a separate read-only process' (best effort, 'not a sandbox'). No measured catch rate found. |
 | L3 | ? |  | README read for description only; not searched for evals. |
-| L4 | ? |  | README read for description only; not searched for evals. |
+| L4 | ◐ | [link](https://github.com/EveryInc/compound-engineering-plugin/blob/main/docs/guides/lfg.md) | Guide lfg.md (read 2026-12-03): /lfg runs the loop hands-off to an open PR, 'never pauses for approval', then watches CI in a bounded loop (up to three fix rounds by default) and stops on an invalidating planning or review conflict. No cost cap and no published result of such a run found. |
 | L5 | ◐ | [link](https://surgehq.ai/blog/benchmarking-coding-agent-harnesses) | Third-party cost: about 8x vanilla (Surge). |
 | L6 | ◐ | [link](https://github.com/EveryInc/compound-engineering-plugin#readme) | Public install steps in the README and documented support for: claude-code, cursor, codex, copilot, opencode. Docs only; no published install test or matrix found. |
 | L7 | ? |  | README read for description only; not searched for evals. |
@@ -416,9 +416,9 @@ Context-engineering and spec-driven system that uses a fresh context per phase t
 | Cell | Value | Source | Note |
 |---|---|---|---|
 | L1 | ◐ | [link](https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark) | Third-party: Kiruban baseline matched every tool; GSD Core quality 98.3, 4.89x tests (ev1). Not reviewer-checked. |
-| L2 | ? |  | README read for description only; not searched for evals. |
+| L2 | ◐ | [link](https://github.com/open-gsd/gsd-core/blob/main/docs/how-to/set-up-cross-ai-review.md) | How-to set-up-cross-ai-review.md (read 2026-12-03): plan review can be routed to external reviewers (Claude in a separate session, Codex CLI, CodeRabbit, OpenCode, others), each running the same prompt independently. Whether reviewers are read-only is not stated; the claim that multi-reviewer consensus 'catches more issues' has no measurement attached. No catch rate found. |
 | L3 | ○ |  | README read 2026-12-03 (5845 bytes): no sign of hooks, scripts or CI that block; project docs sites not read. |
-| L4 | ? |  | README read for description only; not searched for evals. |
+| L4 | ◐ | [link](https://github.com/open-gsd/gsd-core/blob/main/docs/how-to/run-phases-autonomously.md) | How-to run-phases-autonomously.md (read 2026-12-03): /gsd-autonomous runs discuss, plan and execute 'unattended', bounded with --from/--to/--only. Stop rules: pauses when verification is human_needed or gaps_found; stops and offers fix, skip or stop if a step fails. No cost cap and no published result found. |
 | L5 | ◐ | [link](https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark) | Third-party cost: 11.57x baseline run cost, 14.07x time, 23.2x input tokens (Kiruban), the highest of 18 tools. |
 | L6 | ◐ | [link](https://github.com/open-gsd/gsd-core#readme) | Public install steps in the README and documented support for: claude-code, opencode, codex, copilot, cursor. Docs only; no published install test or matrix found. |
 | L7 | ? |  | README read for description only; not searched for evals. |
@@ -465,12 +465,12 @@ Lightweight spec-driven development layer, described as fluid rather than rigid,
 | Cell | Value | Source | Note |
 |---|---|---|---|
 | L1 | ◐ | [link](https://uvik.net/blog/spec-driven-development-benchmark/) | Third-party: Uvik 42/50 merged vs 36/50 control, the highest of the arms (ev2); Kiruban baseline matched every tool, OpenSpec 1.63x cost (ev1). Not reviewer-checked. |
-| L2 | ? |  | README read for description only; not searched for evals. |
-| L3 | ? |  | README read for description only; not searched for evals. |
+| L2 | ◐ | [link](https://openspec.dev/docs/skills) | Docs, skills reference (read 2026-12-03): openspec-verify-change 'checks that the implementation matches the change proposal's artifacts'; 'Verification is report-only', it 'changes nothing and does not archive'. The lifecycle-actions page suggests running it in a fresh agent session for a more independent review. No catch rate found. |
+| L3 | ○ |  | Docs (read 2026-12-03: README, /docs/skills, /docs/lifecycle-actions and the /llms.txt page index): lifecycle actions and operations are instructions to the agent. The docs say to 'use CI or external automation for checks and updates that must run reliably regardless of the agent'. No blocking hook or CI check documented. Other docs pages not read. |
 | L4 | ○ |  | README read 2026-12-03 (10599 bytes): no sign of a documented headless or unattended run; project docs sites not read. |
 | L5 | ◐ | [link](https://uvik.net/blog/spec-driven-development-benchmark/) | Third-party cost: $2.71 per merged ticket vs $2.43 control (Uvik); 1.63x run cost (Kiruban). |
 | L6 | ◐ | [link](https://github.com/Fission-AI/OpenSpec#readme) | Public install steps in the README and documented support for: claude-code, codex, cursor, copilot, gemini-cli, opencode. Docs only; no published install test or matrix found. |
-| L7 | ? |  | README read for description only; not searched for evals. |
+| L7 | ○ |  | Docs (read 2026-12-03: README, /docs/skills, /docs/lifecycle-actions and the /llms.txt page index): no schedule, GitHub-event or CI trigger is documented; the index lists no CI or automation page. Other docs pages not read. |
 | L8 | ? |  | README read for description only; not searched for evals. |
 
 Evidence:
@@ -520,8 +520,8 @@ Spec-driven toolkit with process templates for build, bug fix, and idea assessme
 | Cell | Value | Source | Note |
 |---|---|---|---|
 | L1 | ◐ | [link](https://uvik.net/blog/spec-driven-development-benchmark/) | Third-party: Uvik 40/50 merged vs 36/50 no-spec control (ev2); Kiruban baseline matched every tool, Spec Kit 1.57x cost (ev1). Not reviewer-checked. |
-| L2 | ? |  | README read for description only; not searched for evals. |
-| L3 | ? |  | README read for description only; not searched for evals. |
+| L2 | ◐ | [link](https://github.com/github/spec-kit/blob/main/templates/commands/analyze.md) | templates/commands/analyze.md (read 2026-12-03): the analyze command is 'STRICTLY READ-ONLY: Do not modify any files' and 'NEVER modify files'. That is a prompt instruction in the command file, not a tool restriction. No catch rate found. |
+| L3 | ◐ | [link](https://github.github.io/spec-kit/workflows/overview.html) | Docs, workflows overview (read 2026-12-03): the bundled SDD workflow has review gates after specification and planning; without an interactive terminal the run pauses until a verdict input is supplied. These are human review gates in a YAML workflow, which the docs distinguish from GitHub Actions. Extension 'mandatory hooks' also exist (docs extensions/api). No test showing a block found. |
 | L4 | ○ |  | README read 2026-12-03 (14291 bytes): no sign of a documented headless or unattended run; project docs sites not read. |
 | L5 | ◐ | [link](https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark) | Third-party cost: 1.57x baseline run cost (Kiruban); $3.33 per merged ticket vs $2.43 control (Uvik). |
 | L6 | ◐ | [link](https://github.com/github/spec-kit#readme) | Public install steps in the README and documented support for: claude-code, codex, cursor, copilot, gemini-cli. Docs only; no published install test or matrix found. |
@@ -546,11 +546,11 @@ Skills-based methodology: brainstorm, design sign-off, plan, and subagent TDD
 |---|---|---|---|
 | L1 | ◐ | [link](https://github.com/prime-radiant-inc/superpowers-evals) | Third-party vs-no-plugin results: Surge +2.4 points at ~1.1x cost (ev2); Kiruban no outcome gain, 2.57x cost (ev3); Krupa better on 1 of 7 tasks at 1.33x (ev4); meabs no demonstrated gain (ev5). None reviewer-checked against C1-C7. |
 | L2 | ◐ | [link](https://github.com/obra/superpowers#readme) | README: subagent-driven-development dispatches a fresh subagent per task with a review after each, or one fresh review of the whole branch; 'two-stage review (spec compliance, then code quality)'. No catch rate in the README; third-party studies in evidence. |
-| L3 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L3 | ○ |  | hooks/hooks.json on main (read 2026-12-03) registers one hook, SessionStart (matcher startup\|clear\|compact); no PreToolUse or Stop hook. The README's TDD 'enforces' wording is a skill instruction. Repo CI not read. |
 | L4 | ◐ | [link](https://github.com/obra/superpowers#readme) | README: 'It's not uncommon for your agent to work autonomously for a couple hours at a time without deviating from the plan'. Stop rule and cost cap not established. |
 | L5 | ◐ | [link](https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark) | Third-party cost: 2.57x baseline run cost (Kiruban), ~1.1x (Surge), 1.33x (Krupa). |
 | L6 | ◐ | [link](https://github.com/obra/superpowers#readme) | Public install steps in the README and documented support for: claude-code, codex, cursor, gemini-cli, copilot, opencode. Docs only; no published install test or matrix found. |
-| L7 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L7 | ○ |  | README and the repo root listing (read 2026-12-03): no schedule, GitHub-event or CI trigger for running the workflow is documented; the GitHub API returned 404 for .github/workflows at the time of the check. |
 | L8 | ? |  | Not checked in the 2026-12-03 first hunt. |
 
 Evidence:
@@ -620,7 +620,7 @@ Engineering skills that package senior-engineer workflows and quality gates for 
 | L1 | ◐ | [link](https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark) | Measurement exists but is not reviewed against C1-C7 (third-party-measurement, finding null-result): Version 0.6.13. Run cost 2.85x baseline; quality 97.4/100; tests 1.97x baseline; author's weighted score 5.8 vs baseline 9.2. Headline: on a precise spec plain Claude Code did as well as every tool (62/62). Author limits: one app,... |
 | L2 | ◐ | [link](https://github.com/addyosmani/agent-skills#readme) | README table: 'doubt-driven-development: Adversarial fresh-context review of every non-trivial...' Mechanism documented; no catch rate found. |
 | L3 | ? |  | Not checked in the 2026-12-03 first hunt. |
-| L4 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L4 | ◐ | [link](https://github.com/addyosmani/agent-skills#readme) | README (read 2026-12-03): '/build auto' generates the plan and implements every task in a single approved pass; the plan is approved once, then it runs autonomously, 'pauses on failures or risky steps', with each task test-driven and committed individually. No cost cap and no published result found. |
 | L5 | ◐ | [link](https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark) | Measurement exists but is not reviewed against C1-C7 (third-party-measurement, finding null-result): Version 0.6.13. Run cost 2.85x baseline; quality 97.4/100; tests 1.97x baseline; author's weighted score 5.8 vs baseline 9.2. Headline: on a precise spec plain Claude Code did as well as every tool (62/62). Author limits: one app,... |
 | L6 | ◐ | [link](https://github.com/addyosmani/agent-skills#readme) | Public install steps in the README and documented support for: claude-code, codex, cursor, copilot, gemini-cli, opencode. Docs only; no published install test or matrix found. |
 | L7 | ? |  | Not checked in the 2026-12-03 first hunt. |
@@ -779,7 +779,7 @@ Small composable engineering skills from the author's own .agents directory
 | L4 | – |  | n/a |
 | L5 | ◐ | [link](https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark) | Third-party cost: 3.16x baseline run cost (Kiruban). |
 | L6 | ◐ | [link](https://github.com/mattpocock/skills#readme) | Public install steps in the README and documented support for: claude-code, codex, copilot, gemini-cli. Docs only; no published install test or matrix found. |
-| L7 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L7 | ○ |  | README (read 2026-12-03): the only match is the plugin install command; no schedule, GitHub-event or CI trigger documented. Docs sites not read. |
 | L8 | ? |  | Not checked in the 2026-12-03 first hunt. |
 
 Evidence:
@@ -904,7 +904,7 @@ Design-intelligence skill for building UI/UX across platforms, with a saved desi
 | L4 | – |  | n/a |
 | L5 | ○ |  | Only the README was read for this entry (no web search) and it reports no published tokens or dollars per task. |
 | L6 | ◐ | [link](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill#readme) | Public install steps in the README and documented support for: claude-code, codex, cursor, copilot, gemini-cli, opencode. Docs only; no published install test or matrix found. |
-| L7 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L7 | ◐ | [link](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill#readme) | README (read 2026-12-03): the catalog-refresh GitHub Actions workflow (refresh-catalogs.yml) is 'scheduled for Mondays at 03:17 UTC and also available on demand', has read-only repo permissions, and writes a review artifact. This maintains the skill's own data catalogs, not a user's coding work; no sample artifact read. |
 | L8 | ? |  | Not checked in the 2026-12-03 first hunt. |
 
 ### Understand Anything
@@ -944,7 +944,7 @@ Anthropic-managed plugin directory, including first-party plugins such as featur
 | L4 | – |  | n/a |
 | L5 | ◐ | [link](https://surgehq.ai/blog/benchmarking-coding-agent-harnesses) | Measurement exists but is not reviewed against C1-C7 (third-party-measurement, finding supports): Built-in /goal followed by /code-review: +3.3 points at 1.8x cost vs vanilla (code-review is an official plugin; /goal not checked as plugin vs built-in). Page shows two dates (November 3 and November 11, 2026); the earlier is use... |
 | L6 | ◐ | [link](https://github.com/anthropics/claude-plugins-official#readme) | Public install steps in the README and documented support for: claude-code. Docs only; no published install test or matrix found. |
-| L7 | ? | [link](https://code.claude.com/docs/en/routines) | Scheduled tasks and GitHub-event cloud tasks are documented as a Claude Code research preview. Not recorded as a measured plugin result. |
+| L7 | ○ |  | README (read 2026-12-03): the only match is the '/plugin install' command; no schedule, GitHub-event or CI trigger documented for the directory itself. Individual plugins' READMEs not read. |
 | L8 | ? |  | Not checked for official-plugin measurements. |
 
 Evidence:
@@ -966,7 +966,7 @@ Captures agent sessions, compresses them with AI and injects context into later 
 |---|---|---|---|
 | L1 | ◐ | [link](https://hackernoon.com/claude-mem-tested-perfect-recall-but-at-a-cost-of-5200-tokens-per-request) | Measurement exists but is not reviewed against C1-C7 (third-party-measurement, finding mixed): OpenCode 1.19, claude-mem 15.18.1, 3 runs per arm: with memory 3/3 recalled the rule (126,307 context tokens); no memory 0/3; re-explaining the rule 3/3 at 65,739 tokens. Full install adds +5,231 tokens to the first request. Hunte... |
 | L2 | – |  | n/a |
-| L3 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L3 | ○ |  | README (read 2026-12-03): hooks hand each tool call to a small local worker for memory capture; none is described as blocking. The docs site hooks reference was not read. |
 | L4 | ? |  | Not checked in the 2026-12-03 first hunt. |
 | L5 | ◐ | [link](https://hackernoon.com/claude-mem-tested-perfect-recall-but-at-a-cost-of-5200-tokens-per-request) | Measurement exists but is not reviewed against C1-C7 (third-party-measurement, finding mixed): OpenCode 1.19, claude-mem 15.18.1, 3 runs per arm: with memory 3/3 recalled the rule (126,307 context tokens); no memory 0/3; re-explaining the rule 3/3 at 65,739 tokens. Full install adds +5,231 tokens to the first request. Hunte... |
 | L6 | ◐ | [link](https://github.com/thedotmack/claude-mem#readme) | Public install steps in the README and documented support for: claude-code. Docs only; no published install test or matrix found. |
@@ -1036,11 +1036,11 @@ Plugin, agent, and skill marketplace for several coding-agent hosts, with 93 plu
 |---|---|---|---|
 | L1 | ○ | [link](https://github.com/wshobson/agents/blob/main/docs/verified/README.md) | No free-catalog vs no-plugin measurement; the Verified page states the free workflows have yet to be measured as baselines. |
 | L2 | ◐ | [link](https://github.com/wshobson/agents/blob/main/docs/verified/README.md) | Deterministic judge (no model grades) checks protected files, deleted/skipped tests, hook bypass and hidden tests. It is an eval judge, not a step in the shipped workflow. |
-| L3 | ? |  | Scorecards and eval docs were not opened. |
+| L3 | ○ |  | README (read 2026-12-03): the only match is a 'deterministic judge' that scored the Verified workflows' scorecards (docs/verified); no hook or CI check that blocks is described. Scorecards not read here. |
 | L4 | – |  | n/a |
 | L5 | ◐ | [link](https://github.com/wshobson/agents/blob/main/docs/verified/README.md) | Mean cost per run published for the paid Verified workflows only (ev1). |
 | L6 | ◐ | [link](https://github.com/wshobson/agents#readme) | Public install steps in the README and documented support for: claude-code, codex, cursor, opencode, copilot. Docs only; no published install test or matrix found. |
-| L7 | ? |  | Scorecards and eval docs were not opened. |
+| L7 | ○ |  | README (read 2026-12-03): the only matches for scheduling or CI triggers are plugin install commands; no schedule, GitHub-event or CI trigger documented. |
 | L8 | ? |  | Scorecards and eval docs were not opened. |
 
 Evidence:
@@ -1166,7 +1166,7 @@ Contested: Caveman's former headline of about 65% fewer output tokens per reply.
 |---|---|---|---|
 | L1 | ◐ | [link](https://blog.jetbrains.com/ai/2026/07/speak-to-ai-agents-like-cavemen-tosave-tokens/) | No reviewer-checked vs-baseline item. JetBrains (ev2): -8.5% output tokens, no quality change (p=0.82). Project's 32-task proxy report (ev1) is cost-footprint scope. |
 | L2 | – |  | n/a |
-| L3 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L3 | ○ |  | README (read 2026-12-03): a keyword search for 'hook' finds nothing and no CI check that blocks is described; the one match for 'blocks' refers to ready-made script blocks. INSTALL.md and the caveman.so site not read. |
 | L4 | – |  | n/a |
 | L5 | ◐ | [link](https://github.com/JuliusBrussee/caveman/blob/main/benchmarks/trim2-bench/results/claude-REPORT.md) | Project report (ev1): 42.9% lower session cost, -16.3% input tokens, n=1 per task, proxy only. README: rules add about 1,160 input tokens. |
 | L6 | ◐ | [link](https://github.com/JuliusBrussee/caveman/blob/HEAD/INSTALL.md) | README and caveman.so list 30+ supported agents and install commands (npx skills add JuliusBrussee/caveman -g; Claude Code plugin marketplace). A second-repo install was not independently verified. |
@@ -1230,7 +1230,7 @@ Contested: Ponytail v4's headline claim of about 54% less code, 22% fewer tokens
 | Cell | Value | Source | Note |
 |---|---|---|---|
 | L1 | ◐ | [link](https://github.com/DietrichGebert/ponytail/blob/main/benchmarks/results/2026-10-07-agentic.md) | Project (ev1): hidden checks 87/90 vs 86/90 no skill, cost -26%, n=5 runs x 39 tasks; JetBrains (ev2): -10.3% cost, quality unchanged on v4.8.4. No reviewer has set meets_bar. |
-| L2 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L2 | ◐ | [link](https://github.com/DietrichGebert/ponytail#readme) | README (read 2026-12-03): /ponytail-review reviews the current diff and the code it touches for bugs, security, load, missing tests and what to cut. Whether it is read-only is not stated, and no catch rate for the review command was established in this batch. |
 | L3 | – |  | n/a |
 | L4 | ? |  | Not checked in the 2026-12-03 first hunt. |
 | L5 | ◐ | [link](https://github.com/DietrichGebert/ponytail/blob/main/benchmarks/results/2026-10-07-agentic.md) | Mean cost per session: no skill $0.200, Ponytail 5 $0.142 (list price, ev1). |
@@ -1304,7 +1304,7 @@ Evidence:
 Filesystem-first framework for durable AI agents, plus a Foreman template that plans, implements, reviews, and opens a draft PR
 
 - Category: harness-tool; author: Vercel; license: Apache-2.0
-- Layers: platform, build-loop, review; shapes: framework, template, hosted; hosts: unknown
+- Layers: platform, build-loop, review; shapes: framework, template, hosted; hosts: other-host
 - Primary use: run-unattended; checked on 2026-12-03
 
 | Cell | Value | Source | Note |
@@ -1414,8 +1414,8 @@ Agent meta-harness for Claude Code and Codex, described as supporting swarms and
 |---|---|---|---|
 | L1 | ◐ | [link](https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark) | Third-party: Kiruban baseline matched every tool; Ruflo quality 100.0 (ev1). Not reviewer-checked. |
 | L2 | ? |  | Claims not verified. |
-| L3 | ? |  | Claims not verified. |
-| L4 | ? |  | Claims not verified. |
+| L3 | ◐ | [link](https://github.com/ruvnet/ruflo/blob/main/plugins/ruflo-protector/README.md) | Plugin README (read 2026-12-03): ruflo-protector has 13 narrow rules, 'the only thing that can ever block'; in 'enforce' mode a rule marked block denies the tool call. Default mode is learn and it 'never enables enforce by itself'. README cites tests/corpus.test.ts (an attack trace per rule); the test file was not read. |
+| L4 | ◐ | [link](https://github.com/ruvnet/ruflo/blob/main/plugins/ruflo-autopilot/README.md) | Plugin README (read 2026-12-03): ruflo-autopilot drives iterative task completion with Claude Code's /loop and ScheduleWakeup. No stop rule or cost cap in this README; ruflo-protector is described elsewhere as an optional watchdog for unattended agents. No published result found. |
 | L5 | ◐ | [link](https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark) | Third-party cost: 2.44x baseline run cost (Kiruban). Kiruban notes Ruflo published 25 versions in ten days. |
 | L6 | ◐ | [link](https://github.com/ruvnet/ruflo#readme) | Public install steps in the README and documented support for: claude-code, codex. Docs only; no published install test or matrix found. |
 | L7 | ? |  | Claims not verified. |
@@ -1525,7 +1525,7 @@ Claude Code plugin showing context usage, active tools, running agents and todo 
 | L4 | ○ |  | README read 2026-12-03 (4079 bytes): no sign of a documented headless or unattended run; project docs sites not read. |
 | L5 | ○ |  | Only the README was read for this entry (no web search) and it reports no published tokens or dollars per task. |
 | L6 | ◐ | [link](https://github.com/jarrodwatts/claude-hud#readme) | Public install steps in the README and documented support for: claude-code. Docs only; no published install test or matrix found. |
-| L7 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L7 | ○ |  | README (read 2026-12-03): the only matches are the plugin install and auto-update instructions; no schedule, GitHub-event or CI trigger documented. |
 | L8 | ? |  | Not checked in the 2026-12-03 first hunt. |
 
 ### cmux
@@ -1590,7 +1590,7 @@ Isolated development environments so multiple coding agents can work safely in p
 Runtime that coding agents live on
 
 - Category: harness-tool; author: herdrdev; license: Apache-2.0
-- Layers: platform, orchestration; shapes: cli; hosts: unknown
+- Layers: platform, orchestration; shapes: cli; hosts: claude-code, codex, copilot, cursor, opencode, gemini-cli, other-host
 - Primary use: coordinate-agents; checked on 2026-12-03
 
 | Cell | Value | Source | Note |
@@ -1768,7 +1768,7 @@ Persistent memory for AI coding agents with triple-stream retrieval
 |---|---|---|---|
 | L1 | ○ |  | The sources listed in evidence_search were read and show no measured lift vs a no-stack baseline. |
 | L2 | – |  | n/a |
-| L3 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L3 | ○ |  | README (read 2026-12-03): lists 6 lifecycle hooks (SessionStart, UserPromptSubmit, PreToolUse, PostToolUse, PreCompact, Stop) that capture and recall memory; none is described as blocking a tool call. Docs sites not read. |
 | L4 | ? |  | Not checked in the 2026-12-03 first hunt. |
 | L5 | ◐ | [link](https://github.com/vshulcz/coding-agent-memory-benchmark) | Measurement exists but is not reviewed against C1-C7 (third-party-measurement, finding mixed): agentmemory 0.9.29: MCP schema overhead 745 tokens (7 tools); day-zero hit@1 14, hit@5 34, found@50 65 of 100 (deja-vu: 19/36/65). End-to-end task, 11 runs per arm: nothing wired median 126,222 tokens / mean 119,140; agentmemory m... |
 | L6 | ◐ | [link](https://github.com/rohitg00/agentmemory#readme) | Public install steps in the README and documented support for: claude-code, copilot, cursor, gemini-cli, codex, opencode. Docs only; no published install test or matrix found. |
@@ -1838,7 +1838,7 @@ Local code-intelligence graph for MCP and CLI so tools read only what matters
 |---|---|---|---|
 | L1 | ○ |  | Only the README was read for this entry (no web search) and it reports no measured lift vs a no-stack baseline. |
 | L2 | ? |  | Not checked in the 2026-12-03 first hunt. |
-| L3 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L3 | ○ |  | README (read 2026-12-03): editor hooks and git hooks (pre-commit, post-checkout, post-merge, post-rewrite) trigger incremental graph updates; the pre-commit hook 'prints only the short review'. None is described as blocking a commit. Docs sites not read. |
 | L4 | ? |  | Not checked in the 2026-12-03 first hunt. |
 | L5 | ◐ | [link](https://github.com/tirth8205/code-review-graph/blob/main/docs/REPRODUCING.md) | Measurement exists but is not reviewed against C1-C7 (project-eval-report): README: median per-question token reduction ~63x across 6 repos (whole-corpus baseline vs graph query); 358x max on one repo. Date unknown; check date used. From the README only; method not reviewed against C1-C7. |
 | L6 | ◐ | [link](https://github.com/tirth8205/code-review-graph#readme) | Public install steps in the README and documented support for: claude-code, codex, gemini-cli. Docs only; no published install test or matrix found. |
@@ -1860,7 +1860,7 @@ Local code-intelligence graph of code, docs and infrastructure exposed to agents
 |---|---|---|---|
 | L1 | ◐ | [link](https://arxiv.org/abs/2603.27277) | Measurement exists but is not reviewed against C1-C7 (paper): Self-reported: the project's own preprint (arXiv 2603.27277, Vogel et al., submitted 2026-03-28), read 2026-12-03 (Table 6). MCP agent vs explorer: answer quality 0.83 vs 0.92, about 1,000 vs 10,000 tokens per question (10x fewer)... |
 | L2 | ? |  | Not checked in the 2026-12-03 first hunt. |
-| L3 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L3 | ○ |  | README (read 2026-12-03): 'Hook augmentation is context-only and fail-open: it does not replace or block the requested tool call.' No blocking hook documented. |
 | L4 | ? |  | Not checked in the 2026-12-03 first hunt. |
 | L5 | ◐ | [link](https://arxiv.org/abs/2603.27277) | Measurement exists but is not reviewed against C1-C7 (paper): Self-reported: the project's own preprint (arXiv 2603.27277, Vogel et al., submitted 2026-03-28), read 2026-12-03 (Table 6). MCP agent vs explorer: answer quality 0.83 vs 0.92, about 1,000 vs 10,000 tokens per question (10x fewer)... |
 | L6 | ◐ | [link](https://github.com/DeusData/codebase-memory-mcp#readme) | Public install steps in the README and documented support for: claude-code, codex, cursor, copilot, gemini-cli, opencode. Docs only; no published install test or matrix found. |
@@ -2081,7 +2081,7 @@ Worked examples of every Claude Code hook event
 | Cell | Value | Source | Note |
 |---|---|---|---|
 | L1 | ○ |  | Only the README was read for this entry (no web search) and it reports no measured lift vs a no-stack baseline. |
-| L2 | ? |  | Not checked in the 2026-12-03 first hunt. |
+| L2 | ◐ | [link](https://github.com/disler/claude-code-hooks-mastery#readme) | README team-agents table (read 2026-12-03): the Validator agent (team/validator.md) is 'Read-only (no Write/Edit)' and verifies the builder's work against acceptance criteria. Agent definition file not read; no catch rate found. |
 | L3 | ◐ | [link](https://github.com/disler/claude-code-hooks-mastery#readme) | README documents Claude Code hook events (PreToolUse etc.) with working examples, including permission auditing. A teaching repo; no block-rate test seen. |
 | L4 | – |  | n/a |
 | L5 | ○ |  | Only the README was read for this entry (no web search) and it reports no published tokens or dollars per task. |

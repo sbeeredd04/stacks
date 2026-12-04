@@ -89,9 +89,11 @@ ledger:
     na_reason: 'Category mcp-server: an independent review or verification step does not apply here; a text search
       of the README (read 2026-12-03, 99499 bytes) found no such mechanism.'
   L3:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-03): lists 6 lifecycle hooks (SessionStart, UserPromptSubmit, PreToolUse, PostToolUse,
+      PreCompact, Stop) that capture and recall memory; none is described as blocking a tool call. Docs sites not
+      read.'
   L4:
     cell: '?'
     link: null

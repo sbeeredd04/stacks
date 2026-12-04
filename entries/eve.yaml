@@ -22,7 +22,11 @@ shapes:
 - template
 - hosted
 hosts:
-- unknown
+- other-host
+hosts_note: 'Docs, https://eve.dev/docs and https://eve.dev/llms.txt, read 2026-12-03: eve is its own framework
+  and runtime for building backend agents (eve CLI and terminal UI; deploys to Vercel or self-hosted), not a plugin
+  for Claude Code, Codex or Cursor. The docs list an Agent Client Protocol page for using eve agents from ACP clients
+  (not read). Models are configured separately (ChatGPT subscription, Vercel, AI Gateway, OpenAI or Anthropic key).'
 postures:
 - unattended
 use_cases:

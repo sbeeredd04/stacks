@@ -100,13 +100,20 @@ ledger:
       Kit 1.57x cost (ev1). Not reviewer-checked.'
     source: third-party-published
   L2:
-    cell: '?'
-    link: null
-    note: README read for description only; not searched for evals.
+    cell: ◐
+    link: https://github.com/github/spec-kit/blob/main/templates/commands/analyze.md
+    note: 'templates/commands/analyze.md (read 2026-12-03): the analyze command is ''STRICTLY READ-ONLY: Do not modify
+      any files'' and ''NEVER modify files''. That is a prompt instruction in the command file, not a tool restriction.
+      No catch rate found.'
+    source: project-published
   L3:
-    cell: '?'
-    link: null
-    note: README read for description only; not searched for evals.
+    cell: ◐
+    link: https://github.github.io/spec-kit/workflows/overview.html
+    note: 'Docs, workflows overview (read 2026-12-03): the bundled SDD workflow has review gates after specification
+      and planning; without an interactive terminal the run pauses until a verdict input is supplied. These are human
+      review gates in a YAML workflow, which the docs distinguish from GitHub Actions. Extension ''mandatory hooks''
+      also exist (docs extensions/api). No test showing a block found.'
+    source: project-published
   L4:
     cell: ○
     link: null

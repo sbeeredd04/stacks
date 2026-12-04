@@ -79,9 +79,10 @@ ledger:
     link: null
     note: Not checked in the 2026-12-03 first hunt.
   L3:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-03): ''Hook augmentation is context-only and fail-open: it does not replace or block
+      the requested tool call.'' No blocking hook documented.'
   L4:
     cell: '?'
     link: null

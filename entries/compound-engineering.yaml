@@ -109,17 +109,23 @@ ledger:
     note: 'Third-party: Surge found no statistically clear improvement vs vanilla Claude Code (ev1). Not reviewer-checked.'
     source: third-party-published
   L2:
-    cell: '?'
-    link: null
-    note: README read for description only; not searched for evals.
+    cell: ◐
+    link: https://github.com/EveryInc/compound-engineering-plugin/blob/main/docs/guides/ce-code-review.md
+    note: 'Guide ce-code-review.md (read 2026-12-03): ''Review is report-only by default''; fixes need apply:local.
+      A cross-model adversarial pass runs ''through one model provider different from the host, in a separate read-only
+      process'' (best effort, ''not a sandbox''). No measured catch rate found.'
+    source: project-published
   L3:
     cell: '?'
     link: null
     note: README read for description only; not searched for evals.
   L4:
-    cell: '?'
-    link: null
-    note: README read for description only; not searched for evals.
+    cell: ◐
+    link: https://github.com/EveryInc/compound-engineering-plugin/blob/main/docs/guides/lfg.md
+    note: 'Guide lfg.md (read 2026-12-03): /lfg runs the loop hands-off to an open PR, ''never pauses for approval'',
+      then watches CI in a bounded loop (up to three fix rounds by default) and stops on an invalidating planning
+      or review conflict. No cost cap and no published result of such a run found.'
+    source: project-published
   L5:
     cell: ◐
     link: https://surgehq.ai/blog/benchmarking-coding-agent-harnesses

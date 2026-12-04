@@ -98,10 +98,10 @@ ledger:
       test or matrix found.'
     source: project-published
   L7:
-    cell: '?'
-    link: https://code.claude.com/docs/en/routines
-    note: Scheduled tasks and GitHub-event cloud tasks are documented as a Claude Code research preview. Not recorded
-      as a measured plugin result.
+    cell: ○
+    link: null
+    note: 'README (read 2026-12-03): the only match is the ''/plugin install'' command; no schedule, GitHub-event
+      or CI trigger documented for the directory itself. Individual plugins'' READMEs not read.'
   L8:
     cell: '?'
     link: null

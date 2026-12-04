@@ -16,7 +16,13 @@ layers:
 shapes:
 - cli
 hosts:
-- unknown
+- claude-code
+- codex
+- copilot
+- cursor
+- opencode
+- gemini-cli
+- other-host
 postures: []
 use_cases:
 - coordinate-agents
@@ -84,4 +90,8 @@ sources:
 added: '2026-12-03'
 checked_on: '2026-12-03'
 harness_kind: runtime-framework
-hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/herdrdev/herdr#readme'
+hosts_note: 'Docs, https://herdr.dev/docs/agents/, read 2026-12-03: herdr is a terminal workspace for running several
+  coding agents; it recognizes Claude Code, Codex, GitHub Copilot CLI, Cursor Agent CLI and OpenCode with integrations,
+  Gemini CLI as ''state only, less tested'', and other CLIs (Pi, OMP, Droid, Devin, Kimi, Kilo, Hermes, Qoder, Qwen,
+  Letta, MastraCode, Grok, Antigravity, Amp, Kiro, Cline and more); any other agent runs as a plain terminal. ''other-host''
+  covers those.'

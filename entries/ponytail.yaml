@@ -184,9 +184,12 @@ ledger:
       -10.3% cost, quality unchanged on v4.8.4. No reviewer has set meets_bar.'
     source: project-published
   L2:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/DietrichGebert/ponytail#readme
+    note: 'README (read 2026-12-03): /ponytail-review reviews the current diff and the code it touches for bugs, security,
+      load, missing tests and what to cut. Whether it is read-only is not stated, and no catch rate for the review
+      command was established in this batch.'
+    source: project-published
   L3:
     cell: –
     link: null

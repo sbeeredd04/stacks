@@ -61,9 +61,11 @@ ledger:
     link: null
     note: Not checked in the 2026-12-03 first hunt.
   L3:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-03): editor hooks and git hooks (pre-commit, post-checkout, post-merge, post-rewrite)
+      trigger incremental graph updates; the pre-commit hook ''prints only the short review''. None is described as
+      blocking a commit. Docs sites not read.'
   L4:
     cell: '?'
     link: null

@@ -69,9 +69,10 @@ ledger:
       test or matrix found.'
     source: project-published
   L7:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-03): the only matches are the plugin install and auto-update instructions; no schedule,
+      GitHub-event or CI trigger documented.'
   L8:
     cell: '?'
     link: null
