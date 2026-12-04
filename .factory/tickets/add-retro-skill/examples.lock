@@ -1,0 +1,9 @@
+{
+  "files": {
+    "examples/accept-retro-skill-in-readme.sh": "d1f9b7d54aa3af9760313f86abcf00a5c68fdd0e78923dbb2ffaf0179cb4c777",
+    "examples/accept-sync-never-touches-skills.sh": "63c807f9920a342d436f6cfd03a7a8141958b7424235143c01a599dfae08c315",
+    "examples/lib.sh": "031a989906e8a0ba316250e8e2cc7c07b381905bee209e19a0969ade2c27f918",
+    "examples/reject-invalid-own-skills.sh": "ffa9612d5dd114c0311f2b1f97ffc39f78c9a0c772476bd618cda26a99157099"
+  },
+  "schema": 1
+}
