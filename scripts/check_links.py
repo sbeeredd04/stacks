@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Check that links in README.md and entries/*.yaml resolve.
+"""Check that links in README.md, entries/*.yaml, and skills/ resolve.
 
-    python3 scripts/check_links.py                 # README.md + entries/, online
+    python3 scripts/check_links.py                 # README.md + entries/ + skills/, online
     python3 scripts/check_links.py --offline       # URL syntax and placeholders only, no network
     python3 scripts/check_links.py --strict FILE   # treat 403/429/timeouts as failures too
 
@@ -40,6 +40,33 @@ def extract(text: str) -> list[str]:
         url = re.split(r"[)>\]]", url)[0].rstrip(".,;:*_")
         found.append(url.split("#")[0])
     return [u for u in found if u]
+
+
+def extract_relative(text: str) -> list[str]:
+    """Markdown link targets that are repo-relative paths (not http(s), mailto, or fragments)."""
+    found = []
+    for match in re.finditer(r"!?\[([^\]]*)\]\(([^)]+)\)", text):
+        raw = match.group(2).strip()
+        if not raw or raw.startswith("<"):
+            continue
+        target = raw.split()[0].strip("<>")
+        if not target or target.startswith(("#", "mailto:", "http://", "https://")):
+            continue
+        found.append(target.split("#")[0])
+    return [u for u in found if u]
+
+
+def missing_relative(path: Path, target: str) -> str | None:
+    """Return an error if a relative Markdown target does not exist on disk."""
+    dest = (path.parent / target).resolve()
+    root = lib.ROOT.resolve()
+    try:
+        dest.relative_to(root)
+    except ValueError:
+        return "path escapes the repository"
+    if not dest.exists():
+        return "missing file or folder"
+    return None
 
 
 def syntax_error(url: str) -> str | None:
@@ -98,9 +125,16 @@ def main(argv: list[str] | None = None) -> int:
     args = ap.parse_args(argv)
 
     targets: list[Path] = []
-    for item in args.files or [str(lib.ROOT / "README.md"), str(lib.ENTRIES_DIR)]:
+    default = [str(lib.ROOT / "README.md"), str(lib.ENTRIES_DIR)]
+    skills = lib.ROOT / "skills"
+    if skills.is_dir():
+        default.append(str(skills))
+    for item in args.files or default:
         p = Path(item)
-        targets += sorted(p.glob("*.yaml")) if p.is_dir() else [p]
+        if p.is_dir():
+            targets += sorted(p.rglob("*.yaml")) + sorted(p.rglob("*.md"))
+        else:
+            targets.append(p)
     where: dict[str, str] = {}
     for path in targets:
         for url in extract(path.read_text(encoding="utf-8")):
@@ -131,8 +165,19 @@ def main(argv: list[str] | None = None) -> int:
             elif state == "unverified":
                 unverified += 1
                 print(f"unverified {u} ({where[u]}): {detail}")
+    rel_count = 0
+    for path in targets:
+        if not path.is_file():
+            continue
+        for target in extract_relative(path.read_text(encoding="utf-8")):
+            rel_count += 1
+            why = missing_relative(path, target)
+            if why:
+                failures += 1
+                print(f"FAIL {target} ({path}): {why}")
+
     mode = "offline syntax" if args.offline else "online"
-    print(f"{len(where)} links ({mode}): {failures} failed, {unverified} unverified, {len(skipped)} skipped")
+    print(f"{len(where)} links ({mode}): {failures} failed, {unverified} unverified, {len(skipped)} skipped; {rel_count} relative")
     return 1 if failures else 0
 
 

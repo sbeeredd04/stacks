@@ -4,15 +4,26 @@
   "title": "Sri's picks extras (non-entry lines)",
   "type": "object",
   "additionalProperties": false,
-  "required": ["schema_version"],
+  "required": [
+    "schema_version"
+  ],
   "properties": {
-    "schema_version": { "type": "integer", "const": 1 },
+    "schema_version": {
+      "type": "integer",
+      "const": 1
+    },
     "daily_setup": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["line"],
+      "required": [
+        "line"
+      ],
       "properties": {
-        "line": { "type": "string", "minLength": 1, "maxLength": 280 }
+        "line": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 280
+        }
       }
     },
     "never_tried": {
@@ -20,11 +31,57 @@
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["name", "line"],
+        "required": [
+          "name",
+          "line"
+        ],
         "properties": {
-          "name": { "type": "string", "minLength": 1, "maxLength": 80 },
-          "slug": { "type": "string", "minLength": 1, "maxLength": 80 },
-          "line": { "type": "string", "minLength": 1, "maxLength": 200 }
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 80
+          },
+          "slug": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 80
+          },
+          "line": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 200
+          }
+        }
+      }
+    },
+    "own_skills": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "path",
+          "line"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 80
+          },
+          "path": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 200,
+            "pattern": "^skills/.+",
+            "description": "Repo-relative path under skills/, trailing slash for a folder."
+          },
+          "line": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 280
+          }
         }
       }
     }

@@ -7,7 +7,7 @@
 Rules (also in CONTRIBUTING.md):
 - Preview takes and the rendered preview live only under tests/ or notes/.
 - An entry may have a `take` only when take.by is `sri`. Fixture authors are not allowed.
-- The preview fixture's take `line` and `why` strings must not appear in entries/ or README.md.
+- The preview fixture's take `line` and `why` strings must not appear in entries/, README.md, or skills/.
   (The preview reuses real slugs, so slugs themselves are not a leak signal.)
 """
 
@@ -64,6 +64,11 @@ def check(readme: Path, entries_dir: Path, takes_path: Path) -> list[str]:
             if not isinstance(take, dict) or take.get("by") != "sri":
                 who = take.get("by") if isinstance(take, dict) else type(take).__name__
                 errors.append(f"{path.name}: take.by must be 'sri' (found {who!r})")
+    skills_dir = lib.ROOT / "skills"
+    if skills_dir.is_dir():
+        for path in sorted(skills_dir.rglob("*")):
+            if path.is_file() and path.suffix.lower() in {".md", ".yaml", ".yml", ".txt"}:
+                texts.append((path.as_posix(), path.read_text(encoding="utf-8")))
     for where, text in texts:
         for phrase in phrases:
             if phrase in text:
@@ -83,7 +88,7 @@ def main(argv: list[str] | None = None) -> int:
             print(f"FAIL {e}", file=sys.stderr)
         print(f"{len(errors)} picks-leak check(s) failed", file=sys.stderr)
         return 1
-    print("ok: no preview takes leaked into entries/ or README.md")
+    print("ok: no preview takes leaked into entries/, README.md, or skills/")
     return 0
 
 

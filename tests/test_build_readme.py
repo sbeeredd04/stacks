@@ -99,3 +99,31 @@ def test_live_takes_do_not_change_table_order(inputs):
     def rows(text):
         return [line for line in text.splitlines() if line.startswith("| [")]
     assert rows(br.render(entries, tax, site, AS_OF)) == rows(br.render(stripped, tax, site, AS_OF))
+
+
+def test_from_sri_line_is_data_driven(inputs):
+    entries, tax, site = inputs
+    picks = {
+        "schema_version": 1,
+        "own_skills": [{"name": "retro", "path": "skills/retro/",
+                        "line": "Sri's own skill. No take, no tier, and not in the ledger tables."}],
+    }
+    out = br.render(entries, tax, site, AS_OF, picks=picks)
+    front = out.split("## Stacks")[0]
+    assert "**From Sri:** [retro](skills/retro/) — Sri's own skill. No take, no tier, and not in the ledger tables." in front
+    rest = out.split("## Stacks", 1)[1]
+    assert "| [retro]" not in rest and "| [Retro]" not in rest
+
+
+def test_license_note_lists_three_scopes(inputs):
+    entries, tax, site = inputs
+    picks = {
+        "schema_version": 1,
+        "own_skills": [{"name": "retro", "path": "skills/retro/", "line": "own skill"}],
+    }
+    out = br.render(entries, tax, site, AS_OF, picks=picks)
+    intro = out.split("## ")[0]
+    assert "[CC0 1.0](LICENSE-DATA)" in intro
+    assert "[MIT](LICENSE)" in intro
+    assert "[MIT](skills/retro/LICENSE)" in intro
+    assert "Data and text" in intro and "Scripts" in intro and "Skills" in intro

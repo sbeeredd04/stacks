@@ -10,3 +10,9 @@ never_tried:
   - name: gstack
     slug: gstack
     line: never tried
+
+# Sri's own skills shipped in this repo. Not ledger entries: no take, no tier, not in the tables.
+own_skills:
+  - name: retro
+    path: skills/retro/
+    line: "Sri's own skill. No take, no tier, and not in the ledger tables."

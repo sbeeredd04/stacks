@@ -49,16 +49,29 @@ on every cell. It is listed unranked. A non-author reviewer may promote it once 
 
 No tokens or secrets belong in any file in this repository.
 
+
+## Licenses
+
+- Data, entries, schema, and the prose docs: [CC0 1.0](LICENSE-DATA).
+- Scripts and other code: [MIT](LICENSE).
+- Skills in `skills/`: MIT, each with its own license file (see [skills/retro/LICENSE](skills/retro/LICENSE)).
+
+## Sri's skills
+
+Files under `skills/` are Sri's own skills shipped with this repo. They are not ledger
+entries: they have no take, no tier, and must not appear in the evidence tables. Link
+them from `data/picks.yaml` (`own_skills`) so the README "From Sri" line stays data-driven.
+`scripts/sync_entries.sh` must never delete or overwrite `skills/`.
+
 ## Sri's picks and preview fixtures
 
 Real `take` fields belong only on entries, and only with `take.by: sri`. They are Sri's
-opinions. Non-entry lines (daily setup, never-tried notes) live in `data/picks.yaml` and must
-quote his words. A leftover layout fixture is `tests/fixtures/picks-preview-takes.yaml`
-(illustrative only, withdrawn from `notes/`). Never copy fixture wording into `entries/` or
-the live `README.md`.
+opinions. Non-entry lines (daily setup, never-tried notes, and Sri's own skills) live in
+`data/picks.yaml`. Daily setup and never-tried notes must quote his words. A leftover layout fixture is `tests/fixtures/picks-preview-takes.yaml`
+(illustrative only, withdrawn from `notes/`). Never copy fixture wording into `entries/`, `skills/`, or the live `README.md`.
 
 `python3 scripts/check_picks_leak.py` (run by `scripts/check.sh`) fails if preview take
-lines appear in `entries/` or `README.md`, or if an entry has a `take` whose `by` is not
+lines appear in `entries/`, `README.md`, or `skills/`, or if an entry has a `take` whose `by` is not
 `sri`. The preview reuses real slugs, so a slug match is not treated as a leak; the
 illustrative wording is.
 
@@ -68,5 +81,6 @@ Until 13 December 2026, `bash scripts/sync_entries.sh` copies `../entries` into 
 after validating the source, reapplies repo-side overlays, refreshes new GitHub facts,
 regenerates the README and METHODOLOGY.md, runs the gate, and commits on `dev` when
 something changed. On or after that date, or if `.factory/FREEZE` exists, the script
-refuses unless `--force` is passed. A second run with no changes is a no-op.
+refuses unless `--force` is passed. A second run with no changes is a no-op. The script refuses a dest under `skills/`
+or at the repo root, and never deletes or overwrites `skills/`.
 

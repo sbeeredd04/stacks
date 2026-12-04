@@ -4,7 +4,7 @@ What each project has published, with a link in every cell. No composite scores,
 
 Maintained by sbeeredd04, who also authors Software Factory. An entry for the maintainer's own project is unranked and cannot be promoted by him. [Disclosures](DISCLOSURES.md) · [Methodology](METHODOLOGY.md) · [Contributing](CONTRIBUTING.md)
 
-Scripts and other code are [MIT](LICENSE). Entries, data, schema, and the prose docs are [CC0 1.0](LICENSE-DATA).
+Data and text are [CC0 1.0](LICENSE-DATA). Scripts are [MIT](LICENSE). Skills in `skills/` are [MIT](skills/retro/LICENSE).
 
 > Draft, local only. The repository [sbeeredd04/stacks](https://github.com/sbeeredd04/stacks) is not published yet.
 
@@ -36,6 +36,8 @@ Sri's opinions. They do not change any tier, order, or evidence cell.
 ### Skip
 
 - [Superpowers](https://github.com/obra/superpowers) — Tried Superpowers, wasn't that great. BMad is a lot better.
+
+**From Sri:** [retro](skills/retro/) — Sri's own skill. No take, no tier, and not in the ledger tables.
 
 ## Stacks
 

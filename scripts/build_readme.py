@@ -160,6 +160,28 @@ def table(entries: list[dict], ctx: Ctx) -> str:
 
 # --- sections -----------------------------------------------------------------------------
 
+
+def license_note(ctx: Ctx) -> str:
+    """Three-scope license line, with skills/ links taken from data/picks.yaml."""
+    parts = [
+        "Data and text are [CC0 1.0](LICENSE-DATA).",
+        "Scripts are [MIT](LICENSE).",
+    ]
+    licenses = []
+    for item in (ctx.picks or {}).get("own_skills") or []:
+        path = (item.get("path") or "").rstrip("/")
+        if path:
+            loc = f"{path}/LICENSE"
+            if loc not in licenses:
+                licenses.append(loc)
+    if len(licenses) == 1:
+        parts.append(f"Skills in `skills/` are [MIT]({licenses[0]}).")
+    elif licenses:
+        linked = ", ".join(f"[MIT]({loc})" for loc in licenses)
+        parts.append(f"Skills in `skills/` are {linked}.")
+    return " ".join(parts)
+
+
 def render_intro(ctx: Ctx) -> str:
     """Short opener: what this is, why to trust it, and the links. No rubric tables."""
     site = ctx.site
@@ -169,8 +191,7 @@ def render_intro(ctx: Ctx) -> str:
            f"Maintained by {site['maintainer']}, who also authors Software Factory. "
            "An entry for the maintainer's own project is unranked and cannot be promoted by him. "
            "[Disclosures](DISCLOSURES.md) · [Methodology](METHODOLOGY.md) · [Contributing](CONTRIBUTING.md)", "",
-           "Scripts and other code are [MIT](LICENSE). Entries, data, schema, and the prose docs are "
-           "[CC0 1.0](LICENSE-DATA).", ""]
+           license_note(ctx), ""]
     if not site.get("published"):
         out += [f"> Draft, local only. The repository [{site['repo']}]({url}) is not published yet.", ""]
     if any(is_seed(e) for e in ctx.entries):
@@ -211,7 +232,8 @@ def render_picks(ctx: Ctx) -> str:
     extras = ctx.picks or {}
     daily = (extras.get("daily_setup") or {}).get("line")
     never = extras.get("never_tried") or []
-    if not taken and not daily and not never:
+    own = extras.get("own_skills") or []
+    if not taken and not daily and not never and not own:
         return ""
     out = ["## Sri's picks", "",
            "Sri's opinions. They do not change any tier, order, or evidence cell.", ""]
@@ -240,6 +262,18 @@ def render_picks(ctx: Ctx) -> str:
             mark = " *(author's own project)*" if is_author_entry(e) else ""
             out.append(f"- [{esc(e['name'])}]({e['url']}) — {line}{mark}")
         out.append("")
+    if own:
+        rendered = []
+        for item in own:
+            name = item.get("name") or ""
+            path = item.get("path") or ""
+            line = item.get("line") or ""
+            link = f"[{esc(name)}]({path})" if path else esc(name)
+            rendered.append(f"{link} — {line}")
+        if len(rendered) == 1:
+            out += [f"**From Sri:** {rendered[0]}", ""]
+        else:
+            out += ["**From Sri:**", ""] + [f"- {r}" for r in rendered] + [""]
     return "\n".join(out).rstrip()
 
 

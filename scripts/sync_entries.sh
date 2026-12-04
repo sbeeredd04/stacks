@@ -11,6 +11,8 @@
 # slugs already in the dest; refreshes only new or still-null GitHub entries.
 # Regenerates README.md and METHODOLOGY.md, runs the gate, and commits on dev
 # when something changed. A second run with no changes is a no-op.
+# Never deletes or overwrites skills/: dest must not be the repo root or anything
+# under skills/.
 #
 # Freeze: refuses on or after 2026-12-13, or when .factory/FREEZE exists,
 # unless --force is passed. Tests may set LEDGER_TODAY=YYYY-MM-DD and
@@ -51,10 +53,28 @@ while [ $# -gt 0 ]; do
 done
 
 SOURCE="$(cd "$SOURCE" && pwd)"
-mkdir -p "$DEST"
-DEST="$(cd "$DEST" && pwd)"
 
 die() { echo "sync_entries: $*" >&2; exit 1; }
+
+# Resolve DEST without creating it, then refuse the repo root and anything under skills/.
+if [ -d "$DEST" ]; then
+  DEST="$(cd "$DEST" && pwd)"
+else
+  parent="$(dirname "$DEST")"
+  [ -d "$parent" ] || die "dest parent does not exist: $parent"
+  DEST="$(cd "$parent" && pwd)/$(basename "$DEST")"
+fi
+ROOT_ABS="$(cd "$ROOT" && pwd)"
+if [ "$DEST" = "$ROOT_ABS" ]; then
+  die "refusing to sync into the repo root (would mix entries with skills/)"
+fi
+if [ -d "$ROOT_ABS/skills" ]; then
+  SKILLS="$(cd "$ROOT_ABS/skills" && pwd)"
+  case "$DEST" in
+    "$SKILLS"|"$SKILLS"/*) die "refusing to sync into skills/" ;;
+  esac
+fi
+mkdir -p "$DEST"
 
 if [ "$FORCE" -ne 1 ]; then
   if [ -f "$FREEZE_FILE" ]; then
