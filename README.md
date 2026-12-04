@@ -6,8 +6,6 @@ Maintained by sbeeredd04, who also authors Software Factory. An entry for the ma
 
 Data and text are [CC0 1.0](LICENSE-DATA). Scripts are [MIT](LICENSE). Skills in `skills/` are [MIT](skills/retro/LICENSE).
 
-> Draft, local only. The repository [sbeeredd04/stacks](https://github.com/sbeeredd04/stacks) is not published yet.
-
 > Entries are seeded and checked by the author. There is no outside reviewer yet. They are marked `seed` in the tables for that reason.
 
 Statuses and checked dates are as of 2026-12-03. A `Checked` date more than 45 days older is marked `(old)`.
