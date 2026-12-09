@@ -61,9 +61,11 @@ ledger:
     na_reason: 'Category harness-tool: an independent review or verification step does not apply here; a text search
       of the README (read 2026-12-03, 44192 bytes) found no such mechanism.'
   L3:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-04): the match is advice for ''CI/CD and headless automation'' to ''prefer deterministic
+      terminal commands'' such as `omc setup` and `omc ask`. No hook or CI check that blocks the agent''s work is
+      described. The notifications docs page was not read.'
   L4:
     cell: ◐
     link: https://github.com/Yeachan-Heo/oh-my-claudecode#readme
@@ -82,9 +84,11 @@ ledger:
       test or matrix found.'
     source: project-published
   L7:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-04): `omc config-stop-callback` registers Discord or Slack webhooks that fire when
+      a session stops (notifications). That is an outbound notification, not a schedule, GitHub-event or CI trigger
+      that starts a run. The notifications docs page was not read.'
   L8:
     cell: '?'
     link: null

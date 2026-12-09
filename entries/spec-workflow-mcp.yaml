@@ -46,9 +46,11 @@ ledger:
     note: Only the README was read for this entry (no web search) and it reports no measured lift vs a no-stack
       baseline.
   L2:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-07): no independent review or verification step for agent work is described. ''Audit
+      Logging'' is structured JSON logs; ''read-only filesystem'' is Docker hardening of the dashboard container,
+      not a reviewer of the agent''s patch.'
   L3:
     cell: ○
     link: null

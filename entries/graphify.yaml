@@ -58,13 +58,18 @@ ledger:
     note: 'README read 2026-12-03: the keyword matches I checked are unrelated to this mechanism; no sign of an
       independent review or verification step; project docs sites not read.'
   L3:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/Graphify-Labs/graphify#readme
+    note: 'README (read 2026-12-05): `graphify install --project --strict` ''makes Read and dedicated Grep share one
+      denial per session unless a recent graph query has oriented the agent (default 30 minutes)''. Pi uses `graphify
+      pi guard install`, which ''runs the installed graphify hook-guard before Pi''s read, grep, find and search-style
+      bash calls.'' No enforcement-test was read.'
+    source: project-published
   L4:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-06): ''Headless graphify extract'' is a CLI for document/PDF extraction that needs
+      an API key, not a documented unattended coding-agent run with a stop rule or cost cap.'
   L5:
     cell: ○
     link: null

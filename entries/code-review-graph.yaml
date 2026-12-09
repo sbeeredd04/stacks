@@ -57,9 +57,13 @@ ledger:
     note: Only the README was read for this entry (no web search) and it reports no measured lift vs a no-stack
       baseline.
   L2:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/tirth8205/code-review-graph#readme
+    note: 'README (read 2026-12-04): `detect-changes --brief` is documented as ''Top 3 to review, risk + token savings
+      (read-only)'' and the command table repeats ''Read-only. Queries the existing graph for the current changes
+      and prints the panel.'' This is a read-only review aid, not a verifier that cannot edit a patch; no catch rate
+      found.'
+    source: project-published
   L3:
     cell: ○
     link: null
@@ -67,9 +71,10 @@ ledger:
       trigger incremental graph updates; the pre-commit hook ''prints only the short review''. None is described as
       blocking a commit. Docs sites not read.'
   L4:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-05): ''token budget'' is a limit on graph traversal depth/size (`traverse_graph_tool`,
+      path_to), not a documented unattended or headless run of the agent with a stop rule or cost cap.'
   L5:
     cell: ◐
     link: https://github.com/tirth8205/code-review-graph/blob/main/docs/REPRODUCING.md
@@ -86,9 +91,13 @@ ledger:
       no published install test or matrix found.'
     source: project-published
   L7:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/tirth8205/code-review-graph/blob/main/docs/GITHUB_ACTION.md
+    note: 'docs/GITHUB_ACTION.md and the README (read 2026-12-05): a composite GitHub Action runs on pull_request,
+      builds the graph on the CI runner, and ''upserts one sticky PR comment'' with risk-scored functions, flows and
+      test gaps. Optionally ''fails the job when the overall risk score reaches a threshold (fail-on-risk)''. A sample
+      comment was not opened.'
+    source: project-published
   L8:
     cell: '?'
     link: null

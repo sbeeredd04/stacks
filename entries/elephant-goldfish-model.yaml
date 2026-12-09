@@ -71,9 +71,10 @@ ledger:
       install test or matrix found.'
     source: project-published
   L7:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-07): ''webhook'' appears only as a sample design topic (webhook delivery) used to
+      demonstrate /egm-brainstorm and /egm-review. No schedule, GitHub-event or CI trigger is documented.'
   L8:
     cell: '?'
     link: null

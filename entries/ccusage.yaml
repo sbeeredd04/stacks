@@ -40,33 +40,49 @@ evidence_search:
 evidence: []
 ledger:
   L1:
-    cell: '?'
+    cell: –
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: n/a
+    na_reason: 'Harness tool (a CLI that reports token usage and cost from local coding-agent logs): not a workflow
+      stack with a lift-vs-no-stack measurement; none found in apps/ccusage/README.md (read 2026-12-08, https://github.com/ccusage/ccusage/blob/main/apps/ccusage/README.md).'
   L2:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'apps/ccusage/README.md (read 2026-12-07, https://github.com/ccusage/ccusage/blob/main/apps/ccusage/README.md,
+      14216 bytes): ccusage is a token-usage and cost report CLI. A keyword search found no independent review or
+      verification step for agent work. The repo-root README is only a pointer to this file.'
   L3:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'apps/ccusage/README.md (read 2026-12-07): the documented Claude Code ''hook integration'' is a statusline
+      that displays usage (beta), not a hook or CI check that blocks the agent''s work.'
   L4:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'apps/ccusage/README.md (read 2026-12-07): a keyword search for unattended, headless, autonomous, overnight,
+      stop rule and cost cap found no documented unattended coding-agent run. Cost figures in the README are usage
+      reports, not a run cap.'
   L5:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'apps/ccusage/README.md (read 2026-12-08, https://github.com/ccusage/ccusage/blob/main/apps/ccusage/README.md):
+      it reports the user''s coding-agent token usage and costs from local logs. It publishes no tokens or dollars
+      per task, and no context bill, for using ccusage itself.'
   L6:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/ccusage/ccusage/blob/main/apps/ccusage/README.md
+    note: 'apps/ccusage/README.md (read 2026-12-08): Installation lists package runners (npx ccusage@latest, nix run
+      github:ccusage/ccusage, bunx, pnpm dlx). Its ''Supported Sources'' table lists 20 coding-agent CLIs whose local
+      logs it reads (Claude Code, Codex, OpenCode, Amp, Droid, Cline, GitHub Copilot CLI, Gemini CLI and others).
+      Those are log sources, not agent hosts; the entry''s hosts field lists claude-code. Docs only; no published
+      install test or matrix found.'
+    source: project-published
   L7:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'apps/ccusage/README.md (read 2026-12-07): the only schedule match is the project''s own scheduled ''update
+      pricing'' workflow, which opens a PR when the pricing snapshot changes. That publishes ccusage itself, not a
+      trigger that runs agent work for a user.'
   L8:
     cell: '?'
     link: null

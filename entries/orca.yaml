@@ -47,9 +47,12 @@ ledger:
     na_reason: 'Harness tool: not a workflow stack with a lift-vs-no-stack measurement; no such measurement found
       in the sources read (README only).'
   L2:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://orca.dev/docs/review/annotate-ai-diff
+    note: 'Docs, Annotate AI Diff (read 2026-12-04): ''Orca''s inline review loop for agent-generated code. You leave
+      comments on any line of any AI-generated hunk, then send them back to the agent as a single batch for revision.''
+      The reviewer is a person in the product UI, not a read-only agent; no catch rate found.'
+    source: project-published
   L3:
     cell: ○
     link: null

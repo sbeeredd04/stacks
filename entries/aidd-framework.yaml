@@ -76,17 +76,20 @@ ledger:
     evidence_ids:
     - ev1
   L2:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-06, 11431 bytes): a keyword search found no independent review or verification step.
+      Project docs sites were not read.'
   L3:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-06): a keyword search found no hook, script or CI check that blocks the agent''s work.
+      Project docs sites were not read.'
   L4:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-06): a keyword search found no documented unattended or headless run, stop rule or
+      cost cap. Project docs sites were not read.'
   L5:
     cell: ◐
     link: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
@@ -99,9 +102,10 @@ ledger:
       Docs only; no published install test or matrix found.'
     source: project-published
   L7:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-06): a keyword search for schedule, cron, GitHub Actions or CI triggers found none.
+      Project docs sites were not read.'
   L8:
     cell: '?'
     link: null

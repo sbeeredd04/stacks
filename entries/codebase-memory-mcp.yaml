@@ -75,18 +75,21 @@ ledger:
     evidence_ids:
     - ev1
   L2:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-06): Scout, Verify and Auditor are read-only profiles for looking up and checking
+      codebase-graph evidence (task-directed verification, bounded full verification). They are not documented as
+      an independent review of the agent''s patch. No catch rate for such a review was found.'
   L3:
     cell: ○
     link: null
     note: 'README (read 2026-12-03): ''Hook augmentation is context-only and fail-open: it does not replace or block
       the requested tool call.'' No blocking hook documented.'
   L4:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-05): ''--progress'' forces progress output ''when stderr is redirected or the command
+      is run non-interactively.'' That is CLI display, not a documented unattended agent run, stop rule or cost cap.'
   L5:
     cell: ◐
     link: https://arxiv.org/abs/2603.27277
@@ -103,9 +106,10 @@ ledger:
       opencode. Docs only; no published install test or matrix found.'
     source: project-published
   L7:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-05): the GitHub Actions mention is SLSA Level 3 build provenance for the project''s
+      own releases (`gh attestation verify … --signer-workflow …`), not a trigger that runs the MCP on a user''s work.'
   L8:
     cell: '?'
     link: null

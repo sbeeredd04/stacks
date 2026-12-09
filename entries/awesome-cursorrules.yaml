@@ -47,13 +47,16 @@ ledger:
     na_reason: 'Category rules-template: an independent review or verification step does not apply here; a text
       search of the README (read 2026-12-03, 51858 bytes) found no such mechanism.'
   L3:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-06): keyword matches are titles of third-party rule files in the catalog (network
+      troubleshooting, Solana wallet safety), not a hook or CI check shipped by this list that blocks an agent''s
+      work.'
   L4:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-06): the only ''headless'' match is a catalog entry for building frontends with Momen.app
+      as a ''headless BaaS,'' not a documented unattended run of this list.'
   L5:
     cell: ○
     link: null
@@ -66,9 +69,10 @@ ledger:
       test or matrix found.'
     source: project-published
   L7:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-06): the only loose match is a catalog entry for a ''Cursor Rules Pack.'' No schedule,
+      GitHub-event or CI trigger for running this list on a user''s work is documented.'
   L8:
     cell: '?'
     link: null

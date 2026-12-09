@@ -49,17 +49,21 @@ ledger:
     note: Only the README was read for this entry (no web search) and it reports no measured lift vs a no-stack
       baseline.
   L2:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-05): ''--read-only'' is a server mode that skips write tools, not an independent review
+      or verification step.'
   L3:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-05): ''HTTPS is required and enforced'' applies to GitHub Enterprise host URLs so
+      credentials are not sent in cleartext, not to a hook or CI check that blocks the agent''s work.'
   L4:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-05): ''headless/device-code fallback'' and ''non-interactive stdio'' refer to OAuth
+      and GitHub App authentication for the server, not a documented unattended coding-agent run with a stop rule
+      or cost cap.'
   L5:
     cell: ○
     link: null
@@ -72,9 +76,11 @@ ledger:
       opencode. Docs only; no published install test or matrix found.'
     source: project-published
   L7:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-05): CI/CD coverage is tools and skills for monitoring and diagnosing GitHub Actions
+      (including workflow-failure-triage). Those are invoked by the agent, not a documented schedule or GitHub-event
+      trigger that starts the MCP itself.'
   L8:
     cell: '?'
     link: null

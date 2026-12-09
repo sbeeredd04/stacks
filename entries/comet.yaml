@@ -66,13 +66,17 @@ ledger:
     na_reason: 'Category harness-tool: an independent review or verification step does not apply here; a text search
       of the README (read 2026-12-03, 23112 bytes) found no such mechanism.'
   L3:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/rpamis/comet#readme
+    note: 'README, ''What You Can Learn'' (read 2026-12-07): ''phase exits do not rely on an agent saying "done."
+      Scripts such as comet-guard.mjs, comet-yaml-validate.mjs, and comet-state.mjs check tasks, state fields, verification
+      evidence, and archive conditions before the workflow advances.'' No enforcement-test of those scripts was read.'
+    source: project-published
   L4:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-05): ''Native is for strong models that can implement and verify autonomously'' describes
+      a setup flavour, not a documented unattended procedure with a stop rule or cost cap.'
   L5:
     cell: ○
     link: null
@@ -84,9 +88,11 @@ ledger:
       opencode. Docs only; no published install test or matrix found.'
     source: project-published
   L7:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-07): a keyword search for schedule, cron, GitHub-event or CI-failure triggers found
+      none. The CI badge points at the project''s own .github/workflows/ci.yml. ''Trigger'' matches are about invoking
+      Skills, not a schedule or forge event that starts a Comet run.'
   L8:
     cell: '?'
     link: null

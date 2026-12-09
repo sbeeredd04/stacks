@@ -78,18 +78,25 @@ ledger:
     note: 'README read 2026-12-03: the keyword matches I checked are unrelated to this mechanism; no sign of hooks,
       scripts or CI that block; project docs sites not read.'
   L4:
-    cell: '?'
-    link: https://github.com/vercel-labs/eve-software-factory-template
-    note: Template README describes triggers (GitHub label, Linear, HTTP, red CI). Unattended quality was not measured
-      here.
+    cell: ◐
+    link: https://eve.dev/docs/schedules
+    note: 'Docs, Schedules (read 2026-12-04): a schedule ''starts the agent on a cron cadence instead of waiting for
+      a message.'' A markdown-form schedule ''runs the agent on the prompt and discards the reply''; ''The session
+      has no channel, so it can''t ask a person for input or receive a follow-up message. A tool that needs approval
+      fails the session instead of waiting.'' No cost cap and no published result of such a run found.'
+    source: project-published
   L5:
     cell: ○
     link: null
     note: The sources listed in evidence_search were read and show no published tokens or dollars per task.
   L6:
-    cell: '?'
-    link: null
-    note: Install of the template or framework was not independently verified here.
+    cell: ◐
+    link: https://github.com/vercel/eve#readme
+    note: 'README (read 2026-12-08): ''npx eve@latest init my-agent'' creates a new project, installs dependencies
+      and starts the terminal UI; ''npx eve@latest init .'' adds eve to an existing project; ''npx eve deploy'' publishes.
+      eve.dev/llms.txt lists deploy guides for Vercel and self-hosting (Node service or container). eve is its own
+      runtime (hosts: other-host). Docs only; no published install test or matrix found.'
+    source: project-published
   L7:
     cell: ◐
     link: https://github.com/vercel-labs/eve-software-factory-template

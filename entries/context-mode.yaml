@@ -84,9 +84,13 @@ ledger:
     na_reason: 'Category mcp-server: an independent review or verification step does not apply here; a text search
       of the README (read 2026-12-03, 49225 bytes) found no such mechanism.'
   L3:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/mksglu/context-mode#readme
+    note: 'README (read 2026-12-04): ''Before a tool runs, the PreToolUse hook checks the call in a fixed order: the
+      user''s deny list, WebFetch, curl and wget, inline HTTP and build commands, then a full-file Read over OUTPUT_CAP
+      (16,384 B)… When a check matches, the hook stops the call and its reply names the exact ctx_* call to use.''
+      No enforcement-test was read.'
+    source: project-published
   L4:
     cell: –
     link: null

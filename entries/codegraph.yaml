@@ -69,13 +69,17 @@ ledger:
     na_reason: 'Category mcp-server: an independent review or verification step does not apply here; a text search
       of the README (read 2026-12-03, 80915 bytes) found no such mechanism.'
   L3:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-05): the only blocking hook described is in the benchmark methodology: ''The codegraph
+      CLI is blocked in both arms'' by a sanitized PATH plus a PreToolUse hook, so the eval cannot call the CLI. That
+      is a test-harness control, not a product hook that blocks the user''s agent work.'
   L4:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-06): ''claude -p'' / ''Claude Code, headless'' appears in the benchmark methodology
+      comparing answers with and without CodeGraph, not as a documented unattended product run with a stop rule or
+      cost cap.'
   L5:
     cell: ◐
     link: https://github.com/colbymchenry/codegraph#benchmark-results
@@ -92,9 +96,10 @@ ledger:
       copilot, gemini-cli. Docs only; no published install test or matrix found.'
     source: project-published
   L7:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-06): the only GitHub Actions mention is the project''s own ''Release workflow (.github/workflows/release.yml in that repo)
+      — never from a laptop,'' which publishes CodeGraph itself, not a trigger that runs CodeGraph on a user''s work.'
   L8:
     cell: '?'
     link: null

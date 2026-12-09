@@ -81,9 +81,10 @@ ledger:
     note: 'README read 2026-12-03: the keyword matches I checked are unrelated to this mechanism; no sign of hooks,
       scripts or CI that block; project docs sites not read.'
   L4:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-04): ''--headless'' is listed as a Chrome/server launch parameter in the configuration
+      guide pointer, not a documented unattended agent run with a stop rule or cost cap.'
   L5:
     cell: ◐
     link: https://doccraft.dev/blog/playwright-mcp-vs-devtools-mcp-vs-agent-browser

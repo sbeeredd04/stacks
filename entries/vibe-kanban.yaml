@@ -71,9 +71,11 @@ ledger:
       install test or matrix found.'
     source: project-published
   L7:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-04): the only match is a build-status badge for the project''s own .github/workflows/publish.yml.
+      That is the tool''s publish CI, not a documented schedule, GitHub-event or CI trigger that runs vibe-kanban
+      on a user''s work. Workflow file not read.'
   L8:
     cell: '?'
     link: null

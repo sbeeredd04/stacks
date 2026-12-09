@@ -66,13 +66,16 @@ ledger:
     note: 'README read 2026-12-03: the keyword matches I checked are unrelated to this mechanism; no sign of an
       independent review or verification step; project docs sites not read.'
   L3:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-06): ''enforce'' refers to starter CSS layout rules (one section per screen, image
+      weight in photos.mjs), not a hook, script or CI check that blocks the agent''s work.'
   L4:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-05): ''headless Chrome'' is used by checker scripts (`consistency.mjs`, `perf.mjs`,
+      `shoot.mjs`) to render a built page and print PASS/WARN/FAIL. That is a page-lint harness, not a documented
+      unattended coding-agent run with a stop rule or cost cap.'
   L5:
     cell: ○
     link: null

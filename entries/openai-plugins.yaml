@@ -47,9 +47,11 @@ ledger:
     na_reason: 'Category plugin: an independent review or verification step does not apply here; a text search of
       the README (read 2026-12-03, 1283 bytes) found no such mechanism.'
   L3:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-07, https://github.com/openai/plugins, 1283 bytes): it lists hooks.json as an optional
+      companion surface for plugin examples. No hook, script, or CI check that blocks the agent''s work is described
+      in this README.'
   L4:
     cell: –
     link: null
@@ -62,9 +64,14 @@ ledger:
     note: Only the README was read for this entry (no web search) and it reports no published tokens or dollars
       per task.
   L6:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://developers.openai.com/codex/plugins/build
+    note: Repo README and plugins/figma/README.md (read 2026-12-08, https://github.com/openai/plugins) describe the
+      catalog and plugin structure but give no install command. The repo has a marketplace file, .agents/plugins/marketplace.json
+      (displayName 'Codex official'). OpenAI's Build plugins docs give the generic command 'codex plugin marketplace
+      add owner/repo' and say plugins install from the ChatGPT desktop app or the Codex CLI plugin browser; those
+      docs do not name this repo. Docs only; no published install test or matrix found.
+    source: project-published
   L7:
     cell: –
     link: null

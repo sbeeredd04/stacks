@@ -82,9 +82,10 @@ ledger:
       no catch rate found.'
     source: project-published
   L3:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-06, 12663 bytes): a keyword search found no hook, script or CI check that blocks the
+      agent''s work. Linked articles and kiro.dev docs were not read.'
   L4:
     cell: ◐
     link: https://github.com/gotalab/cc-sdd#readme
@@ -107,9 +108,10 @@ ledger:
       no published install test or matrix found.'
     source: project-published
   L7:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-06): a keyword search for schedule, cron, GitHub Actions or CI triggers found none.
+      Linked articles were not read.'
   L8:
     cell: '?'
     link: null

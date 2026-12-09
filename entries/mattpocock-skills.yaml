@@ -98,9 +98,13 @@ ledger:
     evidence_ids:
     - ev1
   L2:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/mattpocock/skills/blob/main/skills/engineering/code-review/SKILL.md
+    note: 'SKILL.md for /code-review, also listed in the README (read 2026-12-05): two parallel sub-agents, ''Start
+      every sub-agent with a fresh context window,'' covering Standards and Spec; they ''report'' findings and the
+      parent ''aggregates their findings'' without merging or reranking. Whether the sub-agents are tool-restricted
+      from editing is not stated; no catch rate found.'
+    source: project-published
   L3:
     cell: –
     link: null

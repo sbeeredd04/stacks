@@ -56,9 +56,11 @@ ledger:
       rules in settings.json ''block dangerous'' operations. Block rate not tested.'
     source: project-published
   L4:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-04): the only ''headless'' mention is a scripted key-press check of the game prototype
+      in a headless browser (''Checked before you get it''), not a documented unattended run of the stack. No stop
+      rule or cost cap found.'
   L5:
     cell: ○
     link: null

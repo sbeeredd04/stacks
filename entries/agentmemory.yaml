@@ -95,9 +95,10 @@ ledger:
       PreCompact, Stop) that capture and recall memory; none is described as blocking a tool call. Docs sites not
       read.'
   L4:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-04): ''token budget'' is the default cap on memory retrieved into a new session (default
+      2000 tokens), not a documented unattended run, stop rule or run-level cost cap.'
   L5:
     cell: ◐
     link: https://github.com/vshulcz/coding-agent-memory-benchmark
@@ -115,9 +116,10 @@ ledger:
       codex, opencode. Docs only; no published install test or matrix found.'
     source: project-published
   L7:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-04): the only match is Claude Code''s own cleanupPeriodDays setting deleting old JSONL
+      transcripts, not a schedule, GitHub-event or CI trigger provided by agentmemory.'
   L8:
     cell: '?'
     link: null

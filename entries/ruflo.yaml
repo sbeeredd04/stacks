@@ -72,9 +72,11 @@ ledger:
     note: 'Third-party: Kiruban baseline matched every tool; Ruflo quality 100.0 (ev1). Not reviewer-checked.'
     source: third-party-published
   L2:
-    cell: '?'
+    cell: ○
     link: null
-    note: Claims not verified.
+    note: 'README (read 2026-12-05): ''Read-only by default'' describes the phone companion, which ''sees the shared
+      workspaces and their status, and changes nothing.'' That is a status view, not an independent review or verification
+      step for agent work.'
   L3:
     cell: ◐
     link: https://github.com/ruvnet/ruflo/blob/main/plugins/ruflo-protector/README.md
@@ -102,9 +104,11 @@ ledger:
       install test or matrix found.'
     source: project-published
   L7:
-    cell: '?'
+    cell: ○
     link: null
-    note: Claims not verified.
+    note: 'README and the ruflo-autopilot plugin README (read 2026-12-05): keyword matches are badges, init flags
+      and Claude Code''s ScheduleWakeup (a 270s heartbeat to keep the prompt cache warm in /loop). No schedule, GitHub-event
+      or CI trigger that starts a Ruflo run is documented.'
   L8:
     cell: '?'
     link: null
