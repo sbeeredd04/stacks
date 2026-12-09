@@ -10,7 +10,12 @@ sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parents[1]
 import build_readme as br  # noqa: E402
 import ledgerlib as lib  # noqa: E402
 
-AS_OF = dt.date(2026, 12, 3)
+def _as_of() -> dt.date:
+    """The stamp the README gets when no --as-of is given: newest checked date in the entries."""
+    return br.default_as_of([e for _, e in lib.load_entries(lib.ENTRIES_DIR)])
+
+
+AS_OF = _as_of()
 
 
 @pytest.fixture(scope="module")
@@ -162,5 +167,5 @@ def test_methodology_follows_out(tmp_path):
 
 
 def test_check_without_out_uses_live_paths():
-    rc = br.main(["--check", "--as-of", "2026-12-03"])
+    rc = br.main(["--check", "--as-of", AS_OF.isoformat()])
     assert rc == 0
