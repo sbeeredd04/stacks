@@ -26,7 +26,12 @@ use_cases:
 primary_use_case: verify-work
 repo_facts:
   stars: {value: 0, checked: 2026-12-03, scope: repo}
-  last_commit: {date: 2026-10-16, branch: main, checked: 2026-12-03, scope: default-branch}
+  last_commit:
+    date: 2026-10-16
+    branch: main
+    checked: 2026-12-03
+    scope: default-branch
+    note: 'Latest entry of the GitHub commits Atom feed for the default branch, converted to America/Los_Angeles. Unmerged branch: feat/factory-v2.'
   archived: false
 disclosures:
 - author-entry
