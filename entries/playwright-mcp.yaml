@@ -27,8 +27,8 @@ use_cases:
 - connect-tools
 primary_use_case: verify-work
 repo_facts:
-  stars: {value: 40479, checked: 2026-12-03, scope: repo}
-  last_commit: {date: 2026-12-01, branch: main, checked: 2026-12-03, scope: default-branch}
+  stars: {value: 40802, checked: 2026-12-08, scope: repo}
+  last_commit: {date: 2026-12-07, branch: main, checked: 2026-12-08, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E1
@@ -70,17 +70,21 @@ ledger:
     evidence_ids:
     - ev1
   L2:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-05): ''Read-only: true/false'' flags in the tool table describe whether individual
+      MCP tools mutate the browser or page, not an independent review or verification step for agent-written code.'
   L3:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-05): `--blocked-origins` / `blockedOrigins` are browser network settings (origins
+      the browser may not request), not hooks, scripts or CI that block the agent''s work.'
   L4:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-04): ''--headless'' and PLAYWRIGHT_MCP_HEADLESS launch the browser without a window;
+      ''--idle-timeout'' closes an idle browser. These are browser process settings, not a documented unattended coding-agent
+      run with a stop rule or cost cap.'
   L5:
     cell: ◐
     link: https://doccraft.dev/blog/playwright-mcp-vs-devtools-mcp-vs-agent-browser

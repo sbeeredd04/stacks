@@ -21,8 +21,8 @@ use_cases:
 - find-and-install
 primary_use_case: find-and-install
 repo_facts:
-  stars: {value: 30878, checked: 2026-12-03, scope: repo}
-  last_commit: {date: 2026-12-03, branch: main, checked: 2026-12-03, scope: default-branch}
+  stars: {value: 31084, checked: 2026-12-08, scope: repo}
+  last_commit: {date: 2026-12-02, branch: main, checked: 2026-12-08, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E1
@@ -52,13 +52,16 @@ ledger:
     note: Only the README was read for this entry (no web search) and it reports no measured lift vs a no-stack
       baseline.
   L2:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-06): the only ''verify'' match is ''Per-tool README with install/verify/update steps.''
+      That is install documentation, not an independent review or verification step for agent work.'
   L3:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-06): keyword matches are a catalog of engineering skills (CI/CD builder, security
+      auditor) and the Agent Launcher line (scheduling is recorded under L7). No hook, script or CI check that blocks
+      the agent''s work is described in the README.'
   L4:
     cell: –
     link: null
@@ -77,9 +80,13 @@ ledger:
       test or matrix found.'
     source: project-published
   L7:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/alirezarezvani/claude-skills/blob/main/agent-launcher/skills/run-without-you/SKILL.md
+    note: 'Skill run-without-you/SKILL.md, also listed in the README as a cron deployment loop (read 2026-12-06):
+      ''A scheduled deployment fires a fresh session on a cron cadence — the agent runs without you.'' Triggers include
+      recurring cron, event-driven curl, or on demand. cron_validator.py and deployment_builder.py are named. No example
+      receipt or live deployment was opened.'
+    source: project-published
   L8:
     cell: '?'
     link: null

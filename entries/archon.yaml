@@ -24,8 +24,8 @@ use_cases:
 - coordinate-agents
 primary_use_case: coordinate-agents
 repo_facts:
-  stars: {value: 24056, checked: 2026-12-03, scope: repo}
-  last_commit: {date: 2026-12-03, branch: dev, checked: 2026-12-03, scope: default-branch}
+  stars: {value: 24090, checked: 2026-12-08, scope: repo}
+  last_commit: {date: 2026-12-08, branch: dev, checked: 2026-12-08, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E0
@@ -53,13 +53,23 @@ ledger:
     na_reason: 'Category harness-tool: an independent review or verification step does not apply here; a text search
       of the README (read 2026-12-03, 17538 bytes) found no such mechanism.'
   L3:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/coleam00/Archon#readme
+    note: 'README, ''A software factory'' (read 2026-12-06): the merge queue ''merges the clear ready pull requests
+      that merge cleanly, through a gate that checks the review verdict and CI at the head commit and that the base
+      branch is not red.'' The docs factory page (https://archon.diy/getting-started/sdlc-factory/) restates that
+      the merge queue merges Ready, green PRs and sends back what it cannot merge. No enforcement-test was read.'
+    source: project-published
   L4:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/coleam00/Archon#readme
+    note: 'README and docs, The SDLC factory (read 2026-12-06, https://archon.diy/getting-started/sdlc-factory/):
+      queues can ''run on [their] own'' once trigger bindings are set. The build queue ''takes a ready issue, writes
+      the brief and runs archon-ship: plan, implement, review through specialist lenses, fix the findings, wait for
+      CI. It stops at a pull request whose review says Ready, asking once for any check no round can run.'' A run
+      that cannot decide ''pauses as one attention item.'' No cost cap and no published result of a timed unattended
+      run were found on those pages.'
+    source: project-published
   L5:
     cell: ○
     link: null

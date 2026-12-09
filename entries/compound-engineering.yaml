@@ -33,8 +33,8 @@ use_cases:
 - carry-memory
 primary_use_case: build-feature
 repo_facts:
-  stars: {value: 26330, checked: 2026-12-03, scope: repo}
-  last_commit: {date: 2026-12-03, branch: main, checked: 2026-12-03, scope: default-branch}
+  stars: {value: 26372, checked: 2026-12-08, scope: repo}
+  last_commit: {date: 2026-12-08, branch: main, checked: 2026-12-08, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E1
@@ -116,9 +116,11 @@ ledger:
       process'' (best effort, ''not a sandbox''). No measured catch rate found.'
     source: project-published
   L3:
-    cell: '?'
+    cell: ○
     link: null
-    note: README read for description only; not searched for evals.
+    note: 'README and the ce-code-review.md and lfg.md guides already fetched for batch 001 (read 2026-12-04): ''deterministic''
+      in the README refers to oh-my-pi''s native `/skill:<name>` command syntax, not a hook that blocks. No blocking
+      hook or CI check was found in those pages.'
   L4:
     cell: ◐
     link: https://github.com/EveryInc/compound-engineering-plugin/blob/main/docs/guides/lfg.md
@@ -138,9 +140,13 @@ ledger:
       Docs only; no published install test or matrix found.'
     source: project-published
   L7:
-    cell: '?'
-    link: null
-    note: README read for description only; not searched for evals.
+    cell: ◐
+    link: https://github.com/EveryInc/compound-engineering-plugin/blob/main/docs/guides/lfg.md
+    note: 'Guide lfg.md (read 2026-12-05): after opening a PR, `/ce-babysit-pr mode:pipeline` ''watches the open PR:
+      CI repairs via /ce-debug, incoming review comments via /ce-resolve-pr-feedback, up to three fix rounds by default.
+      Pipeline babysit stops at "CI decided," not "merged."'' This is a session that reacts to CI failure, not a GitHub
+      Actions workflow that starts the stack. No example receipt was opened.'
+    source: project-published
   L8:
     cell: '?'
     link: null

@@ -23,8 +23,8 @@ use_cases:
 - review-code
 primary_use_case: review-code
 repo_facts:
-  stars: {value: 58047, checked: 2026-12-03, scope: repo}
-  last_commit: {date: 2026-12-03, branch: main, checked: 2026-12-03, scope: default-branch}
+  stars: {value: 58977, checked: 2026-12-08, scope: repo}
+  last_commit: {date: 2026-12-08, branch: main, checked: 2026-12-08, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E1
@@ -89,9 +89,12 @@ ledger:
       tool; its F1/precision/recall are the project''s own (see evidence).'
     source: project-published
   L3:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README deterministic-engineering section and .github/workflows/ocr-review.yml (read 2026-12-04): the shipped
+      PR workflow (on pull_request_target) runs the review and can upload artifacts; it does not document a hook or
+      check that fails the job or blocks a merge. The ''hard constraints'' in the README are file-selection and bundling
+      logic inside the reviewer, not enforcement on the agent''s tools.'
   L4:
     cell: ○
     link: null

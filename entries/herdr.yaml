@@ -28,8 +28,8 @@ use_cases:
 - coordinate-agents
 primary_use_case: coordinate-agents
 repo_facts:
-  stars: {value: 54098, checked: 2026-12-03, scope: repo}
-  last_commit: {date: 2026-11-19, branch: master, checked: 2026-12-03, scope: default-branch}
+  stars: {value: 54882, checked: 2026-12-08, scope: repo}
+  last_commit: {date: 2026-12-05, branch: master, checked: 2026-12-08, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E0
@@ -70,9 +70,14 @@ ledger:
     note: Only the README was read for this entry (no web search) and it reports no published tokens or dollars
       per task.
   L6:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/herdrdev/herdr#readme
+    note: 'README (read 2026-12-08, default branch master): Install lists ''curl -fsSL https://herdr.dev/install.sh
+      | sh'', brew install herdr, mise use -g herdr, a Windows PowerShell script and binaries. The README says herdr
+      runs ''claude code, codex, cursor, opencode, grok and the rest'' without wrapping them. The entry''s hosts_note
+      (herdr.dev/docs/agents, read 2026-12-03) lists the agent integrations. Docs only; no published install test
+      or matrix found.'
+    source: project-published
   L7:
     cell: ○
     link: null

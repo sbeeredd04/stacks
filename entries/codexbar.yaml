@@ -22,8 +22,8 @@ use_cases:
 - cut-token-cost
 primary_use_case: cut-token-cost
 repo_facts:
-  stars: {value: 23567, checked: 2026-12-03, scope: repo}
-  last_commit: {date: 2026-11-21, branch: main, checked: 2026-12-03, scope: default-branch}
+  stars: {value: 23652, checked: 2026-12-08, scope: repo}
+  last_commit: {date: 2026-12-05, branch: main, checked: 2026-12-08, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E0
@@ -70,9 +70,10 @@ ledger:
       install test or matrix found.'
     source: project-published
   L7:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-07, 31207 bytes): a keyword search for schedule, cron, GitHub Actions or CI triggers
+      found none. ''Trigger'' refers to user-triggered macOS helper permissions, not a run trigger.'
   L8:
     cell: '?'
     link: null

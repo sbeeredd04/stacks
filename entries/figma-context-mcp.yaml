@@ -22,8 +22,8 @@ use_cases:
 - build-feature
 primary_use_case: connect-tools
 repo_facts:
-  stars: {value: 16377, checked: 2026-12-03, scope: repo}
-  last_commit: {date: 2026-06-24, branch: main, checked: 2026-12-03, scope: default-branch}
+  stars: {value: 16415, checked: 2026-12-08, scope: repo}
+  last_commit: {date: 2026-06-24, branch: main, checked: 2026-12-08, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E0
@@ -64,9 +64,13 @@ ledger:
     note: Only the README was read for this entry (no web search) and it reports no published tokens or dollars
       per task.
   L6:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/GLips/Figma-Context-MCP#readme
+    note: 'README (read 2026-12-08), Getting Started: gives an mcpServers JSON config (npx -y figma-developer-mcp
+      with a Figma API key) for macOS/Linux and Windows, and says ''Many code editors and other AI clients use a configuration
+      file to manage MCP servers.'' It says the server is ''specifically designed for use with Cursor''. No per-client
+      install list in the README. Docs only; no published install test or matrix found.'
+    source: project-published
   L7:
     cell: –
     link: null

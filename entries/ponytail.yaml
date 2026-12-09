@@ -33,8 +33,8 @@ use_cases:
 - review-code
 primary_use_case: keep-changes-small
 repo_facts:
-  stars: {value: 204280, checked: 2026-12-03, scope: repo}
-  last_commit: {date: 2026-11-22, branch: main, checked: 2026-12-03, scope: default-branch}
+  stars: {value: 207393, checked: 2026-12-08, scope: repo}
+  last_commit: {date: 2026-11-21, branch: main, checked: 2026-12-08, scope: default-branch}
   archived: false
 related:
 - role: port
@@ -197,9 +197,10 @@ ledger:
     na_reason: 'Category prompt-mode: hooks, scripts or CI that block does not apply here; a text search of the
       README (read 2026-12-03, 15052 bytes) found no such mechanism.'
   L4:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-05): the only related match is a status band above the prompt showing task cost, tokens
+      and time. No documented unattended or headless procedure, stop rule or cost cap was found.'
   L5:
     cell: ◐
     link: https://github.com/DietrichGebert/ponytail/blob/main/benchmarks/results/2026-10-07-agentic.md

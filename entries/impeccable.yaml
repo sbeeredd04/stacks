@@ -29,8 +29,8 @@ use_cases:
 - review-code
 primary_use_case: build-feature
 repo_facts:
-  stars: {value: 121539, checked: 2026-12-03, scope: repo}
-  last_commit: {date: 2026-12-03, branch: main, checked: 2026-12-03, scope: default-branch}
+  stars: {value: 124209, checked: 2026-12-08, scope: repo}
+  last_commit: {date: 2026-12-08, branch: main, checked: 2026-12-08, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E1
@@ -80,9 +80,10 @@ ledger:
       an optional design hook scans edited UI files. Block test not checked.'
     source: project-published
   L4:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-04): the only match is a warning, ''Review installed hooks before unattended runs,''
+      not a documented unattended procedure, stop rule or cost cap.'
   L5:
     cell: ◐
     link: https://ddewhurst.com/blog/hallmark-vs-impeccable-vs-taste-skill/

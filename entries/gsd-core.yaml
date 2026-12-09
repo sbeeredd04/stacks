@@ -34,8 +34,8 @@ use_cases:
 - build-feature
 primary_use_case: carry-memory
 repo_facts:
-  stars: {value: 12036, checked: 2026-12-03, scope: repo}
-  last_commit: {date: 2026-12-03, branch: next, checked: 2026-12-03, scope: default-branch}
+  stars: {value: 12134, checked: 2026-12-08, scope: repo}
+  last_commit: {date: 2026-12-08, branch: next, checked: 2026-12-08, scope: default-branch}
   archived: false
 related:
 - role: predecessor
@@ -115,9 +115,11 @@ ledger:
       cursor. Docs only; no published install test or matrix found.'
     source: project-published
   L7:
-    cell: '?'
+    cell: ○
     link: null
-    note: README read for description only; not searched for evals.
+    note: 'README and two how-tos already fetched (read 2026-12-05: resolve-cicd-pipeline-findings.md, adopt-the-v2-exit-contract.md):
+      those pages cover reviewing a project''s pipeline files and adopting gsd-tools exit codes in a caller''s CI
+      gate. No schedule, GitHub-event or CI trigger that starts a GSD phase run is documented there.'
   L8:
     cell: '?'
     link: null

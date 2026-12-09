@@ -32,8 +32,8 @@ use_cases:
 - verify-work
 primary_use_case: build-feature
 repo_facts:
-  stars: {value: 122432, checked: 2026-12-03, scope: repo}
-  last_commit: {date: 2026-12-03, branch: main, checked: 2026-12-03, scope: default-branch}
+  stars: {value: 123617, checked: 2026-12-08, scope: repo}
+  last_commit: {date: 2026-12-02, branch: main, checked: 2026-12-08, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E1
@@ -110,9 +110,11 @@ ledger:
       Mechanism documented; no catch rate found.'
     source: project-published
   L3:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-04): matches are skill instructions (''/constraints'' to ''enforce it everywhere'';
+      ''test-driven-development…enforced''; a security-checklist.md described as ''Pre-commit checks''). An instruction
+      in a prompt is not enforcement; no hook or CI check that blocks was found in the README.'
   L4:
     cell: ◐
     link: https://github.com/addyosmani/agent-skills#readme
@@ -137,9 +139,12 @@ ledger:
       opencode. Docs only; no published install test or matrix found.'
     source: project-published
   L7:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-04) and the repo''s .github/workflows listing on GitHub (read 2026-12-04): the README
+      names `.github/workflows/` under ''Contributor tooling'' (validation, routing evals, and CI). The only workflow
+      file listed is test-plugin-install.yml, the project''s own plugin-install CI, not a trigger that runs the skills
+      on a user''s work. The workflow file itself was not read.'
   L8:
     cell: '?'
     link: null

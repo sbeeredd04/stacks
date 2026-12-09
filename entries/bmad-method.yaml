@@ -30,8 +30,8 @@ use_cases:
 - build-feature
 primary_use_case: write-specs
 repo_facts:
-  stars: {value: 56132, checked: 2026-12-03, scope: repo}
-  last_commit: {date: 2026-11-30, branch: main, checked: 2026-12-03, scope: default-branch}
+  stars: {value: 56387, checked: 2026-12-08, scope: repo}
+  last_commit: {date: 2026-12-06, branch: main, checked: 2026-12-08, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E1
@@ -129,9 +129,11 @@ ledger:
       only; no published install test or matrix found.'
     source: project-published
   L7:
-    cell: '?'
+    cell: ○
     link: null
-    note: README read for description only; not searched for evals.
+    note: 'BMad Method README and the optional BMad Loop README (https://github.com/bmad-code-org/bmad-loop#readme,
+      read 2026-12-04): no schedule, GitHub-event or CI trigger that starts a BMad or BMad Loop run is documented.
+      The Loop README''s CI badge is the module''s own project CI.'
   L8:
     cell: '?'
     link: null

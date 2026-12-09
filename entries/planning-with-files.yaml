@@ -28,8 +28,8 @@ use_cases:
 - run-unattended
 primary_use_case: carry-memory
 repo_facts:
-  stars: {value: 28351, checked: 2026-12-03, scope: repo}
-  last_commit: {date: 2026-12-03, branch: master, checked: 2026-12-03, scope: default-branch}
+  stars: {value: 28446, checked: 2026-12-08, scope: repo}
+  last_commit: {date: 2026-12-08, branch: master, checked: 2026-12-08, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E1
@@ -88,17 +88,26 @@ ledger:
     evidence_ids:
     - ev2
   L2:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-05): ''read-only'' refers to a `--json` CLI status response (paths, phase parse status)
+      and to some Windows plan-pointer fixes, not to an independent review or verification step.'
   L3:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/OthmanAdi/planning-with-files#readme
+    note: 'README, ''v3 Long-Running Agent Features'' (read 2026-12-04): gated mode (--gated) ''adds a Stop completion
+      gate that blocks only when all completion conditions hold at once, so an incomplete plan alone never traps a
+      session.'' SHA-256 plan attestation: ''a tampered plan body is refused at injection.'' No enforcement-test was
+      read.'
+    source: project-published
   L4:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/OthmanAdi/planning-with-files#readme
+    note: 'README, ''v3 Long-Running Agent Features'' (read 2026-12-04): autonomous mode (`/pwf --autonomous` or `init-session.sh
+      --autonomous`) ''drops the per-tool-call plan recitation, keeps the turn-start injection, and turns attestation
+      on by default.'' Auto-continue on Pi ''re-prompts the agent up to a limit of 3.'' No cost cap and no published
+      result of an unattended run found.'
+    source: project-published
   L5:
     cell: ◐
     link: https://github.com/simonether/skill-placebo

@@ -26,8 +26,8 @@ use_cases:
 - build-feature
 primary_use_case: build-feature
 repo_facts:
-  stars: {value: 158184, checked: 2026-12-03, scope: repo}
-  last_commit: {date: 2026-12-03, branch: main, checked: 2026-12-03, scope: default-branch}
+  stars: {value: 161293, checked: 2026-12-08, scope: repo}
+  last_commit: {date: 2026-12-08, branch: main, checked: 2026-12-08, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E0
@@ -47,9 +47,10 @@ ledger:
     note: Only the README was read for this entry (no web search) and it reports no measured lift vs a no-stack
       baseline.
   L2:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-05): ''read-only'' describes repository permissions on the catalog-refresh GitHub
+      Actions workflow (already recorded under L7), not an independent review or verification step for agent work.'
   L3:
     cell: –
     link: null

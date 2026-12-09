@@ -29,8 +29,8 @@ use_cases:
 - build-feature
 primary_use_case: write-specs
 repo_facts:
-  stars: {value: 529, checked: 2026-12-03, scope: repo}
-  last_commit: {date: 2026-11-22, branch: main, checked: 2026-12-03, scope: default-branch}
+  stars: {value: 533, checked: 2026-12-08, scope: repo}
+  last_commit: {date: 2026-11-22, branch: main, checked: 2026-12-08, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E1
@@ -81,13 +81,15 @@ ledger:
       explain step. Mechanism documented; catch rate not measured.'
     source: project-published
   L3:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-06): the only match is that a project ''that enforces pnpm through devEngines.packageManager
+      can reject'' a package manager, not a hook or CI check that blocks the agent''s work.'
   L4:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-06): a keyword search for unattended, headless, autonomous, overnight, cost cap and
+      max-turns found no documented unattended run, stop rule or cost cap.'
   L5:
     cell: ◐
     link: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
@@ -100,9 +102,10 @@ ledger:
       Docs only; no published install test or matrix found.'
     source: project-published
   L7:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-06): a keyword search for schedule, cron, GitHub Actions or CI triggers found none.
+      Project docs sites were not read.'
   L8:
     cell: '?'
     link: null

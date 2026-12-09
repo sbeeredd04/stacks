@@ -21,8 +21,8 @@ use_cases:
 - review-code
 primary_use_case: review-code
 repo_facts:
-  stars: {value: 35673, checked: 2026-12-03, scope: repo}
-  last_commit: {date: 2026-07-08, branch: main, checked: 2026-12-03, scope: default-branch}
+  stars: {value: 35815, checked: 2026-12-08, scope: repo}
+  last_commit: {date: 2026-07-07, branch: main, checked: 2026-12-08, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E1
@@ -66,9 +66,13 @@ ledger:
       GitTested measured catch rates (see evidence).'
     source: project-published
   L3:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/openai/codex-plugin-cc#readme
+    note: 'README, ''Enabling review gate'' (read 2026-12-07): after `/codex:setup --enable-review-gate`, ''the plugin
+      uses a Stop hook to run a targeted Codex review based on Claude''s response. If that review finds issues, the
+      stop is blocked so Claude can address them first.'' The README warns the gate can create a long-running Claude/Codex
+      loop and drain usage limits. No enforcement-test or catch rate was found.'
+    source: project-published
   L4:
     cell: –
     link: null

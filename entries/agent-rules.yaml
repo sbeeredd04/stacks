@@ -22,8 +22,8 @@ use_cases:
 - find-and-install
 primary_use_case: find-and-install
 repo_facts:
-  stars: {value: 5662, checked: 2026-12-03, scope: repo}
-  last_commit: {date: 2026-04-27, branch: main, checked: 2026-12-03, scope: default-branch}
+  stars: {value: 5660, checked: 2026-12-08, scope: repo}
+  last_commit: {date: 2026-04-27, branch: main, checked: 2026-12-08, scope: default-branch}
   archived: true
 related:
 - role: successor
@@ -42,33 +42,49 @@ evidence_search:
 evidence: []
 ledger:
   L1:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (145 bytes; says the repo is old mid-2025 material and points to steipete/agent-scripts), plus install-project-rules.sh
+      and the project-rules files pr-review.mdc, check.mdc and continuous-improvement.mdc (read 2026-12-08): no measured
+      lift vs a no-stack baseline. Sources: https://github.com/steipete/agent-rules and https://github.com/steipete/agent-rules/blob/main/install-project-rules.sh.'
   L2:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README plus project-rules/pr-review.mdc and project-rules/check.mdc (read 2026-12-07, https://github.com/steipete/agent-rules):
+      pr-review.mdc is a Cursor rule that asks the same agent to role-play six review perspectives (PM, developer,
+      QE, security, DevOps, UI/UX). That is a prompt, not an independent reviewer of the agent''s patch. The README
+      itself only says the mid-2025 Cursor material is retired in favor of steipete/agent-scripts.'
   L3:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README, project-rules/check.mdc, install-project-rules.sh, and tweak-claude.sh (read 2026-12-07): check.mdc
+      is a prompt to run a project check command and fix errors. The install scripts write rule imports into CLAUDE.md.
+      No hook, script, or CI check that blocks the agent''s work is described.'
   L4:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README, project-rules/continuous-improvement.mdc, and the install scripts (read 2026-12-07): a keyword
+      search found no documented unattended or headless run, stop rule or cost cap. continuous-improvement.mdc is
+      a guide for updating rules, not an unattended agent loop.'
   L5:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README, install-project-rules.sh and the project-rules files named above (read 2026-12-08, https://github.com/steipete/agent-rules):
+      no published tokens or dollars per task, and no published context bill for the rules.'
   L6:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/steipete/agent-rules/blob/main/install-project-rules.sh
+    note: install-project-rules.sh (read 2026-12-08), titled 'Install Project Rules for Claude Code', adds an import
+      of project-rules to ~/.claude/CLAUDE.md. The GitHub description names agents 'such as Claude Code or Cursor',
+      and project-rules/cursor-rules-meta-guide.mdc covers Cursor rule structure, but no Cursor install steps were
+      found. README points readers to steipete/agent-scripts. Docs only; no published install test or matrix found.
+    source: project-published
   L7:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README and the project-rules / install files named above (read 2026-12-07): a keyword search for schedule,
+      cron, GitHub Actions or CI triggers found none. The phrase ''Improvements scheduled for later'' in pr-review.mdc
+      is a review principle, not a run trigger.'
   L8:
     cell: '?'
     link: null

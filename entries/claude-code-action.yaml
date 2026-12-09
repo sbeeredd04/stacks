@@ -23,8 +23,8 @@ use_cases:
 - ship-changes
 primary_use_case: review-code
 repo_facts:
-  stars: {value: 10192, checked: 2026-12-03, scope: repo}
-  last_commit: {date: 2026-12-03, branch: main, checked: 2026-12-03, scope: default-branch}
+  stars: {value: 10254, checked: 2026-12-08, scope: repo}
+  last_commit: {date: 2026-12-04, branch: main, checked: 2026-12-08, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E0
@@ -49,9 +49,12 @@ ledger:
     na_reason: 'Category plugin: an independent review or verification step does not apply here; a text search of
       the README (read 2026-12-03, 4815 bytes) found no such mechanism.'
   L3:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'docs/solutions.md, ''Custom PR Review Checklist'' (read 2026-12-04, https://github.com/anthropics/claude-code-action/blob/main/docs/solutions.md):
+      the example workflow posts a summary comment with checklist results. It does not show a hook or CI check that
+      fails the job or blocks a merge; ''enforce'' is the heading for a review prompt. Other docs pages not fully
+      read.'
   L4:
     cell: –
     link: null

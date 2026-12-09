@@ -31,8 +31,8 @@ use_cases:
 - enforce-guardrails
 primary_use_case: review-code
 repo_facts:
-  stars: {value: 143384, checked: 2026-12-03, scope: repo}
-  last_commit: {date: 2026-12-03, branch: main, checked: 2026-12-03, scope: default-branch}
+  stars: {value: 142964, checked: 2026-12-08, scope: repo}
+  last_commit: {date: 2026-12-08, branch: main, checked: 2026-12-08, scope: default-branch}
   archived: false
 related:
 - role: eval-repo
@@ -127,10 +127,11 @@ ledger:
       replay; 98% of destructive calls were Ter'
     source: project-published
   L4:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked here as an unattended run with a stop rule and cost cap. The README also describes Capy crew
-      measurements; those were not reviewed for this cell.
+    note: 'README (read 2026-12-04): a keyword search for unattended, headless, autonomous, overnight, cost cap and
+      max-turns finds no documented unattended run. The word ''non-interactively'' refers to registering default hooks,
+      not to a headless agent run. No stop rule or cost cap found.'
   L5:
     cell: ◐
     link: https://github.com/garrytan/gstack/blob/main/docs/context-bill.md
@@ -145,10 +146,10 @@ ledger:
       install test or matrix found.'
     source: project-published
   L7:
-    cell: '?'
-    link: https://github.com/garrytan/gstack/blob/main/docs/pr-receipt.md
-    note: An opt-in PR receipt footer is documented. Whether runs start from a schedule, GitHub event, or CI failure
-      was not checked here.
+    cell: ○
+    link: null
+    note: 'README (read 2026-12-04): the only keyword match is that /qa ''Tests your site, API, CLI, job or webhook'';
+      that is a test target, not a schedule, GitHub-event or CI trigger that starts gstack. No such trigger documented.'
   L8:
     cell: ●
     link: https://github.com/garrytan/gstack/blob/main/docs/cut-skills.md

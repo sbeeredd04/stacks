@@ -24,8 +24,8 @@ use_cases:
 - ground-intent
 primary_use_case: review-code
 repo_facts:
-  stars: {value: 24723, checked: 2026-12-03, scope: repo}
-  last_commit: {date: 2026-12-03, branch: main, checked: 2026-12-03, scope: default-branch}
+  stars: {value: 26242, checked: 2026-12-08, scope: repo}
+  last_commit: {date: 2026-12-08, branch: main, checked: 2026-12-08, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E0
@@ -71,9 +71,10 @@ ledger:
       install test or matrix found.'
     source: project-published
   L7:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-07): ''webhook'' appears only as a sample design topic (webhook delivery) used to
+      demonstrate /egm-brainstorm and /egm-review. No schedule, GitHub-event or CI trigger is documented.'
   L8:
     cell: '?'
     link: null

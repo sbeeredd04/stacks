@@ -29,8 +29,8 @@ use_cases:
 - build-feature
 primary_use_case: build-feature
 repo_facts:
-  stars: {value: 91, checked: 2026-12-03, scope: repo}
-  last_commit: {date: 2026-10-01, branch: main, checked: 2026-12-03, scope: default-branch}
+  stars: {value: 91, checked: 2026-12-08, scope: repo}
+  last_commit: {date: 2026-10-01, branch: main, checked: 2026-12-08, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E1
@@ -82,13 +82,21 @@ ledger:
       documented; Kiruban describes mutation proof by the reviewer. No catch rate found.'
     source: project-published
   L3:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/MikeCodeur/killer-saas#readme
+    note: 'README, ''Repo-level enforcement (git hooks)'' (read 2026-12-04): opt-in with --hooks. ''pre-commit — refuses
+      code on a feature/<id> branch without a validated plan (docs/plans/<id>.md → validated: yes). Docs-only commits
+      always pass.'' The ship gate is described as server-side; ''Run ks-gate ship-allowed <id> in CI or branch protection
+      instead.'' No test showing a block was read.'
+    source: project-published
   L4:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/MikeCodeur/killer-saas#readme
+    note: 'README, ''Autonomous mode — /goal'' (read 2026-12-04): ''/goal is a native Claude Code command (not a killer-saas
+      one)''; pointed at the killer-saas commands it ''drives the whole backlog'' and ''fans out /ks-research → …
+      → /ks-review across independent stories in parallel — while the method''s gates still hold: no execution without
+      a validated plan, no ship past an open critical.'' No cost cap and no published result of such a run found.'
+    source: project-published
   L5:
     cell: ◐
     link: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
@@ -101,9 +109,12 @@ ledger:
       install test or matrix found.'
     source: project-published
   L7:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/MikeCodeur/killer-saas#readme
+    note: 'README (read 2026-12-04): ''Run `ks-gate ship-allowed <id>` in CI or branch protection instead'' of a client-side
+      ship hook, because ''/ks-ship squash-merges'' would leave no merge commit a hook could detect. A CI or branch-protection
+      trigger is documented; no example receipt or workflow file was read.'
+    source: project-published
   L8:
     cell: '?'
     link: null

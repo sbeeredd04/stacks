@@ -21,8 +21,8 @@ use_cases:
 - carry-memory
 primary_use_case: carry-memory
 repo_facts:
-  stars: {value: 121593, checked: 2026-12-03, scope: repo}
-  last_commit: {date: 2026-12-03, branch: main, checked: 2026-12-03, scope: default-branch}
+  stars: {value: 122276, checked: 2026-12-08, scope: repo}
+  last_commit: {date: 2026-12-08, branch: main, checked: 2026-12-08, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E1
@@ -98,9 +98,11 @@ ledger:
     note: 'README (read 2026-12-03): hooks hand each tool call to a small local worker for memory capture; none is
       described as blocking. The docs site hooks reference was not read.'
   L4:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-04): ''non-interactive'' refers to the installer completing without account interaction
+      in CI shells, not to a documented unattended agent run, stop rule or cost cap. The hooks-architecture docs page
+      was not read.'
   L5:
     cell: ◐
     link: https://hackernoon.com/claude-mem-tested-perfect-recall-but-at-a-cost-of-5200-tokens-per-request
@@ -117,9 +119,10 @@ ledger:
       test or matrix found.'
     source: project-published
   L7:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-04): a keyword search for schedule, cron, GitHub Actions or CI triggers finds no such
+      trigger; the one loose ''x.com'' match is the official X account link.'
   L8:
     cell: '?'
     link: null

@@ -21,8 +21,8 @@ use_cases:
 - find-and-install
 primary_use_case: find-and-install
 repo_facts:
-  stars: {value: 29313, checked: 2026-12-03, scope: repo}
-  last_commit: {date: 2026-06-24, branch: main, checked: 2026-12-03, scope: default-branch}
+  stars: {value: 29392, checked: 2026-12-08, scope: repo}
+  last_commit: {date: 2026-06-23, branch: main, checked: 2026-12-08, scope: default-branch}
   archived: false
 related:
 - role: successor

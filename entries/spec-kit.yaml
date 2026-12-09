@@ -35,8 +35,8 @@ use_cases:
 - fix-bugs
 primary_use_case: write-specs
 repo_facts:
-  stars: {value: 153681, checked: 2026-12-03, scope: repo}
-  last_commit: {date: 2026-12-03, branch: main, checked: 2026-12-03, scope: default-branch}
+  stars: {value: 154643, checked: 2026-12-08, scope: repo}
+  last_commit: {date: 2026-12-08, branch: main, checked: 2026-12-08, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E1
@@ -131,9 +131,11 @@ ledger:
       Docs only; no published install test or matrix found.'
     source: project-published
   L7:
-    cell: '?'
+    cell: ○
     link: null
-    note: README read for description only; not searched for evals.
+    note: 'README and the workflows overview already fetched (read 2026-12-06, https://github.github.io/spec-kit/workflows/overview.html):
+      Specify workflows are YAML runs with human review gates, which the docs distinguish from GitHub Actions. No
+      schedule, GitHub-event or CI trigger that starts a Spec Kit run is documented on those pages.'
   L8:
     cell: '?'
     link: null

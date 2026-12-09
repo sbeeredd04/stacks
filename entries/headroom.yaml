@@ -24,8 +24,8 @@ use_cases:
 - cut-token-cost
 primary_use_case: cut-token-cost
 repo_facts:
-  stars: {value: 81455, checked: 2026-12-03, scope: repo}
-  last_commit: {date: 2026-12-02, branch: main, checked: 2026-12-03, scope: default-branch}
+  stars: {value: 81766, checked: 2026-12-08, scope: repo}
+  last_commit: {date: 2026-12-08, branch: main, checked: 2026-12-08, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E1
@@ -132,13 +132,15 @@ ledger:
     na_reason: 'Category harness-tool: an independent review or verification step does not apply here; a text search
       of the README (read 2026-12-03, 36533 bytes) found no such mechanism.'
   L3:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-05): the only ''enforces'' match is an RFC 5280 constraint on CA certificates, not
+      a hook or CI check that blocks the agent''s work.'
   L4:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-05): a keyword search for unattended, headless, autonomous, overnight, cost cap and
+      max-turns finds no documented unattended coding-agent run, stop rule or cost cap.'
   L5:
     cell: ◐
     link: https://github.com/headroomlabs-ai/headroom/issues/4260
@@ -155,9 +157,11 @@ ledger:
       no published install test or matrix found.'
     source: project-published
   L7:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README and docs/persistent-installs (read 2026-12-05, https://docs.headroomlabs.ai/docs/persistent-installs):
+      a ''scheduled task'' or ''scheduled watchdog'' keeps the Headroom proxy running after reboot. That is process
+      persistence, not a documented schedule, GitHub-event or CI trigger that starts a coding run.'
   L8:
     cell: '?'
     link: null

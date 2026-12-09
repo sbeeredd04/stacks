@@ -33,8 +33,8 @@ use_cases:
 - carry-memory
 primary_use_case: build-feature
 repo_facts:
-  stars: {value: 315894, checked: 2026-12-03, scope: repo}
-  last_commit: {date: 2026-11-20, branch: main, checked: 2026-12-03, scope: default-branch}
+  stars: {value: 319672, checked: 2026-12-08, scope: repo}
+  last_commit: {date: 2026-11-19, branch: main, checked: 2026-12-08, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E1
@@ -86,9 +86,15 @@ ledger:
       behaviour and tests not checked.'
     source: project-published
   L4:
-    cell: '?'
-    link: null
-    note: Claims not verified.
+    cell: ◐
+    link: https://github.com/affaan-m/ECC/blob/main/skills/autonomous-loops/SKILL.md
+    note: 'Skill skills/autonomous-loops/SKILL.md (read 2026-12-06): patterns for ''running Claude Code autonomously
+      in loops,'' including a sequential pipeline of non-interactive `claude -p` calls with `set -e` so the pipeline
+      stops on failure, and a ''Continuous Claude PR Loop'' described as multi-day iterative work with CI gates. The
+      loop-operator agent prompt (agents/loop-operator.md) requires stop conditions and escalates on ''cost drift
+      outside budget window.'' No published result of such a run was found; the skill notes it is retained for compatibility
+      and points new guidance at continuous-agent-loop.'
+    source: project-published
   L5:
     cell: ◐
     link: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark

@@ -21,8 +21,8 @@ use_cases:
 - cut-token-cost
 primary_use_case: cut-token-cost
 repo_facts:
-  stars: {value: 88708, checked: 2026-12-03, scope: repo}
-  last_commit: {date: 2026-12-01, branch: develop, checked: 2026-12-03, scope: default-branch}
+  stars: {value: 89226, checked: 2026-12-08, scope: repo}
+  last_commit: {date: 2026-12-06, branch: develop, checked: 2026-12-08, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E1
@@ -102,13 +102,17 @@ ledger:
     na_reason: 'Category hook-pack: an independent review or verification step does not apply here; a text search
       of the README (read 2026-12-03, 23226 bytes) found no such mechanism.'
   L3:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-04): ''Never blocks. If a filter fails, you get the raw output, and the command''s
+      exit code is passed through unchanged.'' The hook rewrites or compresses shell output; it is not described as
+      a blocking gate. Docs site pages not read.'
   L4:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-04): the only ''claude -p'' mention is in a demo-gif caption showing the hook during
+      a one-shot print session. No documented unattended or headless procedure, stop rule or cost cap for RTK itself.
+      Docs site pages not read.'
   L5:
     cell: ◐
     link: https://blog.jetbrains.com/ai/2026/07/rtk-claude-code-token-savings/

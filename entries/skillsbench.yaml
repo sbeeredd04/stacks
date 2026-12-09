@@ -21,8 +21,8 @@ use_cases:
 - evaluate-agents
 primary_use_case: evaluate-agents
 repo_facts:
-  stars: {value: 1946, checked: 2026-12-03, scope: repo}
-  last_commit: {date: 2026-12-01, branch: main, checked: 2026-12-03, scope: default-branch}
+  stars: {value: 1960, checked: 2026-12-08, scope: repo}
+  last_commit: {date: 2026-12-06, branch: main, checked: 2026-12-08, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E1

@@ -80,7 +80,7 @@ illustrative wording is.
 
 ## Syncing the upstream entry tree
 
-Until 13 December 2026, `bash scripts/sync_entries.sh` copies `../entries` into `entries/`
+Until 15 December 2026, `bash scripts/sync_entries.sh` copies `../entries` into `entries/`
 after validating the source, reapplies repo-side overlays, refreshes new GitHub facts,
 regenerates the README and METHODOLOGY.md, runs the gate, and commits on `dev` when
 something changed. On or after that date, or if `.factory/FREEZE` exists, the script

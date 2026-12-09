@@ -21,8 +21,8 @@ use_cases:
 - find-and-install
 primary_use_case: find-and-install
 repo_facts:
-  stars: {value: 34764, checked: 2026-12-03, scope: repo}
-  last_commit: {date: 2026-12-03, branch: main, checked: 2026-12-03, scope: default-branch}
+  stars: {value: 34911, checked: 2026-12-08, scope: repo}
+  last_commit: {date: 2026-12-08, branch: main, checked: 2026-12-08, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E0
@@ -43,13 +43,22 @@ ledger:
     note: Only the README was read for this entry (no web search) and it reports no measured lift vs a no-stack
       baseline.
   L2:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/loops/engineering/adversarial-review-loop.md
+    note: 'Loop file adversarial-review-loop.md (read 2026-12-06), listed in the README as an ''adversarial review''
+      loop: ''Has a second, independent model review every change before merge so two different reviewers must agree.''
+      The run prompt says ''Max 5 review rounds.'' The stop condition is both sides approve with no blocking findings
+      and tests pass, or the round cap is reached. Whether reviewers are tool-restricted from editing is not stated;
+      no catch rate found.'
+    source: project-published
   L3:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://docs.aitmpl.com/components/hooks.md
+    note: 'Docs, Hooks (read 2026-12-05), and the README component table: hooks are ''shell commands that run on events
+      such as before a tool call''; ''Unlike an instruction, a hook always runs''; ''A PreToolUse hook that exits
+      with code 2 blocks the tool call.'' The README lists example hooks including ''blocking direct pushes.'' These
+      are catalog hooks the user installs. A specific hook file was not opened; no enforcement-test was read.'
+    source: project-published
   L4:
     cell: ◐
     link: https://github.com/davila7/claude-code-templates#readme

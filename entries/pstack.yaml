@@ -31,8 +31,13 @@ use_cases:
 - verify-work
 primary_use_case: fix-bugs
 repo_facts:
-  stars: {value: 21357, checked: 2026-12-03, scope: parent-repo}
-  last_commit: {date: 2026-11-30, branch: main, checked: 2026-12-03, scope: path}
+  stars: {value: 22601, checked: 2026-12-08, scope: parent-repo}
+  last_commit:
+    date: 2026-12-03
+    branch: main
+    checked: 2026-12-08
+    scope: path
+    note: "Latest entry of the GitHub commits Atom feed for the default branch (path pstack), converted to America/Los_Angeles."
   archived: false
 related:
 - role: port
@@ -113,30 +118,59 @@ ledger:
       results were found in the README read on 2026-12-03.
     source: project-published
   L2:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/cursor/plugins/blob/main/pstack/docs/guide/06-verify-and-ship.md
+    note: 'Guide 06-verify-and-ship.md (read 2026-12-07): the Shipping playbook ''verifies each PR independently before
+      it arms anything. One fresh agent per PR proves the behavior live, and the agent that judges a change is never
+      the one that wrote it.'' Autopilot-full (same guide, and playbook autopilot-full.md) says ''no owner merges
+      on its own verdict. A swarm of fresh verifiers checks the owner''s code-ready head.'' The overnight guide adds
+      that a morning /show-me-your-work audit ''spawns a reviewer on a different model family.'' Whether those verifiers
+      are tool-restricted from editing is not stated; no catch rate was found.'
+    source: project-published
   L3:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'pstack README, guide pages 06 and 07, and the Shipping/Autonomous-run playbooks (read 2026-12-07): no hook,
+      script, or CI check that blocks the agent''s work on a user project is described. The README''s CI mention is
+      the plugin''s own check that ''ci fails while the generated copy is out of date.'' Playbook lines about stages
+      that ''can stop the line'' are instructions, not an installed hook.'
   L4:
-    cell: '?'
-    link: null
-    note: README describes unattended / autopilot-style playbooks. Measurement was not checked here.
+    cell: ◐
+    link: https://github.com/cursor/plugins/blob/main/pstack/docs/guide/07-overnight.md
+    note: 'Guide 07-overnight.md and playbook autonomous-run.md (read 2026-12-07): documents leaving a /poteto-mode
+      run overnight with a checkable finish condition, a worktree or cloud agent, and Cursor''s /loop (''until done.
+      if you''re truly stuck after a few hours, stop and write up why''). The autonomous-run playbook says stop when
+      the predicate is met, or surface a genuine dead end; a plateau is not a stop. A duration is explicitly ''not
+      a finish condition.'' No spend cap and no published result of a timed unattended run were found on those pages.'
+    source: project-published
   L5:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
+    note: 'Measurement exists but is not reviewed against C1-C7 (third-party-measurement, finding null-result): Version
+      0.9.112. Run cost 4.7x baseline; quality 98.3/100; tests 0.78x baseline; author''s weighted score 4.4 vs baseline
+      9.2. Headline: on a precise spec plain Claude Code did as well as every tool (62/62). Author limits: one app,
+      3 runs per tool, review gates played by the agent, one model. Tested via the community port michael-denyer/pstack-claude,
+      not upstream cursor/plugins.'
+    source: third-party-published
+    evidence_ids:
+    - ev2
   L6:
-    cell: '?'
+    cell: ◐
     link: https://github.com/cursor/plugins/tree/main/pstack
-    note: Install instructions for Cursor and Claude Code are in the README. A second-repo install was not independently
-      verified here.
+    note: 'README (read 2026-12-08): install with ''/add-plugin pstack'' in Cursor, and in Claude Code ''/plugin marketplace
+      add cursor/plugins'' then ''/plugin install pstack@cursor-plugins''. Documented support for: cursor, claude-code.
+      The README notes Claude Code leaves auto-update off for third-party marketplaces and that a generated copy is
+      installed from harness/pstack/. Docs only; no published install test or matrix found.'
+    source: project-published
   L7:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/cursor/plugins/blob/main/pstack/docs/guide/07-overnight.md
+    note: 'Guide 07-overnight.md (read 2026-12-07): ''/loop is Cursor''s built-in wake mechanism''; the Autonomous-run
+      playbook uses it to re-check the finish condition ''on events or a heartbeat,'' and an event to watch may be
+      ''CI, a merge, a ref advancing.'' The same guide documents a dormant Slack automation pack (automations/benny/):
+      FOR_AGENTS.md says the triage automation starts ''when someone posts a new top-level report'' in a configured
+      Slack channel. The pack is setup-only until enabled; no receipt of a live scheduled or event run was opened.'
+    source: project-published
   L8:
     cell: '?'
     link: null

@@ -23,8 +23,8 @@ use_cases:
 - build-feature
 primary_use_case: build-feature
 repo_facts:
-  stars: {value: 66181, checked: 2026-12-03, scope: repo}
-  last_commit: {date: 2026-11-11, branch: main, checked: 2026-12-03, scope: default-branch}
+  stars: {value: 68682, checked: 2026-12-08, scope: repo}
+  last_commit: {date: 2026-11-11, branch: main, checked: 2026-12-08, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E1
@@ -81,13 +81,17 @@ ledger:
     evidence_ids:
     - ev1
   L2:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://github.com/Nutlope/hallmark#readme
+    note: 'README (read 2026-12-05): after a build, `scripts/sloplint.mjs --render` ''checks the page at eight widths,
+      then a subagent reviews it with fresh eyes.'' `/hallmark audit <path>` ''only reports.'' Whether the fresh-eyes
+      subagent is tool-restricted from editing is not stated; no catch rate found.'
+    source: project-published
   L3:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README and skills/hallmark/scripts/install-hook.mjs (read 2026-12-05): `install-hook.mjs` adds a PostToolUse
+      Floor lint hook on Write|Edit|MultiEdit. The installer prints that ''it advises and never blocks.'''
   L4:
     cell: –
     link: null
@@ -111,9 +115,10 @@ ledger:
       no published install test or matrix found.'
     source: project-published
   L7:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'README (read 2026-12-05): a keyword search for schedule, cron, GitHub Actions or CI triggers finds none.
+      The word ''webhook'' appears only as a theme example (Relay, a webhook API).'
   L8:
     cell: '?'
     link: null

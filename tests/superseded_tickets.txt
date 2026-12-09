@@ -31,3 +31,7 @@ import-hunter-phase1/reject-duplicate-url
 adopt-locked-v1-entries
 adopt-locked-v1-schema
 readme-generator
+
+# The sync cutoff moved from 2026-12-13 to 2026-12-15; this example pins the old date.
+# tests/test_sync_guards.py covers the new cutoff.
+sync-hunter-entries/accept-freeze-guard

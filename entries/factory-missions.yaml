@@ -79,21 +79,39 @@ evidence:
     adjustments (Devin ask-tool rule, Cursor token estimate) are listed by Factory.
 ledger:
   L1:
-    cell: '?'
+    cell: ○
     link: null
-    note: Product docs were fetched 2026-12-03 for description. Not a complete search for published evals.
+    note: 'Docs overview and reference (https://docs.factory.com/missions/overview, https://docs.factory.com/missions/reference)
+      and the launch post (https://factory.com/news/missions), read 2026-12-08: the launch post gives usage and duration
+      distributions but no quality measurement against a no-Missions baseline. The recorded evidence item ev2 (frontier-harness
+      post) measures the Droid harness, not Missions.'
   L2:
-    cell: '?'
-    link: https://docs.factory.ai/cli/features/missions
-    note: Docs describe validation as part of Missions. Measurement was not checked.
+    cell: ◐
+    link: https://docs.factory.com/missions/planning
+    note: 'Docs Planning & Validation and Configuration & Reference (read 2026-12-07, https://docs.factory.com/missions/reference):
+      ''Validation workers run at the end of each milestone, verifying its work.'' Settings expose a separate validationWorkerModel
+      / --validator-model for scrutiny and user-testing, distinct from worker agents. The product news post (https://factory.com/news/missions)
+      says validation workers launch the app, navigate flows, and flag issues alongside test/lint/build. Whether validators
+      are tool-restricted from editing the patch is not stated; no catch rate was found.'
+    source: project-published
   L3:
-    cell: '?'
+    cell: ○
     link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    note: 'Docs overview, planning, and reference (read 2026-12-07, https://docs.factory.com/missions/overview, https://docs.factory.com/missions/reference):
+      ''Lifecycle hooks fire during mission execution'' and existing MCP/skills/hooks ''carry over.'' The news post
+      says hooks can integrate your own security at key points. No hook, script, or CI check shipped by Missions that
+      itself blocks the agent''s work is described on those pages.'
   L4:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://docs.factory.com/missions/reference
+    note: 'Docs Configuration & Reference (read 2026-12-07): missions ''can also run non-interactively via `droid
+      exec --mission`,'' ''useful for CI, scheduled jobs, and any environment where you want the orchestrator to plan
+      and execute without a live TUI.'' The news post (https://factory.com/news/missions) reports production-style
+      durations (median about 2 hours; 14% longer than 24 hours; longest 16 days) and calls them ''persistent, multi-day
+      autonomous workloads.'' Planning docs give a cost/duration heuristic (runs ≈ features + 2 * milestones), not
+      a hard spend cap. Interactive docs also say ''Missions are not fire-and-forget'' and expect a human to monitor
+      and unblock.'
+    source: project-published
   L5:
     cell: ◐
     link: https://factory.com/news/missions
@@ -101,13 +119,22 @@ ledger:
       cost).
     source: project-published
   L6:
-    cell: '?'
-    link: null
-    note: Vendor-hosted product. Portability was not checked.
+    cell: ◐
+    link: https://docs.factory.com/droid-cli/quickstart
+    note: 'Droid CLI Quickstart (read 2026-12-08) gives install commands (curl -fsSL https://app.factory.ai/cli |
+      sh; brew install --cask droid; npm install -g droid) and lists ''/missions''. The launch post (https://factory.com/news/missions)
+      says Missions is ''Available in our CLI and IDE extensions.'' The IDE Integrations page (https://docs.factory.com/ide-integrations)
+      lists VS Code, Cursor, Windsurf, JetBrains IDEs and Zed. All are Factory''s own surfaces (entry hosts: vendor-locked).
+      Docs only; no published install test or matrix found.'
+    source: project-published
   L7:
-    cell: '?'
-    link: null
-    note: Not checked in the 2026-12-03 first hunt.
+    cell: ◐
+    link: https://docs.factory.com/missions/reference
+    note: 'Docs Configuration & Reference (read 2026-12-07): `droid exec --mission` is documented as useful ''for
+      CI, scheduled jobs,'' and the Running in the CLI page links the same headless path for ''CI or scheduled environments.''
+      No example receipt of a scheduled or GitHub-event mission run was opened. Factory''s separate Automations product
+      (schedule, Slack, GitHub, webhook) was not treated as a Missions trigger on the pages read.'
+    source: project-published
   L8:
     cell: '?'
     link: https://docs.factory.ai/cli/features/missions
