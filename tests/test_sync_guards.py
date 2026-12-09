@@ -84,3 +84,57 @@ def test_sync_from_spec_script_protects_takes_and_skills():
             continue
         if stripped.startswith("cp ") and any(dest in stripped for dest in ("entries/", "data/picks.yaml", "skills/")):
             raise AssertionError(f"sync_from_spec.sh would write a protected path: {stripped}")
+
+
+# --- sync cutoff: hard stop on 2026-12-15 --------------------------------------------------
+
+def _cutoff_run(tmp_path, today, *extra, freeze_file=None):
+    src = tmp_path / "src"
+    dest = tmp_path / "dest"
+    src.mkdir(exist_ok=True); dest.mkdir(exist_ok=True)
+    shutil.copy(ROOT / "entries" / "superpowers.yaml", src / "superpowers.yaml")
+    env = {"AS_OF": "2026-12-03", "LEDGER_TODAY": today,
+           "LEDGER_FREEZE_FILE": str(freeze_file or tmp_path / "no-freeze-file"),
+           "LEDGER_LOCK": str(tmp_path / "ledger.lock")}
+    result = _run(
+        ["bash", str(SCRIPTS / "sync_entries.sh"), "--source", str(src), "--dest", str(dest),
+         "--no-commit", "--no-refresh", "--skip-gate", *extra],
+        env=env, check=False,
+    )
+    return result, dest / "superpowers.yaml"
+
+
+def test_sync_cutoff_is_open_on_dec_14(tmp_path):
+    result, copied = _cutoff_run(tmp_path, "2026-12-14")
+    assert result.returncode == 0, result.stdout + result.stderr
+    assert copied.is_file()
+
+
+def test_sync_cutoff_stops_on_dec_15_and_after(tmp_path):
+    for i, day in enumerate(("2026-12-15", "2026-12-16", "2027-01-01")):
+        sub = tmp_path / f"run{i}"
+        sub.mkdir()
+        result, copied = _cutoff_run(sub, day)
+        assert result.returncode == 1, day
+        assert "frozen on 2026-12-15" in result.stderr
+        assert not copied.exists(), f"copy happened on {day}"
+
+
+def test_sync_cutoff_is_not_the_old_dec_13_date(tmp_path):
+    result, copied = _cutoff_run(tmp_path, "2026-12-13")
+    assert result.returncode == 0, result.stdout + result.stderr
+    assert copied.is_file()
+    assert "2026-12-13" not in (SCRIPTS / "sync_entries.sh").read_text(encoding="utf-8")
+
+
+def test_sync_cutoff_force_bypasses_and_freeze_file_still_stops(tmp_path):
+    result, copied = _cutoff_run(tmp_path, "2026-12-20", "--force")
+    assert result.returncode == 0, result.stdout + result.stderr
+    assert copied.is_file()
+    sub = tmp_path / "freezefile"
+    sub.mkdir()
+    marker = sub / "FREEZE"
+    marker.write_text("")
+    result, copied = _cutoff_run(sub, "2026-12-01", freeze_file=marker)
+    assert result.returncode == 1 and "frozen" in result.stderr
+    assert not copied.exists()

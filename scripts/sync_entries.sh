@@ -2,7 +2,7 @@
 # Sync upstream entries (default: ../entries) into this repo's entries/.
 #
 #   bash scripts/sync_entries.sh
-#   bash scripts/sync_entries.sh --force          # bypass the Dec 13 / FREEZE guard
+#   bash scripts/sync_entries.sh --force          # bypass the Dec 15 / FREEZE guard
 #   bash scripts/sync_entries.sh --dry-run
 #   bash scripts/sync_entries.sh --no-commit --no-refresh --skip-gate
 #
@@ -14,7 +14,7 @@
 # Never deletes or overwrites skills/: dest must not be the repo root or anything
 # under skills/. Never writes data/picks.yaml. Never drops a dest take with by: sri.
 #
-# Freeze: refuses on or after 2026-12-13, or when .factory/FREEZE exists,
+# Freeze: refuses on or after 2026-12-15, or when .factory/FREEZE exists,
 # unless --force is passed. Tests may set LEDGER_TODAY=YYYY-MM-DD and
 # LEDGER_FREEZE_FILE to a fake freeze path.
 set -euo pipefail
@@ -33,7 +33,7 @@ DRY=0
 NO_COMMIT=0
 NO_REFRESH=0
 SKIP_GATE=0
-FREEZE_DATE="2026-12-13"
+FREEZE_DATE="2026-12-15"
 FREEZE_FILE="${LEDGER_FREEZE_FILE:-$ROOT/.factory/FREEZE}"
 TODAY="${LEDGER_TODAY:-$(date +%F)}"
 PY="${PYTHON:-python3}"
