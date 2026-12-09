@@ -51,7 +51,7 @@ Source: rubric.md § 6 (LOCKED v1.2).
 
 ## Status
 
-Statuses are computed from the last default-branch (or path) commit, as of the date shown on the README (2026-12-03):
+Statuses are computed from the last default-branch (or path) commit, as of the date shown on the README (2026-12-08):
 
 - `active` Default-branch (or path) commit within the last 30 days
 - `slow` Last such commit 31 to 90 days ago

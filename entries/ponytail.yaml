@@ -33,8 +33,8 @@ use_cases:
 - review-code
 primary_use_case: keep-changes-small
 repo_facts:
-  stars: {value: 204280, checked: 2026-12-03, scope: repo}
-  last_commit: {date: 2026-11-22, branch: main, checked: 2026-12-03, scope: default-branch}
+  stars: {value: 207393, checked: 2026-12-08, scope: repo}
+  last_commit: {date: 2026-11-21, branch: main, checked: 2026-12-08, scope: default-branch}
   archived: false
 related:
 - role: port

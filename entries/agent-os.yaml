@@ -26,8 +26,8 @@ use_cases:
 - onboard-codebase
 primary_use_case: write-specs
 repo_facts:
-  stars: {value: 5671, checked: 2026-12-03, scope: repo}
-  last_commit: {date: 2026-10-07, branch: main, checked: 2026-12-03, scope: default-branch}
+  stars: {value: 5681, checked: 2026-12-08, scope: repo}
+  last_commit: {date: 2026-10-06, branch: main, checked: 2026-12-08, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E1

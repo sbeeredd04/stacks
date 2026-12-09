@@ -27,8 +27,8 @@ use_cases:
 - cut-token-cost
 primary_use_case: review-code
 repo_facts:
-  stars: {value: 33035, checked: 2026-12-03, scope: repo}
-  last_commit: {date: 2026-11-12, branch: staging, checked: 2026-12-03, scope: default-branch}
+  stars: {value: 33090, checked: 2026-12-08, scope: repo}
+  last_commit: {date: 2026-11-12, branch: staging, checked: 2026-12-08, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E1

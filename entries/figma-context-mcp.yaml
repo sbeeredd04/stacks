@@ -22,8 +22,8 @@ use_cases:
 - build-feature
 primary_use_case: connect-tools
 repo_facts:
-  stars: {value: 16377, checked: 2026-12-03, scope: repo}
-  last_commit: {date: 2026-06-24, branch: main, checked: 2026-12-03, scope: default-branch}
+  stars: {value: 16415, checked: 2026-12-08, scope: repo}
+  last_commit: {date: 2026-06-24, branch: main, checked: 2026-12-08, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E0

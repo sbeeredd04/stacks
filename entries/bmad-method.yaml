@@ -30,8 +30,8 @@ use_cases:
 - build-feature
 primary_use_case: write-specs
 repo_facts:
-  stars: {value: 56132, checked: 2026-12-03, scope: repo}
-  last_commit: {date: 2026-11-30, branch: main, checked: 2026-12-03, scope: default-branch}
+  stars: {value: 56387, checked: 2026-12-08, scope: repo}
+  last_commit: {date: 2026-12-06, branch: main, checked: 2026-12-08, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E1

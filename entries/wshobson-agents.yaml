@@ -31,8 +31,8 @@ use_cases:
 - find-and-install
 primary_use_case: find-and-install
 repo_facts:
-  stars: {value: 43195, checked: 2026-12-03, scope: repo}
-  last_commit: {date: 2026-12-02, branch: main, checked: 2026-12-03, scope: default-branch}
+  stars: {value: 43367, checked: 2026-12-08, scope: repo}
+  last_commit: {date: 2026-12-08, branch: main, checked: 2026-12-08, scope: default-branch}
   archived: false
 disclosures: []
 disclosure_note: Verified is a paid product sold by Major7 Apps, which the repo's maintainer founded (README and

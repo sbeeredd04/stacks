@@ -31,13 +31,13 @@ use_cases:
 - verify-work
 primary_use_case: fix-bugs
 repo_facts:
-  stars: {value: 21357, checked: 2026-12-03, scope: parent-repo}
+  stars: {value: 22601, checked: 2026-12-08, scope: parent-repo}
   last_commit:
-    date: 2026-11-30
+    date: 2026-12-03
     branch: main
-    checked: 2026-12-03
+    checked: 2026-12-08
     scope: path
-    note: Latest entry of the GitHub commits Atom feed for the default branch (path pstack), converted to America/Los_Angeles.
+    note: "Latest entry of the GitHub commits Atom feed for the default branch (path pstack), converted to America/Los_Angeles."
   archived: false
 related:
 - role: port

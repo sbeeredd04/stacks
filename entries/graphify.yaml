@@ -23,8 +23,8 @@ use_cases:
 - cut-token-cost
 primary_use_case: onboard-codebase
 repo_facts:
-  stars: {value: 156683, checked: 2026-12-03, scope: repo}
-  last_commit: {date: 2026-12-03, branch: v8, checked: 2026-12-03, scope: default-branch}
+  stars: {value: 158737, checked: 2026-12-08, scope: repo}
+  last_commit: {date: 2026-12-08, branch: v8, checked: 2026-12-08, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E1

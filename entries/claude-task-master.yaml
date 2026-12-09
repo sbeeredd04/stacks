@@ -25,8 +25,8 @@ use_cases:
 - write-specs
 primary_use_case: coordinate-agents
 repo_facts:
-  stars: {value: 28601, checked: 2026-12-03, scope: repo}
-  last_commit: {date: 2026-04-23, branch: main, checked: 2026-12-03, scope: default-branch}
+  stars: {value: 28608, checked: 2026-12-08, scope: repo}
+  last_commit: {date: 2026-04-23, branch: main, checked: 2026-12-08, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E1

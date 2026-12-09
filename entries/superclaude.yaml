@@ -22,8 +22,8 @@ use_cases:
 - build-feature
 primary_use_case: build-feature
 repo_facts:
-  stars: {value: 23982, checked: 2026-12-03, scope: repo}
-  last_commit: {date: 2026-12-03, branch: master, checked: 2026-12-03, scope: default-branch}
+  stars: {value: 23991, checked: 2026-12-08, scope: repo}
+  last_commit: {date: 2026-12-03, branch: master, checked: 2026-12-08, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E0

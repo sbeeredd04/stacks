@@ -31,8 +31,8 @@ use_cases:
 - enforce-guardrails
 primary_use_case: review-code
 repo_facts:
-  stars: {value: 143384, checked: 2026-12-03, scope: repo}
-  last_commit: {date: 2026-12-03, branch: main, checked: 2026-12-03, scope: default-branch}
+  stars: {value: 142964, checked: 2026-12-08, scope: repo}
+  last_commit: {date: 2026-12-08, branch: main, checked: 2026-12-08, scope: default-branch}
   archived: false
 related:
 - role: eval-repo

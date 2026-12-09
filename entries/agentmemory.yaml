@@ -27,8 +27,8 @@ use_cases:
 - carry-memory
 primary_use_case: carry-memory
 repo_facts:
-  stars: {value: 30755, checked: 2026-12-03, scope: repo}
-  last_commit: {date: 2026-11-30, branch: main, checked: 2026-12-03, scope: default-branch}
+  stars: {value: 30832, checked: 2026-12-08, scope: repo}
+  last_commit: {date: 2026-12-07, branch: main, checked: 2026-12-08, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E1
