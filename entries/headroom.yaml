@@ -24,8 +24,8 @@ use_cases:
 - cut-token-cost
 primary_use_case: cut-token-cost
 repo_facts:
-  stars: {value: 81766, checked: 2026-12-08, scope: repo}
-  last_commit: {date: 2026-12-08, branch: main, checked: 2026-12-08, scope: default-branch}
+  stars: {value: 82067, checked: 2026-12-14, scope: repo}
+  last_commit: {date: 2026-12-14, branch: main, checked: 2026-12-14, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E1

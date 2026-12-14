@@ -8,7 +8,7 @@ Data and text are [CC0 1.0](LICENSE-DATA). Scripts are [MIT](LICENSE). Skills in
 
 > Entries are seeded and checked by the author. There is no outside reviewer yet. They are marked `seed` in the tables for that reason.
 
-Statuses and checked dates are as of 2026-12-13. A `Checked` date more than 45 days older is marked `(old)`.
+Statuses and checked dates are as of 2026-12-14. A `Checked` date more than 45 days older is marked `(old)`.
 
 ## Sri's picks
 
@@ -44,121 +44,121 @@ Sri's opinions. They do not change any tier, order, or evidence cell.
 
 | Name | Tier | L1 | L2 | L3 | L4 | L5 | L6 | L7 | L8 | Stars | Last commit | Status | Checked |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [gstack](https://github.com/garrytan/gstack) · seed | E1 | ◐ | ◐ | ◐ | ○ | ◐ | ◐ | ○ | ● | 142,964 | 2026-12-08 | active | 2026-12-13 |
-| [Agent OS](https://github.com/buildermethods/agent-os) · seed | E1 | ◐ | ○ | ○ | ○ | ◐ | ◐ | ○ | ? | 5,681 | 2026-10-06 | slow | 2026-12-13 |
-| [AI Blueprint](https://github.com/aiblueprinthq/ai-blueprint) · seed | E1 | ◐ | ◐ | ○ | ○ | ◐ | ◐ | ○ | ? | 533 | 2026-11-22 | active | 2026-12-13 |
+| [gstack](https://github.com/garrytan/gstack) · seed | E1 | ◐ | ◐ | ◐ | ○ | ◐ | ◐ | ○ | ● | 144,012 | 2026-12-14 | active | 2026-12-13 |
+| [Agent OS](https://github.com/buildermethods/agent-os) · seed | E1 | ◐ | ○ | ○ | ○ | ◐ | ◐ | ○ | ? | 5,691 | 2026-10-06 | slow | 2026-12-13 |
+| [AI Blueprint](https://github.com/aiblueprinthq/ai-blueprint) · seed | E1 | ◐ | ◐ | ○ | ○ | ◐ | ◐ | ○ | ? | 534 | 2026-11-22 | active | 2026-12-13 |
 | [AIDD (AI-Driven Dev Framework)](https://github.com/ai-driven-dev/framework) · seed | E1 | ◐ | ○ | ○ | ○ | ◐ | ◐ | ○ | ? | 608 | 2026-11-29 | active | 2026-12-13 |
-| [BMad Method](https://github.com/bmad-code-org/BMAD-METHOD) · seed | E1 | ◐ | ◐ | ◐ | ◐ | ◐ | ◐ | ○ | ? | 56,387 | 2026-12-06 | active | 2026-12-13 |
-| [cc-sdd](https://github.com/gotalab/cc-sdd) · seed | E1 | ◐ | ◐ | ○ | ◐ | ◐ | ◐ | ○ | ? | 3,799 | 2026-09-23 | slow | 2026-12-13 |
-| [Compound Engineering](https://github.com/EveryInc/compound-engineering-plugin) · seed | E1 | ◐ | ◐ | ○ | ◐ | ◐ | ◐ | ◐ | ? | 26,372 | 2026-12-08 | active | 2026-12-13 |
-| [Everything Claude Code / ECC](https://github.com/affaan-m/ECC) · seed | E1 | ◐ | ◐ | ◐ | ◐ | ◐ | ◐ | ◐ | ? | 319,672 | 2026-11-19 | active | 2026-12-13 |
+| [BMad Method](https://github.com/bmad-code-org/BMAD-METHOD) · seed | E1 | ◐ | ◐ | ◐ | ◐ | ◐ | ◐ | ○ | ? | 56,686 | 2026-12-12 | active | 2026-12-13 |
+| [cc-sdd](https://github.com/gotalab/cc-sdd) · seed | E1 | ◐ | ◐ | ○ | ◐ | ◐ | ◐ | ○ | ? | 3,805 | 2026-09-23 | slow | 2026-12-13 |
+| [Compound Engineering](https://github.com/EveryInc/compound-engineering-plugin) · seed | E1 | ◐ | ◐ | ○ | ◐ | ◐ | ◐ | ◐ | ? | 26,461 | 2026-12-13 | active | 2026-12-13 |
+| [Everything Claude Code / ECC](https://github.com/affaan-m/ECC) · seed | E1 | ◐ | ◐ | ◐ | ◐ | ◐ | ◐ | ◐ | ? | 322,818 | 2026-12-14 | active | 2026-12-13 |
 | [Factory (Missions / Droids)](https://docs.factory.ai/cli/features/missions) · seed | E1 | ○ | ◐ | ○ | ◐ | ◐ | ◐ | ◐ | ? | n/a (no repo) | not refreshed | unknown | 2026-12-13 |
-| [GSD Core](https://github.com/open-gsd/gsd-core) · seed | E1 | ◐ | ◐ | ○ | ◐ | ◐ | ◐ | ○ | ? | 12,134 | 2026-12-08 | active | 2026-12-13 |
+| [GSD Core](https://github.com/open-gsd/gsd-core) · seed | E1 | ◐ | ◐ | ○ | ◐ | ◐ | ◐ | ○ | ? | 12,252 | 2026-12-12 | active | 2026-12-13 |
 | [killer-saas](https://github.com/MikeCodeur/killer-saas) · seed | E1 | ◐ | ◐ | ◐ | ◐ | ◐ | ◐ | ◐ | ? | 91 | 2026-10-01 | slow | 2026-12-13 |
-| [OpenSpec](https://github.com/Fission-AI/OpenSpec) · seed | E1 | ◐ | ◐ | ○ | ○ | ◐ | ◐ | ○ | ? | 76,719 | 2026-12-08 | active | 2026-12-13 |
-| [pstack](https://github.com/cursor/plugins/tree/main/pstack) · seed | E1 | ◐ | ◐ | ○ | ◐ | ◐ | ◐ | ◐ | ? | 22,601 (parent repo) | 2026-12-03 | active | 2026-12-13 |
-| [Spec Kit](https://github.com/github/spec-kit) · seed | E1 | ◐ | ◐ | ◐ | ○ | ◐ | ◐ | ○ | ? | 154,643 | 2026-12-08 | active | 2026-12-13 |
-| [Superpowers](https://github.com/obra/superpowers) · seed | E1 | ◐ | ◐ | ○ | ◐ | ◐ | ◐ | ○ | ? | 335,115 | 2026-11-03 | slow | 2026-12-13 |
-| [Agentic Project Management (APM)](https://github.com/sdi2200262/agentic-project-management) · seed | E0 | ○ | ○ | ○ | ○ | ○ | ◐ | ○ | ? | 2,461 | 2026-12-07 | active | 2026-12-13 |
-| [SuperClaude Framework](https://github.com/SuperClaude-Org/SuperClaude_Framework) · seed | E0 | ○ | ○ | ○ | ○ | ○ | ◐ | ○ | ? | 23,991 | 2026-12-03 | active | 2026-12-13 |
+| [OpenSpec](https://github.com/Fission-AI/OpenSpec) · seed | E1 | ◐ | ◐ | ○ | ○ | ◐ | ◐ | ○ | ? | 77,069 | 2026-12-14 | active | 2026-12-13 |
+| [pstack](https://github.com/cursor/plugins/tree/main/pstack) · seed | E1 | ◐ | ◐ | ○ | ◐ | ◐ | ◐ | ◐ | ? | 24,663 (parent repo) | 2026-12-03 | active | 2026-12-13 |
+| [Spec Kit](https://github.com/github/spec-kit) · seed | E1 | ◐ | ◐ | ◐ | ○ | ◐ | ◐ | ○ | ? | 155,540 | 2026-12-14 | active | 2026-12-13 |
+| [Superpowers](https://github.com/obra/superpowers) · seed | E1 | ◐ | ◐ | ○ | ◐ | ◐ | ◐ | ○ | ? | 337,754 | 2026-12-11 | active | 2026-12-13 |
+| [Agentic Project Management (APM)](https://github.com/sdi2200262/agentic-project-management) · seed | E0 | ○ | ○ | ○ | ○ | ○ | ◐ | ○ | ? | 2,465 | 2026-12-14 | active | 2026-12-13 |
+| [SuperClaude Framework](https://github.com/SuperClaude-Org/SuperClaude_Framework) · seed | E0 | ○ | ○ | ○ | ○ | ○ | ◐ | ○ | ? | 24,007 | 2026-12-03 | active | 2026-12-13 |
 
 ## Skills
 
 | Name | Tier | L1 | L2 | L3 | L4 | L5 | L6 | L7 | L8 | Stars | Last commit | Status | Checked |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [Agent Skills (Addy Osmani)](https://github.com/addyosmani/agent-skills) · seed | E1 | ◐ | ◐ | ○ | ◐ | ◐ | ◐ | ○ | ? | 123,617 | 2026-12-02 | active | 2026-12-13 |
-| [Anthropic Agent Skills](https://github.com/anthropics/skills) · seed | E1 | ○ | ○ | – | – | ○ | ◐ | – | ? | 206,015 | 2026-12-04 | active | 2026-12-13 |
-| [claude-skills (alirezarezvani)](https://github.com/alirezarezvani/claude-skills) · seed | E1 | ○ | ○ | ○ | – | ○ | ◐ | ◐ | ? | 31,084 | 2026-12-02 | active | 2026-12-13 |
-| [graphify](https://github.com/Graphify-Labs/graphify) · seed | E1 | ○ | ○ | ◐ | ○ | ○ | ◐ | – | ? | 158,737 | 2026-12-08 | active | 2026-12-13 |
-| [hallmark](https://github.com/Nutlope/hallmark) · seed | E1 | ◐ | ◐ | ○ | – | ◐ | ◐ | ○ | ? | 68,682 | 2026-11-11 | slow | 2026-12-13 |
-| [Impeccable](https://github.com/pbakaus/impeccable) · seed | E1 | ◐ | ◐ | ◐ | ○ | ◐ | ◐ | ◐ | ? | 124,209 | 2026-12-08 | active | 2026-12-13 |
-| [JS Mastery skills](https://github.com/jsmastery-pro/skills) · seed | E1 | ◐ | ◐ | – | – | ◐ | ◐ | – | ? | 1,692 | 2026-08-07 | stale | 2026-12-13 |
-| [Matt Pocock skills](https://github.com/mattpocock/skills) · seed | E1 | ◐ | ◐ | – | – | ◐ | ◐ | ○ | ? | 343,036 | 2026-12-08 | active | 2026-12-13 |
-| [planning-with-files](https://github.com/OthmanAdi/planning-with-files) · seed | E1 | ◐ | ○ | ◐ | ◐ | ◐ | ◐ | – | ? | 28,446 | 2026-12-08 | active | 2026-12-13 |
-| [Taste Skill](https://github.com/Leonxlnx/taste-skill) · seed | E1 | ◐ | ○ | ○ | ○ | ○ | ◐ | – | ? | 127,283 | 2026-11-26 | active | 2026-12-13 |
-| [Browser Harness](https://github.com/browser-use/browser-harness) · seed | E0 | ○ | ○ | – | – | ○ | ◐ | – | ? | 19,426 | 2026-12-08 | active | 2026-12-13 |
-| [Emil Kowalski skills](https://github.com/emilkowalski/skills) · seed | E0 | ○ | ◐ | – | – | ○ | ◐ | – | ? | 63,896 | 2026-12-08 | active | 2026-12-13 |
-| [OpenAI Codex skills catalog](https://github.com/openai/skills) · seed | E0 | ○ | ○ | – | – | ○ | ◐ | – | ? | 29,392 | 2026-06-23 | stale | 2026-12-13 |
-| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) · seed | E0 | ○ | ○ | – | – | ○ | ◐ | ◐ | ? | 161,293 | 2026-12-08 | active | 2026-12-13 |
-| [Understand Anything](https://github.com/Egonex-AI/Understand-Anything) · seed | E0 | ○ | ○ | ○ | – | ○ | ◐ | – | ? | 95,927 | 2026-12-08 | active | 2026-12-13 |
+| [Agent Skills (Addy Osmani)](https://github.com/addyosmani/agent-skills) · seed | E1 | ◐ | ◐ | ○ | ◐ | ◐ | ◐ | ○ | ? | 124,733 | 2026-12-02 | active | 2026-12-13 |
+| [Anthropic Agent Skills](https://github.com/anthropics/skills) · seed | E1 | ○ | ○ | – | – | ○ | ◐ | – | ? | 208,012 | 2026-12-04 | active | 2026-12-13 |
+| [claude-skills (alirezarezvani)](https://github.com/alirezarezvani/claude-skills) · seed | E1 | ○ | ○ | ○ | – | ○ | ◐ | ◐ | ? | 31,276 | 2026-12-02 | active | 2026-12-13 |
+| [graphify](https://github.com/Graphify-Labs/graphify) · seed | E1 | ○ | ○ | ◐ | ○ | ○ | ◐ | – | ? | 160,888 | 2026-12-13 | active | 2026-12-13 |
+| [hallmark](https://github.com/Nutlope/hallmark) · seed | E1 | ◐ | ◐ | ○ | – | ◐ | ◐ | ○ | ? | 70,255 | 2026-11-11 | slow | 2026-12-13 |
+| [Impeccable](https://github.com/pbakaus/impeccable) · seed | E1 | ◐ | ◐ | ◐ | ○ | ◐ | ◐ | ◐ | ? | 126,485 | 2026-12-14 | active | 2026-12-13 |
+| [JS Mastery skills](https://github.com/jsmastery-pro/skills) · seed | E1 | ◐ | ◐ | – | – | ◐ | ◐ | – | ? | 1,704 | 2026-08-07 | stale | 2026-12-13 |
+| [Matt Pocock skills](https://github.com/mattpocock/skills) · seed | E1 | ◐ | ◐ | – | – | ◐ | ◐ | ○ | ? | 347,057 | 2026-12-14 | active | 2026-12-13 |
+| [planning-with-files](https://github.com/OthmanAdi/planning-with-files) · seed | E1 | ◐ | ○ | ◐ | ◐ | ◐ | ◐ | – | ? | 28,575 | 2026-12-13 | active | 2026-12-13 |
+| [Taste Skill](https://github.com/Leonxlnx/taste-skill) · seed | E1 | ◐ | ○ | ○ | ○ | ○ | ◐ | – | ? | 129,240 | 2026-11-26 | active | 2026-12-13 |
+| [Browser Harness](https://github.com/browser-use/browser-harness) · seed | E0 | ○ | ○ | – | – | ○ | ◐ | – | ? | 19,479 | 2026-12-08 | active | 2026-12-13 |
+| [Emil Kowalski skills](https://github.com/emilkowalski/skills) · seed | E0 | ○ | ◐ | – | – | ○ | ◐ | – | ? | 65,330 | 2026-12-13 | active | 2026-12-13 |
+| [OpenAI Codex skills catalog](https://github.com/openai/skills) · seed | E0 | ○ | ○ | – | – | ○ | ◐ | – | ? | 29,764 | 2026-06-23 | stale | 2026-12-13 |
+| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) · seed | E0 | ○ | ○ | – | – | ○ | ◐ | ◐ | ? | 163,695 | 2026-12-13 | active | 2026-12-13 |
+| [Understand Anything](https://github.com/Egonex-AI/Understand-Anything) · seed | E0 | ○ | ○ | ○ | – | ○ | ◐ | – | ? | 96,402 | 2026-12-12 | active | 2026-12-13 |
 
 ## Plugins
 
 | Name | Tier | L1 | L2 | L3 | L4 | L5 | L6 | L7 | L8 | Stars | Last commit | Status | Checked |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [Anthropic official plugins](https://github.com/anthropics/claude-plugins-official) · seed | E1 | ◐ | – | ○ | – | ◐ | ◐ | ○ | ? | 49,463 | 2026-12-08 | active | 2026-12-13 |
-| [claude-mem](https://github.com/thedotmack/claude-mem) · seed | E1 | ◐ | – | ○ | ○ | ◐ | ◐ | ○ | ? | 122,276 | 2026-12-08 | active | 2026-12-13 |
-| [Codex plugin for Claude Code](https://github.com/openai/codex-plugin-cc) · seed | E1 | ◐ | ◐ | ◐ | – | ○ | ◐ | – | ? | 35,815 | 2026-07-07 | stale | 2026-12-13 |
-| [Conductor](https://github.com/gemini-cli-extensions/conductor) · seed | E1 | ◐ | – | ○ | – | ◐ | ◐ | – | ? | 3,863 | 2026-09-01 | stale | 2026-12-13 |
-| [wshobson/agents](https://github.com/wshobson/agents) · seed | E1 | ○ | ◐ | ○ | – | ◐ | ◐ | ○ | ? | 43,367 | 2026-12-08 | active | 2026-12-13 |
-| [Claude Code Action](https://github.com/anthropics/claude-code-action) · seed | E0 | ○ | – | ○ | – | ○ | ◐ | ◐ | ? | 10,254 | 2026-12-04 | active | 2026-12-13 |
-| [claude-code-templates](https://github.com/davila7/claude-code-templates) · seed | E0 | ○ | ◐ | ◐ | ◐ | ○ | ◐ | – | ? | 34,911 | 2026-12-08 | active | 2026-12-13 |
-| [Elephant Goldfish Model (EGM)](https://github.com/google/elephant-goldfish-model) · seed | E0 | ○ | ◐ | ○ | – | ○ | ◐ | ○ | ? | 26,242 | 2026-12-08 | active | 2026-12-13 |
-| [OpenAI plugins (Codex marketplace)](https://github.com/openai/plugins) · seed | E0 | ○ | – | ○ | – | ○ | ◐ | – | ? | 8,617 | 2026-11-18 | active | 2026-12-13 |
+| [Anthropic official plugins](https://github.com/anthropics/claude-plugins-official) · seed | E1 | ◐ | – | ○ | – | ◐ | ◐ | ○ | ? | 49,867 | 2026-12-11 | active | 2026-12-13 |
+| [claude-mem](https://github.com/thedotmack/claude-mem) · seed | E1 | ◐ | – | ○ | ○ | ◐ | ◐ | ○ | ? | 122,902 | 2026-12-14 | active | 2026-12-13 |
+| [Codex plugin for Claude Code](https://github.com/openai/codex-plugin-cc) · seed | E1 | ◐ | ◐ | ◐ | – | ○ | ◐ | – | ? | 35,928 | 2026-07-07 | stale | 2026-12-13 |
+| [Conductor](https://github.com/gemini-cli-extensions/conductor) · seed | E1 | ◐ | – | ○ | – | ◐ | ◐ | – | ? | 3,885 | 2026-09-01 | stale | 2026-12-13 |
+| [wshobson/agents](https://github.com/wshobson/agents) · seed | E1 | ○ | ◐ | ○ | – | ◐ | ◐ | ○ | ? | 43,580 | 2026-12-14 | active | 2026-12-13 |
+| [Claude Code Action](https://github.com/anthropics/claude-code-action) · seed | E0 | ○ | – | ○ | – | ○ | ◐ | ◐ | ? | 10,311 | 2026-12-11 | active | 2026-12-13 |
+| [claude-code-templates](https://github.com/davila7/claude-code-templates) · seed | E0 | ○ | ◐ | ◐ | ◐ | ○ | ◐ | – | ? | 35,006 | 2026-12-13 | active | 2026-12-13 |
+| [Elephant Goldfish Model (EGM)](https://github.com/google/elephant-goldfish-model) · seed | E0 | ○ | ◐ | ○ | – | ○ | ◐ | ○ | ? | 27,141 | 2026-12-11 | active | 2026-12-13 |
+| [OpenAI plugins (Codex marketplace)](https://github.com/openai/plugins) · seed | E0 | ○ | – | ○ | – | ○ | ◐ | – | ? | 8,778 | 2026-12-14 | active | 2026-12-13 |
 
 ## Prompt modes
 
 | Name | Tier | L1 | L2 | L3 | L4 | L5 | L6 | L7 | L8 | Stars | Last commit | Status | Checked |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [Benjamin-Plus](https://github.com/JetBrains/benjamin-plus-skill) · seed | E1 | ○ | ○ | – | – | ◐ | ◐ | – | ? | 343 | 2026-08-25 | stale | 2026-12-13 |
-| [Caveman](https://github.com/JuliusBrussee/caveman) · seed · Contested | E1 | ◐ | – | ○ | – | ◐ | ◐ | – | ◐ | 125,676 | 2026-12-08 | active | 2026-12-13 |
-| [i-have-adhd](https://github.com/ayghri/i-have-adhd) · seed | E1 | ◐ | – | – | – | ◐ | ◐ | – | ? | 65,596 | 2026-12-08 | active | 2026-12-13 |
-| [Ponytail](https://github.com/DietrichGebert/ponytail) · seed · Contested | E1 | ◐ | ◐ | – | ○ | ◐ | ◐ | – | ? | 207,393 | 2026-11-21 | active | 2026-12-13 |
+| [Benjamin-Plus](https://github.com/JetBrains/benjamin-plus-skill) · seed | E1 | ○ | ○ | – | – | ◐ | ◐ | – | ? | 342 | 2026-08-25 | stale | 2026-12-13 |
+| [Caveman](https://github.com/JuliusBrussee/caveman) · seed · Contested | E1 | ◐ | – | ○ | – | ◐ | ◐ | – | ◐ | 126,734 | 2026-12-08 | active | 2026-12-13 |
+| [i-have-adhd](https://github.com/ayghri/i-have-adhd) · seed | E1 | ◐ | – | – | – | ◐ | ◐ | – | ? | 66,465 | 2026-12-09 | active | 2026-12-13 |
+| [Ponytail](https://github.com/DietrichGebert/ponytail) · seed · Contested | E1 | ◐ | ◐ | – | ○ | ◐ | ◐ | – | ? | 213,041 | 2026-12-14 | active | 2026-12-13 |
 
 ## Harness tools
 
 | Name | Tier | L1 | L2 | L3 | L4 | L5 | L6 | L7 | L8 | Stars | Last commit | Status | Checked |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [Claude Code Router](https://github.com/musistudio/claude-code-router) · seed | E1 | ○ | – | ○ | ○ | ○ | ◐ | ○ | ? | 38,541 | 2026-11-21 | active | 2026-12-13 |
-| [Comet](https://github.com/rpamis/comet) · seed | E1 | ○ | – | ◐ | ○ | ○ | ◐ | ○ | ? | 3,337 | 2026-12-04 | active | 2026-12-13 |
-| [eve + Foreman template](https://github.com/vercel/eve) · seed | E1 | ○ | ◐ | ○ | ◐ | ○ | ◐ | ◐ | ? | 6,230 | 2026-12-08 | active | 2026-12-13 |
-| [Headroom](https://github.com/headroomlabs-ai/headroom) · seed | E1 | ◐ | – | ○ | ○ | ◐ | ◐ | ○ | ? | 81,766 | 2026-12-08 | active | 2026-12-13 |
-| [oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) · seed | E1 | ◐ | – | ○ | ◐ | ○ | ◐ | ○ | ? | 41,270 | 2026-12-01 | active | 2026-12-13 |
-| [Open Code Review](https://github.com/alibaba/open-code-review) · seed | E1 | ◐ | ◐ | ○ | ○ | ◐ | ◐ | ◐ | ? | 58,977 | 2026-12-08 | active | 2026-12-13 |
-| [Ruflo](https://github.com/ruvnet/ruflo) · seed | E1 | ◐ | ○ | ◐ | ◐ | ◐ | ◐ | ○ | ? | 83,491 | 2026-12-08 | active | 2026-12-13 |
-| [SkillsBench](https://github.com/benchflow-ai/skillsbench) · seed | E1 | – | – | ○ | ○ | ○ | ◐ | ○ | ? | 1,960 | 2026-12-06 | active | 2026-12-13 |
-| [Archon](https://github.com/coleam00/Archon) · seed | E0 | – | – | ◐ | ◐ | ○ | ◐ | ◐ | ? | 24,090 | 2026-12-08 | active | 2026-12-13 |
-| [ccusage](https://github.com/ccusage/ccusage) · seed | E0 | – | ○ | ○ | ○ | ○ | ◐ | ○ | ? | 19,793 | 2026-12-08 | active | 2026-12-13 |
-| [Claude Squad](https://github.com/smtg-ai/claude-squad) · seed | E0 | – | – | ○ | ○ | ○ | ◐ | ○ | ? | 8,950 | 2026-11-13 | active | 2026-12-13 |
-| [claude-hud](https://github.com/jarrodwatts/claude-hud) · seed | E0 | – | – | ○ | ○ | ○ | ◐ | ○ | ? | 29,365 | 2026-12-08 | active | 2026-12-13 |
-| [cmux](https://github.com/manaflow-ai/cmux) · seed | E0 | – | – | ○ | ○ | ○ | ◐ | ○ | ? | 29,116 | 2026-12-08 | active | 2026-12-13 |
-| [CodexBar](https://github.com/steipete/CodexBar) · seed | E0 | – | – | ○ | ○ | ○ | ◐ | ○ | ? | 23,652 | 2026-12-05 | active | 2026-12-13 |
-| [container-use](https://github.com/dagger/container-use) · seed | E0 | – | – | ○ | ○ | ○ | ◐ | ○ | ? | 4,115 | 2026-12-03 | active | 2026-12-13 |
-| [herdr](https://github.com/herdrdev/herdr) · seed | E0 | – | – | ○ | ○ | ○ | ◐ | ○ | ? | 54,882 | 2026-12-05 | active | 2026-12-13 |
-| [oh-my-openagent (OmO)](https://github.com/code-yeongyu/oh-my-openagent) · seed | E0 | – | – | ○ | ○ | ○ | ◐ | ○ | ? | 71,396 | 2026-12-08 | active | 2026-12-13 |
-| [Orca](https://github.com/stablyai/orca) · seed | E0 | – | ◐ | ○ | ○ | ○ | ◐ | ◐ | ? | 167,178 | 2026-12-08 | active | 2026-12-13 |
-| [Paseo](https://github.com/getpaseo/paseo) · seed | E0 | – | – | ○ | ○ | ○ | ◐ | ○ | ? | 27,554 | 2026-12-08 | active | 2026-12-13 |
-| [Vibe Kanban](https://github.com/BloopAI/vibe-kanban) · seed | E0 | – | – | ○ | ○ | ○ | ◐ | ○ | ? | 28,951 | 2026-12-05 | active | 2026-12-13 |
+| [Claude Code Router](https://github.com/musistudio/claude-code-router) · seed | E1 | ○ | – | ○ | ○ | ○ | ◐ | ○ | ? | 38,590 | 2026-11-21 | active | 2026-12-13 |
+| [Comet](https://github.com/rpamis/comet) · seed | E1 | ○ | – | ◐ | ○ | ○ | ◐ | ○ | ? | 3,347 | 2026-12-12 | active | 2026-12-13 |
+| [eve + Foreman template](https://github.com/vercel/eve) · seed | E1 | ○ | ◐ | ○ | ◐ | ○ | ◐ | ◐ | ? | 6,271 | 2026-12-14 | active | 2026-12-13 |
+| [Headroom](https://github.com/headroomlabs-ai/headroom) · seed | E1 | ◐ | – | ○ | ○ | ◐ | ◐ | ○ | ? | 82,067 | 2026-12-14 | active | 2026-12-13 |
+| [oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) · seed | E1 | ◐ | – | ○ | ◐ | ○ | ◐ | ○ | ? | 41,356 | 2026-12-01 | active | 2026-12-13 |
+| [Open Code Review](https://github.com/alibaba/open-code-review) · seed | E1 | ◐ | ◐ | ○ | ○ | ◐ | ◐ | ◐ | ? | 59,417 | 2026-12-14 | active | 2026-12-13 |
+| [Ruflo](https://github.com/ruvnet/ruflo) · seed | E1 | ◐ | ○ | ◐ | ◐ | ◐ | ◐ | ○ | ? | 84,310 | 2026-12-13 | active | 2026-12-13 |
+| [SkillsBench](https://github.com/benchflow-ai/skillsbench) · seed | E1 | – | – | ○ | ○ | ○ | ◐ | ○ | ? | 1,967 | 2026-12-09 | active | 2026-12-13 |
+| [Archon](https://github.com/coleam00/Archon) · seed | E0 | – | – | ◐ | ◐ | ○ | ◐ | ◐ | ? | 24,117 | 2026-12-14 | active | 2026-12-13 |
+| [ccusage](https://github.com/ccusage/ccusage) · seed | E0 | – | ○ | ○ | ○ | ○ | ◐ | ○ | ? | 19,881 | 2026-12-14 | active | 2026-12-13 |
+| [Claude Squad](https://github.com/smtg-ai/claude-squad) · seed | E0 | – | – | ○ | ○ | ○ | ◐ | ○ | ? | 8,974 | 2026-11-13 | slow | 2026-12-13 |
+| [claude-hud](https://github.com/jarrodwatts/claude-hud) · seed | E0 | – | – | ○ | ○ | ○ | ◐ | ○ | ? | 29,388 | 2026-12-08 | active | 2026-12-13 |
+| [cmux](https://github.com/manaflow-ai/cmux) · seed | E0 | – | – | ○ | ○ | ○ | ◐ | ○ | ? | 29,182 | 2026-12-14 | active | 2026-12-13 |
+| [CodexBar](https://github.com/steipete/CodexBar) · seed | E0 | – | – | ○ | ○ | ○ | ◐ | ○ | ? | 23,741 | 2026-12-14 | active | 2026-12-13 |
+| [container-use](https://github.com/dagger/container-use) · seed | E0 | – | – | ○ | ○ | ○ | ◐ | ○ | ? | 4,117 | 2026-12-03 | active | 2026-12-13 |
+| [herdr](https://github.com/herdrdev/herdr) · seed | E0 | – | – | ○ | ○ | ○ | ◐ | ○ | ? | 55,465 | 2026-12-05 | active | 2026-12-13 |
+| [oh-my-openagent (OmO)](https://github.com/code-yeongyu/oh-my-openagent) · seed | E0 | – | – | ○ | ○ | ○ | ◐ | ○ | ? | 71,517 | 2026-12-14 | active | 2026-12-13 |
+| [Orca](https://github.com/stablyai/orca) · seed | E0 | – | ◐ | ○ | ○ | ○ | ◐ | ◐ | ? | 182,523 | 2026-12-14 | active | 2026-12-13 |
+| [Paseo](https://github.com/getpaseo/paseo) · seed | E0 | – | – | ○ | ○ | ○ | ◐ | ○ | ? | 28,050 | 2026-12-14 | active | 2026-12-13 |
+| [Vibe Kanban](https://github.com/BloopAI/vibe-kanban) · seed | E0 | – | – | ○ | ○ | ○ | ◐ | ○ | ? | 28,992 | 2026-12-05 | active | 2026-12-13 |
 
 ## Subagent packs
 
 | Name | Tier | L1 | L2 | L3 | L4 | L5 | L6 | L7 | L8 | Stars | Last commit | Status | Checked |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) · seed | E1 | ○ | ◐ | ○ | ○ | ○ | ◐ | ○ | ? | 27,035 | 2026-11-01 | slow | 2026-12-13 |
-| [Claude Code Game Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) · seed | E0 | ○ | ◐ | ◐ | ○ | ○ | ◐ | – | ? | 42,652 | 2026-11-09 | slow | 2026-12-13 |
+| [awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) · seed | E1 | ○ | ◐ | ○ | ○ | ○ | ◐ | ○ | ? | 27,259 | 2026-12-12 | active | 2026-12-13 |
+| [Claude Code Game Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) · seed | E0 | ○ | ◐ | ◐ | ○ | ○ | ◐ | – | ? | 43,208 | 2026-11-09 | slow | 2026-12-13 |
 
 ## Hook packs
 
 | Name | Tier | L1 | L2 | L3 | L4 | L5 | L6 | L7 | L8 | Stars | Last commit | Status | Checked |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [rtk (Rust Token Killer)](https://github.com/rtk-ai/rtk) · seed · Contested | E1 | ◐ | – | ○ | ○ | ◐ | ◐ | – | ? | 89,226 | 2026-12-06 | active | 2026-12-13 |
+| [rtk (Rust Token Killer)](https://github.com/rtk-ai/rtk) · seed · Contested | E1 | ◐ | – | ○ | ○ | ◐ | ◐ | – | ? | 89,859 | 2026-12-14 | active | 2026-12-13 |
 
 ## MCP servers
 
 | Name | Tier | L1 | L2 | L3 | L4 | L5 | L6 | L7 | L8 | Stars | Last commit | Status | Checked |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [agentmemory](https://github.com/rohitg00/agentmemory) · seed | E1 | ○ | – | ○ | ○ | ◐ | ◐ | ○ | ? | 30,832 | 2026-12-07 | active | 2026-12-13 |
-| [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) · seed | E1 | ◐ | – | ○ | ○ | ◐ | ◐ | – | ? | 62,363 | 2026-12-08 | active | 2026-12-13 |
-| [Claude Context](https://github.com/zilliztech/claude-context) · seed | E1 | ○ | – | ○ | – | ◐ | ◐ | – | ? | 12,767 | 2026-11-24 | active | 2026-12-13 |
-| [code-review-graph](https://github.com/tirth8205/code-review-graph) · seed | E1 | ○ | ◐ | ○ | ○ | ◐ | ◐ | ◐ | ? | 33,090 | 2026-11-12 | slow | 2026-12-13 |
-| [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) · seed | E1 | ◐ | ○ | ○ | ○ | ◐ | ◐ | ○ | ? | 49,830 | 2026-12-08 | active | 2026-12-13 |
-| [CodeGraph](https://github.com/colbymchenry/codegraph) · seed | E1 | ◐ | – | ○ | ○ | ◐ | ◐ | ○ | ? | 79,876 | 2026-12-08 | active | 2026-12-13 |
-| [context-mode](https://github.com/mksglu/context-mode) · seed | E1 | ◐ | – | ◐ | – | ◐ | ◐ | – | ? | 35,177 | 2026-12-08 | active | 2026-12-13 |
-| [Context7](https://github.com/upstash/context7) · seed | E1 | ◐ | – | ○ | – | ◐ | ◐ | – | ? | 66,139 | 2026-12-08 | active | 2026-12-13 |
-| [Playwright MCP](https://github.com/microsoft/playwright-mcp) · seed | E1 | ◐ | ○ | ○ | ○ | ◐ | ◐ | – | ? | 40,802 | 2026-12-07 | active | 2026-12-13 |
-| [Serena](https://github.com/oraios/serena) · seed | E1 | ○ | – | ○ | – | ○ | ◐ | – | ? | 32,074 | 2026-12-04 | active | 2026-12-13 |
-| [Framelink Figma MCP](https://github.com/GLips/Figma-Context-MCP) · seed | E0 | ○ | – | ○ | – | ○ | ◐ | – | ? | 16,415 | 2026-06-24 | stale | 2026-12-13 |
-| [GitHub MCP Server](https://github.com/github/github-mcp-server) · seed | E0 | ○ | ○ | ○ | ○ | ○ | ◐ | ○ | ? | 35,087 | 2026-12-04 | active | 2026-12-13 |
+| [agentmemory](https://github.com/rohitg00/agentmemory) · seed | E1 | ○ | – | ○ | ○ | ◐ | ◐ | ○ | ? | 30,924 | 2026-12-14 | active | 2026-12-13 |
+| [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) · seed | E1 | ◐ | – | ○ | ○ | ◐ | ◐ | – | ? | 63,627 | 2026-12-14 | active | 2026-12-13 |
+| [Claude Context](https://github.com/zilliztech/claude-context) · seed | E1 | ○ | – | ○ | – | ◐ | ◐ | – | ? | 12,775 | 2026-11-24 | active | 2026-12-13 |
+| [code-review-graph](https://github.com/tirth8205/code-review-graph) · seed | E1 | ○ | ◐ | ○ | ○ | ◐ | ◐ | ◐ | ? | 33,170 | 2026-11-12 | slow | 2026-12-13 |
+| [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) · seed | E1 | ◐ | ○ | ○ | ○ | ◐ | ◐ | ○ | ? | 50,014 | 2026-12-14 | active | 2026-12-13 |
+| [CodeGraph](https://github.com/colbymchenry/codegraph) · seed | E1 | ◐ | – | ○ | ○ | ◐ | ◐ | ○ | ? | 80,189 | 2026-12-12 | active | 2026-12-13 |
+| [context-mode](https://github.com/mksglu/context-mode) · seed | E1 | ◐ | – | ◐ | – | ◐ | ◐ | – | ? | 40,117 | 2026-12-14 | active | 2026-12-13 |
+| [Context7](https://github.com/upstash/context7) · seed | E1 | ◐ | – | ○ | – | ◐ | ◐ | – | ? | 66,404 | 2026-12-14 | active | 2026-12-13 |
+| [Playwright MCP](https://github.com/microsoft/playwright-mcp) · seed | E1 | ◐ | ○ | ○ | ○ | ◐ | ◐ | – | ? | 41,022 | 2026-12-14 | active | 2026-12-13 |
+| [Serena](https://github.com/oraios/serena) · seed | E1 | ○ | – | ○ | – | ○ | ◐ | – | ? | 32,230 | 2026-12-14 | active | 2026-12-13 |
+| [Framelink Figma MCP](https://github.com/GLips/Figma-Context-MCP) · seed | E0 | ○ | – | ○ | – | ○ | ◐ | – | ? | 16,441 | 2026-06-24 | stale | 2026-12-13 |
+| [GitHub MCP Server](https://github.com/github/github-mcp-server) · seed | E0 | ○ | ○ | ○ | ○ | ○ | ◐ | ○ | ? | 35,271 | 2026-12-14 | active | 2026-12-13 |
 | [Spec Workflow MCP](https://github.com/Pimzino/spec-workflow-mcp) · seed | E0 | ○ | ○ | ○ | – | ○ | ◐ | – | ? | 4,303 | 2026-07-03 | stale | 2026-12-13 |
 
 ## Archive
@@ -167,12 +167,12 @@ Archived repositories, and entries with no commit for more than 180 days. Same o
 
 | Name | Tier | L1 | L2 | L3 | L4 | L5 | L6 | L7 | L8 | Stars | Last commit | Status | Checked |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [Taskmaster AI](https://github.com/eyaltoledano/claude-task-master) · seed | E1 | ◐ | – | ○ | ○ | ◐ | ◐ | ○ | ? | 28,608 | 2026-04-23 | stale | 2026-12-13 |
-| [Claude Code Hooks Mastery](https://github.com/disler/claude-code-hooks-mastery) · seed | E0 | ○ | ◐ | ◐ | – | ○ | ◐ | – | ? | 4,001 | 2026-02-01 | stale | 2026-12-13 |
-| [andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) · seed | E1 | ◐ | – | – | – | ◐ | ◐ | – | ? | 239,524 | 2026-04-20 | stale | 2026-12-13 |
-| [agent-rules (steipete)](https://github.com/steipete/agent-rules) · seed | E0 | ○ | ○ | ○ | ○ | ○ | ◐ | ○ | ? | 5,660 | 2026-04-27 | archived | 2026-12-13 |
-| [awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules) · seed | E0 | ○ | – | ○ | ○ | ○ | ◐ | ○ | ? | 41,226 | 2026-05-30 | stale | 2026-12-13 |
-| [contains-studio agents](https://github.com/contains-studio/agents) · seed | E0 | ○ | ○ | – | ○ | ○ | ◐ | – | ? | 12,426 | 2025-07-28 | stale | 2026-12-13 |
+| [Taskmaster AI](https://github.com/eyaltoledano/claude-task-master) · seed | E1 | ◐ | – | ○ | ○ | ◐ | ◐ | ○ | ? | 28,623 | 2026-04-23 | stale | 2026-12-13 |
+| [Claude Code Hooks Mastery](https://github.com/disler/claude-code-hooks-mastery) · seed | E0 | ○ | ◐ | ◐ | – | ○ | ◐ | – | ? | 4,003 | 2026-02-01 | stale | 2026-12-13 |
+| [andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) · seed | E1 | ◐ | – | – | – | ◐ | ◐ | – | ? | 241,148 | 2026-04-20 | stale | 2026-12-13 |
+| [agent-rules (steipete)](https://github.com/steipete/agent-rules) · seed | E0 | ○ | ○ | ○ | ○ | ○ | ◐ | ○ | ? | 5,659 | 2026-04-27 | archived | 2026-12-13 |
+| [awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules) · seed | E0 | ○ | – | ○ | ○ | ○ | ◐ | ○ | ? | 41,237 | 2026-05-30 | stale | 2026-12-13 |
+| [contains-studio agents](https://github.com/contains-studio/agents) · seed | E0 | ○ | ○ | – | ○ | ○ | ◐ | – | ? | 12,427 | 2025-07-28 | stale | 2026-12-13 |
 
 ## Author's entry
 
@@ -180,7 +180,7 @@ Unranked (NR): the maintainer's own project. It stays out of the ranked tables. 
 
 | Name | Tier | L1 | L2 | L3 | L4 | L5 | L6 | L7 | L8 | Stars | Last commit | Status | Checked |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [Software Factory](https://github.com/sbeeredd04/software-factory) · seed | NR | ◐ | ◐ | ◐ | ○ | ○ | ○ | ○ | ◐ | 0 | 2026-10-16 | slow | 2026-12-03 |
+| [Software Factory](https://github.com/sbeeredd04/software-factory) · seed | NR | ◐ | ◐ | ◐ | ○ | ○ | ○ | ○ | ◐ | 0 | 2026-12-13 | active | 2026-12-03 |
 
 ## Entry details
 
