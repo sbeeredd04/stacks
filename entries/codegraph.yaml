@@ -98,7 +98,7 @@ ledger:
   L7:
     cell: ○
     link: null
-    note: 'README (read 2026-12-06): the only GitHub Actions mention is the project''s own ''Release workflow (.github/workflows/release.yml in that repo)
+    note: 'README (read 2026-12-06): the only GitHub Actions mention is the project''s own ''[Release workflow](https://github.com/colbymchenry/codegraph/blob/HEAD/.github/workflows/release.yml)
       — never from a laptop,'' which publishes CodeGraph itself, not a trigger that runs CodeGraph on a user''s work.'
   L8:
     cell: '?'
@@ -111,5 +111,5 @@ sources:
 - https://github.com/colbymchenry/codegraph/blob/HEAD/README.md
 - https://github.com/colbymchenry/codegraph#benchmark-results
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/colbymchenry/codegraph#readme'

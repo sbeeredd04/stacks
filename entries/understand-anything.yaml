@@ -91,6 +91,6 @@ sources:
 - https://github.com/Egonex-AI/Understand-Anything/blob/HEAD/README.md
 - https://github.com/Egonex-AI/Understand-Anything#readme
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 hosts_note: 'README (https://github.com/Egonex-AI/Understand-Anything#readme), read 2026-12-03: ''Works with Claude
   Code, Devin, Codex, Cursor, Copilot, Gemini CLI, and more''. other-host = Devin.'

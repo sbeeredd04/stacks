@@ -131,7 +131,7 @@ sources:
 - https://marginlab.ai/blog/do-mcps-improve-coding-agents-part-1/
 - https://github.com/upstash/context7#readme
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 hosts_note: 'README (https://github.com/upstash/context7#readme), read 2026-12-03: ''ctx7 setup'' flags --claude,
   --cursor, --opencode plus manual MCP setup for other clients. other-host = any MCP client.'
 known_limits: thegdsks notes CVE-2026-75130 (prompt injection via Custom AI Instructions), fixed in context7-mcp

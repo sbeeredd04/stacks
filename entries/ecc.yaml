@@ -44,7 +44,7 @@ evidence_search:
   - https://github.com/affaan-m/ECC
   - https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
   note: Searched README (118 KB, skimmed for eval/benchmark sections), web. No project-published eval with method
-    found.
+    found. Removal-record link for a future reviewer (L8 left '?'), https://github.com/affaan-m/ECC/blob/main/docs/MCP-CONNECTOR-POLICY.md (policy doc, 'The six it replaced (June 2026 audit)', table of six former default MCP connectors with per-connector reasons, e.g. for github 'The MCP server's ~30 tool schemas taxed every session.'). Also in release notes v2.0.0, https://github.com/affaan-m/ECC/releases/tag/v2.0.0.
 evidence:
 - id: ev1
   kind: third-party-measurement
@@ -135,4 +135,4 @@ sources:
 - https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
 - https://github.com/affaan-m/ECC#readme
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'

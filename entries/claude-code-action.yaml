@@ -88,5 +88,5 @@ sources:
 - https://github.com/anthropics/claude-code-action
 - https://github.com/anthropics/claude-code-action/blob/HEAD/README.md
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/anthropics/claude-code-action#readme'

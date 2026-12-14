@@ -160,6 +160,6 @@ sources:
 - https://www.reddit.com/r/ClaudeAI/comments/1wz4rfz/i_gave_the_9_most_popular_claude_code_skills_a/
 - https://github.com/addyosmani/agent-skills#readme
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 hosts_note: 'README (https://github.com/addyosmani/agent-skills#readme), read 2026-12-03: install sections for Claude
   Code, Gemini CLI and OpenCode plus a skills-CLI path covering the others.'

@@ -130,7 +130,7 @@ sources:
 - https://code.claude.com/docs/en/routines
 - https://surgehq.ai/blog/benchmarking-coding-agent-harnesses
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 take:
   by: sri
   verdict: recommended

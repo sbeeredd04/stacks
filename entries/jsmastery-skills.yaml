@@ -120,6 +120,6 @@ sources:
 - https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
 - https://github.com/jsmastery-pro/skills#readme
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 hosts_note: 'README (https://github.com/jsmastery-pro/skills#readme), read 2026-12-03: install block for Claude
   Code and generic .agents/skills; ''works on any Agent Skills client (Claude Code, Cursor, Codex, Gemini CLI...)''.'

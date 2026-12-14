@@ -93,7 +93,7 @@ sources:
 - https://github.com/herdrdev/herdr
 - https://github.com/herdrdev/herdr/blob/HEAD/README.md
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 harness_kind: runtime-framework
 hosts_note: 'Docs, https://herdr.dev/docs/agents/, read 2026-12-03: herdr is a terminal workspace for running several
   coding agents; it recognizes Claude Code, Codex, GitHub Copilot CLI, Cursor Agent CLI and OpenCode with integrations,

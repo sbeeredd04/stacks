@@ -40,7 +40,7 @@ evidence_search:
   - https://github.com/DeusData/codebase-memory-mcp
   - https://github.com/DeusData/codebase-memory-mcp/blob/HEAD/README.md
   - https://arxiv.org/abs/2603.27277
-  note: 'Phase 2: README read and grepped for benchmark/eval sections; GitHub description read.'
+  note: 'Phase 2: README read and grepped for benchmark/eval sections; GitHub description read. Removal-record link for a future reviewer (L8 left ''?''), https://github.com/DeusData/codebase-memory-mcp/releases/tag/v0.3.2 (release notes, ''Removed unused tools: read_file and list_directory removed — handled natively by coding agents'').'
 evidence:
 - id: ev1
   kind: paper
@@ -130,6 +130,6 @@ sources:
 - https://arxiv.org/pdf/2603.27277
 - https://github.com/DeusData/codebase-memory-mcp#readme
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 hosts_note: 'README (https://github.com/DeusData/codebase-memory-mcp#readme), read 2026-12-03: integration table.
   other-host = 46 automatic or conditional client integrations in the README table.'

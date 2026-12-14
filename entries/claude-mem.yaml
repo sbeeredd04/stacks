@@ -140,5 +140,5 @@ sources:
 - https://hackernoon.com/claude-mem-tested-perfect-recall-but-at-a-cost-of-5200-tokens-per-request
 - https://github.com/vshulcz/coding-agent-memory-benchmark
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/thedotmack/claude-mem#readme'

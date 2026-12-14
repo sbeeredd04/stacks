@@ -164,7 +164,7 @@ sources:
 - https://www.reddit.com/r/ClaudeAI/comments/1v9xjh0/i_tested_5_popular_token_saving_methods_across_10/
 - https://arxiv.org/abs/2607.12161
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 hosts_note: Claude Code PreToolUse hook per JetBrains' description and the README; other hosts not established.
 contested:
   claim: rtk's claim of a 60-90% reduction in LLM token consumption on common dev commands.

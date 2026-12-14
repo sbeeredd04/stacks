@@ -89,6 +89,6 @@ sources:
 - https://github.com/stablyai/orca
 - https://github.com/stablyai/orca/blob/HEAD/README.md
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 harness_kind: orchestrator
 hosts_note: 'Grok, Agy (GitHub description / README: https://github.com/stablyai/orca#readme)'

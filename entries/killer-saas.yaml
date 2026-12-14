@@ -131,7 +131,7 @@ sources:
 - https://github.com/MikeCodeur/killer-saas/blob/HEAD/README.md
 - https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 hosts_note: 'README (https://github.com/MikeCodeur/killer-saas#readme, read 2026-12-03): install.sh targets Claude
   Code (default) and Codex (--target codex); ''all'' installs both.'
 known_limits: 'No license: the GitHub API shows none and the Kiruban benchmark says ''no licence (all rights reserved)''.

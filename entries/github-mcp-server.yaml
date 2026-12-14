@@ -92,6 +92,6 @@ sources:
 - https://github.com/github/github-mcp-server/blob/HEAD/README.md
 - https://github.com/github/github-mcp-server#readme
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 hosts_note: 'README (https://github.com/github/github-mcp-server#readme), read 2026-12-03: per-host installation
   guides. other-host = VS Code, Claude Desktop, Windsurf.'

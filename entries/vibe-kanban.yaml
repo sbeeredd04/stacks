@@ -87,7 +87,7 @@ sources:
 - https://github.com/BloopAI/vibe-kanban/blob/HEAD/README.md
 - https://elite-ai-assisted-coding.dev/p/vibe-kanban-tool-review
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 harness_kind: orchestrator
 hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/BloopAI/vibe-kanban#readme'
 known_limits: Per Eleanor Berger's review (2025-11-03), it runs agents with permission-skipping flags (--dangerously-skip-permissions

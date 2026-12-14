@@ -91,7 +91,7 @@ sources:
 - https://github.com/manaflow-ai/cmux/blob/HEAD/README.md
 - https://github.com/manaflow-ai/cmux#readme
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 harness_kind: orchestrator
 hosts_note: 'README (https://github.com/manaflow-ai/cmux#readme), read 2026-12-03: FAQ: any terminal agent works
   out of the box. other-host = any agent that runs in a terminal.'

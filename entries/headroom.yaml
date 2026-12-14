@@ -186,6 +186,6 @@ sources:
 - https://github.com/mekala540/skilllab/tree/main/docs/results/2026-11-21-caveman-voice
 - https://github.com/headroomlabs-ai/headroom/issues/4918
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 harness_kind: observability
 hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/headroomlabs-ai/headroom#readme'

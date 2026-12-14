@@ -104,7 +104,7 @@ sources:
 - https://agentconn.com/blog/archon-open-source-harness-builder-ai-coding-deterministic-review/
 - https://github.com/coleam00/Archon#readme
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 harness_kind: runtime-framework
 hosts_note: 'README (https://github.com/coleam00/Archon#readme), read 2026-12-03: ''It runs Claude Code, Codex and
   Pi''. other-host = Pi.'

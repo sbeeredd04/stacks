@@ -136,5 +136,5 @@ sources:
 - https://www.stet.sh/blog/gpt-56-token-saving-modes
 - https://www.reddit.com/r/ClaudeAI/comments/1v9xjh0/i_tested_5_popular_token_saving_methods_across_10/
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/mksglu/context-mode#readme'

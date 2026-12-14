@@ -88,6 +88,6 @@ sources:
 - https://github.com/code-yeongyu/oh-my-openagent/issues/186
 - https://github.com/code-yeongyu/oh-my-openagent/issues/2743
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 harness_kind: orchestrator
 hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/code-yeongyu/oh-my-openagent#readme'

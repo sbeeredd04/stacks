@@ -35,7 +35,7 @@ evidence_search:
   - https://github.com/oraios/serena
   - https://github.com/oraios/serena/blob/HEAD/README.md
   - https://oraios.github.io/serena/04-evaluation/000_evaluation-intro.html
-  note: README read for description and grepped for benchmark/eval sections; no web search for this entry.
+  note: README read for description and grepped for benchmark/eval sections; no web search for this entry. Removal-record link for a future reviewer (L8 left '?'), https://github.com/oraios/serena/releases/tag/v0.1.3 (release notes, July 2025, 'The "minimal indentation" logic was removed, because LLMs did not understand it'; old, single item).
 evidence:
 - id: ev1
   kind: project-eval-report
@@ -98,5 +98,5 @@ sources:
 - https://github.com/oraios/serena/blob/HEAD/README.md
 - https://oraios.github.io/serena/04-evaluation/000_evaluation-intro.html
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/oraios/serena#readme'

@@ -118,6 +118,6 @@ sources:
 - https://doccraft.dev/blog/playwright-mcp-vs-devtools-mcp-vs-agent-browser
 - https://github.com/microsoft/playwright-mcp#readme
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 hosts_note: 'README (https://github.com/microsoft/playwright-mcp#readme), read 2026-12-03: per-client setup sections.
   other-host = VS Code, Windsurf, Claude Desktop, Goose, Grok, Junie, any MCP client.'

@@ -84,6 +84,6 @@ sources:
 - https://github.com/steipete/CodexBar
 - https://github.com/steipete/CodexBar/blob/HEAD/README.md
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 harness_kind: observability
 hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/steipete/CodexBar#readme'

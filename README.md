@@ -8,7 +8,7 @@ Data and text are [CC0 1.0](LICENSE-DATA). Scripts are [MIT](LICENSE). Skills in
 
 > Entries are seeded and checked by the author. There is no outside reviewer yet. They are marked `seed` in the tables for that reason.
 
-Statuses and checked dates are as of 2026-12-08. A `Checked` date more than 45 days older is marked `(old)`.
+Statuses and checked dates are as of 2026-12-13. A `Checked` date more than 45 days older is marked `(old)`.
 
 ## Sri's picks
 
@@ -44,122 +44,122 @@ Sri's opinions. They do not change any tier, order, or evidence cell.
 
 | Name | Tier | L1 | L2 | L3 | L4 | L5 | L6 | L7 | L8 | Stars | Last commit | Status | Checked |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [gstack](https://github.com/garrytan/gstack) · seed | E1 | ◐ | ◐ | ◐ | ○ | ◐ | ◐ | ○ | ● | 142,964 | 2026-12-08 | active | 2026-12-03 |
-| [Agent OS](https://github.com/buildermethods/agent-os) · seed | E1 | ◐ | ○ | ○ | ○ | ◐ | ◐ | ○ | ? | 5,681 | 2026-10-06 | slow | 2026-12-03 |
-| [AI Blueprint](https://github.com/aiblueprinthq/ai-blueprint) · seed | E1 | ◐ | ◐ | ○ | ○ | ◐ | ◐ | ○ | ? | 533 | 2026-11-22 | active | 2026-12-03 |
-| [AIDD (AI-Driven Dev Framework)](https://github.com/ai-driven-dev/framework) · seed | E1 | ◐ | ○ | ○ | ○ | ◐ | ◐ | ○ | ? | 608 | 2026-11-29 | active | 2026-12-03 |
-| [BMad Method](https://github.com/bmad-code-org/BMAD-METHOD) · seed | E1 | ◐ | ◐ | ◐ | ◐ | ◐ | ◐ | ○ | ? | 56,387 | 2026-12-06 | active | 2026-12-03 |
-| [cc-sdd](https://github.com/gotalab/cc-sdd) · seed | E1 | ◐ | ◐ | ○ | ◐ | ◐ | ◐ | ○ | ? | 3,799 | 2026-09-23 | slow | 2026-12-03 |
-| [Compound Engineering](https://github.com/EveryInc/compound-engineering-plugin) · seed | E1 | ◐ | ◐ | ○ | ◐ | ◐ | ◐ | ◐ | ? | 26,372 | 2026-12-08 | active | 2026-12-03 |
-| [Everything Claude Code / ECC](https://github.com/affaan-m/ECC) · seed | E1 | ◐ | ◐ | ◐ | ◐ | ◐ | ◐ | ◐ | ? | 319,672 | 2026-11-19 | active | 2026-12-03 |
-| [Factory (Missions / Droids)](https://docs.factory.ai/cli/features/missions) · seed | E1 | ○ | ◐ | ○ | ◐ | ◐ | ◐ | ◐ | ? | n/a (no repo) | not refreshed | unknown | 2026-12-03 |
-| [GSD Core](https://github.com/open-gsd/gsd-core) · seed | E1 | ◐ | ◐ | ○ | ◐ | ◐ | ◐ | ○ | ? | 12,134 | 2026-12-08 | active | 2026-12-03 |
-| [killer-saas](https://github.com/MikeCodeur/killer-saas) · seed | E1 | ◐ | ◐ | ◐ | ◐ | ◐ | ◐ | ◐ | ? | 91 | 2026-10-01 | slow | 2026-12-03 |
-| [OpenSpec](https://github.com/Fission-AI/OpenSpec) · seed | E1 | ◐ | ◐ | ○ | ○ | ◐ | ◐ | ○ | ? | 76,719 | 2026-12-08 | active | 2026-12-03 |
-| [pstack](https://github.com/cursor/plugins/tree/main/pstack) · seed | E1 | ◐ | ◐ | ○ | ◐ | ◐ | ◐ | ◐ | ? | 22,601 (parent repo) | 2026-12-03 | active | 2026-12-03 |
-| [Spec Kit](https://github.com/github/spec-kit) · seed | E1 | ◐ | ◐ | ◐ | ○ | ◐ | ◐ | ○ | ? | 154,643 | 2026-12-08 | active | 2026-12-03 |
-| [Superpowers](https://github.com/obra/superpowers) · seed | E1 | ◐ | ◐ | ○ | ◐ | ◐ | ◐ | ○ | ? | 335,115 | 2026-11-03 | slow | 2026-12-03 |
-| [Agentic Project Management (APM)](https://github.com/sdi2200262/agentic-project-management) · seed | E0 | ○ | ○ | ○ | ○ | ○ | ◐ | ○ | ? | 2,461 | 2026-12-07 | active | 2026-12-03 |
-| [SuperClaude Framework](https://github.com/SuperClaude-Org/SuperClaude_Framework) · seed | E0 | ○ | ○ | ○ | ○ | ○ | ◐ | ○ | ? | 23,991 | 2026-12-03 | active | 2026-12-03 |
+| [gstack](https://github.com/garrytan/gstack) · seed | E1 | ◐ | ◐ | ◐ | ○ | ◐ | ◐ | ○ | ● | 142,964 | 2026-12-08 | active | 2026-12-13 |
+| [Agent OS](https://github.com/buildermethods/agent-os) · seed | E1 | ◐ | ○ | ○ | ○ | ◐ | ◐ | ○ | ? | 5,681 | 2026-10-06 | slow | 2026-12-13 |
+| [AI Blueprint](https://github.com/aiblueprinthq/ai-blueprint) · seed | E1 | ◐ | ◐ | ○ | ○ | ◐ | ◐ | ○ | ? | 533 | 2026-11-22 | active | 2026-12-13 |
+| [AIDD (AI-Driven Dev Framework)](https://github.com/ai-driven-dev/framework) · seed | E1 | ◐ | ○ | ○ | ○ | ◐ | ◐ | ○ | ? | 608 | 2026-11-29 | active | 2026-12-13 |
+| [BMad Method](https://github.com/bmad-code-org/BMAD-METHOD) · seed | E1 | ◐ | ◐ | ◐ | ◐ | ◐ | ◐ | ○ | ? | 56,387 | 2026-12-06 | active | 2026-12-13 |
+| [cc-sdd](https://github.com/gotalab/cc-sdd) · seed | E1 | ◐ | ◐ | ○ | ◐ | ◐ | ◐ | ○ | ? | 3,799 | 2026-09-23 | slow | 2026-12-13 |
+| [Compound Engineering](https://github.com/EveryInc/compound-engineering-plugin) · seed | E1 | ◐ | ◐ | ○ | ◐ | ◐ | ◐ | ◐ | ? | 26,372 | 2026-12-08 | active | 2026-12-13 |
+| [Everything Claude Code / ECC](https://github.com/affaan-m/ECC) · seed | E1 | ◐ | ◐ | ◐ | ◐ | ◐ | ◐ | ◐ | ? | 319,672 | 2026-11-19 | active | 2026-12-13 |
+| [Factory (Missions / Droids)](https://docs.factory.ai/cli/features/missions) · seed | E1 | ○ | ◐ | ○ | ◐ | ◐ | ◐ | ◐ | ? | n/a (no repo) | not refreshed | unknown | 2026-12-13 |
+| [GSD Core](https://github.com/open-gsd/gsd-core) · seed | E1 | ◐ | ◐ | ○ | ◐ | ◐ | ◐ | ○ | ? | 12,134 | 2026-12-08 | active | 2026-12-13 |
+| [killer-saas](https://github.com/MikeCodeur/killer-saas) · seed | E1 | ◐ | ◐ | ◐ | ◐ | ◐ | ◐ | ◐ | ? | 91 | 2026-10-01 | slow | 2026-12-13 |
+| [OpenSpec](https://github.com/Fission-AI/OpenSpec) · seed | E1 | ◐ | ◐ | ○ | ○ | ◐ | ◐ | ○ | ? | 76,719 | 2026-12-08 | active | 2026-12-13 |
+| [pstack](https://github.com/cursor/plugins/tree/main/pstack) · seed | E1 | ◐ | ◐ | ○ | ◐ | ◐ | ◐ | ◐ | ? | 22,601 (parent repo) | 2026-12-03 | active | 2026-12-13 |
+| [Spec Kit](https://github.com/github/spec-kit) · seed | E1 | ◐ | ◐ | ◐ | ○ | ◐ | ◐ | ○ | ? | 154,643 | 2026-12-08 | active | 2026-12-13 |
+| [Superpowers](https://github.com/obra/superpowers) · seed | E1 | ◐ | ◐ | ○ | ◐ | ◐ | ◐ | ○ | ? | 335,115 | 2026-11-03 | slow | 2026-12-13 |
+| [Agentic Project Management (APM)](https://github.com/sdi2200262/agentic-project-management) · seed | E0 | ○ | ○ | ○ | ○ | ○ | ◐ | ○ | ? | 2,461 | 2026-12-07 | active | 2026-12-13 |
+| [SuperClaude Framework](https://github.com/SuperClaude-Org/SuperClaude_Framework) · seed | E0 | ○ | ○ | ○ | ○ | ○ | ◐ | ○ | ? | 23,991 | 2026-12-03 | active | 2026-12-13 |
 
 ## Skills
 
 | Name | Tier | L1 | L2 | L3 | L4 | L5 | L6 | L7 | L8 | Stars | Last commit | Status | Checked |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [Agent Skills (Addy Osmani)](https://github.com/addyosmani/agent-skills) · seed | E1 | ◐ | ◐ | ○ | ◐ | ◐ | ◐ | ○ | ? | 123,617 | 2026-12-02 | active | 2026-12-03 |
-| [Anthropic Agent Skills](https://github.com/anthropics/skills) · seed | E1 | ○ | ○ | – | – | ○ | ◐ | – | ? | 206,015 | 2026-12-04 | active | 2026-12-03 |
-| [claude-skills (alirezarezvani)](https://github.com/alirezarezvani/claude-skills) · seed | E1 | ○ | ○ | ○ | – | ○ | ◐ | ◐ | ? | 31,084 | 2026-12-02 | active | 2026-12-03 |
-| [graphify](https://github.com/Graphify-Labs/graphify) · seed | E1 | ○ | ○ | ◐ | ○ | ○ | ◐ | – | ? | 158,737 | 2026-12-08 | active | 2026-12-03 |
-| [hallmark](https://github.com/Nutlope/hallmark) · seed | E1 | ◐ | ◐ | ○ | – | ◐ | ◐ | ○ | ? | 68,682 | 2026-11-11 | active | 2026-12-03 |
-| [Impeccable](https://github.com/pbakaus/impeccable) · seed | E1 | ◐ | ◐ | ◐ | ○ | ◐ | ◐ | ◐ | ? | 124,209 | 2026-12-08 | active | 2026-12-03 |
-| [JS Mastery skills](https://github.com/jsmastery-pro/skills) · seed | E1 | ◐ | ◐ | – | – | ◐ | ◐ | – | ? | 1,692 | 2026-08-07 | stale | 2026-12-03 |
-| [Matt Pocock skills](https://github.com/mattpocock/skills) · seed | E1 | ◐ | ◐ | – | – | ◐ | ◐ | ○ | ? | 343,036 | 2026-12-08 | active | 2026-12-03 |
-| [planning-with-files](https://github.com/OthmanAdi/planning-with-files) · seed | E1 | ◐ | ○ | ◐ | ◐ | ◐ | ◐ | – | ? | 28,446 | 2026-12-08 | active | 2026-12-03 |
-| [Taste Skill](https://github.com/Leonxlnx/taste-skill) · seed | E1 | ◐ | ○ | ○ | ○ | ○ | ◐ | – | ? | 127,283 | 2026-11-26 | active | 2026-12-03 |
-| [Browser Harness](https://github.com/browser-use/browser-harness) · seed | E0 | ○ | ○ | – | – | ○ | ◐ | – | ? | 19,426 | 2026-12-08 | active | 2026-12-03 |
-| [Emil Kowalski skills](https://github.com/emilkowalski/skills) · seed | E0 | ○ | ◐ | – | – | ○ | ◐ | – | ? | 63,896 | 2026-12-08 | active | 2026-12-03 |
-| [OpenAI Codex skills catalog](https://github.com/openai/skills) · seed | E0 | ○ | ○ | – | – | ○ | ◐ | – | ? | 29,392 | 2026-06-23 | stale | 2026-12-03 |
-| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) · seed | E0 | ○ | ○ | – | – | ○ | ◐ | ◐ | ? | 161,293 | 2026-12-08 | active | 2026-12-03 |
-| [Understand Anything](https://github.com/Egonex-AI/Understand-Anything) · seed | E0 | ○ | ○ | ○ | – | ○ | ◐ | – | ? | 95,927 | 2026-12-08 | active | 2026-12-03 |
+| [Agent Skills (Addy Osmani)](https://github.com/addyosmani/agent-skills) · seed | E1 | ◐ | ◐ | ○ | ◐ | ◐ | ◐ | ○ | ? | 123,617 | 2026-12-02 | active | 2026-12-13 |
+| [Anthropic Agent Skills](https://github.com/anthropics/skills) · seed | E1 | ○ | ○ | – | – | ○ | ◐ | – | ? | 206,015 | 2026-12-04 | active | 2026-12-13 |
+| [claude-skills (alirezarezvani)](https://github.com/alirezarezvani/claude-skills) · seed | E1 | ○ | ○ | ○ | – | ○ | ◐ | ◐ | ? | 31,084 | 2026-12-02 | active | 2026-12-13 |
+| [graphify](https://github.com/Graphify-Labs/graphify) · seed | E1 | ○ | ○ | ◐ | ○ | ○ | ◐ | – | ? | 158,737 | 2026-12-08 | active | 2026-12-13 |
+| [hallmark](https://github.com/Nutlope/hallmark) · seed | E1 | ◐ | ◐ | ○ | – | ◐ | ◐ | ○ | ? | 68,682 | 2026-11-11 | slow | 2026-12-13 |
+| [Impeccable](https://github.com/pbakaus/impeccable) · seed | E1 | ◐ | ◐ | ◐ | ○ | ◐ | ◐ | ◐ | ? | 124,209 | 2026-12-08 | active | 2026-12-13 |
+| [JS Mastery skills](https://github.com/jsmastery-pro/skills) · seed | E1 | ◐ | ◐ | – | – | ◐ | ◐ | – | ? | 1,692 | 2026-08-07 | stale | 2026-12-13 |
+| [Matt Pocock skills](https://github.com/mattpocock/skills) · seed | E1 | ◐ | ◐ | – | – | ◐ | ◐ | ○ | ? | 343,036 | 2026-12-08 | active | 2026-12-13 |
+| [planning-with-files](https://github.com/OthmanAdi/planning-with-files) · seed | E1 | ◐ | ○ | ◐ | ◐ | ◐ | ◐ | – | ? | 28,446 | 2026-12-08 | active | 2026-12-13 |
+| [Taste Skill](https://github.com/Leonxlnx/taste-skill) · seed | E1 | ◐ | ○ | ○ | ○ | ○ | ◐ | – | ? | 127,283 | 2026-11-26 | active | 2026-12-13 |
+| [Browser Harness](https://github.com/browser-use/browser-harness) · seed | E0 | ○ | ○ | – | – | ○ | ◐ | – | ? | 19,426 | 2026-12-08 | active | 2026-12-13 |
+| [Emil Kowalski skills](https://github.com/emilkowalski/skills) · seed | E0 | ○ | ◐ | – | – | ○ | ◐ | – | ? | 63,896 | 2026-12-08 | active | 2026-12-13 |
+| [OpenAI Codex skills catalog](https://github.com/openai/skills) · seed | E0 | ○ | ○ | – | – | ○ | ◐ | – | ? | 29,392 | 2026-06-23 | stale | 2026-12-13 |
+| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) · seed | E0 | ○ | ○ | – | – | ○ | ◐ | ◐ | ? | 161,293 | 2026-12-08 | active | 2026-12-13 |
+| [Understand Anything](https://github.com/Egonex-AI/Understand-Anything) · seed | E0 | ○ | ○ | ○ | – | ○ | ◐ | – | ? | 95,927 | 2026-12-08 | active | 2026-12-13 |
 
 ## Plugins
 
 | Name | Tier | L1 | L2 | L3 | L4 | L5 | L6 | L7 | L8 | Stars | Last commit | Status | Checked |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [Anthropic official plugins](https://github.com/anthropics/claude-plugins-official) · seed | E1 | ◐ | – | ○ | – | ◐ | ◐ | ○ | ? | 49,463 | 2026-12-08 | active | 2026-12-03 |
-| [claude-mem](https://github.com/thedotmack/claude-mem) · seed | E1 | ◐ | – | ○ | ○ | ◐ | ◐ | ○ | ? | 122,276 | 2026-12-08 | active | 2026-12-03 |
-| [Codex plugin for Claude Code](https://github.com/openai/codex-plugin-cc) · seed | E1 | ◐ | ◐ | ◐ | – | ○ | ◐ | – | ? | 35,815 | 2026-07-07 | stale | 2026-12-03 |
-| [Conductor](https://github.com/gemini-cli-extensions/conductor) · seed | E1 | ◐ | – | ○ | – | ◐ | ◐ | – | ? | 3,863 | 2026-09-01 | stale | 2026-12-03 |
-| [wshobson/agents](https://github.com/wshobson/agents) · seed | E1 | ○ | ◐ | ○ | – | ◐ | ◐ | ○ | ? | 43,367 | 2026-12-08 | active | 2026-12-03 |
-| [Claude Code Action](https://github.com/anthropics/claude-code-action) · seed | E0 | ○ | – | ○ | – | ○ | ◐ | ◐ | ? | 10,254 | 2026-12-04 | active | 2026-12-03 |
-| [claude-code-templates](https://github.com/davila7/claude-code-templates) · seed | E0 | ○ | ◐ | ◐ | ◐ | ○ | ◐ | – | ? | 34,911 | 2026-12-08 | active | 2026-12-03 |
-| [Elephant Goldfish Model (EGM)](https://github.com/google/elephant-goldfish-model) · seed | E0 | ○ | ◐ | ○ | – | ○ | ◐ | ○ | ? | 26,242 | 2026-12-08 | active | 2026-12-03 |
-| [OpenAI plugins (Codex marketplace)](https://github.com/openai/plugins) · seed | E0 | ○ | – | ○ | – | ○ | ◐ | – | ? | 8,617 | 2026-11-18 | active | 2026-12-03 |
+| [Anthropic official plugins](https://github.com/anthropics/claude-plugins-official) · seed | E1 | ◐ | – | ○ | – | ◐ | ◐ | ○ | ? | 49,463 | 2026-12-08 | active | 2026-12-13 |
+| [claude-mem](https://github.com/thedotmack/claude-mem) · seed | E1 | ◐ | – | ○ | ○ | ◐ | ◐ | ○ | ? | 122,276 | 2026-12-08 | active | 2026-12-13 |
+| [Codex plugin for Claude Code](https://github.com/openai/codex-plugin-cc) · seed | E1 | ◐ | ◐ | ◐ | – | ○ | ◐ | – | ? | 35,815 | 2026-07-07 | stale | 2026-12-13 |
+| [Conductor](https://github.com/gemini-cli-extensions/conductor) · seed | E1 | ◐ | – | ○ | – | ◐ | ◐ | – | ? | 3,863 | 2026-09-01 | stale | 2026-12-13 |
+| [wshobson/agents](https://github.com/wshobson/agents) · seed | E1 | ○ | ◐ | ○ | – | ◐ | ◐ | ○ | ? | 43,367 | 2026-12-08 | active | 2026-12-13 |
+| [Claude Code Action](https://github.com/anthropics/claude-code-action) · seed | E0 | ○ | – | ○ | – | ○ | ◐ | ◐ | ? | 10,254 | 2026-12-04 | active | 2026-12-13 |
+| [claude-code-templates](https://github.com/davila7/claude-code-templates) · seed | E0 | ○ | ◐ | ◐ | ◐ | ○ | ◐ | – | ? | 34,911 | 2026-12-08 | active | 2026-12-13 |
+| [Elephant Goldfish Model (EGM)](https://github.com/google/elephant-goldfish-model) · seed | E0 | ○ | ◐ | ○ | – | ○ | ◐ | ○ | ? | 26,242 | 2026-12-08 | active | 2026-12-13 |
+| [OpenAI plugins (Codex marketplace)](https://github.com/openai/plugins) · seed | E0 | ○ | – | ○ | – | ○ | ◐ | – | ? | 8,617 | 2026-11-18 | active | 2026-12-13 |
 
 ## Prompt modes
 
 | Name | Tier | L1 | L2 | L3 | L4 | L5 | L6 | L7 | L8 | Stars | Last commit | Status | Checked |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [Benjamin-Plus](https://github.com/JetBrains/benjamin-plus-skill) · seed | E1 | ○ | ○ | – | – | ◐ | ◐ | – | ? | 343 | 2026-08-25 | stale | 2026-12-03 |
-| [Caveman](https://github.com/JuliusBrussee/caveman) · seed · Contested | E1 | ◐ | – | ○ | – | ◐ | ◐ | – | ◐ | 125,676 | 2026-12-08 | active | 2026-12-03 |
-| [i-have-adhd](https://github.com/ayghri/i-have-adhd) · seed | E1 | ◐ | – | – | – | ◐ | ◐ | – | ? | 65,596 | 2026-12-08 | active | 2026-12-03 |
-| [Ponytail](https://github.com/DietrichGebert/ponytail) · seed · Contested | E1 | ◐ | ◐ | – | ○ | ◐ | ◐ | – | ? | 207,393 | 2026-11-21 | active | 2026-12-03 |
+| [Benjamin-Plus](https://github.com/JetBrains/benjamin-plus-skill) · seed | E1 | ○ | ○ | – | – | ◐ | ◐ | – | ? | 343 | 2026-08-25 | stale | 2026-12-13 |
+| [Caveman](https://github.com/JuliusBrussee/caveman) · seed · Contested | E1 | ◐ | – | ○ | – | ◐ | ◐ | – | ◐ | 125,676 | 2026-12-08 | active | 2026-12-13 |
+| [i-have-adhd](https://github.com/ayghri/i-have-adhd) · seed | E1 | ◐ | – | – | – | ◐ | ◐ | – | ? | 65,596 | 2026-12-08 | active | 2026-12-13 |
+| [Ponytail](https://github.com/DietrichGebert/ponytail) · seed · Contested | E1 | ◐ | ◐ | – | ○ | ◐ | ◐ | – | ? | 207,393 | 2026-11-21 | active | 2026-12-13 |
 
 ## Harness tools
 
 | Name | Tier | L1 | L2 | L3 | L4 | L5 | L6 | L7 | L8 | Stars | Last commit | Status | Checked |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [Claude Code Router](https://github.com/musistudio/claude-code-router) · seed | E1 | ○ | – | ○ | ○ | ○ | ◐ | ○ | ? | 38,541 | 2026-11-21 | active | 2026-12-03 |
-| [Comet](https://github.com/rpamis/comet) · seed | E1 | ○ | – | ◐ | ○ | ○ | ◐ | ○ | ? | 3,337 | 2026-12-04 | active | 2026-12-03 |
-| [eve + Foreman template](https://github.com/vercel/eve) · seed | E1 | ○ | ◐ | ○ | ◐ | ○ | ◐ | ◐ | ? | 6,230 | 2026-12-08 | active | 2026-12-03 |
-| [Headroom](https://github.com/headroomlabs-ai/headroom) · seed | E1 | ◐ | – | ○ | ○ | ◐ | ◐ | ○ | ? | 81,766 | 2026-12-08 | active | 2026-12-03 |
-| [oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) · seed | E1 | ◐ | – | ○ | ◐ | ○ | ◐ | ○ | ? | 41,270 | 2026-12-01 | active | 2026-12-03 |
-| [Open Code Review](https://github.com/alibaba/open-code-review) · seed | E1 | ◐ | ◐ | ○ | ○ | ◐ | ◐ | ◐ | ? | 58,977 | 2026-12-08 | active | 2026-12-03 |
-| [Ruflo](https://github.com/ruvnet/ruflo) · seed | E1 | ◐ | ○ | ◐ | ◐ | ◐ | ◐ | ○ | ? | 83,491 | 2026-12-08 | active | 2026-12-03 |
-| [SkillsBench](https://github.com/benchflow-ai/skillsbench) · seed | E1 | – | – | ○ | ○ | ○ | ◐ | ○ | ? | 1,960 | 2026-12-06 | active | 2026-12-03 |
-| [Archon](https://github.com/coleam00/Archon) · seed | E0 | – | – | ◐ | ◐ | ○ | ◐ | ◐ | ? | 24,090 | 2026-12-08 | active | 2026-12-03 |
-| [ccusage](https://github.com/ccusage/ccusage) · seed | E0 | – | ○ | ○ | ○ | ○ | ◐ | ○ | ? | 19,793 | 2026-12-08 | active | 2026-12-03 |
-| [Claude Squad](https://github.com/smtg-ai/claude-squad) · seed | E0 | – | – | ○ | ○ | ○ | ◐ | ○ | ? | 8,950 | 2026-11-13 | active | 2026-12-03 |
-| [claude-hud](https://github.com/jarrodwatts/claude-hud) · seed | E0 | – | – | ○ | ○ | ○ | ◐ | ○ | ? | 29,365 | 2026-12-08 | active | 2026-12-03 |
-| [cmux](https://github.com/manaflow-ai/cmux) · seed | E0 | – | – | ○ | ○ | ○ | ◐ | ○ | ? | 29,116 | 2026-12-08 | active | 2026-12-03 |
-| [CodexBar](https://github.com/steipete/CodexBar) · seed | E0 | – | – | ○ | ○ | ○ | ◐ | ○ | ? | 23,652 | 2026-12-05 | active | 2026-12-03 |
-| [container-use](https://github.com/dagger/container-use) · seed | E0 | – | – | ○ | ○ | ○ | ◐ | ○ | ? | 4,115 | 2026-12-03 | active | 2026-12-03 |
-| [herdr](https://github.com/herdrdev/herdr) · seed | E0 | – | – | ○ | ○ | ○ | ◐ | ○ | ? | 54,882 | 2026-12-05 | active | 2026-12-03 |
-| [oh-my-openagent (OmO)](https://github.com/code-yeongyu/oh-my-openagent) · seed | E0 | – | – | ○ | ○ | ○ | ◐ | ○ | ? | 71,396 | 2026-12-08 | active | 2026-12-03 |
-| [Orca](https://github.com/stablyai/orca) · seed | E0 | – | ◐ | ○ | ○ | ○ | ◐ | ◐ | ? | 167,178 | 2026-12-08 | active | 2026-12-03 |
-| [Paseo](https://github.com/getpaseo/paseo) · seed | E0 | – | – | ○ | ○ | ○ | ◐ | ○ | ? | 27,554 | 2026-12-08 | active | 2026-12-03 |
-| [Vibe Kanban](https://github.com/BloopAI/vibe-kanban) · seed | E0 | – | – | ○ | ○ | ○ | ◐ | ○ | ? | 28,951 | 2026-12-05 | active | 2026-12-03 |
+| [Claude Code Router](https://github.com/musistudio/claude-code-router) · seed | E1 | ○ | – | ○ | ○ | ○ | ◐ | ○ | ? | 38,541 | 2026-11-21 | active | 2026-12-13 |
+| [Comet](https://github.com/rpamis/comet) · seed | E1 | ○ | – | ◐ | ○ | ○ | ◐ | ○ | ? | 3,337 | 2026-12-04 | active | 2026-12-13 |
+| [eve + Foreman template](https://github.com/vercel/eve) · seed | E1 | ○ | ◐ | ○ | ◐ | ○ | ◐ | ◐ | ? | 6,230 | 2026-12-08 | active | 2026-12-13 |
+| [Headroom](https://github.com/headroomlabs-ai/headroom) · seed | E1 | ◐ | – | ○ | ○ | ◐ | ◐ | ○ | ? | 81,766 | 2026-12-08 | active | 2026-12-13 |
+| [oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) · seed | E1 | ◐ | – | ○ | ◐ | ○ | ◐ | ○ | ? | 41,270 | 2026-12-01 | active | 2026-12-13 |
+| [Open Code Review](https://github.com/alibaba/open-code-review) · seed | E1 | ◐ | ◐ | ○ | ○ | ◐ | ◐ | ◐ | ? | 58,977 | 2026-12-08 | active | 2026-12-13 |
+| [Ruflo](https://github.com/ruvnet/ruflo) · seed | E1 | ◐ | ○ | ◐ | ◐ | ◐ | ◐ | ○ | ? | 83,491 | 2026-12-08 | active | 2026-12-13 |
+| [SkillsBench](https://github.com/benchflow-ai/skillsbench) · seed | E1 | – | – | ○ | ○ | ○ | ◐ | ○ | ? | 1,960 | 2026-12-06 | active | 2026-12-13 |
+| [Archon](https://github.com/coleam00/Archon) · seed | E0 | – | – | ◐ | ◐ | ○ | ◐ | ◐ | ? | 24,090 | 2026-12-08 | active | 2026-12-13 |
+| [ccusage](https://github.com/ccusage/ccusage) · seed | E0 | – | ○ | ○ | ○ | ○ | ◐ | ○ | ? | 19,793 | 2026-12-08 | active | 2026-12-13 |
+| [Claude Squad](https://github.com/smtg-ai/claude-squad) · seed | E0 | – | – | ○ | ○ | ○ | ◐ | ○ | ? | 8,950 | 2026-11-13 | active | 2026-12-13 |
+| [claude-hud](https://github.com/jarrodwatts/claude-hud) · seed | E0 | – | – | ○ | ○ | ○ | ◐ | ○ | ? | 29,365 | 2026-12-08 | active | 2026-12-13 |
+| [cmux](https://github.com/manaflow-ai/cmux) · seed | E0 | – | – | ○ | ○ | ○ | ◐ | ○ | ? | 29,116 | 2026-12-08 | active | 2026-12-13 |
+| [CodexBar](https://github.com/steipete/CodexBar) · seed | E0 | – | – | ○ | ○ | ○ | ◐ | ○ | ? | 23,652 | 2026-12-05 | active | 2026-12-13 |
+| [container-use](https://github.com/dagger/container-use) · seed | E0 | – | – | ○ | ○ | ○ | ◐ | ○ | ? | 4,115 | 2026-12-03 | active | 2026-12-13 |
+| [herdr](https://github.com/herdrdev/herdr) · seed | E0 | – | – | ○ | ○ | ○ | ◐ | ○ | ? | 54,882 | 2026-12-05 | active | 2026-12-13 |
+| [oh-my-openagent (OmO)](https://github.com/code-yeongyu/oh-my-openagent) · seed | E0 | – | – | ○ | ○ | ○ | ◐ | ○ | ? | 71,396 | 2026-12-08 | active | 2026-12-13 |
+| [Orca](https://github.com/stablyai/orca) · seed | E0 | – | ◐ | ○ | ○ | ○ | ◐ | ◐ | ? | 167,178 | 2026-12-08 | active | 2026-12-13 |
+| [Paseo](https://github.com/getpaseo/paseo) · seed | E0 | – | – | ○ | ○ | ○ | ◐ | ○ | ? | 27,554 | 2026-12-08 | active | 2026-12-13 |
+| [Vibe Kanban](https://github.com/BloopAI/vibe-kanban) · seed | E0 | – | – | ○ | ○ | ○ | ◐ | ○ | ? | 28,951 | 2026-12-05 | active | 2026-12-13 |
 
 ## Subagent packs
 
 | Name | Tier | L1 | L2 | L3 | L4 | L5 | L6 | L7 | L8 | Stars | Last commit | Status | Checked |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) · seed | E1 | ○ | ◐ | ○ | ○ | ○ | ◐ | ○ | ? | 27,035 | 2026-11-01 | slow | 2026-12-03 |
-| [Claude Code Game Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) · seed | E0 | ○ | ◐ | ◐ | ○ | ○ | ◐ | – | ? | 42,652 | 2026-11-09 | active | 2026-12-03 |
+| [awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) · seed | E1 | ○ | ◐ | ○ | ○ | ○ | ◐ | ○ | ? | 27,035 | 2026-11-01 | slow | 2026-12-13 |
+| [Claude Code Game Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) · seed | E0 | ○ | ◐ | ◐ | ○ | ○ | ◐ | – | ? | 42,652 | 2026-11-09 | slow | 2026-12-13 |
 
 ## Hook packs
 
 | Name | Tier | L1 | L2 | L3 | L4 | L5 | L6 | L7 | L8 | Stars | Last commit | Status | Checked |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [rtk (Rust Token Killer)](https://github.com/rtk-ai/rtk) · seed · Contested | E1 | ◐ | – | ○ | ○ | ◐ | ◐ | – | ? | 89,226 | 2026-12-06 | active | 2026-12-03 |
+| [rtk (Rust Token Killer)](https://github.com/rtk-ai/rtk) · seed · Contested | E1 | ◐ | – | ○ | ○ | ◐ | ◐ | – | ? | 89,226 | 2026-12-06 | active | 2026-12-13 |
 
 ## MCP servers
 
 | Name | Tier | L1 | L2 | L3 | L4 | L5 | L6 | L7 | L8 | Stars | Last commit | Status | Checked |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [agentmemory](https://github.com/rohitg00/agentmemory) · seed | E1 | ○ | – | ○ | ○ | ◐ | ◐ | ○ | ? | 30,832 | 2026-12-07 | active | 2026-12-03 |
-| [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) · seed | E1 | ◐ | – | ○ | ○ | ◐ | ◐ | – | ? | 62,363 | 2026-12-08 | active | 2026-12-03 |
-| [Claude Context](https://github.com/zilliztech/claude-context) · seed | E1 | ○ | – | ○ | – | ◐ | ◐ | – | ? | 12,767 | 2026-11-24 | active | 2026-12-03 |
-| [code-review-graph](https://github.com/tirth8205/code-review-graph) · seed | E1 | ○ | ◐ | ○ | ○ | ◐ | ◐ | ◐ | ? | 33,090 | 2026-11-12 | active | 2026-12-03 |
-| [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) · seed | E1 | ◐ | ○ | ○ | ○ | ◐ | ◐ | ○ | ? | 49,830 | 2026-12-08 | active | 2026-12-03 |
-| [CodeGraph](https://github.com/colbymchenry/codegraph) · seed | E1 | ◐ | – | ○ | ○ | ◐ | ◐ | ○ | ? | 79,876 | 2026-12-08 | active | 2026-12-03 |
-| [context-mode](https://github.com/mksglu/context-mode) · seed | E1 | ◐ | – | ◐ | – | ◐ | ◐ | – | ? | 35,177 | 2026-12-08 | active | 2026-12-03 |
-| [Context7](https://github.com/upstash/context7) · seed | E1 | ◐ | – | ○ | – | ◐ | ◐ | – | ? | 66,139 | 2026-12-08 | active | 2026-12-03 |
-| [Playwright MCP](https://github.com/microsoft/playwright-mcp) · seed | E1 | ◐ | ○ | ○ | ○ | ◐ | ◐ | – | ? | 40,802 | 2026-12-07 | active | 2026-12-03 |
-| [Serena](https://github.com/oraios/serena) · seed | E1 | ○ | – | ○ | – | ○ | ◐ | – | ? | 32,074 | 2026-12-04 | active | 2026-12-03 |
-| [Framelink Figma MCP](https://github.com/GLips/Figma-Context-MCP) · seed | E0 | ○ | – | ○ | – | ○ | ◐ | – | ? | 16,415 | 2026-06-24 | stale | 2026-12-03 |
-| [GitHub MCP Server](https://github.com/github/github-mcp-server) · seed | E0 | ○ | ○ | ○ | ○ | ○ | ◐ | ○ | ? | 35,087 | 2026-12-04 | active | 2026-12-03 |
-| [Spec Workflow MCP](https://github.com/Pimzino/spec-workflow-mcp) · seed | E0 | ○ | ○ | ○ | – | ○ | ◐ | – | ? | 4,303 | 2026-07-03 | stale | 2026-12-03 |
+| [agentmemory](https://github.com/rohitg00/agentmemory) · seed | E1 | ○ | – | ○ | ○ | ◐ | ◐ | ○ | ? | 30,832 | 2026-12-07 | active | 2026-12-13 |
+| [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) · seed | E1 | ◐ | – | ○ | ○ | ◐ | ◐ | – | ? | 62,363 | 2026-12-08 | active | 2026-12-13 |
+| [Claude Context](https://github.com/zilliztech/claude-context) · seed | E1 | ○ | – | ○ | – | ◐ | ◐ | – | ? | 12,767 | 2026-11-24 | active | 2026-12-13 |
+| [code-review-graph](https://github.com/tirth8205/code-review-graph) · seed | E1 | ○ | ◐ | ○ | ○ | ◐ | ◐ | ◐ | ? | 33,090 | 2026-11-12 | slow | 2026-12-13 |
+| [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) · seed | E1 | ◐ | ○ | ○ | ○ | ◐ | ◐ | ○ | ? | 49,830 | 2026-12-08 | active | 2026-12-13 |
+| [CodeGraph](https://github.com/colbymchenry/codegraph) · seed | E1 | ◐ | – | ○ | ○ | ◐ | ◐ | ○ | ? | 79,876 | 2026-12-08 | active | 2026-12-13 |
+| [context-mode](https://github.com/mksglu/context-mode) · seed | E1 | ◐ | – | ◐ | – | ◐ | ◐ | – | ? | 35,177 | 2026-12-08 | active | 2026-12-13 |
+| [Context7](https://github.com/upstash/context7) · seed | E1 | ◐ | – | ○ | – | ◐ | ◐ | – | ? | 66,139 | 2026-12-08 | active | 2026-12-13 |
+| [Playwright MCP](https://github.com/microsoft/playwright-mcp) · seed | E1 | ◐ | ○ | ○ | ○ | ◐ | ◐ | – | ? | 40,802 | 2026-12-07 | active | 2026-12-13 |
+| [Serena](https://github.com/oraios/serena) · seed | E1 | ○ | – | ○ | – | ○ | ◐ | – | ? | 32,074 | 2026-12-04 | active | 2026-12-13 |
+| [Framelink Figma MCP](https://github.com/GLips/Figma-Context-MCP) · seed | E0 | ○ | – | ○ | – | ○ | ◐ | – | ? | 16,415 | 2026-06-24 | stale | 2026-12-13 |
+| [GitHub MCP Server](https://github.com/github/github-mcp-server) · seed | E0 | ○ | ○ | ○ | ○ | ○ | ◐ | ○ | ? | 35,087 | 2026-12-04 | active | 2026-12-13 |
+| [Spec Workflow MCP](https://github.com/Pimzino/spec-workflow-mcp) · seed | E0 | ○ | ○ | ○ | – | ○ | ◐ | – | ? | 4,303 | 2026-07-03 | stale | 2026-12-13 |
 
 ## Archive
 
@@ -167,12 +167,12 @@ Archived repositories, and entries with no commit for more than 180 days. Same o
 
 | Name | Tier | L1 | L2 | L3 | L4 | L5 | L6 | L7 | L8 | Stars | Last commit | Status | Checked |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [Taskmaster AI](https://github.com/eyaltoledano/claude-task-master) · seed | E1 | ◐ | – | ○ | ○ | ◐ | ◐ | ○ | ? | 28,608 | 2026-04-23 | stale | 2026-12-03 |
-| [Claude Code Hooks Mastery](https://github.com/disler/claude-code-hooks-mastery) · seed | E0 | ○ | ◐ | ◐ | – | ○ | ◐ | – | ? | 4,001 | 2026-02-01 | stale | 2026-12-03 |
-| [andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) · seed | E1 | ◐ | – | – | – | ◐ | ◐ | – | ? | 239,524 | 2026-04-20 | stale | 2026-12-03 |
-| [agent-rules (steipete)](https://github.com/steipete/agent-rules) · seed | E0 | ○ | ○ | ○ | ○ | ○ | ◐ | ○ | ? | 5,660 | 2026-04-27 | archived | 2026-12-03 |
-| [awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules) · seed | E0 | ○ | – | ○ | ○ | ○ | ◐ | ○ | ? | 41,226 | 2026-05-30 | stale | 2026-12-03 |
-| [contains-studio agents](https://github.com/contains-studio/agents) · seed | E0 | ○ | ○ | – | ○ | ○ | ◐ | – | ? | 12,426 | 2025-07-28 | stale | 2026-12-03 |
+| [Taskmaster AI](https://github.com/eyaltoledano/claude-task-master) · seed | E1 | ◐ | – | ○ | ○ | ◐ | ◐ | ○ | ? | 28,608 | 2026-04-23 | stale | 2026-12-13 |
+| [Claude Code Hooks Mastery](https://github.com/disler/claude-code-hooks-mastery) · seed | E0 | ○ | ◐ | ◐ | – | ○ | ◐ | – | ? | 4,001 | 2026-02-01 | stale | 2026-12-13 |
+| [andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) · seed | E1 | ◐ | – | – | – | ◐ | ◐ | – | ? | 239,524 | 2026-04-20 | stale | 2026-12-13 |
+| [agent-rules (steipete)](https://github.com/steipete/agent-rules) · seed | E0 | ○ | ○ | ○ | ○ | ○ | ◐ | ○ | ? | 5,660 | 2026-04-27 | archived | 2026-12-13 |
+| [awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules) · seed | E0 | ○ | – | ○ | ○ | ○ | ◐ | ○ | ? | 41,226 | 2026-05-30 | stale | 2026-12-13 |
+| [contains-studio agents](https://github.com/contains-studio/agents) · seed | E0 | ○ | ○ | – | ○ | ○ | ◐ | – | ? | 12,426 | 2025-07-28 | stale | 2026-12-13 |
 
 ## Author's entry
 
@@ -190,7 +190,7 @@ Role-based software factory of review, QA, ship, and retro skills, plus a destru
 
 - Category: stack; author: Garry Tan; license: MIT
 - Layers: build-loop, review, ship; shapes: skills-pack; hosts: claude-code, codex
-- Primary use: review-code; checked on 2026-12-03
+- Primary use: review-code; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -220,7 +220,7 @@ Injects codebase standards and writes specs for spec-driven development
 
 - Category: stack; author: Builder Methods; license: MIT
 - Layers: spec, planning; shapes: skills-pack; hosts: claude-code, cursor, other-host
-- Primary use: write-specs; checked on 2026-12-03
+- Primary use: write-specs; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -242,7 +242,7 @@ File-backed, spec-driven AI coding workflow framework that keeps the developer i
 
 - Category: stack; author: aiblueprinthq; license: MIT
 - Layers: spec, planning, review; shapes: skills-pack; hosts: codex, claude-code, copilot, opencode, other-host
-- Primary use: write-specs; checked on 2026-12-03
+- Primary use: write-specs; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -264,7 +264,7 @@ Marketplace framework of plugins, agents, skills, hooks and templates for an AI-
 
 - Category: stack; author: ai-driven-dev; license: MIT
 - Layers: spec, planning, build-loop; shapes: plugin, skills-pack; hosts: claude-code, codex, cursor, copilot, opencode
-- Primary use: write-specs; checked on 2026-12-03
+- Primary use: write-specs; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -286,7 +286,7 @@ Agile AI-driven development with PRD, architecture, stories, and role agents
 
 - Category: stack; author: BMad Code, LLC; license: NOASSERTION
 - Layers: planning, spec; shapes: framework; hosts: claude-code, codex, cursor, copilot
-- Primary use: write-specs; checked on 2026-12-03
+- Primary use: write-specs; checked on 2026-12-13
 
 > Sri's take (Recommended, 2026-12-03): Love it.
 
@@ -315,7 +315,7 @@ Kiro-style spec-driven SDLC as Agent Skills, with autonomous implementation and 
 
 - Category: stack; author: gotalab; license: MIT
 - Layers: spec, build-loop, review; shapes: skills-pack, cli; hosts: claude-code, codex, cursor
-- Primary use: write-specs; checked on 2026-12-03
+- Primary use: write-specs; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -337,7 +337,7 @@ Evidence:
 
 - Category: stack; author: Every; license: MIT
 - Layers: build-loop, memory; shapes: plugin; hosts: claude-code, cursor, codex, copilot, opencode, other-host
-- Primary use: build-feature; checked on 2026-12-03
+- Primary use: build-feature; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -361,7 +361,7 @@ Agent-harness performance optimization system of skills, memory, security, and r
 
 - Category: stack; author: affaan-m; license: MIT
 - Layers: memory, orchestration; shapes: skills-pack, plugin; hosts: claude-code, codex, cursor, opencode, copilot
-- Primary use: build-feature; checked on 2026-12-03
+- Primary use: build-feature; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -386,7 +386,7 @@ Hosted agent product whose Missions plan and orchestrate multi-feature work with
 
 - Category: stack; author: Factory.ai; license: unknown
 - Layers: orchestration; shapes: hosted, plugin; hosts: vendor-locked
-- Primary use: coordinate-agents; checked on 2026-12-03
+- Primary use: coordinate-agents; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -412,7 +412,7 @@ Context-engineering and spec-driven system that uses a fresh context per phase t
 
 - Category: stack; author: open-gsd; license: MIT
 - Layers: spec, build-loop, memory; shapes: cli, skills-pack; hosts: claude-code, opencode, codex, copilot, cursor, other-host
-- Primary use: carry-memory; checked on 2026-12-03
+- Primary use: carry-memory; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -434,7 +434,7 @@ Agentic pipeline from PRD and stories to per-story research, plan, execute, fres
 
 - Category: stack; author: Mike Codeur; license: unknown
 - Layers: spec, planning, build-loop, review, ship; shapes: skills-pack, cli; hosts: claude-code, codex
-- Primary use: build-feature; checked on 2026-12-03
+- Primary use: build-feature; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -459,7 +459,7 @@ Lightweight spec-driven development layer, described as fluid rather than rigid,
 
 - Category: stack; author: Fission AI; license: MIT
 - Layers: spec, planning; shapes: cli; hosts: claude-code, codex, cursor, copilot, gemini-cli, opencode, other-host
-- Primary use: onboard-codebase; checked on 2026-12-03
+- Primary use: onboard-codebase; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -483,7 +483,7 @@ Rigorous-engineering skills for Cursor and Claude Code; /poteto-mode picks a pla
 
 - Category: stack; author: Lauren Tan (poteto); license: MIT
 - Layers: build-loop, verify, orchestration; shapes: skills-pack, plugin; hosts: cursor, claude-code
-- Primary use: fix-bugs; checked on 2026-12-03
+- Primary use: fix-bugs; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -512,7 +512,7 @@ Spec-driven toolkit with process templates for build, bug fix, and idea assessme
 
 - Category: stack; author: GitHub; license: MIT
 - Layers: spec, planning; shapes: cli, template; hosts: claude-code, codex, cursor, copilot, gemini-cli, other-host
-- Primary use: write-specs; checked on 2026-12-03
+- Primary use: write-specs; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -535,7 +535,7 @@ Skills-based methodology: brainstorm, design sign-off, plan, and subagent TDD
 
 - Category: stack; author: Jesse Vincent; license: MIT
 - Layers: planning, build-loop, review; shapes: skills-pack, plugin; hosts: claude-code, codex, cursor, gemini-cli, copilot, opencode
-- Primary use: build-feature; checked on 2026-12-03
+- Primary use: build-feature; checked on 2026-12-13
 
 > Sri's take (Skip, 2026-12-03): Tried Superpowers, wasn't that great. BMad is a lot better.
 
@@ -569,7 +569,7 @@ Spec-driven multi-agent framework for AI-assisted software engineering
 
 - Category: stack; author: sdi2200262; license: NOASSERTION
 - Layers: spec, orchestration; shapes: template, prompt-file; hosts: claude-code, codex, opencode, other-host
-- Primary use: coordinate-agents; checked on 2026-12-03
+- Primary use: coordinate-agents; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -588,7 +588,7 @@ Configuration framework adding commands, cognitive personas and methodologies to
 
 - Category: stack; author: SuperClaude-Org; license: MIT
 - Layers: planning, build-loop; shapes: skills-pack; hosts: claude-code
-- Primary use: build-feature; checked on 2026-12-03
+- Primary use: build-feature; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -610,7 +610,7 @@ Engineering skills that package senior-engineer workflows and quality gates for 
 
 - Category: skill; author: Addy Osmani; license: MIT
 - Layers: planning, build-loop, verify, review, ship; shapes: skills-pack; hosts: claude-code, codex, cursor, copilot, gemini-cli, opencode
-- Primary use: build-feature; checked on 2026-12-03
+- Primary use: build-feature; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -633,7 +633,7 @@ Anthropic's public repository of Agent Skills
 
 - Category: skill; author: Anthropic; license: unknown
 - Layers: cross-cutting; shapes: skills-pack; hosts: claude-code
-- Primary use: find-and-install; checked on 2026-12-03
+- Primary use: find-and-install; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -655,7 +655,7 @@ Large collection of Claude Code skills, agents and plugins
 
 - Category: skill; author: alirezarezvani; license: MIT
 - Layers: cross-cutting; shapes: skills-pack; hosts: claude-code
-- Primary use: find-and-install; checked on 2026-12-03
+- Primary use: find-and-install; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -677,7 +677,7 @@ Turns a codebase and its docs into a queryable knowledge graph via a /graphify s
 
 - Category: skill; author: Graphify Labs; license: Apache-2.0
 - Layers: cross-cutting; shapes: skills-pack; hosts: claude-code, cursor
-- Primary use: onboard-codebase; checked on 2026-12-03
+- Primary use: onboard-codebase; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -699,7 +699,7 @@ Design skill for Claude Code, Cursor and Codex aimed at avoiding generic AI-look
 
 - Category: skill; author: Nutlope; license: MIT
 - Layers: build-loop; shapes: skills-pack; hosts: claude-code, cursor, codex
-- Primary use: build-feature; checked on 2026-12-03
+- Primary use: build-feature; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -722,7 +722,7 @@ Design-vocabulary skills to steer, critique and audit agent-built UI before it s
 
 - Category: skill; author: Paul Bakaus; license: Apache-2.0
 - Layers: build-loop, review; shapes: skills-pack; hosts: claude-code, cursor, codex, copilot, gemini-cli, opencode, other-host
-- Primary use: build-feature; checked on 2026-12-03
+- Primary use: build-feature; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -744,7 +744,7 @@ Agent Skills taking a change from scope to shipped, verified, documented code, o
 
 - Category: skill; author: JS Mastery; license: MIT
 - Layers: planning, spec, build-loop, verify; shapes: skills-pack; hosts: claude-code, codex, cursor, gemini-cli
-- Primary use: build-feature; checked on 2026-12-03
+- Primary use: build-feature; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -766,7 +766,7 @@ Small composable engineering skills from the author's own .agents directory
 
 - Category: skill; author: Matt Pocock; license: MIT
 - Layers: build-loop, planning; shapes: skills-pack; hosts: claude-code, codex, copilot, gemini-cli
-- Primary use: build-feature; checked on 2026-12-03
+- Primary use: build-feature; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -789,7 +789,7 @@ File-based persistent planning for coding agents; plans on disk survive /clear, 
 
 - Category: skill; author: OthmanAdi; license: MIT
 - Layers: planning, memory; shapes: skills-pack; hosts: claude-code, codex, cursor, copilot, gemini-cli, opencode
-- Primary use: carry-memory; checked on 2026-12-03
+- Primary use: carry-memory; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -812,7 +812,7 @@ Agent skills for art direction, reference images and a browser check instead of 
 
 - Category: skill; author: Leonxlnx; license: MIT
 - Layers: build-loop, verify; shapes: skills-pack; hosts: claude-code, codex
-- Primary use: build-feature; checked on 2026-12-03
+- Primary use: build-feature; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -834,7 +834,7 @@ Lets Claude Code, Codex or Cursor drive your real, logged-in Chrome
 
 - Category: skill; author: Browser Use; license: MIT
 - Layers: verify; shapes: skills-pack, cli; hosts: claude-code, codex, cursor
-- Primary use: connect-tools; checked on 2026-12-03
+- Primary use: connect-tools; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -853,7 +853,7 @@ Design and UI-engineering skills for designers and engineers
 
 - Category: skill; author: Emil Kowalski; license: MIT
 - Layers: build-loop; shapes: skills-pack; hosts: claude-code
-- Primary use: build-feature; checked on 2026-12-03
+- Primary use: build-feature; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -872,7 +872,7 @@ Skills catalog for Codex
 
 - Category: skill; author: OpenAI; license: unknown
 - Layers: cross-cutting; shapes: skills-pack; hosts: codex
-- Primary use: find-and-install; checked on 2026-12-03
+- Primary use: find-and-install; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -891,7 +891,7 @@ Design-intelligence skill for building UI/UX across platforms, with a saved desi
 
 - Category: skill; author: nextlevelbuilder; license: MIT
 - Layers: build-loop; shapes: skills-pack; hosts: claude-code, codex, cursor, copilot, gemini-cli, opencode
-- Primary use: build-feature; checked on 2026-12-03
+- Primary use: build-feature; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -910,7 +910,7 @@ Turns a codebase into an interactive knowledge graph to explore, search and ques
 
 - Category: skill; author: Egonex-AI; license: MIT
 - Layers: memory; shapes: skills-pack, plugin; hosts: claude-code, codex, cursor, copilot, gemini-cli, opencode, other-host
-- Primary use: onboard-codebase; checked on 2026-12-03
+- Primary use: onboard-codebase; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -929,7 +929,7 @@ Anthropic-managed plugin directory, including first-party plugins such as featur
 
 - Category: plugin; author: Anthropic; license: Apache-2.0
 - Layers: review, build-loop; shapes: plugin; hosts: claude-code
-- Primary use: find-and-install; checked on 2026-12-03
+- Primary use: find-and-install; checked on 2026-12-13
 
 > Sri's take (Recommended, 2026-12-03): Love it.
 
@@ -957,7 +957,7 @@ Captures agent sessions, compresses them with AI and injects context into later 
 
 - Category: plugin; author: thedotmack; license: Apache-2.0
 - Layers: memory; shapes: plugin; hosts: claude-code
-- Primary use: carry-memory; checked on 2026-12-03
+- Primary use: carry-memory; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -983,7 +983,7 @@ Use Codex from Claude Code to review code or delegate tasks
 
 - Category: plugin; author: OpenAI; license: Apache-2.0
 - Layers: review; shapes: plugin; hosts: claude-code
-- Primary use: review-code; checked on 2026-12-03
+- Primary use: review-code; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -1005,7 +1005,7 @@ Spec-driven development plugin: context, then spec and plan, then implement
 
 - Category: plugin; author: gemini-cli-extensions; license: Apache-2.0
 - Layers: spec, planning, build-loop; shapes: plugin; hosts: claude-code, other-host
-- Primary use: write-specs; checked on 2026-12-03
+- Primary use: write-specs; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -1027,7 +1027,7 @@ Plugin, agent, and skill marketplace for several coding-agent hosts, with 93 plu
 
 - Category: plugin; author: wshobson; license: MIT
 - Layers: cross-cutting; shapes: plugin; hosts: claude-code, codex, cursor, opencode, copilot, other-host
-- Primary use: find-and-install; checked on 2026-12-03
+- Primary use: find-and-install; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -1055,7 +1055,7 @@ GitHub Action that runs Claude Code on PRs and issues to answer questions and im
 
 - Category: plugin; author: Anthropic; license: MIT
 - Layers: ship, review; shapes: plugin; hosts: claude-code
-- Primary use: review-code; checked on 2026-12-03
+- Primary use: review-code; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -1074,7 +1074,7 @@ Registry and CLI for Claude Code components: agents, commands, skills, hooks, MC
 
 - Category: plugin; author: davila7; license: MIT
 - Layers: cross-cutting; shapes: cli; hosts: claude-code
-- Primary use: find-and-install; checked on 2026-12-03
+- Primary use: find-and-install; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -1093,7 +1093,7 @@ Open-source plugin for designing and reviewing software with agents
 
 - Category: plugin; author: Google; license: Apache-2.0
 - Layers: planning, review; shapes: plugin; hosts: claude-code, codex
-- Primary use: review-code; checked on 2026-12-03
+- Primary use: review-code; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -1112,7 +1112,7 @@ OpenAI's plugins repository, used as the Codex plugin marketplace
 
 - Category: plugin; author: OpenAI; license: unknown
 - Layers: cross-cutting; shapes: plugin; hosts: codex
-- Primary use: find-and-install; checked on 2026-12-03
+- Primary use: find-and-install; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -1131,7 +1131,7 @@ Token-efficiency skill for coding agents from JetBrains' own paired benchmark se
 
 - Category: prompt-mode; author: JetBrains; license: MIT
 - Layers: cross-cutting; shapes: prompt-file; hosts: claude-code
-- Primary use: cut-token-cost; checked on 2026-12-03
+- Primary use: cut-token-cost; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -1153,7 +1153,7 @@ Output-brevity skill plus a local proxy that shrinks tool output the agent reads
 
 - Category: prompt-mode; author: Julius Brussee; license: Apache-2.0
 - Layers: cross-cutting; shapes: skills-pack, plugin, cli; hosts: claude-code, codex, cursor, copilot
-- Primary use: cut-token-cost; checked on 2026-12-03
+- Primary use: cut-token-cost; checked on 2026-12-13
 
 > Sri's take (Recommended, 2026-12-03): Love it.
 
@@ -1196,7 +1196,7 @@ Skill that makes the coding agent lead with the answer instead of burying it
 
 - Category: prompt-mode; author: ayghri; license: MIT
 - Layers: cross-cutting; shapes: skills-pack; hosts: claude-code
-- Primary use: cut-token-cost; checked on 2026-12-03
+- Primary use: cut-token-cost; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -1218,7 +1218,7 @@ Evidence:
 
 - Category: prompt-mode; author: Dietrich Gebert; license: MIT
 - Layers: review, build-loop; shapes: skills-pack, plugin; hosts: claude-code, codex, cursor, copilot
-- Primary use: keep-changes-small; checked on 2026-12-03
+- Primary use: keep-changes-small; checked on 2026-12-13
 
 > Sri's take (Skip, 2026-12-03): It was good, then I took it out.
 
@@ -1258,7 +1258,7 @@ Local control plane that routes coding-agent requests across models
 
 - Category: harness-tool; author: musistudio; license: MIT
 - Layers: platform; shapes: cli; hosts: claude-code
-- Primary use: connect-tools; checked on 2026-12-03
+- Primary use: connect-tools; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -1280,7 +1280,7 @@ Agent-skill harness that turns ideas into evaluated workflows (Native, Classic, 
 
 - Category: harness-tool; author: rpamis; license: MIT
 - Layers: build-loop, evaluation; shapes: cli, framework; hosts: claude-code, codex, cursor, copilot, gemini-cli, opencode, other-host
-- Primary use: evaluate-agents; checked on 2026-12-03
+- Primary use: evaluate-agents; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -1302,7 +1302,7 @@ Filesystem-first framework for durable AI agents, plus a Foreman template that p
 
 - Category: harness-tool; author: Vercel; license: Apache-2.0
 - Layers: platform, build-loop, review; shapes: framework, template, hosted; hosts: other-host
-- Primary use: run-unattended; checked on 2026-12-03
+- Primary use: run-unattended; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -1328,7 +1328,7 @@ Compresses tool outputs, logs, files and RAG chunks before they reach the model
 
 - Category: harness-tool; author: Headroom Labs; license: Apache-2.0
 - Layers: cross-cutting; shapes: cli, framework; hosts: claude-code, codex, copilot
-- Primary use: cut-token-cost; checked on 2026-12-03
+- Primary use: cut-token-cost; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -1357,7 +1357,7 @@ Teams-first multi-agent orchestration for Claude Code
 
 - Category: harness-tool; author: Yeachan-Heo; license: MIT
 - Layers: orchestration; shapes: plugin; hosts: claude-code
-- Primary use: coordinate-agents; checked on 2026-12-03
+- Primary use: coordinate-agents; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -1379,7 +1379,7 @@ Hybrid code-review tool: deterministic pipelines plus an LLM agent for line-leve
 
 - Category: harness-tool; author: Alibaba; license: Apache-2.0
 - Layers: review; shapes: cli; hosts: claude-code, codex, cursor
-- Primary use: review-code; checked on 2026-12-03
+- Primary use: review-code; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -1405,7 +1405,7 @@ Agent meta-harness for Claude Code and Codex, described as supporting swarms and
 
 - Category: harness-tool; author: ruvnet; license: MIT
 - Layers: orchestration; shapes: cli; hosts: claude-code, codex
-- Primary use: coordinate-agents; checked on 2026-12-03
+- Primary use: coordinate-agents; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -1430,7 +1430,7 @@ Benchmark that evaluates how well skills work and how effectively agents use the
 
 - Category: harness-tool; author: BenchFlow; license: Apache-2.0
 - Layers: evaluation; shapes: framework; hosts: claude-code
-- Primary use: evaluate-agents; checked on 2026-12-03
+- Primary use: evaluate-agents; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -1452,7 +1452,7 @@ Open-source harness builder for AI coding aimed at deterministic, repeatable wor
 
 - Category: harness-tool; author: Cole Medin; license: MIT
 - Layers: orchestration, platform; shapes: framework; hosts: claude-code, codex, other-host
-- Primary use: coordinate-agents; checked on 2026-12-03
+- Primary use: coordinate-agents; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -1474,7 +1474,7 @@ CLI that reports token usage and cost from local coding-agent logs
 
 - Category: harness-tool; author: ryoppippi; license: MIT
 - Layers: cross-cutting; shapes: cli; hosts: claude-code
-- Primary use: cut-token-cost; checked on 2026-12-03
+- Primary use: cut-token-cost; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -1493,7 +1493,7 @@ Manages multiple terminal agents such as Claude Code, Codex, OpenCode and Amp in
 
 - Category: harness-tool; author: smtg-ai; license: AGPL-3.0
 - Layers: orchestration; shapes: cli; hosts: claude-code, codex, opencode
-- Primary use: coordinate-agents; checked on 2026-12-03
+- Primary use: coordinate-agents; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -1512,7 +1512,7 @@ Claude Code plugin showing context usage, active tools, running agents and todo 
 
 - Category: harness-tool; author: Jarrod Watts; license: MIT
 - Layers: cross-cutting; shapes: plugin; hosts: claude-code
-- Primary use: cut-token-cost; checked on 2026-12-03
+- Primary use: cut-token-cost; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -1531,7 +1531,7 @@ Ghostty-based macOS terminal with vertical tabs and notifications for running ma
 
 - Category: harness-tool; author: Manaflow; license: NOASSERTION
 - Layers: orchestration; shapes: cli; hosts: claude-code, codex, cursor, copilot, gemini-cli, opencode, other-host
-- Primary use: coordinate-agents; checked on 2026-12-03
+- Primary use: coordinate-agents; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -1550,7 +1550,7 @@ Menu-bar usage stats for OpenAI Codex and Claude Code
 
 - Category: harness-tool; author: Peter Steinberger; license: MIT
 - Layers: cross-cutting; shapes: cli; hosts: codex, claude-code
-- Primary use: cut-token-cost; checked on 2026-12-03
+- Primary use: cut-token-cost; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -1569,7 +1569,7 @@ Isolated development environments so multiple coding agents can work safely in p
 
 - Category: harness-tool; author: Dagger; license: Apache-2.0
 - Layers: platform; shapes: cli, mcp-server; hosts: claude-code, cursor, other-host
-- Primary use: run-unattended; checked on 2026-12-03
+- Primary use: run-unattended; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -1588,7 +1588,7 @@ Runtime that coding agents live on
 
 - Category: harness-tool; author: herdrdev; license: Apache-2.0
 - Layers: platform, orchestration; shapes: cli; hosts: claude-code, codex, copilot, cursor, opencode, gemini-cli, other-host
-- Primary use: coordinate-agents; checked on 2026-12-03
+- Primary use: coordinate-agents; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -1607,7 +1607,7 @@ Agent harness add-on triggered by keywords in the prompt
 
 - Category: harness-tool; author: code-yeongyu; license: NOASSERTION
 - Layers: orchestration; shapes: plugin; hosts: opencode
-- Primary use: coordinate-agents; checked on 2026-12-03
+- Primary use: coordinate-agents; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -1626,7 +1626,7 @@ Runs a fleet of coding-agent bots (Claude Code, Codex and others) on your own su
 
 - Category: harness-tool; author: Stably AI; license: MIT
 - Layers: orchestration; shapes: hosted, cli; hosts: claude-code, codex, other-host
-- Primary use: coordinate-agents; checked on 2026-12-03
+- Primary use: coordinate-agents; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -1645,7 +1645,7 @@ Orchestrates multiple coding agents from desktop and mobile
 
 - Category: harness-tool; author: Paseo; license: NOASSERTION
 - Layers: orchestration; shapes: cli, hosted; hosts: claude-code, codex, copilot, opencode, cursor, gemini-cli, other-host
-- Primary use: coordinate-agents; checked on 2026-12-03
+- Primary use: coordinate-agents; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -1664,7 +1664,7 @@ Kanban-style manager for running Claude Code, Codex or other agents on tasks
 
 - Category: harness-tool; author: Bloop AI; license: Apache-2.0
 - Layers: orchestration; shapes: cli; hosts: claude-code, codex
-- Primary use: coordinate-agents; checked on 2026-12-03
+- Primary use: coordinate-agents; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -1683,7 +1683,7 @@ Collection of 100+ specialized Claude Code subagents
 
 - Category: subagent-pack; author: VoltAgent; license: MIT
 - Layers: cross-cutting; shapes: agent-files; hosts: claude-code
-- Primary use: find-and-install; checked on 2026-12-03
+- Primary use: find-and-install; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -1709,7 +1709,7 @@ Game-dev studio setup for Claude Code: 49 agents, 75 workflow skills and a coord
 
 - Category: subagent-pack; author: Donchitos; license: MIT
 - Layers: orchestration, build-loop; shapes: agent-files, skills-pack; hosts: claude-code
-- Primary use: coordinate-agents; checked on 2026-12-03
+- Primary use: coordinate-agents; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -1728,7 +1728,7 @@ CLI proxy and PreToolUse hook that compresses dev-command output before the agen
 
 - Category: hook-pack; author: rtk-ai; license: Apache-2.0
 - Layers: cross-cutting; shapes: cli; hosts: claude-code
-- Primary use: cut-token-cost; checked on 2026-12-03
+- Primary use: cut-token-cost; checked on 2026-12-13
 
 Contested: rtk's claim of a 60-90% reduction in LLM token consumption on common dev commands. Sources: [ev1](https://blog.jetbrains.com/ai/2026/07/rtk-claude-code-token-savings/), [ev2](https://www.stet.sh/blog/gpt-56-token-saving-modes)
 
@@ -1759,7 +1759,7 @@ Persistent memory for AI coding agents with triple-stream retrieval
 
 - Category: mcp-server; author: rohitg00; license: Apache-2.0
 - Layers: memory; shapes: mcp-server; hosts: claude-code, copilot, cursor, gemini-cli, codex, opencode, other-host
-- Primary use: carry-memory; checked on 2026-12-03
+- Primary use: carry-memory; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -1782,7 +1782,7 @@ Chrome DevTools for coding agents: debug, inspect and automate a live Chrome ove
 
 - Category: mcp-server; author: Chrome DevTools team; license: Apache-2.0
 - Layers: verify; shapes: mcp-server; hosts: claude-code, codex, cursor, copilot, gemini-cli, other-host
-- Primary use: verify-work; checked on 2026-12-03
+- Primary use: verify-work; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -1804,7 +1804,7 @@ Code-search MCP that indexes the whole codebase as context for coding agents
 
 - Category: mcp-server; author: Zilliz; license: MIT
 - Layers: memory; shapes: mcp-server; hosts: claude-code
-- Primary use: onboard-codebase; checked on 2026-12-03
+- Primary use: onboard-codebase; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -1829,7 +1829,7 @@ Local code-intelligence graph for MCP and CLI so tools read only what matters
 
 - Category: mcp-server; author: tirth8205; license: MIT
 - Layers: review, cross-cutting; shapes: mcp-server, cli; hosts: claude-code, codex, gemini-cli, other-host
-- Primary use: review-code; checked on 2026-12-03
+- Primary use: review-code; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -1851,7 +1851,7 @@ Local code-intelligence graph of code, docs and infrastructure exposed to agents
 
 - Category: mcp-server; author: DeusData; license: MIT
 - Layers: memory; shapes: mcp-server, cli; hosts: claude-code, codex, cursor, copilot, gemini-cli, opencode, other-host
-- Primary use: onboard-codebase; checked on 2026-12-03
+- Primary use: onboard-codebase; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -1876,7 +1876,7 @@ Pre-indexed code knowledge graph that auto-syncs on code changes, for many codin
 
 - Category: mcp-server; author: Colby McHenry; license: MIT
 - Layers: cross-cutting; shapes: mcp-server; hosts: claude-code, codex, cursor, opencode, copilot, gemini-cli
-- Primary use: onboard-codebase; checked on 2026-12-03
+- Primary use: onboard-codebase; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -1886,7 +1886,7 @@ Pre-indexed code knowledge graph that auto-syncs on code changes, for many codin
 | L4 | ○ |  | README (read 2026-12-06): 'claude -p' / 'Claude Code, headless' appears in the benchmark methodology comparing answers with and without CodeGraph, not as a documented unattended product run with a stop rule or cost cap. |
 | L5 | ◐ | [link](https://github.com/colbymchenry/codegraph#benchmark-results) | Measurement exists but is not reviewed against C1-C7 (project-eval-report): README: 7 open-source codebases, headless Claude Code with vs without, median of 4 runs per arm, re-measured 2026-08-05: 88% fewer tool calls, 53% faster, 62% fewer tokens, 44% cheaper. README caveat: context left in the window is... |
 | L6 | ◐ | [link](https://github.com/colbymchenry/codegraph#readme) | Public install steps in the README and documented support for: claude-code, codex, cursor, opencode, copilot, gemini-cli. Docs only; no published install test or matrix found. |
-| L7 | ○ |  | README (read 2026-12-06): the only GitHub Actions mention is the project's own 'Release workflow (.github/workflows/release.yml in that repo) — never from a laptop,' which publishes CodeGraph itself, not a trigger that runs CodeGraph on a user's work. |
+| L7 | ○ |  | README (read 2026-12-06): the only GitHub Actions mention is the project's own '[Release workflow](https://github.com/colbymchenry/codegraph/blob/HEAD/.github/workflows/release.yml) — never from a laptop,' which publishes CodeGraph itself, not a trigger that runs CodeGraph on a user's work. |
 | L8 | ? |  | Not checked in the 2026-12-03 first hunt. |
 
 Evidence:
@@ -1898,7 +1898,7 @@ Local plugin that keeps tool output out of the context window via a sandbox and 
 
 - Category: mcp-server; author: mksglu; license: NOASSERTION
 - Layers: cross-cutting, memory; shapes: plugin, mcp-server; hosts: claude-code
-- Primary use: cut-token-cost; checked on 2026-12-03
+- Primary use: cut-token-cost; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -1924,7 +1924,7 @@ MCP server and platform giving coding agents up-to-date, version-specific librar
 
 - Category: mcp-server; author: Upstash; license: MIT
 - Layers: build-loop; shapes: mcp-server, hosted; hosts: claude-code, cursor, opencode, other-host
-- Primary use: connect-tools; checked on 2026-12-03
+- Primary use: connect-tools; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -1947,7 +1947,7 @@ MCP server that lets agents drive a browser through Playwright accessibility sna
 
 - Category: mcp-server; author: Microsoft; license: Apache-2.0
 - Layers: verify; shapes: mcp-server; hosts: claude-code, codex, cursor, copilot, gemini-cli, other-host
-- Primary use: verify-work; checked on 2026-12-03
+- Primary use: verify-work; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -1969,7 +1969,7 @@ MCP toolkit giving agents symbol-level semantic retrieval and editing
 
 - Category: mcp-server; author: Oraios AI; license: NOASSERTION
 - Layers: cross-cutting; shapes: mcp-server; hosts: claude-code, codex, cursor
-- Primary use: connect-tools; checked on 2026-12-03
+- Primary use: connect-tools; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -1991,7 +1991,7 @@ MCP server that gives coding agents such as Cursor Figma layout information
 
 - Category: mcp-server; author: GLips; license: MIT
 - Layers: build-loop; shapes: mcp-server; hosts: cursor
-- Primary use: connect-tools; checked on 2026-12-03
+- Primary use: connect-tools; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -2010,7 +2010,7 @@ GitHub's official MCP server for repos, issues, PRs and Actions
 
 - Category: mcp-server; author: GitHub; license: MIT
 - Layers: ship; shapes: mcp-server, hosted; hosts: claude-code, codex, cursor, copilot, gemini-cli, opencode, other-host
-- Primary use: connect-tools; checked on 2026-12-03
+- Primary use: connect-tools; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -2029,7 +2029,7 @@ MCP server with structured spec-driven development workflow tools and a dashboar
 
 - Category: mcp-server; author: Pimzino; license: GPL-3.0
 - Layers: spec, planning; shapes: mcp-server; hosts: claude-code, codex, cursor, opencode
-- Primary use: write-specs; checked on 2026-12-03
+- Primary use: write-specs; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -2048,7 +2048,7 @@ Task-management system for AI coding agents, dropped into Cursor, Windsurf, Roo 
 
 - Category: harness-tool; author: Eyal Toledano; license: NOASSERTION
 - Layers: planning, orchestration; shapes: cli, mcp-server; hosts: cursor, other-host
-- Primary use: coordinate-agents; checked on 2026-12-03
+- Primary use: coordinate-agents; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -2073,7 +2073,7 @@ Worked examples of every Claude Code hook event
 
 - Category: hook-pack; author: disler; license: unknown
 - Layers: cross-cutting; shapes: template; hosts: claude-code
-- Primary use: enforce-guardrails; checked on 2026-12-03
+- Primary use: enforce-guardrails; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -2092,7 +2092,7 @@ A single CLAUDE.md derived from Andrej Karpathy's observations on LLM coding pit
 
 - Category: rules-template; author: multica-ai; license: unknown
 - Layers: cross-cutting; shapes: prompt-file; hosts: claude-code
-- Primary use: keep-changes-small; checked on 2026-12-03
+- Primary use: keep-changes-small; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -2117,7 +2117,7 @@ Rules and knowledge files for working with agents such as Claude Code or Cursor 
 
 - Category: rules-template; author: Peter Steinberger; license: MIT
 - Layers: cross-cutting; shapes: prompt-file; hosts: claude-code, cursor
-- Primary use: find-and-install; checked on 2026-12-03
+- Primary use: find-and-install; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -2136,7 +2136,7 @@ Collection of .cursorrules configuration files for the Cursor editor
 
 - Category: rules-template; author: PatrickJS; license: CC0-1.0
 - Layers: cross-cutting; shapes: prompt-file; hosts: cursor
-- Primary use: find-and-install; checked on 2026-12-03
+- Primary use: find-and-install; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
@@ -2155,7 +2155,7 @@ Claude Code subagent definitions the studio uses day to day
 
 - Category: subagent-pack; author: Contains Studio; license: unknown
 - Layers: orchestration; shapes: agent-files; hosts: claude-code
-- Primary use: coordinate-agents; checked on 2026-12-03
+- Primary use: coordinate-agents; checked on 2026-12-13
 
 | Cell | Value | Source | Note |
 |---|---|---|---|

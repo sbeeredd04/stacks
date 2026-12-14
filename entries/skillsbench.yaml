@@ -92,7 +92,7 @@ sources:
 - https://arxiv.org/abs/2602.12670
 - https://www.benchflow.ai/news/skillsbench-paper
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 harness_kind: eval-harness
 hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/benchflow-ai/skillsbench#readme'
 notable_feature: Used by JetBrains for its paired A/B tests of caveman, rtk and ponytail (blog.jetbrains.com/ai,

@@ -40,7 +40,7 @@ evidence_search:
   - https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
   - https://github.com/simonether/skill-placebo
   - https://github.com/simonether/skill-placebo/blob/main/METHOD.md
-  note: README read; Kiruban and meabs third-party studies found by web search.
+  note: README read; Kiruban and meabs third-party studies found by web search. Removal-record link for a future reviewer (L8 left '?'), https://github.com/mattpocock/skills/releases/tag/v1.0.0 (release notes, 'Remove the caveman and zoom-out skills', 'zoom-out went unused in practice, so it's been removed from the repo').
 evidence:
 - id: ev1
   kind: third-party-measurement
@@ -148,5 +148,5 @@ sources:
 - https://www.reddit.com/r/ClaudeAI/comments/1wz4rfz/i_gave_the_9_most_popular_claude_code_skills_a/
 - https://github.com/mattpocock/skills#readme
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 hosts_note: 'README (https://github.com/mattpocock/skills#readme), read 2026-12-03: per-host install sections.'

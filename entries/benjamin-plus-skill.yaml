@@ -101,6 +101,6 @@ sources:
 - https://github.com/JetBrains/benjamin-plus-skill/blob/HEAD/README.md
 - https://github.com/JetBrains/benjamin-plus-skill/blob/main/EXPECTED-RESULTS.md
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 mode_axis: output-terseness
 hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/JetBrains/benjamin-plus-skill#readme'

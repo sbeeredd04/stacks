@@ -32,7 +32,7 @@ evidence_search:
   - https://github.com/Yeachan-Heo/oh-my-claudecode
   - https://github.com/Yeachan-Heo/oh-my-claudecode/blob/HEAD/README.md
   - https://github.com/Yeachan-Heo/oh-my-claudecode/tree/main/benchmark
-  note: README read for description and grepped for benchmark/eval sections; no web search for this entry.
+  note: README read for description and grepped for benchmark/eval sections; no web search for this entry. Removal-record link for a future reviewer (L8 left '?'), https://github.com/Yeachan-Heo/oh-my-claudecode/releases/tag/v5.8.0 (release notes, removed the team MCP bridge, 'because nothing spawned them').
 evidence:
 - id: ev1
   kind: eval-repo
@@ -100,6 +100,6 @@ sources:
 - https://github.com/Yeachan-Heo/oh-my-claudecode/blob/HEAD/README.md
 - https://github.com/Yeachan-Heo/oh-my-claudecode/tree/main/benchmark
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 harness_kind: orchestrator
 hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/Yeachan-Heo/oh-my-claudecode#readme'

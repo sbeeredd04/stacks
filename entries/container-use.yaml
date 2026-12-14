@@ -89,7 +89,7 @@ sources:
 - https://github.com/dagger/container-use/blob/HEAD/README.md
 - https://github.com/dagger/container-use#readme
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 harness_kind: sandbox
 hosts_note: 'README (https://github.com/dagger/container-use#readme), read 2026-12-03: ''works as a CLI tool with
   Claude Code, Cursor, and other MCP-compatible agents''. other-host = other MCP-compatible agents.'

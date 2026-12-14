@@ -96,5 +96,5 @@ sources:
 - https://github.com/anthropics/skills/blob/main/skills/skill-creator/SKILL.md
 - https://claude.com/resources/articles/improving-skill-creator-test-measure-and-refine-agent-skills
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/anthropics/skills#readme'

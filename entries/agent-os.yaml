@@ -37,7 +37,7 @@ evidence_search:
   - https://github.com/buildermethods/agent-os
   - https://github.com/buildermethods/agent-os/blob/HEAD/README.md
   - https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
-  note: README read for description and grepped for benchmark/eval sections; no web search for this entry.
+  note: README read for description and grepped for benchmark/eval sections; no web search for this entry. Removal-record link for a future reviewer (L8 left '?'), https://github.com/buildermethods/agent-os/releases/tag/v2.1.0 (release notes, retired 'Roles' system, 'That system added no real benefit over simply using available tooling'; 'Removed documentation & verification bloat', 'quickly proved unnecessary and inefficient').
 evidence:
 - id: ev1
   kind: third-party-measurement
@@ -120,6 +120,6 @@ sources:
 - https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
 - https://github.com/buildermethods/agent-os#readme
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 hosts_note: 'README (https://github.com/buildermethods/agent-os#readme), read 2026-12-03: one-line compatibility
   statement. other-host = Antigravity (''Works alongside Claude Code, Cursor, Antigravity, and other AI tools'').'

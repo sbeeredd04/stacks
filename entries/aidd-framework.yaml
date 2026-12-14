@@ -118,6 +118,6 @@ sources:
 - https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
 - https://github.com/ai-driven-dev/framework#readme
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 hosts_note: 'README (https://github.com/ai-driven-dev/framework#readme), read 2026-12-03: support table: tool by
   CLI, plugin marketplace and flat files (OpenCode has a gap in one column).'

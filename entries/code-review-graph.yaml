@@ -110,6 +110,6 @@ sources:
 - https://github.com/tirth8205/code-review-graph/blob/main/docs/REPRODUCING.md
 - https://github.com/tirth8205/code-review-graph#readme
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 hosts_note: 'README (https://github.com/tirth8205/code-review-graph#readme), read 2026-12-03: install section names
   the platforms. other-host = CodeBuddy and the other platforms its installer sets up.'

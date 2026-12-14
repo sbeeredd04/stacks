@@ -105,7 +105,7 @@ sources:
 - https://docs.comet.rpamis.com/en/eval/applications
 - https://github.com/rpamis/comet#readme
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 harness_kind: eval-harness
 hosts_note: 'README (https://github.com/rpamis/comet#readme), read 2026-12-03: ''comet init supports 39 AI coding
   platforms'' table. other-host = 39 AI coding platforms in the ''comet init'' table (Cline, RooCode, Continue and

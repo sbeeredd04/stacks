@@ -89,7 +89,7 @@ sources:
 - https://github.com/sdi2200262/agentic-project-management/blob/HEAD/README.md
 - https://github.com/sdi2200262/agentic-project-management#readme
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 hosts_note: 'README (https://github.com/sdi2200262/agentic-project-management#readme), read 2026-12-03: ''APM works
   with Claude Code and any agents that use AGENTS.md and .agents/skills/, such as Codex, OpenCode and Antigravity''.
   other-host = Antigravity; any agent reading AGENTS.md and .agents/skills/.'

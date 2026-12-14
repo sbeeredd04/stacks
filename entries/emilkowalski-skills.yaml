@@ -86,6 +86,6 @@ sources:
 - https://github.com/emilkowalski/skills/blob/HEAD/README.md
 - https://github.com/emilkowalski/skills#readme
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 hosts_note: 'README (https://github.com/emilkowalski/skills#readme), read 2026-12-03: Claude Code plugin install
   line; a generic ''npx skills add'' line does not name hosts.'

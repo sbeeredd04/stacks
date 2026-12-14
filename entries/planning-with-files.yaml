@@ -41,7 +41,7 @@ evidence_search:
   - https://github.com/OthmanAdi/planning-with-files/blob/master/docs/evals.md
   - https://github.com/simonether/skill-placebo
   - https://github.com/simonether/skill-placebo/blob/main/METHOD.md
-  note: README read for description and grepped for benchmark/eval sections; no web search for this entry.
+  note: README read for description and grepped for benchmark/eval sections; no web search for this entry. Removal-record link for a future reviewer (L8 left '?'), https://github.com/OthmanAdi/planning-with-files/releases/tag/v3.0.0 (release notes, autonomous mode 'drops the per tool call re-injection that the v2.21 eval measured as a 68 percent token tax'; opt-in, 'recitation is reduced, not removed').
 evidence:
 - id: ev1
   kind: project-eval-report
@@ -145,6 +145,6 @@ sources:
 - https://www.reddit.com/r/ClaudeAI/comments/1wz4rfz/i_gave_the_9_most_popular_claude_code_skills_a/
 - https://github.com/OthmanAdi/planning-with-files#readme
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 hosts_note: 'README (https://github.com/OthmanAdi/planning-with-files#readme), read 2026-12-03: README ''native
   integrations'' list and per-host setup table.'

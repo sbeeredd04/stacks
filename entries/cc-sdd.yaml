@@ -123,5 +123,5 @@ sources:
 - https://github.com/gotalab/cc-sdd/blob/HEAD/README.md
 - https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/gotalab/cc-sdd#readme'

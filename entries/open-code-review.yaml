@@ -143,7 +143,7 @@ sources:
 - https://github.com/alibaba/aacr-bench
 - https://github.com/alibaba/open-code-review#readme
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 harness_kind: orchestrator
 hosts_note: 'README (https://github.com/alibaba/open-code-review#readme), read 2026-12-03: README badges say ''supported''
   for Claude Code, Codex and Cursor; the linked #supported-agents section was not found in the README.'

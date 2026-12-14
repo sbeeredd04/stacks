@@ -125,6 +125,6 @@ sources:
 - https://github.com/eyaltoledano/claude-task-master/blob/HEAD/README.md
 - https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 harness_kind: orchestrator
 hosts_note: Lovable, Windsurf, Roo (GitHub description)

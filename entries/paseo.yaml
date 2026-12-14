@@ -92,7 +92,7 @@ sources:
 - https://github.com/getpaseo/paseo/blob/HEAD/README.md
 - https://github.com/getpaseo/paseo#readme
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 harness_kind: orchestrator
 hosts_note: 'README (https://github.com/getpaseo/paseo#readme), read 2026-12-03: header line and ''Supported providers''
   pointer. other-host = Pi, Antigravity, Muse Code.'

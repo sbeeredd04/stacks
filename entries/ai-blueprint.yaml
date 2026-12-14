@@ -118,7 +118,7 @@ sources:
 - https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
 - https://github.com/aiblueprinthq/ai-blueprint#readme
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 hosts_note: 'README (https://github.com/aiblueprinthq/ai-blueprint#readme), read 2026-12-03: ''Supported adapters
   include Codex, Claude Code, and GitHub Copilot. Google Antigravity and OpenCode are supported too''. other-host
   = Google Antigravity.'

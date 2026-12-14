@@ -58,6 +58,7 @@ evidence_search:
   - https://github.com/simonether/skill-placebo
   - https://github.com/simonether/skill-placebo/blob/main/METHOD.md
   - https://x.com/HeyJuano/status/2093112687202881850
+  note: Removal-record link for a future reviewer (L8 left '?'), https://github.com/obra/superpowers/releases/tag/v5.1.0 (release notes, 'Removals' section - the legacy slash commands were 'deprecated stubs that did nothing'; the code-reviewer named agent was 'used by exactly two skills'; 'Integration sections removed from skills ... didn't help with steering').
 evidence:
 - id: ev1
   kind: eval-repo
@@ -261,7 +262,7 @@ sources:
 - https://www.reddit.com/r/ClaudeAI/comments/1wz4rfz/i_gave_the_9_most_popular_claude_code_skills_a/
 - https://x.com/HeyJuano/status/2093112687202881850
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 take:
   by: sri
   verdict: skip

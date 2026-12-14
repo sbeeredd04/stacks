@@ -32,7 +32,7 @@ evidence_search:
   - https://github.com/alirezarezvani/claude-skills
   - https://github.com/alirezarezvani/claude-skills/blob/HEAD/README.md
   - https://github.com/alirezarezvani/claude-skills/blob/main/VERIFIED.md
-  note: README read for description and grepped for benchmark/eval sections; no web search for this entry.
+  note: README read for description and grepped for benchmark/eval sections; no web search for this entry. Removal-record link for a future reviewer (L8 left '?'), https://github.com/alirezarezvani/claude-skills/releases/tag/v2.12.0 (release notes, 'Deprecated / Removed Skills (migration notes)', table of three removed skills with a 'Why' column).
 evidence:
 - id: ev1
   kind: project-eval-report
@@ -98,5 +98,5 @@ sources:
 - https://github.com/alirezarezvani/claude-skills/blob/HEAD/README.md
 - https://github.com/alirezarezvani/claude-skills/blob/main/VERIFIED.md
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/alirezarezvani/claude-skills#readme'

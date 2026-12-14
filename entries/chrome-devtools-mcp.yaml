@@ -118,6 +118,6 @@ sources:
 - https://doccraft.dev/blog/playwright-mcp-vs-devtools-mcp-vs-agent-browser
 - https://github.com/ChromeDevTools/chrome-devtools-mcp#readme
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 hosts_note: 'README (https://github.com/ChromeDevTools/chrome-devtools-mcp#readme), read 2026-12-03: setup lines
   for Codex and Gemini CLI plus the agent list in the intro. other-host = Antigravity, VS Code.'

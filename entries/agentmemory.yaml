@@ -133,6 +133,6 @@ sources:
 - https://github.com/vshulcz/coding-agent-memory-benchmark
 - https://github.com/rohitg00/agentmemory#readme
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 hosts_note: 'README (https://github.com/rohitg00/agentmemory#readme), read 2026-12-03: opening line lists the agents;
   per-agent plugin folders. other-host = Hermes, OpenClaw, pi, Oh My Pi, DeepSeek Harness, any MCP client.'
