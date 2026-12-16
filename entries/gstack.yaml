@@ -1,6 +1,11 @@
 # Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
 schema_version: 1
-taxonomy_version: 1
+taxonomy_version: 2
+topics:
+- code-review
+- testing
+- git-workflow
+- security
 slug: gstack
 name: gstack
 category: stack
@@ -31,8 +36,8 @@ use_cases:
 - enforce-guardrails
 primary_use_case: review-code
 repo_facts:
-  stars: {value: 142964, checked: 2026-12-08, scope: repo}
-  last_commit: {date: 2026-12-08, branch: main, checked: 2026-12-08, scope: default-branch}
+  stars: {value: 144012, checked: 2026-12-14, scope: repo}
+  last_commit: {date: 2026-12-14, branch: main, checked: 2026-12-14, scope: default-branch}
   archived: false
 related:
 - role: eval-repo
@@ -196,4 +201,4 @@ sources:
 - https://github.com/garrytan/gstack#readme
 - https://x.com/rhoml/status/2089101530578505823
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'

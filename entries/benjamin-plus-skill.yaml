@@ -1,6 +1,10 @@
 # Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
 schema_version: 1
-taxonomy_version: 1
+taxonomy_version: 2
+topics:
+- token-efficiency
+- output-style
+- evals
 slug: benjamin-plus-skill
 name: Benjamin-Plus
 category: prompt-mode
@@ -21,8 +25,8 @@ use_cases:
 - cut-token-cost
 primary_use_case: cut-token-cost
 repo_facts:
-  stars: {value: 343, checked: 2026-12-08, scope: repo}
-  last_commit: {date: 2026-08-25, branch: main, checked: 2026-12-08, scope: default-branch}
+  stars: {value: 342, checked: 2026-12-14, scope: repo}
+  last_commit: {date: 2026-08-25, branch: main, checked: 2026-12-14, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E1
@@ -101,6 +105,6 @@ sources:
 - https://github.com/JetBrains/benjamin-plus-skill/blob/HEAD/README.md
 - https://github.com/JetBrains/benjamin-plus-skill/blob/main/EXPECTED-RESULTS.md
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 mode_axis: output-terseness
 hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/JetBrains/benjamin-plus-skill#readme'

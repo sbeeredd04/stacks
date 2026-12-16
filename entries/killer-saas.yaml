@@ -1,6 +1,11 @@
 # Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
 schema_version: 1
-taxonomy_version: 1
+taxonomy_version: 2
+topics:
+- spec-driven
+- planning
+- code-review
+- research
 slug: killer-saas
 name: killer-saas
 category: stack
@@ -29,8 +34,8 @@ use_cases:
 - build-feature
 primary_use_case: build-feature
 repo_facts:
-  stars: {value: 91, checked: 2026-12-08, scope: repo}
-  last_commit: {date: 2026-10-01, branch: main, checked: 2026-12-08, scope: default-branch}
+  stars: {value: 91, checked: 2026-12-14, scope: repo}
+  last_commit: {date: 2026-10-01, branch: main, checked: 2026-12-14, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E1
@@ -131,7 +136,7 @@ sources:
 - https://github.com/MikeCodeur/killer-saas/blob/HEAD/README.md
 - https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 hosts_note: 'README (https://github.com/MikeCodeur/killer-saas#readme, read 2026-12-03): install.sh targets Claude
   Code (default) and Codex (--target codex); ''all'' installs both.'
 known_limits: 'No license: the GitHub API shows none and the Kiruban benchmark says ''no licence (all rights reserved)''.

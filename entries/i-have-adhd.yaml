@@ -1,6 +1,8 @@
 # Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
 schema_version: 1
-taxonomy_version: 1
+taxonomy_version: 2
+topics:
+- output-style
 slug: i-have-adhd
 name: i-have-adhd
 category: prompt-mode
@@ -21,8 +23,8 @@ use_cases:
 - cut-token-cost
 primary_use_case: cut-token-cost
 repo_facts:
-  stars: {value: 65596, checked: 2026-12-08, scope: repo}
-  last_commit: {date: 2026-12-08, branch: main, checked: 2026-12-08, scope: default-branch}
+  stars: {value: 66465, checked: 2026-12-14, scope: repo}
+  last_commit: {date: 2026-12-09, branch: main, checked: 2026-12-14, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E1
@@ -122,7 +124,7 @@ sources:
 - https://www.reddit.com/r/ClaudeAI/comments/1wz4rfz/i_gave_the_9_most_popular_claude_code_skills_a/
 - https://github.com/ayghri/i-have-adhd#readme
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 mode_axis: output-terseness
 hosts_note: 'README (https://github.com/ayghri/i-have-adhd#readme), read 2026-12-03: README shows ''claude plugin''
   install and uninstall commands; other hosts not named.'

@@ -1,0 +1,109 @@
+# Stacks Ledger entry (LOCKED v1.1). Added 2026-12-16 (additions hunt).
+schema_version: 1
+taxonomy_version: 2
+topics:
+- memory
+- planning
+- multi-agent
+slug: beads
+name: Beads
+category: harness-tool
+category_note: Dependency-aware issue graph used as agent memory and a shared work queue (bd ready / claim / close, synced
+  via Dolt). Filed as harness-tool/orchestrator for lack of a memory-tool category. Repo moved from steveyegge/beads
+  (GitHub API redirect, 2026-12-16).
+harness_kind: orchestrator
+one_line: Distributed graph issue tracker for AI agents, powered by Dolt, used as persistent structured memory for coding
+  agents
+url: https://github.com/gastownhall/beads
+repo: https://github.com/gastownhall/beads
+author: Steve Yegge / gastownhall
+maintainer_handles: []
+license: MIT
+layers:
+- memory
+- orchestration
+shapes:
+- cli
+hosts:
+- claude-code
+- codex
+- cursor
+- copilot
+- other-host
+postures: []
+use_cases:
+- carry-memory
+- coordinate-agents
+primary_use_case: carry-memory
+repo_facts:
+  stars:
+    value: 29679
+    checked: '2026-12-16'
+    scope: repo
+  last_commit:
+    date: '2026-12-15'
+    branch: main
+    checked: '2026-12-16'
+    scope: default-branch
+    note: GitHub REST API commits endpoint, default-branch HEAD committer date, converted to America/Los_Angeles; fetched
+      2026-12-16.
+  archived: false
+disclosures: []
+evidence_tier: E0
+evidence_search:
+  date: '2026-12-16'
+  checked:
+  - https://github.com/gastownhall/beads
+  - https://github.com/gastownhall/beads/blob/HEAD/README.md
+  note: 'Additions hunt 2026-12-16: README fetched via the GitHub API (27597 bytes) and read for install, hosts and evidence;
+    web search run 2026-12-16 for: ''steve yegge beads coding agent memory benchmark''. No measurement of this project
+    was found in the README or the search results read.'
+evidence: []
+ledger:
+  L1:
+    cell: ○
+    link: null
+    note: README read 2026-12-16 (27597 bytes) reports no measured lift vs a no-stack baseline; the web search in evidence_search
+      found none.
+  L2:
+    cell: –
+    link: null
+    note: n/a
+    na_reason: 'Harness tool (issue tracker): not a review or verification step (L2 n/a for harness-tool).'
+  L3:
+    cell: ○
+    link: null
+    note: 'README read 2026-12-16: ''bd setup claude'' installs hooks/settings, but the README does not describe a hook
+      that blocks an action and shows no enforcement test.'
+  L4:
+    cell: ○
+    link: null
+    note: 'README read 2026-12-16: no documented headless run with an explicit stop rule and cost cap.'
+  L5:
+    cell: ○
+    link: null
+    note: 'README read 2026-12-16: no published tokens or dollars per task, and no context bill.'
+  L6:
+    cell: ◐
+    link: https://github.com/gastownhall/beads#readme
+    note: 'Public install steps in the README and documented support for: claude-code, codex, cursor, copilot and other
+      hosts named in hosts_note. Docs only; no published install test or matrix found.'
+    source: project-published
+  L7:
+    cell: ○
+    link: null
+    note: 'README read 2026-12-16: no schedule, GitHub-event or CI-failure trigger documented.'
+  L8:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-16 additions hunt; launch policy keeps L8 at '?'.
+claims_checked: []
+reviewed_by: []
+sources:
+- https://github.com/gastownhall/beads
+- https://github.com/gastownhall/beads/blob/HEAD/README.md
+- https://github.com/gastownhall/beads#readme
+added: '2026-12-16'
+checked_on: '2026-12-16'
+hosts_note: 'README (https://github.com/gastownhall/beads#readme), read 2026-12-16: ''bd setup codex'', ''bd setup claude'',
+  ''bd setup factory'', ''bd setup cursor'', and a Copilot CLI setup doc. other-host = Factory.ai Droid.'

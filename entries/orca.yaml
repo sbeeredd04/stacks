@@ -1,6 +1,9 @@
 # Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
 schema_version: 1
-taxonomy_version: 1
+taxonomy_version: 2
+topics:
+- multi-agent
+- orchestration
 slug: orca
 name: Orca
 category: harness-tool
@@ -26,8 +29,8 @@ use_cases:
 - coordinate-agents
 primary_use_case: coordinate-agents
 repo_facts:
-  stars: {value: 167178, checked: 2026-12-08, scope: repo}
-  last_commit: {date: 2026-12-08, branch: main, checked: 2026-12-08, scope: default-branch}
+  stars: {value: 182523, checked: 2026-12-14, scope: repo}
+  last_commit: {date: 2026-12-14, branch: main, checked: 2026-12-14, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E0
@@ -89,6 +92,6 @@ sources:
 - https://github.com/stablyai/orca
 - https://github.com/stablyai/orca/blob/HEAD/README.md
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 harness_kind: orchestrator
 hosts_note: 'Grok, Agy (GitHub description / README: https://github.com/stablyai/orca#readme)'

@@ -1,6 +1,10 @@
 # Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
 schema_version: 1
-taxonomy_version: 1
+taxonomy_version: 2
+topics:
+- context-management
+- docs
+- token-efficiency
 slug: graphify
 name: graphify
 category: skill
@@ -23,8 +27,8 @@ use_cases:
 - cut-token-cost
 primary_use_case: onboard-codebase
 repo_facts:
-  stars: {value: 158737, checked: 2026-12-08, scope: repo}
-  last_commit: {date: 2026-12-08, branch: v8, checked: 2026-12-08, scope: default-branch}
+  stars: {value: 160888, checked: 2026-12-14, scope: repo}
+  last_commit: {date: 2026-12-13, branch: v8, checked: 2026-12-14, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E1
@@ -98,5 +102,5 @@ sources:
 - https://github.com/Graphify-Labs/graphify/blob/HEAD/README.md
 - https://github.com/Graphify-Labs/graphify#benchmarks-0497-recall10-0-llm-credits
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/Graphify-Labs/graphify#readme'

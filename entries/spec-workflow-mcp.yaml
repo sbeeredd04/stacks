@@ -1,6 +1,10 @@
 # Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
 schema_version: 1
-taxonomy_version: 1
+taxonomy_version: 2
+topics:
+- spec-driven
+- mcp-servers
+- planning
 slug: spec-workflow-mcp
 name: Spec Workflow MCP
 category: mcp-server
@@ -26,8 +30,8 @@ use_cases:
 - write-specs
 primary_use_case: write-specs
 repo_facts:
-  stars: {value: 4303, checked: 2026-12-08, scope: repo}
-  last_commit: {date: 2026-07-03, branch: main, checked: 2026-12-08, scope: default-branch}
+  stars: {value: 4303, checked: 2026-12-14, scope: repo}
+  last_commit: {date: 2026-07-03, branch: main, checked: 2026-12-14, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E0
@@ -90,5 +94,5 @@ sources:
 - https://github.com/Pimzino/spec-workflow-mcp/blob/HEAD/README.md
 - https://github.com/Pimzino/spec-workflow-mcp#readme
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 hosts_note: 'README (https://github.com/Pimzino/spec-workflow-mcp#readme), read 2026-12-03: per-client setup sections.'

@@ -1,0 +1,141 @@
+# Stacks Ledger entry (LOCKED v1.1). Added 2026-12-16 (additions hunt).
+schema_version: 1
+taxonomy_version: 2
+topics:
+- security
+- code-review
+- ci-cd
+slug: claude-code-security-review
+name: Claude Code Security Reviewer
+category: plugin
+category_note: GitHub Action (plus the /security-review command source); filed as plugin like claude-code-action.
+one_line: GitHub Action that uses Claude Code to review pull request changes for security vulnerabilities and comment
+  findings
+url: https://github.com/anthropics/claude-code-security-review
+repo: https://github.com/anthropics/claude-code-security-review
+author: Anthropic (anthropics)
+maintainer_handles: []
+license: MIT
+layers:
+- review
+shapes:
+- plugin
+hosts:
+- claude-code
+postures: []
+use_cases:
+- review-code
+primary_use_case: review-code
+repo_facts:
+  stars:
+    value: 7379
+    checked: '2026-12-16'
+    scope: repo
+  last_commit:
+    date: '2026-02-11'
+    branch: main
+    checked: '2026-12-16'
+    scope: default-branch
+    note: GitHub REST API commits endpoint, default-branch HEAD committer date, converted to America/Los_Angeles; fetched
+      2026-12-16.
+  archived: false
+disclosures: []
+evidence_tier: E1
+evidence_search:
+  date: '2026-12-16'
+  checked:
+  - https://github.com/anthropics/claude-code-security-review
+  - https://github.com/anthropics/claude-code-security-review/blob/HEAD/README.md
+  - https://github.com/anthropics/claude-code-security-review/tree/main/claudecode/evals
+  - https://supercov.com/blog/claude-code-security-review-skills
+  note: 'Additions hunt 2026-12-16: README fetched via the GitHub API (8600 bytes) and read for install, hosts and evidence;
+    web search run 2026-12-16 for: ''claude-code-security-review evaluation false positive rate study''. Found the repo
+    eval tooling (claudecode/evals) and one third-party measurement of the built-in /security-review command (Supercov,
+    2026-10-01). Other hits (dzone.com, alphaxiv, tlelabs, semgrep) were not read.'
+evidence:
+- id: ev1
+  kind: eval-repo
+  url: https://github.com/anthropics/claude-code-security-review/tree/main/claudecode/evals
+  date: '2025-08-06'
+  scopes:
+  - component-behavior
+  meets_bar: false
+  note: 'README: ''evals/ - Eval tooling to test CC on arbitrary PRs'' (eval_engine.py, run_eval.py; first commit 2025-08-06).
+    No published result found.'
+- id: ev2
+  kind: third-party-measurement
+  finding: mixed
+  url: https://supercov.com/blog/claude-code-security-review-skills
+  date: '2026-10-01'
+  scopes:
+  - component-vs-alternative
+  - cost-footprint
+  independent: true
+  meets_bar: false
+  note: '147 known vulnerabilities: built-in /security-review F1 0.36, found 24%, right 70%, 298 s, $2.81 per review,
+    vs no skill F1 0.55, found 76%, right 44%, 57 s, $0.58. Measures Claude Code''s built-in command (which this README
+    says gives the same analysis as the Action), not the Action itself. The publisher sells a competing plugin.'
+ledger:
+  L1:
+    cell: ○
+    link: null
+    note: README read 2026-12-16 (8600 bytes) reports no measured lift vs a no-stack baseline; the web search in evidence_search
+      found none.
+  L2:
+    cell: ◐
+    link: https://supercov.com/blog/claude-code-security-review-skills
+    note: 'README workflow grants ''contents: read'' and ''pull-requests: write'' (comments only, cannot push code).
+      Third-party rate (ev2) for the built-in /security-review: 24% found, 70% right on 147 known vulnerabilities. Not
+      reviewed against C1-C7.'
+    source: third-party-published
+  L3:
+    cell: ○
+    link: null
+    note: 'README read 2026-12-16: no hooks, scripts or CI that block an agent action, and no enforcement test.'
+  L4:
+    cell: –
+    link: null
+    note: n/a
+    na_reason: 'PR-triggered action: no unattended long-run mode with stop rule and cost cap is part of it (L4 n/a for
+      plugin).'
+  L5:
+    cell: ◐
+    link: https://supercov.com/blog/claude-code-security-review-skills
+    note: 'Third-party (ev2): built-in /security-review about 298 s and $2.81 per review on its test set. Not a figure
+      for the Action itself.'
+    source: third-party-published
+  L6:
+    cell: ◐
+    link: https://github.com/anthropics/claude-code-security-review#readme
+    note: 'Public install steps in the README and documented support for: claude-code. Docs only; no published install
+      test or matrix found.'
+    source: project-published
+  L7:
+    cell: ◐
+    link: https://github.com/anthropics/claude-code-security-review#readme
+    note: 'README: runs on the pull_request event and ''automatically comments on PRs with security findings''. Trigger
+      documented; a published example of the comment receipt was not checked.'
+    source: project-published
+  L8:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-16 additions hunt; launch policy keeps L8 at '?'.
+claims_checked:
+- claim: False positive filtering reduces noise and focuses on real vulnerabilities
+  source_url: https://github.com/anthropics/claude-code-security-review#readme
+  status: unconfirmed
+  note: No project data linked; ev2 (third-party, built-in command) shows higher precision (70% vs 44%) and lower recall
+    (24% vs 76%) than no skill.
+  date: '2026-12-16'
+reviewed_by: []
+sources:
+- https://github.com/anthropics/claude-code-security-review
+- https://github.com/anthropics/claude-code-security-review/blob/HEAD/README.md
+- https://github.com/anthropics/claude-code-security-review#readme
+- https://github.com/anthropics/claude-code-security-review/tree/main/claudecode/evals
+- https://supercov.com/blog/claude-code-security-review-skills
+added: '2026-12-16'
+checked_on: '2026-12-16'
+hosts_note: 'README (https://github.com/anthropics/claude-code-security-review#readme), read 2026-12-16: GitHub Action
+  workflow using Claude Code; Claude Code also ships a /security-review command that the README says provides the same
+  analysis.'

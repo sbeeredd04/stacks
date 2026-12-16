@@ -1,0 +1,101 @@
+# Stacks Ledger entry (LOCKED v1.1). Added 2026-12-16 (additions hunt).
+schema_version: 1
+taxonomy_version: 2
+topics:
+- design-ui
+- frontend
+slug: awesome-design-md
+name: Awesome DESIGN.md
+category: rules-template
+one_line: Collection of DESIGN.md design-system files drawn from popular websites, for AI agents to generate consistent
+  UI
+url: https://github.com/VoltAgent/awesome-design-md
+repo: https://github.com/VoltAgent/awesome-design-md
+author: VoltAgent
+maintainer_handles: []
+license: MIT
+layers:
+- build-loop
+shapes:
+- prompt-file
+hosts:
+- other-host
+postures: []
+use_cases:
+- build-feature
+primary_use_case: build-feature
+repo_facts:
+  stars:
+    value: 141444
+    checked: '2026-12-16'
+    scope: repo
+  last_commit:
+    date: '2026-12-11'
+    branch: main
+    checked: '2026-12-16'
+    scope: default-branch
+    note: GitHub REST API commits endpoint, default-branch HEAD committer date, converted to America/Los_Angeles; fetched
+      2026-12-16.
+  archived: false
+disclosures: []
+evidence_tier: E0
+evidence_search:
+  date: '2026-12-16'
+  checked:
+  - https://github.com/VoltAgent/awesome-design-md
+  - https://github.com/VoltAgent/awesome-design-md/blob/HEAD/README.md
+  note: 'Additions hunt 2026-12-16: README fetched via the GitHub API (24880 bytes) and read for install, hosts and evidence;
+    web search run 2026-12-16 for: ''awesome-design-md DESIGN.md evaluation''. Search hits included explainers and an
+    Atlassian post on DESIGN.md (not read); no measurement of this collection found.'
+evidence: []
+ledger:
+  L1:
+    cell: ○
+    link: null
+    note: README read 2026-12-16 (24880 bytes) reports no measured lift vs a no-stack baseline; the web search in evidence_search
+      found none.
+  L2:
+    cell: –
+    link: null
+    note: n/a
+    na_reason: 'Rules/instruction-file collection: no review, enforcement, headless or trigger component (n/a for rules-template).'
+  L3:
+    cell: –
+    link: null
+    note: n/a
+    na_reason: 'Rules/instruction-file collection: no review, enforcement, headless or trigger component (n/a for rules-template).'
+  L4:
+    cell: –
+    link: null
+    note: n/a
+    na_reason: 'Rules/instruction-file collection: no review, enforcement, headless or trigger component (n/a for rules-template).'
+  L5:
+    cell: ○
+    link: null
+    note: 'README read 2026-12-16: no published tokens or dollars per task, and no context bill.'
+  L6:
+    cell: ◐
+    link: https://github.com/VoltAgent/awesome-design-md#readme
+    note: 'Public install steps in the README and documented support for:  and other hosts named in hosts_note. Docs
+      only; no published install test or matrix found.'
+    source: project-published
+  L7:
+    cell: –
+    link: null
+    note: n/a
+    na_reason: 'Rules/instruction-file collection: no review, enforcement, headless or trigger component (n/a for rules-template).'
+  L8:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-16 additions hunt; launch policy keeps L8 at '?'.
+claims_checked: []
+reviewed_by: []
+sources:
+- https://github.com/VoltAgent/awesome-design-md
+- https://github.com/VoltAgent/awesome-design-md/blob/HEAD/README.md
+- https://github.com/VoltAgent/awesome-design-md#readme
+added: '2026-12-16'
+checked_on: '2026-12-16'
+hosts_note: 'README (https://github.com/VoltAgent/awesome-design-md#readme), read 2026-12-16: ''Drop it into your project
+  root and any AI coding agent or Google Stitch instantly understands how your UI should look''; files follow the Stitch
+  DESIGN.md format. other-host = Google Stitch and unnamed coding agents.'

@@ -1,6 +1,9 @@
 # Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
 schema_version: 1
-taxonomy_version: 1
+taxonomy_version: 2
+topics:
+- catalog
+- docs
 slug: openai-skills
 name: OpenAI Codex skills catalog
 category: skill
@@ -21,8 +24,8 @@ use_cases:
 - find-and-install
 primary_use_case: find-and-install
 repo_facts:
-  stars: {value: 29392, checked: 2026-12-08, scope: repo}
-  last_commit: {date: 2026-06-23, branch: main, checked: 2026-12-08, scope: default-branch}
+  stars: {value: 29764, checked: 2026-12-14, scope: repo}
+  last_commit: {date: 2026-06-23, branch: main, checked: 2026-12-14, scope: default-branch}
   archived: false
 related:
 - role: successor
@@ -89,5 +92,5 @@ sources:
 - https://github.com/openai/skills
 - https://github.com/openai/skills/blob/HEAD/README.md
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/openai/skills#readme'

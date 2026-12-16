@@ -1,6 +1,9 @@
 # Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
 schema_version: 1
-taxonomy_version: 1
+taxonomy_version: 2
+topics:
+- multi-agent
+- orchestration
 slug: ruflo
 name: Ruflo
 category: harness-tool
@@ -27,8 +30,8 @@ use_cases:
 - coordinate-agents
 primary_use_case: coordinate-agents
 repo_facts:
-  stars: {value: 83491, checked: 2026-12-08, scope: repo}
-  last_commit: {date: 2026-12-08, branch: main, checked: 2026-12-08, scope: default-branch}
+  stars: {value: 84310, checked: 2026-12-14, scope: repo}
+  last_commit: {date: 2026-12-13, branch: main, checked: 2026-12-14, scope: default-branch}
   archived: false
 related:
 - role: predecessor
@@ -129,4 +132,4 @@ sources:
 - https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
 - https://github.com/ruvnet/ruflo#readme
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'

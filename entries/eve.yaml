@@ -1,6 +1,9 @@
 # Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
 schema_version: 1
-taxonomy_version: 1
+taxonomy_version: 2
+topics:
+- orchestration
+- code-review
 slug: eve
 name: eve + Foreman template
 category: harness-tool
@@ -34,8 +37,8 @@ use_cases:
 - review-code
 primary_use_case: run-unattended
 repo_facts:
-  stars: {value: 6230, checked: 2026-12-08, scope: repo}
-  last_commit: {date: 2026-12-08, branch: main, checked: 2026-12-08, scope: default-branch}
+  stars: {value: 6271, checked: 2026-12-14, scope: repo}
+  last_commit: {date: 2026-12-14, branch: main, checked: 2026-12-14, scope: default-branch}
   archived: false
 related:
 - role: component
@@ -131,4 +134,4 @@ sources:
 - https://github.com/vercel-labs/eve-software-factory-template
 - https://zackproser.com/blog/reviewing-vercels-eve-agent-framework
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'

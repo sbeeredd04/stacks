@@ -1,6 +1,9 @@
 # Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
 schema_version: 1
-taxonomy_version: 1
+taxonomy_version: 2
+topics:
+- catalog
+- multi-agent
 slug: voltagent-subagents
 name: awesome-claude-code-subagents
 category: subagent-pack
@@ -21,8 +24,8 @@ use_cases:
 - find-and-install
 primary_use_case: find-and-install
 repo_facts:
-  stars: {value: 27035, checked: 2026-12-08, scope: repo}
-  last_commit: {date: 2026-11-01, branch: main, checked: 2026-12-08, scope: default-branch}
+  stars: {value: 27259, checked: 2026-12-14, scope: repo}
+  last_commit: {date: 2026-12-12, branch: main, checked: 2026-12-14, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E1
@@ -121,5 +124,5 @@ sources:
 - https://doi.org/10.5753/se4as.2026.32976
 - https://cbsoft.sbc.org.br/2026/data/papers/workshops/System%20Prompts%20as%20Specifications%20Assessing%20the%20Verifiability%20of%20Claude%20Code%20Sub-Agent%20Behavioral%20Claims.pdf
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/VoltAgent/awesome-claude-code-subagents#readme'

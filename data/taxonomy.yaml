@@ -175,6 +175,44 @@ take_verdicts:  # NEW v1.1. Sri's opinion of the entry. Never feeds tiers, cells
   situational:  "Useful in a narrow case that the line names"
   skip:         "Sri would not use it, for the reason in the line"
 
+# --- topics (LOCAL taxonomy v2 addition, 2026-12-16; not from the locked spec) ---
+# Subject tags an entry is about, stored per entry as `topics` (a list of 1-5 values from this list).
+# Required when an entry has taxonomy_version: 2; optional for taxonomy_version: 1.
+# `tags` is never stored: it is derived as category + topics + shapes + hosts + primary_use_case
+# (first occurrence kept, in that order) and written to skills/stacks/index.tsv.
+topics:
+  web-dev: "Building for the web in general"
+  frontend: "Browser UI code"
+  backend: "Servers, APIs and services"
+  testing: "Writing or running tests"
+  code-review: "Reviewing code changes"
+  planning: "Planning and scoping work before building"
+  spec-driven: "Spec-driven development"
+  docs: "Writing or maintaining documentation"
+  refactoring: "Restructuring existing code"
+  debugging: "Finding and fixing bugs"
+  security: "Security review or hardening"
+  memory: "Memory and lessons carried across sessions"
+  context-management: "Managing what goes into the model's context"
+  token-efficiency: "Cutting token use"
+  output-style: "How much or how the agent writes back"
+  multi-agent: "Several agents working together"
+  orchestration: "Scheduling and coordinating agent runs"
+  git-workflow: "Branches, commits and pull requests"
+  ci-cd: "Continuous integration and delivery"
+  design-ui: "Visual and interface design"
+  data: "Data, databases and analytics"
+  mobile: "Mobile apps"
+  devops: "Deployment, infrastructure and operations"
+  research: "Research and investigation"
+  prompting: "Prompts and prompt design"
+  mcp-servers: "Model Context Protocol servers"
+  browser-automation: "Driving a browser"
+  evals: "Evals and benchmarks for agents"
+  catalog: "Curated lists or directories of other tools"
+  observability: "Tracing, logging and cost or usage reporting for agent runs"
+# --- end topics ---
+
 # --- launch_policy (ported from rubric.md § 6; re-applied by scripts/sync_from_spec.sh) ---
 # Not an enum. taxonomy_version stays 1. Source: rubric.md section 6.
 launch_policy:

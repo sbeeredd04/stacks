@@ -1,6 +1,10 @@
 # Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
 schema_version: 1
-taxonomy_version: 1
+taxonomy_version: 2
+topics:
+- spec-driven
+- planning
+- orchestration
 slug: aidd-framework
 name: AIDD (AI-Driven Dev Framework)
 category: stack
@@ -30,8 +34,8 @@ use_cases:
 - build-feature
 primary_use_case: write-specs
 repo_facts:
-  stars: {value: 608, checked: 2026-12-08, scope: repo}
-  last_commit: {date: 2026-11-29, branch: main, checked: 2026-12-08, scope: default-branch}
+  stars: {value: 608, checked: 2026-12-14, scope: repo}
+  last_commit: {date: 2026-11-29, branch: main, checked: 2026-12-14, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E1
@@ -118,6 +122,6 @@ sources:
 - https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
 - https://github.com/ai-driven-dev/framework#readme
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 hosts_note: 'README (https://github.com/ai-driven-dev/framework#readme), read 2026-12-03: support table: tool by
   CLI, plugin marketplace and flat files (OpenCode has a gap in one column).'

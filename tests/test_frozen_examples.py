@@ -95,6 +95,9 @@ def test_example(script: Path):
     env = os.environ.copy()
     # Frozen examples that call check.sh must not recurse into this suite.
     env["LEDGER_CHECK_SKIP_PYTEST"] = "1"
+    # Sync examples test what a sync does, not the calendar. Pin the day before the 2026-12-15
+    # sync cutoff; tests/test_sync_guards.py covers the cutoff itself.
+    env.setdefault("LEDGER_TODAY", "2026-12-14")
     proc = subprocess.Popen(
         ["bash", str(script)],
         cwd=ROOT,

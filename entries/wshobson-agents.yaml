@@ -1,6 +1,10 @@
 # Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
 schema_version: 1
-taxonomy_version: 1
+taxonomy_version: 2
+topics:
+- catalog
+- multi-agent
+- orchestration
 slug: wshobson-agents
 name: wshobson/agents
 category: plugin
@@ -31,8 +35,8 @@ use_cases:
 - find-and-install
 primary_use_case: find-and-install
 repo_facts:
-  stars: {value: 43367, checked: 2026-12-08, scope: repo}
-  last_commit: {date: 2026-12-08, branch: main, checked: 2026-12-08, scope: default-branch}
+  stars: {value: 43580, checked: 2026-12-14, scope: repo}
+  last_commit: {date: 2026-12-14, branch: main, checked: 2026-12-14, scope: default-branch}
   archived: false
 disclosures: []
 disclosure_note: Verified is a paid product sold by Major7 Apps, which the repo's maintainer founded (README and
@@ -147,4 +151,4 @@ sources:
 - https://github.com/wshobson/agents/tree/main/tools/verified
 - https://github.com/wshobson/agents#readme
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'

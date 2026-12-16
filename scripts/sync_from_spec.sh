@@ -78,6 +78,9 @@ PY
 # Re-apply launch_policy from rubric.md § 6 so the taxonomy copy cannot drop it.
 python3 scripts/port_launch_policy.py --spec "$SPEC" --taxonomy data/taxonomy.yaml
 
+# LOCAL: re-apply taxonomy v2 (topics) after the locked spec files are copied.
+python3 scripts/port_taxonomy_v2.py
+
 # This script must never modify entries/, data/picks.yaml, or skills/.
 python3 - <<'GUARD'
 import subprocess, sys

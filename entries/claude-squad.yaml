@@ -1,6 +1,10 @@
 # Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
 schema_version: 1
-taxonomy_version: 1
+taxonomy_version: 2
+topics:
+- multi-agent
+- orchestration
+- git-workflow
 slug: claude-squad
 name: Claude Squad
 category: harness-tool
@@ -24,8 +28,8 @@ use_cases:
 - coordinate-agents
 primary_use_case: coordinate-agents
 repo_facts:
-  stars: {value: 8950, checked: 2026-12-08, scope: repo}
-  last_commit: {date: 2026-11-13, branch: main, checked: 2026-12-08, scope: default-branch}
+  stars: {value: 8974, checked: 2026-12-14, scope: repo}
+  last_commit: {date: 2026-11-13, branch: main, checked: 2026-12-14, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E0
@@ -86,6 +90,6 @@ sources:
 - https://github.com/smtg-ai/claude-squad
 - https://github.com/smtg-ai/claude-squad/blob/HEAD/README.md
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 harness_kind: orchestrator
 hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/smtg-ai/claude-squad#readme'

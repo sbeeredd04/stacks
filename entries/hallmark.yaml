@@ -1,6 +1,9 @@
 # Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
 schema_version: 1
-taxonomy_version: 1
+taxonomy_version: 2
+topics:
+- design-ui
+- frontend
 slug: hallmark
 name: hallmark
 category: skill
@@ -23,8 +26,8 @@ use_cases:
 - build-feature
 primary_use_case: build-feature
 repo_facts:
-  stars: {value: 68682, checked: 2026-12-08, scope: repo}
-  last_commit: {date: 2026-11-11, branch: main, checked: 2026-12-08, scope: default-branch}
+  stars: {value: 70255, checked: 2026-12-14, scope: repo}
+  last_commit: {date: 2026-11-11, branch: main, checked: 2026-12-14, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E1
@@ -132,5 +135,5 @@ sources:
 - https://github.com/ktlesr/skill-trigger-measurements/blob/master/reports/hallmark.ablation.md
 - https://ddewhurst.com/blog/hallmark-vs-impeccable-vs-taste-skill/
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/Nutlope/hallmark#readme'

@@ -1,6 +1,9 @@
 # Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
 schema_version: 1
-taxonomy_version: 1
+taxonomy_version: 2
+topics:
+- catalog
+- mcp-servers
 slug: openai-plugins
 name: OpenAI plugins (Codex marketplace)
 category: plugin
@@ -21,8 +24,8 @@ use_cases:
 - find-and-install
 primary_use_case: find-and-install
 repo_facts:
-  stars: {value: 8617, checked: 2026-12-08, scope: repo}
-  last_commit: {date: 2026-11-18, branch: main, checked: 2026-12-08, scope: default-branch}
+  stars: {value: 8778, checked: 2026-12-14, scope: repo}
+  last_commit: {date: 2026-12-14, branch: main, checked: 2026-12-14, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E0
@@ -88,5 +91,5 @@ sources:
 - https://github.com/openai/plugins
 - https://github.com/openai/plugins/blob/HEAD/README.md
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/openai/plugins#readme'

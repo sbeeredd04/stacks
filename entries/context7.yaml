@@ -1,6 +1,10 @@
 # Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
 schema_version: 1
-taxonomy_version: 1
+taxonomy_version: 2
+topics:
+- docs
+- mcp-servers
+- context-management
 slug: context7
 name: Context7
 category: mcp-server
@@ -25,8 +29,8 @@ use_cases:
 - connect-tools
 primary_use_case: connect-tools
 repo_facts:
-  stars: {value: 66139, checked: 2026-12-08, scope: repo}
-  last_commit: {date: 2026-12-08, branch: master, checked: 2026-12-08, scope: default-branch}
+  stars: {value: 66404, checked: 2026-12-14, scope: repo}
+  last_commit: {date: 2026-12-14, branch: master, checked: 2026-12-14, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E1
@@ -131,7 +135,7 @@ sources:
 - https://marginlab.ai/blog/do-mcps-improve-coding-agents-part-1/
 - https://github.com/upstash/context7#readme
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 hosts_note: 'README (https://github.com/upstash/context7#readme), read 2026-12-03: ''ctx7 setup'' flags --claude,
   --cursor, --opencode plus manual MCP setup for other clients. other-host = any MCP client.'
 known_limits: thegdsks notes CVE-2026-75130 (prompt injection via Custom AI Instructions), fixed in context7-mcp

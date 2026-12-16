@@ -1,6 +1,10 @@
 # Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
 schema_version: 1
-taxonomy_version: 1
+taxonomy_version: 2
+topics:
+- design-ui
+- frontend
+- mcp-servers
 slug: figma-context-mcp
 name: Framelink Figma MCP
 category: mcp-server
@@ -22,8 +26,8 @@ use_cases:
 - build-feature
 primary_use_case: connect-tools
 repo_facts:
-  stars: {value: 16415, checked: 2026-12-08, scope: repo}
-  last_commit: {date: 2026-06-24, branch: main, checked: 2026-12-08, scope: default-branch}
+  stars: {value: 16441, checked: 2026-12-14, scope: repo}
+  last_commit: {date: 2026-06-24, branch: main, checked: 2026-12-14, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E0
@@ -87,5 +91,5 @@ sources:
 - https://github.com/GLips/Figma-Context-MCP
 - https://github.com/GLips/Figma-Context-MCP/blob/HEAD/README.md
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/GLips/Figma-Context-MCP#readme'

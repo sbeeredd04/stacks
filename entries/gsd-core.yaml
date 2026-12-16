@@ -1,6 +1,10 @@
 # Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
 schema_version: 1
-taxonomy_version: 1
+taxonomy_version: 2
+topics:
+- spec-driven
+- context-management
+- planning
 slug: gsd-core
 name: GSD Core
 category: stack
@@ -34,8 +38,8 @@ use_cases:
 - build-feature
 primary_use_case: carry-memory
 repo_facts:
-  stars: {value: 12134, checked: 2026-12-08, scope: repo}
-  last_commit: {date: 2026-12-08, branch: next, checked: 2026-12-08, scope: default-branch}
+  stars: {value: 12252, checked: 2026-12-14, scope: repo}
+  last_commit: {date: 2026-12-12, branch: next, checked: 2026-12-14, scope: default-branch}
   archived: false
 related:
 - role: predecessor
@@ -137,4 +141,4 @@ sources:
 - https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
 - https://github.com/open-gsd/gsd-core#readme
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'

@@ -1,6 +1,10 @@
 # Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
 schema_version: 1
-taxonomy_version: 1
+taxonomy_version: 2
+topics:
+- planning
+- spec-driven
+- multi-agent
 slug: bmad-method
 name: BMad Method
 category: stack
@@ -30,8 +34,8 @@ use_cases:
 - build-feature
 primary_use_case: write-specs
 repo_facts:
-  stars: {value: 56387, checked: 2026-12-08, scope: repo}
-  last_commit: {date: 2026-12-06, branch: main, checked: 2026-12-08, scope: default-branch}
+  stars: {value: 56686, checked: 2026-12-14, scope: repo}
+  last_commit: {date: 2026-12-12, branch: main, checked: 2026-12-14, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E1
@@ -41,7 +45,7 @@ evidence_search:
   - https://github.com/bmad-code-org/BMAD-METHOD
   - https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
   - https://uvik.net/blog/spec-driven-development-benchmark/
-  note: Searched README, HN, web. No project-published eval found.
+  note: Searched README, HN, web. No project-published eval found. Removal-record link for a future reviewer (L8 left '?'), https://github.com/bmad-code-org/BMAD-METHOD/releases/tag/v6.10.0 (release notes, 'bmad-investigate retired. It reached the same conclusions as plain investigation at higher cost; the case-file artifact didn't justify the overhead.').
 evidence:
 - id: ev1
   kind: third-party-measurement
@@ -163,7 +167,7 @@ sources:
 - https://github.com/bmad-code-org/BMAD-METHOD/blob/main/LICENSE
 - https://github.com/bmad-code-org/BMAD-METHOD#readme
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 take:
   by: sri
   verdict: recommended

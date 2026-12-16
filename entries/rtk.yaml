@@ -1,6 +1,9 @@
 # Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
 schema_version: 1
-taxonomy_version: 1
+taxonomy_version: 2
+topics:
+- token-efficiency
+- context-management
 slug: rtk
 name: rtk (Rust Token Killer)
 category: hook-pack
@@ -21,8 +24,8 @@ use_cases:
 - cut-token-cost
 primary_use_case: cut-token-cost
 repo_facts:
-  stars: {value: 89226, checked: 2026-12-08, scope: repo}
-  last_commit: {date: 2026-12-06, branch: develop, checked: 2026-12-08, scope: default-branch}
+  stars: {value: 89859, checked: 2026-12-14, scope: repo}
+  last_commit: {date: 2026-12-14, branch: develop, checked: 2026-12-14, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E1
@@ -164,7 +167,7 @@ sources:
 - https://www.reddit.com/r/ClaudeAI/comments/1v9xjh0/i_tested_5_popular_token_saving_methods_across_10/
 - https://arxiv.org/abs/2607.12161
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 hosts_note: Claude Code PreToolUse hook per JetBrains' description and the README; other hosts not established.
 contested:
   claim: rtk's claim of a 60-90% reduction in LLM token consumption on common dev commands.

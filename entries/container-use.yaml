@@ -1,6 +1,10 @@
 # Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
 schema_version: 1
-taxonomy_version: 1
+taxonomy_version: 2
+topics:
+- devops
+- multi-agent
+- security
 slug: container-use
 name: container-use
 category: harness-tool
@@ -26,8 +30,8 @@ use_cases:
 - coordinate-agents
 primary_use_case: run-unattended
 repo_facts:
-  stars: {value: 4115, checked: 2026-12-08, scope: repo}
-  last_commit: {date: 2026-12-03, branch: main, checked: 2026-12-08, scope: default-branch}
+  stars: {value: 4117, checked: 2026-12-14, scope: repo}
+  last_commit: {date: 2026-12-03, branch: main, checked: 2026-12-14, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E0
@@ -89,7 +93,7 @@ sources:
 - https://github.com/dagger/container-use/blob/HEAD/README.md
 - https://github.com/dagger/container-use#readme
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 harness_kind: sandbox
 hosts_note: 'README (https://github.com/dagger/container-use#readme), read 2026-12-03: ''works as a CLI tool with
   Claude Code, Cursor, and other MCP-compatible agents''. other-host = other MCP-compatible agents.'

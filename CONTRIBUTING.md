@@ -11,8 +11,10 @@ including the maintainer, follows the same rules; see [DISCLOSURES.md](DISCLOSUR
    `data/taxonomy.yaml`. Leave `repo_facts` as null: the refresh script fills it from the API.
 3. Score ledger cells L1 to L8 only from sources you link. Use `?` for anything you did not check.
    A `●` needs a link to a published measurement.
+   Give each entry 1 to 5 `topics` from the list in `data/taxonomy.yaml` (required with `taxonomy_version: 2`).
+   Do not add `tags`: it is derived (category, topics, shapes, hosts, primary use case) and the validator refuses it.
 4. Run the gate: `bash scripts/check.sh` (`--offline` skips the network link check).
-5. Regenerate the README and METHODOLOGY.md: `python3 scripts/build_readme.py`. Never edit either by hand.
+5. Regenerate the README and METHODOLOGY.md: `python3 scripts/build_readme.py`, and the skill index: `python3 scripts/build_skill_index.py`. Never edit any of them by hand.
 6. Open a pull request. Entries are seeded and checked by the author. There is no outside reviewer yet, so a new entry stays marked `seed`.
 
 Setup: `python3 -m venv .venv && . .venv/bin/activate && pip install -r requirements.txt`.
@@ -44,8 +46,10 @@ on every cell. It is listed unranked. At launch there is no outside reviewer, so
 
 | Command | What it does |
 |---|---|
-| `bash scripts/check.sh` | the whole gate: self-test, tests, validator, README freshness, links |
+| `bash scripts/check.sh` | the whole gate: self-test, tests, validator, README and skill index freshness, links |
 | `python3 scripts/build_readme.py [--check]` | render README.md and METHODOLOGY.md, or fail if either is stale |
+| `python3 scripts/build_skill_index.py [--check]` | write skills/stacks/index.tsv, or fail if it is stale |
+| `sh scripts/install-skill.sh --claude --codex [--link]` | install skills/stacks for Claude Code and/or Codex |
 | `python3 scripts/validate.py --as-of DATE entries` | schema, taxonomy and duplicate checks |
 | `python3 scripts/check_links.py [--offline]` | dead-link check |
 | `python3 scripts/refresh.py` | refresh stars, last commit and archived (token via `GITHUB_TOKEN`) |

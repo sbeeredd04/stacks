@@ -1,6 +1,9 @@
 # Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
 schema_version: 1
-taxonomy_version: 1
+taxonomy_version: 2
+topics:
+- token-efficiency
+- context-management
 slug: headroom
 name: Headroom
 category: harness-tool
@@ -24,8 +27,8 @@ use_cases:
 - cut-token-cost
 primary_use_case: cut-token-cost
 repo_facts:
-  stars: {value: 81766, checked: 2026-12-08, scope: repo}
-  last_commit: {date: 2026-12-08, branch: main, checked: 2026-12-08, scope: default-branch}
+  stars: {value: 82067, checked: 2026-12-14, scope: repo}
+  last_commit: {date: 2026-12-14, branch: main, checked: 2026-12-14, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E1
@@ -186,6 +189,6 @@ sources:
 - https://github.com/mekala540/skilllab/tree/main/docs/results/2026-11-21-caveman-voice
 - https://github.com/headroomlabs-ai/headroom/issues/4918
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 harness_kind: observability
 hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/headroomlabs-ai/headroom#readme'

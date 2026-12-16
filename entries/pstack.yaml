@@ -1,6 +1,10 @@
 # Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
 schema_version: 1
-taxonomy_version: 1
+taxonomy_version: 2
+topics:
+- debugging
+- testing
+- orchestration
 slug: pstack
 name: pstack
 category: stack
@@ -31,11 +35,11 @@ use_cases:
 - verify-work
 primary_use_case: fix-bugs
 repo_facts:
-  stars: {value: 22601, checked: 2026-12-08, scope: parent-repo}
+  stars: {value: 24663, checked: 2026-12-14, scope: parent-repo}
   last_commit:
     date: 2026-12-03
     branch: main
-    checked: 2026-12-08
+    checked: 2026-12-14
     scope: path
     note: "Latest entry of the GitHub commits Atom feed for the default branch (path pstack), converted to America/Los_Angeles."
   archived: false
@@ -209,4 +213,4 @@ sources:
 - https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
 - https://github.com/meabs/experiments/blob/main/2026-10-skills-impact/REPORT.md
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'

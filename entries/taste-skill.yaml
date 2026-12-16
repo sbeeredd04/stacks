@@ -1,6 +1,9 @@
 # Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
 schema_version: 1
-taxonomy_version: 1
+taxonomy_version: 2
+topics:
+- design-ui
+- frontend
 slug: taste-skill
 name: Taste Skill
 category: skill
@@ -23,8 +26,8 @@ use_cases:
 - build-feature
 primary_use_case: build-feature
 repo_facts:
-  stars: {value: 127283, checked: 2026-12-08, scope: repo}
-  last_commit: {date: 2026-11-26, branch: main, checked: 2026-12-08, scope: default-branch}
+  stars: {value: 129240, checked: 2026-12-14, scope: repo}
+  last_commit: {date: 2026-11-26, branch: main, checked: 2026-12-14, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E1
@@ -104,6 +107,6 @@ sources:
 - https://ddewhurst.com/blog/hallmark-vs-impeccable-vs-taste-skill/
 - https://github.com/Leonxlnx/taste-skill#readme
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 hosts_note: 'README (https://github.com/Leonxlnx/taste-skill#readme), read 2026-12-03: Claude Code plugin and Codex
   plugin sections.'

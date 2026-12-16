@@ -1,6 +1,11 @@
 # Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
 schema_version: 1
-taxonomy_version: 1
+taxonomy_version: 2
+topics:
+- planning
+- spec-driven
+- testing
+- code-review
 slug: addyosmani-agent-skills
 name: Agent Skills (Addy Osmani)
 category: skill
@@ -32,8 +37,8 @@ use_cases:
 - verify-work
 primary_use_case: build-feature
 repo_facts:
-  stars: {value: 123617, checked: 2026-12-08, scope: repo}
-  last_commit: {date: 2026-12-02, branch: main, checked: 2026-12-08, scope: default-branch}
+  stars: {value: 124733, checked: 2026-12-14, scope: repo}
+  last_commit: {date: 2026-12-02, branch: main, checked: 2026-12-14, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E1
@@ -160,6 +165,6 @@ sources:
 - https://www.reddit.com/r/ClaudeAI/comments/1wz4rfz/i_gave_the_9_most_popular_claude_code_skills_a/
 - https://github.com/addyosmani/agent-skills#readme
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 hosts_note: 'README (https://github.com/addyosmani/agent-skills#readme), read 2026-12-03: install sections for Claude
   Code, Gemini CLI and OpenCode plus a skills-CLI path covering the others.'

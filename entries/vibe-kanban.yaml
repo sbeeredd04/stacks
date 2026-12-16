@@ -1,6 +1,10 @@
 # Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
 schema_version: 1
-taxonomy_version: 1
+taxonomy_version: 2
+topics:
+- multi-agent
+- orchestration
+- planning
 slug: vibe-kanban
 name: Vibe Kanban
 category: harness-tool
@@ -22,8 +26,8 @@ use_cases:
 - coordinate-agents
 primary_use_case: coordinate-agents
 repo_facts:
-  stars: {value: 28951, checked: 2026-12-08, scope: repo}
-  last_commit: {date: 2026-12-05, branch: main, checked: 2026-12-08, scope: default-branch}
+  stars: {value: 28992, checked: 2026-12-14, scope: repo}
+  last_commit: {date: 2026-12-05, branch: main, checked: 2026-12-14, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E0
@@ -87,7 +91,7 @@ sources:
 - https://github.com/BloopAI/vibe-kanban/blob/HEAD/README.md
 - https://elite-ai-assisted-coding.dev/p/vibe-kanban-tool-review
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 harness_kind: orchestrator
 hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/BloopAI/vibe-kanban#readme'
 known_limits: Per Eleanor Berger's review (2025-11-03), it runs agents with permission-skipping flags (--dangerously-skip-permissions

@@ -1,6 +1,9 @@
 # Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
 schema_version: 1
-taxonomy_version: 1
+taxonomy_version: 2
+topics:
+- prompting
+- context-management
 slug: agent-rules
 name: agent-rules (steipete)
 category: rules-template
@@ -22,8 +25,8 @@ use_cases:
 - find-and-install
 primary_use_case: find-and-install
 repo_facts:
-  stars: {value: 5660, checked: 2026-12-08, scope: repo}
-  last_commit: {date: 2026-04-27, branch: main, checked: 2026-12-08, scope: default-branch}
+  stars: {value: 5659, checked: 2026-12-14, scope: repo}
+  last_commit: {date: 2026-04-27, branch: main, checked: 2026-12-14, scope: default-branch}
   archived: true
 related:
 - role: successor
@@ -95,5 +98,5 @@ sources:
 - https://github.com/steipete/agent-rules
 - https://github.com/steipete/agent-rules/blob/HEAD/README.md
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/steipete/agent-rules#readme'

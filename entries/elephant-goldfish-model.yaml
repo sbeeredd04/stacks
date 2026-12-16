@@ -1,6 +1,9 @@
 # Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
 schema_version: 1
-taxonomy_version: 1
+taxonomy_version: 2
+topics:
+- planning
+- code-review
 slug: elephant-goldfish-model
 name: Elephant Goldfish Model (EGM)
 category: plugin
@@ -24,8 +27,8 @@ use_cases:
 - ground-intent
 primary_use_case: review-code
 repo_facts:
-  stars: {value: 26242, checked: 2026-12-08, scope: repo}
-  last_commit: {date: 2026-12-08, branch: main, checked: 2026-12-08, scope: default-branch}
+  stars: {value: 27141, checked: 2026-12-14, scope: repo}
+  last_commit: {date: 2026-12-11, branch: main, checked: 2026-12-14, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E0
@@ -86,6 +89,6 @@ sources:
 - https://github.com/google/elephant-goldfish-model/blob/HEAD/README.md
 - https://github.com/google/elephant-goldfish-model#readme
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 hosts_note: 'README (https://github.com/google/elephant-goldfish-model#readme), read 2026-12-03: install sections
   for Claude Code and ChatGPT/Codex desktop.'

@@ -1,0 +1,106 @@
+# Stacks Ledger entry (LOCKED v1.1). Added 2026-12-16 (additions hunt).
+schema_version: 1
+taxonomy_version: 2
+topics:
+- catalog
+slug: vercel-skills-cli
+name: skills (Vercel Labs skills CLI)
+category: plugin
+category_note: A CLI that finds and installs skills from skills.sh and Git repos; filed as plugin (plugin marketplace
+  / installer), like claude-code-templates.
+one_line: 'CLI for the open agent skills ecosystem: add, find, use, sync and scaffold SKILL.md skills across coding agents'
+url: https://github.com/vercel-labs/skills
+repo: https://github.com/vercel-labs/skills
+author: Vercel Labs (vercel-labs)
+maintainer_handles: []
+license: MIT
+layers:
+- cross-cutting
+shapes:
+- cli
+hosts:
+- claude-code
+- codex
+- cursor
+- opencode
+- other-host
+postures: []
+use_cases:
+- find-and-install
+primary_use_case: find-and-install
+repo_facts:
+  stars:
+    value: 43926
+    checked: '2026-12-16'
+    scope: repo
+  last_commit:
+    date: '2026-12-15'
+    branch: main
+    checked: '2026-12-16'
+    scope: default-branch
+    note: GitHub REST API commits endpoint, default-branch HEAD committer date, converted to America/Los_Angeles; fetched
+      2026-12-16.
+  archived: false
+disclosures: []
+evidence_tier: E0
+evidence_search:
+  date: '2026-12-16'
+  checked:
+  - https://github.com/vercel-labs/skills
+  - https://github.com/vercel-labs/skills/blob/HEAD/README.md
+  note: 'Additions hunt 2026-12-16: README fetched via the GitHub API (6311 bytes) and read for install, hosts and evidence;
+    web search run 2026-12-16 for: ''vercel skills CLI npx skills benchmark''. No measurement of this project was found
+    in the README or the search results read.'
+evidence: []
+ledger:
+  L1:
+    cell: ○
+    link: null
+    note: README read 2026-12-16 (6311 bytes) reports no measured lift vs a no-stack baseline; the web search in evidence_search
+      found none.
+  L2:
+    cell: –
+    link: null
+    note: n/a
+    na_reason: 'Plugin/installer CLI: no review step, headless run or event trigger is part of what it does (README read
+      2026-12-16).'
+  L3:
+    cell: ○
+    link: null
+    note: 'README read 2026-12-16: no hooks, scripts or CI that block an agent action, and no enforcement test.'
+  L4:
+    cell: –
+    link: null
+    note: n/a
+    na_reason: 'Plugin/installer CLI: no review step, headless run or event trigger is part of what it does (README read
+      2026-12-16).'
+  L5:
+    cell: ○
+    link: null
+    note: 'README read 2026-12-16: no published tokens or dollars per task, and no context bill.'
+  L6:
+    cell: ◐
+    link: https://github.com/vercel-labs/skills#readme
+    note: 'Public install steps in the README and documented support for: claude-code, codex, cursor, opencode and other
+      hosts named in hosts_note. Docs only; no published install test or matrix found.'
+    source: project-published
+  L7:
+    cell: –
+    link: null
+    note: n/a
+    na_reason: 'Plugin/installer CLI: no review step, headless run or event trigger is part of what it does (README read
+      2026-12-16).'
+  L8:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-16 additions hunt; launch policy keeps L8 at '?'.
+claims_checked: []
+reviewed_by: []
+sources:
+- https://github.com/vercel-labs/skills
+- https://github.com/vercel-labs/skills/blob/HEAD/README.md
+- https://github.com/vercel-labs/skills#readme
+added: '2026-12-16'
+checked_on: '2026-12-16'
+hosts_note: 'README (https://github.com/vercel-labs/skills#readme), read 2026-12-16: ''Supports OpenCode, Claude Code,
+  Codex, Cursor, and 75 more (docs/agents.md)''. other-host = the further agents listed in docs/agents.md.'

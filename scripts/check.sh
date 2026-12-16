@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# The one gate: self-test, tests, validator, README freshness, link syntax. Exit 1 on the first failure.
+# The one gate: self-test, tests, validator, README and skill index freshness, link syntax. Exit 1 on the first failure.
 #   bash scripts/check.sh            # also checks live links (network)
 #   bash scripts/check.sh --offline  # no network
 # LEDGER_CHECK_SKIP_PYTEST=1 skips pytest (used by the frozen examples, which pytest itself runs).
@@ -21,6 +21,7 @@ step "selftest";  $PY scripts/selftest.py
 if [ "${LEDGER_CHECK_SKIP_PYTEST:-0}" != 1 ]; then step "pytest"; $PY -m pytest -q; fi
 step "validate entries (as of $AS_OF)"; $PY scripts/validate.py --as-of "$AS_OF" entries
 step "README is current"; $PY scripts/build_readme.py --check
+step "skill index is current"; $PY scripts/build_skill_index.py --check
 step "picks leak guard"; $PY scripts/check_picks_leak.py
 if [ "${1:-}" = "--offline" ]; then step "link syntax"; $PY scripts/check_links.py --offline
 else step "links (online)"; $PY scripts/check_links.py; fi

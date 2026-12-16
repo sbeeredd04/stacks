@@ -1,0 +1,175 @@
+# Stacks Ledger entry (LOCKED v1.1). Added 2026-12-16 (additions hunt).
+schema_version: 1
+taxonomy_version: 2
+topics:
+- security
+- code-review
+- ci-cd
+- multi-agent
+slug: cloudflare-security-audit-skill
+name: Cloudflare security-audit skill
+category: skill
+one_line: Coding-agent skill for multi-phase security audits with independent second checks, CI diff review and sandboxed
+  reproduction
+url: https://github.com/cloudflare/security-audit-skill
+repo: https://github.com/cloudflare/security-audit-skill
+author: Cloudflare (cloudflare)
+maintainer_handles: []
+license: MIT
+layers:
+- review
+- verify
+shapes:
+- skills-pack
+hosts:
+- claude-code
+- codex
+- copilot
+- opencode
+- other-host
+postures:
+- parallel-agents
+- human-in-loop
+use_cases:
+- review-code
+- verify-work
+primary_use_case: review-code
+repo_facts:
+  stars:
+    value: 88282
+    checked: '2026-12-16'
+    scope: repo
+  last_commit:
+    date: '2026-12-16'
+    branch: main
+    checked: '2026-12-16'
+    scope: default-branch
+    note: GitHub REST API commits endpoint, default-branch HEAD committer date, converted to America/Los_Angeles; fetched
+      2026-12-16.
+  archived: false
+disclosures: []
+evidence_tier: E1
+evidence_search:
+  date: '2026-12-16'
+  checked:
+  - https://github.com/cloudflare/security-audit-skill
+  - https://github.com/cloudflare/security-audit-skill/blob/HEAD/README.md
+  - https://blog.cloudflare.com/new-security-audit-skill/
+  - https://aiparabellum.com/cloudflare-security-audit-skill-claude-code-test/
+  note: 'Additions hunt 2026-12-16: README fetched via the GitHub API (30032 bytes) and read for install, hosts and evidence;
+    web search run 2026-12-16 for: ''cloudflare security-audit-skill results benchmark''. Found Cloudflare''s own launch
+    post (2026-12-09) and one third-party test (AI Parabellum, 2026-11-07). Other hits (shashi.co, 4sysops.com, skillleaderboard.com)
+    were not read.'
+evidence:
+- id: ev1
+  kind: project-eval-report
+  url: https://blog.cloudflare.com/new-security-audit-skill/
+  date: '2026-12-09'
+  scopes:
+  - component-behavior
+  - cost-footprint
+  independent: false
+  meets_bar: false
+  note: '10 real, since-fixed bugs from 10 Cloudflare repos, skill run blind on pre-fix code: ''One run found seven,
+    found the critical part of an eighth, and missed two'' (both in third-party library code); ''That run cost $190 across
+    all 10 repos, about $19 a repo''.'
+- id: ev2
+  kind: eval-repo
+  url: https://github.com/cloudflare/security-audit-skill/tree/main/bench
+  date: '2026-12-09'
+  scopes:
+  - component-behavior
+  meets_bar: false
+  note: 'Blog: ''a benchmark that ships in the repo: 451 cases from 90 public security advisories across 90 open source
+    projects'' (bench/). Results not reviewed.'
+- id: ev3
+  kind: project-eval-report
+  url: https://github.com/cloudflare/security-audit-skill/blob/HEAD/README.md
+  date: '2026-12-09'
+  scopes:
+  - cost-footprint
+  independent: false
+  meets_bar: false
+  note: 'README (added in commit 0af7d42, 2026-12-09): measured full audits at effort medium, 3-6 agents at a time: about
+    $17 and 1-1.7 h for 47 units, $20 and 2 h for 65 units, $31 and 2.6 h for 56 units.'
+- id: ev4
+  kind: third-party-measurement
+  finding: supports
+  url: https://aiparabellum.com/cloudflare-security-audit-skill-claude-code-test/
+  date: '2026-11-07'
+  scopes:
+  - component-behavior
+  independent: true
+  meets_bar: false
+  note: 'Small app with four planted security bugs, one trap and four decoys, one audit: found and proved all four bugs,
+    no false alarms on the decoys, treated the trap as a hardening note. Claude Code v2.1.318, Opus 5.5, skill commit
+    c1c8a8c (before the 2026-12-09 rebuild).'
+ledger:
+  L1:
+    cell: ○
+    link: null
+    note: README read 2026-12-16 (30032 bytes) reports no measured lift vs a no-stack baseline; the web search in evidence_search
+      found none.
+  L2:
+    cell: ◐
+    link: https://github.com/cloudflare/security-audit-skill/blob/HEAD/README.md
+    note: 'README: one read-only reviewer per unit, then ''the verdict of a second, independent check'' for each finding;
+      the six-phase mode uses isolated hunters, critics and verifiers. Project run (ev1) found 7 of 10 known bugs plus
+      part of an 8th; no catch or false-pass rate for the second check itself.'
+    source: project-published
+  L3:
+    cell: ◐
+    link: https://github.com/cloudflare/security-audit-skill/blob/HEAD/README.md
+    note: 'README: diff review in CI outputs a merge request comment, SARIF / Code Quality reports ''and the pipeline
+      status'', and ''never blocks a merge on'' a defect the baseline audit already listed. Blocking on new findings
+      is implied, not shown; no enforcement test reviewed.'
+    source: project-published
+  L4:
+    cell: ○
+    link: null
+    note: 'README read 2026-12-16: diff review in CI uses ''a headless agent command that can run with read-only tools'',
+      and the agent states cost before starting agents, but no explicit cost cap or published unattended-run result was
+      found.'
+  L5:
+    cell: ◐
+    link: https://github.com/cloudflare/security-audit-skill/blob/HEAD/README.md
+    note: 'Project-published (ev3, ev1): full audits about $17-$31 and 1-2.6 h for 47-65-unit services; blind run on
+      10 repos $190 (about $19 a repo). Not reviewed.'
+    source: project-published
+  L6:
+    cell: ●
+    link: https://github.com/cloudflare/security-audit-skill#install
+    note: 'README ''Install'': copy steps and skills directories for 6 harnesses, plus a published test matrix on one
+      small repository (5 units): OpenCode 1.18.34, Claude Code 2.1.318, Codex 0.166.0 and Pi/omp 18.16.0 ''done''; Antigravity
+      and GitHub Copilot ''not tested by the maintainers''.'
+    source: project-published
+  L7:
+    cell: ◐
+    link: https://github.com/cloudflare/security-audit-skill/blob/HEAD/README.md
+    note: 'README: ''Each push to the default branch, or each night'' runs an incremental audit, and diff review runs
+      per change in CI with an MR comment and SARIF as output. A published example receipt was not checked.'
+    source: project-published
+  L8:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-16 additions hunt; launch policy keeps L8 at '?'.
+claims_checked:
+- claim: Blind run on 10 real bugs found seven plus the critical part of an eighth
+  source_url: https://blog.cloudflare.com/new-security-audit-skill/
+  status: unconfirmed
+  note: Project-published; not reproduced.
+  date: '2026-12-16'
+reviewed_by: []
+sources:
+- https://github.com/cloudflare/security-audit-skill
+- https://github.com/cloudflare/security-audit-skill/blob/HEAD/README.md
+- https://github.com/cloudflare/security-audit-skill#readme
+- https://blog.cloudflare.com/new-security-audit-skill/
+- https://github.com/cloudflare/security-audit-skill/tree/main/bench
+- https://aiparabellum.com/cloudflare-security-audit-skill-claude-code-test/
+- https://github.com/cloudflare/security-audit-skill#install
+added: '2026-12-16'
+checked_on: '2026-12-16'
+hosts_note: 'README (https://github.com/cloudflare/security-audit-skill#readme), read 2026-12-16: skills directories
+  for OpenCode, Claude Code, Codex, Antigravity (agy), GitHub Copilot and Pi / oh-my-pi (omp). other-host = Antigravity,
+  Pi / oh-my-pi.'

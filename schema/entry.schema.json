@@ -38,7 +38,50 @@
       "const": 1
     },
     "taxonomy_version": {
-      "const": 1
+      "enum": [
+        1,
+        2
+      ]
+    },
+    "topics": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "web-dev",
+          "frontend",
+          "backend",
+          "testing",
+          "code-review",
+          "planning",
+          "spec-driven",
+          "docs",
+          "refactoring",
+          "debugging",
+          "security",
+          "memory",
+          "context-management",
+          "token-efficiency",
+          "output-style",
+          "multi-agent",
+          "orchestration",
+          "git-workflow",
+          "ci-cd",
+          "design-ui",
+          "data",
+          "mobile",
+          "devops",
+          "research",
+          "prompting",
+          "mcp-servers",
+          "browser-automation",
+          "evals",
+          "catalog",
+          "observability"
+        ]
+      },
+      "minItems": 1,
+      "maxItems": 5,
+      "uniqueItems": true
     },
     "slug": {
       "type": "string",
@@ -3254,6 +3297,23 @@
             }
           }
         }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "taxonomy_version": {
+            "const": 2
+          }
+        },
+        "required": [
+          "taxonomy_version"
+        ]
+      },
+      "then": {
+        "required": [
+          "topics"
+        ]
       }
     }
   ]

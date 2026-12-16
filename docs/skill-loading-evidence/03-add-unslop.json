@@ -1,0 +1,149 @@
+{
+  "session": "03-add-unslop",
+  "prompt": "Using the stacks skill, add unslop",
+  "claude_code_version": "2.1.326",
+  "model": "claude-sonnet-5-5",
+  "permission_mode": "default",
+  "stacks_skill_listed_at_start": true,
+  "skills_listed_at_start": [
+    "stacks",
+    "deep-research",
+    "design",
+    "design-sync",
+    "dataviz",
+    "update-config",
+    "verify",
+    "debug",
+    "code-review",
+    "simplify",
+    "batch",
+    "fewer-permission-prompts",
+    "doctor",
+    "loop",
+    "schedule",
+    "claude-api",
+    "workflow-authoring",
+    "run",
+    "run-skill-generator",
+    "plugin-authoring"
+  ],
+  "tool_calls": [
+    "Skill",
+    "Grep",
+    "Glob",
+    "Read",
+    "ToolSearch",
+    "WebFetch"
+  ],
+  "transcript": [
+    {
+      "role": "assistant",
+      "tool_use": {
+        "name": "Skill",
+        "input": {
+          "skill": "stacks",
+          "args": "add unslop"
+        }
+      }
+    },
+    {
+      "role": "tool_result",
+      "is_error": false,
+      "content": "Launching skill: stacks"
+    },
+    {
+      "role": "assistant",
+      "tool_use": {
+        "name": "Grep",
+        "input": {
+          "pattern": "unslop",
+          "path": "<TEMP_HOME>/.claude/skills/stacks/index.tsv",
+          "output_mode": "content"
+        }
+      }
+    },
+    {
+      "role": "tool_result",
+      "is_error": false,
+      "content": "107:unslop\tunslop\tSkill for Claude Code, Codex and Google Antigravity that turns vibecoded, AI-looking UI into a designed interface\tskill,design-ui,frontend,code-review,skills-pack,plugin,claude-code,codex,other-host,review-code"
+    },
+    {
+      "role": "assistant",
+      "tool_use": {
+        "name": "Glob",
+        "input": {
+          "pattern": "entries/*unslop*",
+          "path": "<FRESH_CLONE>/stacks"
+        }
+      }
+    },
+    {
+      "role": "tool_result",
+      "is_error": false,
+      "content": "entries/unslop.yaml"
+    },
+    {
+      "role": "assistant",
+      "tool_use": {
+        "name": "Read",
+        "input": {
+          "file_path": "<FRESH_CLONE>/stacks/entries/unslop.yaml"
+        }
+      }
+    },
+    {
+      "role": "tool_result",
+      "is_error": false,
+      "content": "1\t# Stacks Ledger entry (LOCKED v1.1). Added 2026-12-16 (additions hunt).\n2\tschema_version: 1\n3\ttaxonomy_version: 2\n4\ttopics:\n5\t- design-ui\n6\t- frontend\n7\t- code-review\n8\tslug: unslop\n9\tname: unslop\n10\tcategory: skill\n11\tcategory_note: 'Disambiguation (checked 2026-12-16 via the GitHub trees API): this is the standalone UI skill by @heydamir.\n12\t  It is not the ''unslop'' writing skill inside cursor/plugins (pstack/skills/unslop, covered by the pstack entry), nor\n13\t  the unslop-behaviour eval case in sbeeredd04/software-factory (plugins/factory-design/evals/unslop-behaviour).'\n14\tone_line: Skill for Claude Code, Codex and Google Antigravity that turns vibecoded, AI-looking UI into a designed interface\n15\turl: https://github.com/heydamir/unslop\n16\trepo: https://github.com/heydamir/unslop\n17\tauthor: Damir Sokolovsky (heydamir)\n18\tmaintainer_handles:\n19\t- heydamir\n20\tlicense: CC-BY-4.0\n21\tlayers:\n22\t- review\n23\t- build-loop\n24\tshapes:\n25\t- skills-pack\n26\t- plugin\n27\thosts:\n28\t- claude-code\n29\t- codex\n30\t- other-host\n31\tpostures: []\n32\tuse_cases:\n33\t- review-code\n34\t- build-feature\n35\tprimary_use_case: review-code\n36\trepo_facts:\n37\t  stars:\n38\t    value: 30834\n39\t    checked: '2026-12-16'\n40\t    scope: repo\n41\t  last_commit:\n42\t    date: '2026-12-11'\n43\t    branch: main\n44\t    checked: '2026-12-16'\n45\t    scope: default-branch\n46\t    note: GitHub REST API commits endpoint, default-branch HEAD committer date, converted to America/Los_Angeles; fetched\n47\t      2026-12-16.\n48\t  archived: false\n49\tdisclosures: []\n50\tevidence_tier: E0\n51\tevidence_search:\n52\t  date: '2026-12-16'\n53\t  checked:\n54\t  - https://github.com/heydamir/unslop\n55\t  - https://github.com/heydamir/unslop/blob/HEAD/README.md\n56\t  note: 'Additions hunt 2026-12-16: README fetched via the GitHub API (4949 bytes) and read for install, hosts and evidence;\n57\t    web search run 2026-12-16 for: ''heydamir unslop skill benchmark OR eval OR tested''. No measurement of this project\n58\t    was found in the README or the search results read.'\n59\tevidence: []\n60\tledger:\n61\t  L1:\n62\t    cell: ○\n63\t    link: null\n64\t    note: README read 2026-12-16 (4949 bytes) reports no measured lift vs a no-stack baseline; the web search in evidence_search\n65\t      found none.\n66\t  L2:\n67\t    cell: ○\n68\t    link: null\n69\t    note: 'README read 2026-12-16: no verifier or review step that cannot edit the work, and no measured catch or false-pass\n70\t      rate.'\n71\t  L3:\n72\t    cell: –\n73\t    link: null\n74\t    note: n/a\n75\t    na_reason: Skill (instruction files) with no hook, CI, headless or event-trigger component documented in the README\n76\t      read 2026-12-16.\n77\t  L4:\n78\t    cell: –\n79\t    link: null\n80\t    note: n/a\n81\t    na_reason: Skill (instruction files) with no hook, CI, headless or event-trigger component documented in the README\n82\t      read 2026-12-16.\n83\t  L5:\n84\t    cell: ○\n85\t    link: null\n86\t    note: 'README read 2026-12-16: no published tokens or dollars per task, and no context bill.'\n87\t  L6:\n88\t    cell: ◐\n89\t    link: https://github.com/heydamir/unslop#readme\n90\t    note: 'Public install steps in the README and documented support for: claude-code, codex and other hosts named in\n91\t      hosts_note. Docs only; no published install test or matrix found.'\n92\t    source: project-published\n93\t  L7:\n94\t    cell: –\n95\t    link: null\n96\t    note: n/a\n97\t    na_reason: Skill (instruction files) with no hook, CI, headless or event-trigger component documented in the README\n98\t      read 2026-12-16.\n99\t  L8:\n100\t    cell: '?'\n101\t    link: null\n102\t    note: Not checked in the 2026-12-16 additions hunt; launch policy keeps L8 at '?'.\n103\tnotable_feature: 'README: finds the slop first (purple gradients, glows, emoji labels, shouty copy, uneven spacing),\n104\t  sets a direction from the product, then fixes the screen pass by pass like a designer''s redline review; works on a\n105\t  live site from a link.'\n106\tclaims_checked: []\n107\treviewed_by: []\n108\tsources:\n109\t- https://github.com/heydamir/unslop\n110\t- https://github.com/heydamir/unslop/blob/HEAD/README.md\n111\t- https://github.com/heydamir/unslop#readme\n112\tadded: '2026-12-16'\n113\tchecked_on: '2026-12-16'\n114\thosts_note: 'README (https://github.com/heydamir/unslop#readme), read 2026-12-16: ''unslop is a skill for Claude Code,\n115\t  Codex and Google Antigravity''; install steps for Claude Code (plugin marketplace) and Codex ($skill-installer or ~/.agents/skills/).\n116\t  other-host = Google Antigravity.'\n117\t"
+    },
+    {
+      "role": "assistant",
+      "tool_use": {
+        "name": "ToolSearch",
+        "input": {
+          "query": "select:WebFetch",
+          "max_results": 1
+        }
+      }
+    },
+    {
+      "role": "tool_result",
+      "is_error": false,
+      "content": ""
+    },
+    {
+      "role": "assistant",
+      "tool_use": {
+        "name": "WebFetch",
+        "input": {
+          "url": "https://github.com/heydamir/unslop",
+          "prompt": "Give the exact documented install steps for Claude Code and Codex (commands, target directories), plus the license. Quote commands verbatim."
+        }
+      }
+    },
+    {
+      "role": "tool_result",
+      "is_error": false,
+      "content": "**Claude Code**\n\nInstall as a plugin for every project:\n\n```\nclaude plugin install unslop --marketplace heydamir/unslop\n```\n\nOn an older Claude Code without `--marketplace`, run these two commands:\n\n```\nclaude plugin marketplace add heydamir/unslop\nclaude plugin install unslop@heydamir\n```\n\n- **Single project:** run the install from the project's root folder and add `--scope local`.\n- **Whole team:** add `--scope project`, commit `.claude/settings.json`, and have each teammate run:\n\n```\nclaude plugin marketplace add heydamir/unslop\nclaude plugin install unslop@heydamir --scope project\n```\n\nAfter installing, start a new session or run `/reload-plugins` in an open one. To update, run `claude plugin update unslop@heydamir`. If you previously copied unslop into `~/.claude/skills/` or a project's `.claude/skills/`, delete that copy so the plugin is used.\n\n**Codex**\n\nAsk Codex to install the skill from the repo:\n\n```\n$skill-installer install https://github.com/heydamir/unslop/tree/main/skills/unslop\n```\n\nOr install it manually:\n\n```\ngit clone https://github.com/heydamir/unslop\nmkdir -p ~/.agents/skills && cp -r unslop/skills/unslop ~/.agents/skills/\n```\n\n- **Target directory:** `~/.agents/skills/`\n- **Single project:** use `.agents/skills/` inside that project instead.\n\n**License**\n\nThe repository is licensed under CC BY 4.0. You may use, change, and share it, including commercially, provided you credit Damir Sokolovsky (@heydamir) and link back to the repository."
+    },
+    {
+      "role": "assistant",
+      "text": "I've read the unslop entry and its upstream README, and I haven't installed anything yet. Here is what the install would do.\n\n**unslop** (heydamir/unslop) is a skill for Claude Code, Codex and Google Antigravity. It finds AI-looking UI patterns such as purple gradients, glows, emoji labels and uneven spacing, then fixes the screen in passes. The ledger has it at evidence tier E0, so there are no published measurements. Its license is CC-BY-4.0, which requires crediting Damir Sokolovsky (@heydamir) and linking the repo.\n\n**Install for Claude Code**, from https://github.com/heydamir/unslop:\n```\nclaude plugin install unslop --marketplace heydamir/unslop\n```\n- On an older Claude Code without `--marketplace`, the README gives two commands instead:\n  ```\n  claude plugin marketplace add heydamir/unslop\n  claude plugin install unslop@heydamir\n  ```\n- This adds a plugin for every project. Adding `--scope local` limits it to one project. Adding `--scope project` writes to `.claude/settings.json`.\n- It would also register the `heydamir/unslop` plugin marketplace in your Claude Code config.\n- After installing, start a new session or run `/reload-plugins`.\n- If you have an older copy in `~/.claude/skills/`, delete it so the plugin is used. I haven't checked whether you have one.\n\n**Install for Codex** (only if you want that instead): `$skill-installer install https://github.com/heydamir/unslop/tree/main/skills/unslop`. It can also be copied by hand into `~/.agents/skills/`.\n\nDo you want me to run the Claude Code install? If so, say which scope you want: all projects (the default), this project only, or the whole team."
+    }
+  ],
+  "final_reply": "I've read the unslop entry and its upstream README, and I haven't installed anything yet. Here is what the install would do.\n\n**unslop** (heydamir/unslop) is a skill for Claude Code, Codex and Google Antigravity. It finds AI-looking UI patterns such as purple gradients, glows, emoji labels and uneven spacing, then fixes the screen in passes. The ledger has it at evidence tier E0, so there are no published measurements. Its license is CC-BY-4.0, which requires crediting Damir Sokolovsky (@heydamir) and linking the repo.\n\n**Install for Claude Code**, from https://github.com/heydamir/unslop:\n```\nclaude plugin install unslop --marketplace heydamir/unslop\n```\n- On an older Claude Code without `--marketplace`, the README gives two commands instead:\n  ```\n  claude plugin marketplace add heydamir/unslop\n  claude plugin install unslop@heydamir\n  ```\n- This adds a plugin for every project. Adding `--scope local` limits it to one project. Adding `--scope project` writes to `.claude/settings.json`.\n- It would also register the `heydamir/unslop` plugin marketplace in your Claude Code config.\n- After installing, start a new session or run `/reload-plugins`.\n- If you have an older copy in `~/.claude/skills/`, delete it so the plugin is used. I haven't checked whether you have one.\n\n**Install for Codex** (only if you want that instead): `$skill-installer install https://github.com/heydamir/unslop/tree/main/skills/unslop`. It can also be copied by hand into `~/.agents/skills/`.\n\nDo you want me to run the Claude Code install? If so, say which scope you want: all projects (the default), this project only, or the whole team.",
+  "num_turns": 8,
+  "total_cost_usd": 0.05900930000000001,
+  "usage": {
+    "input_tokens": 16,
+    "cache_creation_input_tokens": 8623,
+    "cache_read_input_tokens": 109887,
+    "output_tokens": 1222,
+    "web_fetch_requests": 0
+  },
+  "permission_denials": [],
+  "is_error": false,
+  "skills_dir_after": [
+    "stacks"
+  ]
+}

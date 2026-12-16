@@ -1,6 +1,9 @@
 # Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
 schema_version: 1
-taxonomy_version: 1
+taxonomy_version: 2
+topics:
+- multi-agent
+- orchestration
 slug: oh-my-claudecode
 name: oh-my-claudecode
 category: harness-tool
@@ -21,8 +24,8 @@ use_cases:
 - coordinate-agents
 primary_use_case: coordinate-agents
 repo_facts:
-  stars: {value: 41270, checked: 2026-12-08, scope: repo}
-  last_commit: {date: 2026-12-01, branch: main, checked: 2026-12-08, scope: default-branch}
+  stars: {value: 41356, checked: 2026-12-14, scope: repo}
+  last_commit: {date: 2026-12-01, branch: main, checked: 2026-12-14, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E1
@@ -31,26 +34,26 @@ evidence_search:
   checked:
   - https://github.com/Yeachan-Heo/oh-my-claudecode
   - https://github.com/Yeachan-Heo/oh-my-claudecode/blob/HEAD/README.md
-  - https://github.com/Yeachan-Heo/oh-my-claudecode/tree/main/benchmark
-  note: README read for description and grepped for benchmark/eval sections; no web search for this entry.
+  - https://github.com/Yeachan-Heo/oh-my-claudecode/tree/0ad4e057fa23d38307c2e17bbf592cdd09ef1801/benchmark
+  note: README read for description and grepped for benchmark/eval sections; no web search for this entry. Removal-record link for a future reviewer (L8 left '?'), https://github.com/Yeachan-Heo/oh-my-claudecode/releases/tag/v5.8.0 (release notes, removed the team MCP bridge, 'because nothing spawned them').
 evidence:
 - id: ev1
   kind: eval-repo
-  url: https://github.com/Yeachan-Heo/oh-my-claudecode/tree/main/benchmark
+  url: https://github.com/Yeachan-Heo/oh-my-claudecode/tree/0ad4e057fa23d38307c2e17bbf592cdd09ef1801/benchmark
   date: '2026-06-30'
   scopes:
   - vs-no-stack-baseline
   independent: false
   meets_bar: false
   note: 'SWE-bench vanilla-vs-OMC benchmark suite in the repo (last touched 2026-06-30 PT). No published results
-    found: results/comparison_report.md returned 404.'
+    found: results/comparison_report.md returned 404. The suite was removed upstream on 2026-12-15 PT (commit 4e0c2be, chore: remove the SWE-bench harness); the link is the last commit that has it.'
 ledger:
   L1:
     cell: ◐
-    link: https://github.com/Yeachan-Heo/oh-my-claudecode/tree/main/benchmark
+    link: https://github.com/Yeachan-Heo/oh-my-claudecode/tree/0ad4e057fa23d38307c2e17bbf592cdd09ef1801/benchmark
     note: 'Measurement exists but is not reviewed against C1-C7 (eval-repo): SWE-bench vanilla-vs-OMC benchmark
       suite in the repo (last touched 2026-06-30 PT). No published results found: results/comparison_report.md returned
-      404.'
+      404. The suite was removed upstream on 2026-12-15 PT (commit 4e0c2be, chore: remove the SWE-bench harness); the link is the last commit that has it.'
     source: project-published
     evidence_ids:
     - ev1
@@ -98,8 +101,8 @@ reviewed_by: []
 sources:
 - https://github.com/Yeachan-Heo/oh-my-claudecode
 - https://github.com/Yeachan-Heo/oh-my-claudecode/blob/HEAD/README.md
-- https://github.com/Yeachan-Heo/oh-my-claudecode/tree/main/benchmark
+- https://github.com/Yeachan-Heo/oh-my-claudecode/tree/0ad4e057fa23d38307c2e17bbf592cdd09ef1801/benchmark
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 harness_kind: orchestrator
 hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/Yeachan-Heo/oh-my-claudecode#readme'

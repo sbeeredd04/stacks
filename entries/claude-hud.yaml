@@ -1,6 +1,10 @@
 # Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
 schema_version: 1
-taxonomy_version: 1
+taxonomy_version: 2
+topics:
+- observability
+- context-management
+- token-efficiency
 slug: claude-hud
 name: claude-hud
 category: harness-tool
@@ -21,8 +25,8 @@ use_cases:
 - cut-token-cost
 primary_use_case: cut-token-cost
 repo_facts:
-  stars: {value: 29365, checked: 2026-12-08, scope: repo}
-  last_commit: {date: 2026-12-08, branch: main, checked: 2026-12-08, scope: default-branch}
+  stars: {value: 29388, checked: 2026-12-14, scope: repo}
+  last_commit: {date: 2026-12-08, branch: main, checked: 2026-12-14, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E0
@@ -83,6 +87,6 @@ sources:
 - https://github.com/jarrodwatts/claude-hud
 - https://github.com/jarrodwatts/claude-hud/blob/HEAD/README.md
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 harness_kind: observability
 hosts_note: 'Hosts from the repo''s GitHub description / README, read 2026-12-03: https://github.com/jarrodwatts/claude-hud#readme'

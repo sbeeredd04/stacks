@@ -1,6 +1,10 @@
 # Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
 schema_version: 1
-taxonomy_version: 1
+taxonomy_version: 2
+topics:
+- orchestration
+- multi-agent
+- planning
 slug: factory-missions
 name: Factory (Missions / Droids)
 category: stack
@@ -157,4 +161,4 @@ sources:
 - https://factory.com/news/missions
 - https://factory.com/news/frontier-harness
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'

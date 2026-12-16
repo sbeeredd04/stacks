@@ -1,6 +1,9 @@
 # Stacks Ledger entry (LOCKED v1.1). Built by hunt/tools/build_entries.py on 2026-12-03 (entry research).
 schema_version: 1
-taxonomy_version: 1
+taxonomy_version: 2
+topics:
+- planning
+- orchestration
 slug: claude-task-master
 name: Taskmaster AI
 category: harness-tool
@@ -25,8 +28,8 @@ use_cases:
 - write-specs
 primary_use_case: coordinate-agents
 repo_facts:
-  stars: {value: 28608, checked: 2026-12-08, scope: repo}
-  last_commit: {date: 2026-04-23, branch: main, checked: 2026-12-08, scope: default-branch}
+  stars: {value: 28623, checked: 2026-12-14, scope: repo}
+  last_commit: {date: 2026-04-23, branch: main, checked: 2026-12-14, scope: default-branch}
   archived: false
 disclosures: []
 evidence_tier: E1
@@ -125,6 +128,6 @@ sources:
 - https://github.com/eyaltoledano/claude-task-master/blob/HEAD/README.md
 - https://blog.kiruban.fr/en/posts/spec-driven-development-tools-benchmark
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-13'
 harness_kind: orchestrator
 hosts_note: Lovable, Windsurf, Roo (GitHub description)
