@@ -49,6 +49,43 @@ At launch there is no non-author reviewer (Sri, Linear SRI-11, 2026-12-04, "go a
 
 Source: rubric.md § 6 (LOCKED v1.2).
 
+## Topics and tags
+
+Taxonomy v2 adds `topics`: 1 to 5 values per entry from this controlled list, describing what the entry is about. It is required for entries with `taxonomy_version: 2` and optional for `taxonomy_version: 1`.
+
+| Topic | Meaning |
+|---|---|
+| `web-dev` | Building for the web in general |
+| `frontend` | Browser UI code |
+| `backend` | Servers, APIs and services |
+| `testing` | Writing or running tests |
+| `code-review` | Reviewing code changes |
+| `planning` | Planning and scoping work before building |
+| `spec-driven` | Spec-driven development |
+| `docs` | Writing or maintaining documentation |
+| `refactoring` | Restructuring existing code |
+| `debugging` | Finding and fixing bugs |
+| `security` | Security review or hardening |
+| `memory` | Memory and lessons carried across sessions |
+| `context-management` | Managing what goes into the model's context |
+| `token-efficiency` | Cutting token use |
+| `output-style` | How much or how the agent writes back |
+| `multi-agent` | Several agents working together |
+| `orchestration` | Scheduling and coordinating agent runs |
+| `git-workflow` | Branches, commits and pull requests |
+| `ci-cd` | Continuous integration and delivery |
+| `design-ui` | Visual and interface design |
+| `data` | Data, databases and analytics |
+| `mobile` | Mobile apps |
+| `devops` | Deployment, infrastructure and operations |
+| `research` | Research and investigation |
+| `prompting` | Prompts and prompt design |
+| `mcp-servers` | Model Context Protocol servers |
+| `browser-automation` | Driving a browser |
+| `evals` | Evals and benchmarks for agents |
+
+`tags` is never stored in an entry. It is derived as category, then topics, shapes, hosts and primary use case, keeping the first occurrence of each value. The stacks skill index (`skills/stacks/index.tsv`) carries it as a comma-separated column, so an agent can match a vague ask without reading every entry.
+
 ## Status
 
 Statuses are computed from the last default-branch (or path) commit, as of the date shown on the README (2026-12-16):

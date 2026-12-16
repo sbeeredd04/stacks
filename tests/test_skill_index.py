@@ -26,14 +26,15 @@ def test_index_has_every_entry_once_sorted(entries):
     lines = bsi.INDEX.read_text(encoding="utf-8").splitlines()
     assert lines[0] == bsi.HEADER
     rows = [line.split("\t") for line in lines[1:]]
-    assert all(len(r) == 3 and all(r) for r in rows)
+    assert all(len(r) == 4 and all(r) for r in rows)
     slugs = [r[0] for r in rows]
     assert slugs == sorted(slugs)
     assert sorted(slugs) == sorted(e["slug"] for e in entries)
     by_slug = {e["slug"]: e for e in entries}
-    for slug, name, line in rows:
+    for slug, name, line, tag_col in rows:
         assert name == " ".join(by_slug[slug]["name"].split())
         assert line == bsi.one_line(by_slug[slug])
+        assert tag_col == ",".join(bsi.tags(by_slug[slug]))
 
 
 def test_one_line_falls_back_to_summary():
@@ -93,3 +94,16 @@ def test_readme_install_section_names_the_script():
     section = readme.split("## Install the stacks skill", 1)[1].split("\n## ", 1)[0]
     assert "sh stacks/scripts/install-skill.sh --claude" in section
     assert "sh stacks/scripts/install-skill.sh --codex" in section
+
+
+def test_tags_are_derived_in_order_and_deduplicated():
+    e = {"category": "skill", "topics": ["testing", "skill"], "shapes": ["skills-pack", "plugin"],
+         "hosts": ["claude-code", "codex"], "primary_use_case": "testing"}
+    assert bsi.tags(e) == ["skill", "testing", "skills-pack", "plugin", "claude-code", "codex"]
+    assert bsi.tags({"category": "stack", "shapes": ["cli"], "hosts": ["cursor"], "primary_use_case": "build-feature"}) == \
+        ["stack", "cli", "cursor", "build-feature"]
+
+
+def test_skill_md_explains_tag_matching():
+    text = SKILL_MD.read_text(encoding="utf-8")
+    assert "tags" in text and "vague" in text

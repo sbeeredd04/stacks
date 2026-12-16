@@ -400,6 +400,24 @@ def render_details(ctx: Ctx) -> str:
     return "\n".join(out).rstrip()
 
 
+def topics_section(tax: dict) -> list[str]:
+    """Topics (taxonomy v2) and the derived tags column of the stacks skill index."""
+    topics = tax.get("topics") or {}
+    if not topics:
+        return []
+    q = chr(96)
+    return ["", "## Topics and tags", "",
+            f"Taxonomy v2 adds {q}topics{q}: 1 to 5 values per entry from this controlled list, describing what "
+            f"the entry is about. It is required for entries with {q}taxonomy_version: 2{q} and optional for "
+            f"{q}taxonomy_version: 1{q}.", "",
+            "| Topic | Meaning |", "|---|---|"] + \
+           [f"| {q}{k}{q} | {esc(desc(v))} |" for k, v in topics.items()] + \
+           ["", f"{q}tags{q} is never stored in an entry. It is derived as category, then topics, shapes, hosts "
+            f"and primary use case, keeping the first occurrence of each value. The stacks skill index "
+            f"({q}skills/stacks/index.tsv{q}) carries it as a comma-separated column, so an agent can match "
+            "a vague ask without reading every entry."]
+
+
 def render_methodology(ctx: Ctx) -> str:
     """Standalone methodology page, generated from data/taxonomy.yaml."""
     tax = ctx.taxonomy
@@ -438,6 +456,7 @@ def render_methodology(ctx: Ctx) -> str:
             out.append(f"- {bullet}")
         if policy.get("source"):
             out += ["", f"Source: {policy['source']}."]
+    out += topics_section(tax)
     out += ["", "## Status", "",
             f"Statuses are computed from the last default-branch (or path) commit, as of the date "
             f"shown on the README ({ctx.as_of}):", ""]

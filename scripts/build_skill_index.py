@@ -4,7 +4,9 @@
     python3 scripts/build_skill_index.py           # write skills/stacks/index.tsv
     python3 scripts/build_skill_index.py --check   # exit 1 if the file differs from a fresh build
 
-Columns: slug, name, one_line (tab-separated, header first, sorted by slug). The text comes from
+Columns: slug, name, one_line, tags (tab-separated, header first, sorted by slug). tags is derived,
+never stored: category, then topics, shapes, hosts and primary_use_case, comma-separated, first
+occurrence kept. The text comes from
 the entry: `one_line`, or when that is missing the first sentence of `summary`, cut at 120
 characters. Whitespace is collapsed so each entry stays on one line. Stdlib plus PyYAML only.
 """
@@ -21,7 +23,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import ledgerlib as lib  # noqa: E402
 
 INDEX = lib.ROOT / "skills" / "stacks" / "index.tsv"
-HEADER = "slug\tname\tone_line"
+HEADER = "slug\tname\tone_line\ttags"
 MAX_FALLBACK = 120
 
 
@@ -37,12 +39,24 @@ def one_line(e: dict) -> str:
     return first
 
 
+def tags(e: dict) -> list[str]:
+    """Derived tags: category + topics + shapes + hosts + primary_use_case, deduplicated, in that order."""
+    out: list[str] = []
+    values = [e.get("category"), *(e.get("topics") or []), *(e.get("shapes") or []),
+              *(e.get("hosts") or []), e.get("primary_use_case")]
+    for v in values:
+        v = cell(v) if v is not None else ""
+        if v and v not in out:
+            out.append(v)
+    return out
+
+
 def cell(text: str) -> str:
     return " ".join(str(text).split())
 
 
 def render(entries: list[dict]) -> str:
-    rows = sorted((cell(e["slug"]), cell(e["name"]), one_line(e)) for e in entries)
+    rows = sorted((cell(e["slug"]), cell(e["name"]), one_line(e), ",".join(tags(e))) for e in entries)
     return "\n".join([HEADER, *("\t".join(r) for r in rows)]) + "\n"
 
 

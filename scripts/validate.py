@@ -2,6 +2,7 @@
 """VENDORED from the Stacks Ledger spec (Product, locked): spec/tools/validate_entries.py.
 Local edits, marked LOCAL: schema path, a duplicate repo/url check, a main() guard.
 Re-sync with scripts/sync_from_spec.sh; do not edit the locked rules here.
+LOCAL (taxonomy v2): rejects a stored `tags` field. topics and taxonomy_version 1|2 are checked by schema/entry.schema.json.
 
 Validate Stacks Ledger entries against entry.schema.json plus cross-reference rules (schema.md section 4).
 Usage: python3 scripts/validate.py [--as-of YYYY-MM-DD] FILE_OR_DIR...
@@ -21,6 +22,10 @@ def check(path, as_of):
     d = yaml.safe_load(path.read_text())
     if not isinstance(d, dict):
         return [f"{path}: not a mapping"], []
+    # LOCAL (taxonomy v2, 2026-12-16): tags is derived from category, topics, shapes, hosts and
+    # primary_use_case (see scripts/build_skill_index.py) and is never stored in an entry.
+    if "tags" in d:
+        return [f"{path.name}: tags is derived and must not be stored; use topics instead"], []
     for e in sorted(Draft202012Validator(SCHEMA).iter_errors(json.loads(json.dumps(d, default=str))), key=lambda e: list(e.absolute_path)):
         errs.append("schema: " + "/".join(map(str, e.absolute_path)) + ": " + e.message[:200])
     if errs:
