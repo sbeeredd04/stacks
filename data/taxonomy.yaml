@@ -175,7 +175,6 @@ take_verdicts:  # NEW v1.1. Sri's opinion of the entry. Never feeds tiers, cells
   situational:  "Useful in a narrow case that the line names"
   skip:         "Sri would not use it, for the reason in the line"
 
-
 # --- topics (LOCAL taxonomy v2 addition, 2026-12-16; not from the locked spec) ---
 # Subject tags an entry is about, stored per entry as `topics` (a list of 1-5 values from this list).
 # Required when an entry has taxonomy_version: 2; optional for taxonomy_version: 1.
