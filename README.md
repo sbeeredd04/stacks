@@ -1382,7 +1382,7 @@ Teams-first multi-agent orchestration for Claude Code
 
 | Cell | Value | Source | Note |
 |---|---|---|---|
-| L1 | ◐ | [link](https://github.com/Yeachan-Heo/oh-my-claudecode/tree/main/benchmark) | Measurement exists but is not reviewed against C1-C7 (eval-repo): SWE-bench vanilla-vs-OMC benchmark suite in the repo (last touched 2026-06-30 PT). No published results found: results/comparison_report.md returned 404. |
+| L1 | ◐ | [link](https://github.com/Yeachan-Heo/oh-my-claudecode/tree/0ad4e057fa23d38307c2e17bbf592cdd09ef1801/benchmark) | Measurement exists but is not reviewed against C1-C7 (eval-repo): SWE-bench vanilla-vs-OMC benchmark suite in the repo (last touched 2026-06-30 PT). No published results found: results/comparison_report.md returned 404. The suite was removed upstream on 2026-12-15 PT (commit 4e0c2be, chore: remove the SWE-bench harness); the link is the last commit that has it. |
 | L2 | – |  | n/a |
 | L3 | ○ |  | README (read 2026-12-04): the match is advice for 'CI/CD and headless automation' to 'prefer deterministic terminal commands' such as `omc setup` and `omc ask`. No hook or CI check that blocks the agent's work is described. The notifications docs page was not read. |
 | L4 | ◐ | [link](https://github.com/Yeachan-Heo/oh-my-claudecode#readme) | README: 'CI/CD and headless automation' commands (omc setup, omc ask, ...). Stop rule and cost cap not established. |
@@ -1392,7 +1392,7 @@ Teams-first multi-agent orchestration for Claude Code
 | L8 | ? |  | Not checked in the 2026-12-03 first hunt. |
 
 Evidence:
-- ev1 (eval-repo, 2026-06-30): [link](https://github.com/Yeachan-Heo/oh-my-claudecode/tree/main/benchmark) SWE-bench vanilla-vs-OMC benchmark suite in the repo (last touched 2026-06-30 PT). No published results found: results/comparison_report.md returned 404.
+- ev1 (eval-repo, 2026-06-30): [link](https://github.com/Yeachan-Heo/oh-my-claudecode/tree/0ad4e057fa23d38307c2e17bbf592cdd09ef1801/benchmark) SWE-bench vanilla-vs-OMC benchmark suite in the repo (last touched 2026-06-30 PT). No published results found: results/comparison_report.md returned 404. The suite was removed upstream on 2026-12-15 PT (commit 4e0c2be, chore: remove the SWE-bench harness); the link is the last commit that has it.
 
 ### Open Code Review
 
