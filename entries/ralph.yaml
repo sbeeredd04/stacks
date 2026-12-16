@@ -1,0 +1,105 @@
+# Stacks Ledger entry (LOCKED v1.1). Added 2026-12-16 (additions hunt).
+schema_version: 1
+taxonomy_version: 2
+topics:
+- orchestration
+- context-management
+slug: ralph
+name: Ralph (snarktank)
+category: harness-tool
+harness_kind: orchestrator
+one_line: Autonomous agent loop that reruns Amp or Claude Code with fresh context until all PRD items are complete
+url: https://github.com/snarktank/ralph
+repo: https://github.com/snarktank/ralph
+author: Ryan Carson (snarktank)
+maintainer_handles: []
+license: MIT
+layers:
+- build-loop
+- orchestration
+shapes:
+- template
+- skills-pack
+hosts:
+- claude-code
+- other-host
+postures:
+- unattended
+use_cases:
+- run-unattended
+- build-feature
+primary_use_case: run-unattended
+repo_facts:
+  stars:
+    value: 22485
+    checked: '2026-12-16'
+    scope: repo
+  last_commit:
+    date: '2026-02-01'
+    branch: main
+    checked: '2026-12-16'
+    scope: default-branch
+    note: GitHub REST API commits endpoint, default-branch HEAD committer date, converted to America/Los_Angeles; fetched
+      2026-12-16.
+  archived: false
+disclosures: []
+evidence_tier: E0
+evidence_search:
+  date: '2026-12-16'
+  checked:
+  - https://github.com/snarktank/ralph
+  - https://github.com/snarktank/ralph/blob/HEAD/README.md
+  note: 'Additions hunt 2026-12-16: README fetched via the GitHub API (7377 bytes) and read for install, hosts and evidence;
+    web search run 2026-12-16 for: ''ralph loop snarktank benchmark results''. Search hits were the README, an X post,
+    DeepWiki and explainers; no measurement found.'
+evidence: []
+ledger:
+  L1:
+    cell: ○
+    link: null
+    note: README read 2026-12-16 (7377 bytes) reports no measured lift vs a no-stack baseline; the web search in evidence_search
+      found none.
+  L2:
+    cell: –
+    link: null
+    note: n/a
+    na_reason: 'Harness tool loop: no separate review or verification step documented (L2 n/a for harness-tool).'
+  L3:
+    cell: ○
+    link: null
+    note: 'README read 2026-12-16: no hooks, scripts or CI that block an agent action, and no enforcement test.'
+  L4:
+    cell: ◐
+    link: https://github.com/snarktank/ralph#readme
+    note: 'README: ''ralph.sh [max_iterations]'' (default 10) repeats ''until all stories pass or max iterations reached'';
+      each iteration is a fresh instance. Stop rule documented; no cost cap and no published result of an unattended
+      run found.'
+    source: project-published
+  L5:
+    cell: ○
+    link: null
+    note: 'README read 2026-12-16: no published tokens or dollars per task, and no context bill.'
+  L6:
+    cell: ◐
+    link: https://github.com/snarktank/ralph#readme
+    note: 'Public install steps in the README and documented support for: claude-code and other hosts named in hosts_note.
+      Docs only; no published install test or matrix found.'
+    source: project-published
+  L7:
+    cell: ○
+    link: null
+    note: 'README read 2026-12-16: no schedule, GitHub-event or CI-failure trigger documented.'
+  L8:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-16 additions hunt; launch policy keeps L8 at '?'.
+claims_checked: []
+reviewed_by: []
+sources:
+- https://github.com/snarktank/ralph
+- https://github.com/snarktank/ralph/blob/HEAD/README.md
+- https://github.com/snarktank/ralph#readme
+added: '2026-12-16'
+checked_on: '2026-12-16'
+hosts_note: 'README (https://github.com/snarktank/ralph#readme), read 2026-12-16: runs Amp (default) or Claude Code (''--tool
+  claude''). other-host = Amp. Based on Geoffrey Huntley''s Ralph pattern.'

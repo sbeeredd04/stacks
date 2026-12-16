@@ -1,0 +1,126 @@
+# Stacks Ledger entry (LOCKED v1.1). Added 2026-12-16 (additions hunt).
+schema_version: 1
+taxonomy_version: 2
+topics:
+- context-management
+- docs
+- prompting
+slug: agents-md
+name: AGENTS.md
+category: rules-template
+one_line: 'A simple, open format for guiding coding agents: a README for agents with project context and instructions'
+url: https://github.com/agentsmd/agents.md
+repo: https://github.com/agentsmd/agents.md
+author: agentsmd
+maintainer_handles: []
+license: MIT
+layers:
+- cross-cutting
+shapes:
+- prompt-file
+hosts:
+- codex
+- cursor
+- copilot
+- gemini-cli
+- other-host
+postures: []
+use_cases:
+- onboard-codebase
+primary_use_case: onboard-codebase
+repo_facts:
+  stars:
+    value: 26064
+    checked: '2026-12-16'
+    scope: repo
+  last_commit:
+    date: '2026-09-10'
+    branch: main
+    checked: '2026-12-16'
+    scope: default-branch
+    note: GitHub REST API commits endpoint, default-branch HEAD committer date, converted to America/Los_Angeles; fetched
+      2026-12-16.
+  archived: false
+disclosures: []
+evidence_tier: E1
+evidence_search:
+  date: '2026-12-16'
+  checked:
+  - https://github.com/agentsmd/agents.md
+  - https://github.com/agentsmd/agents.md/blob/HEAD/README.md
+  - https://agents.md/
+  - https://arxiv.org/abs/2602.11988
+  note: 'Additions hunt 2026-12-16: README fetched via the GitHub API (2015 bytes) and read for install, hosts and evidence;
+    web search run 2026-12-16 for: ''AGENTS.md effectiveness study benchmark coding agents''. Found one paper (ETH Zurich,
+    arXiv 2602.11988, v3 2026-09-29) that measures context files such as AGENTS.md. A second arXiv hit (2607.27250) was
+    not read.'
+evidence:
+- id: ev1
+  kind: paper
+  url: https://arxiv.org/abs/2602.11988
+  date: '2026-09-29'
+  scopes:
+  - vs-no-stack-baseline
+  - cost-footprint
+  independent: true
+  meets_bar: false
+  note: 'Abstract (v3, 2026-09-29): on SWE-bench tasks with LLM-generated context files and on issues from repos with
+    developer-committed context files, ''providing context files does not generally improve task success rates, while
+    increasing inference cost by over 20% on average''; instructions are followed, repository overviews are not helpful.
+    Studies the practice of context files, not this repo.'
+ledger:
+  L1:
+    cell: ◐
+    link: https://arxiv.org/abs/2602.11988
+    note: 'Third-party paper (ev1): context files such as AGENTS.md did not generally improve task success and raised
+      inference cost by over 20% on average. Not reviewed against C1-C7.'
+    source: third-party-published
+  L2:
+    cell: –
+    link: null
+    note: n/a
+    na_reason: 'Rules/instruction-file format: no review, enforcement, headless or trigger component (n/a for rules-template).'
+  L3:
+    cell: –
+    link: null
+    note: n/a
+    na_reason: 'Rules/instruction-file format: no review, enforcement, headless or trigger component (n/a for rules-template).'
+  L4:
+    cell: –
+    link: null
+    note: n/a
+    na_reason: 'Rules/instruction-file format: no review, enforcement, headless or trigger component (n/a for rules-template).'
+  L5:
+    cell: ◐
+    link: https://arxiv.org/abs/2602.11988
+    note: 'Third-party paper (ev1): over 20% higher inference cost on average with context files. Not a per-task bill
+      for this format specifically.'
+    source: third-party-published
+  L6:
+    cell: ◐
+    link: https://agents.md/
+    note: 'Public install steps in the README and documented support for: codex, cursor, copilot, gemini-cli and other
+      hosts named in hosts_note. Docs only; no published install test or matrix found.'
+    source: project-published
+  L7:
+    cell: –
+    link: null
+    note: n/a
+    na_reason: 'Rules/instruction-file format: no review, enforcement, headless or trigger component (n/a for rules-template).'
+  L8:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-16 additions hunt; launch policy keeps L8 at '?'.
+claims_checked: []
+reviewed_by: []
+sources:
+- https://github.com/agentsmd/agents.md
+- https://github.com/agentsmd/agents.md/blob/HEAD/README.md
+- https://github.com/agentsmd/agents.md#readme
+- https://agents.md/
+- https://arxiv.org/abs/2602.11988
+added: '2026-12-16'
+checked_on: '2026-12-16'
+hosts_note: agents.md site (https://agents.md/), read 2026-12-16, lists compatible agents including Codex, Cursor, GitHub
+  Copilot, Gemini CLI, Jules, Factory, Aider, Zed, Warp, VS Code, Devin, Amp, RooCode, Kilo and Windsurf. other-host
+  = those beyond the taxonomy ids. Claude Code is not in that list.

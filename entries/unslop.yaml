@@ -1,0 +1,116 @@
+# Stacks Ledger entry (LOCKED v1.1). Added 2026-12-16 (additions hunt).
+schema_version: 1
+taxonomy_version: 2
+topics:
+- design-ui
+- frontend
+- code-review
+slug: unslop
+name: unslop
+category: skill
+category_note: 'Disambiguation (checked 2026-12-16 via the GitHub trees API): this is the standalone UI skill by @heydamir.
+  It is not the ''unslop'' writing skill inside cursor/plugins (pstack/skills/unslop, covered by the pstack entry), nor
+  the unslop-behaviour eval case in sbeeredd04/software-factory (plugins/factory-design/evals/unslop-behaviour).'
+one_line: Skill for Claude Code, Codex and Google Antigravity that turns vibecoded, AI-looking UI into a designed interface
+url: https://github.com/heydamir/unslop
+repo: https://github.com/heydamir/unslop
+author: Damir Sokolovsky (heydamir)
+maintainer_handles:
+- heydamir
+license: CC-BY-4.0
+layers:
+- review
+- build-loop
+shapes:
+- skills-pack
+- plugin
+hosts:
+- claude-code
+- codex
+- other-host
+postures: []
+use_cases:
+- review-code
+- build-feature
+primary_use_case: review-code
+repo_facts:
+  stars:
+    value: 30834
+    checked: '2026-12-16'
+    scope: repo
+  last_commit:
+    date: '2026-12-11'
+    branch: main
+    checked: '2026-12-16'
+    scope: default-branch
+    note: GitHub REST API commits endpoint, default-branch HEAD committer date, converted to America/Los_Angeles; fetched
+      2026-12-16.
+  archived: false
+disclosures: []
+evidence_tier: E0
+evidence_search:
+  date: '2026-12-16'
+  checked:
+  - https://github.com/heydamir/unslop
+  - https://github.com/heydamir/unslop/blob/HEAD/README.md
+  note: 'Additions hunt 2026-12-16: README fetched via the GitHub API (4949 bytes) and read for install, hosts and evidence;
+    web search run 2026-12-16 for: ''heydamir unslop skill benchmark OR eval OR tested''. No measurement of this project
+    was found in the README or the search results read.'
+evidence: []
+ledger:
+  L1:
+    cell: ○
+    link: null
+    note: README read 2026-12-16 (4949 bytes) reports no measured lift vs a no-stack baseline; the web search in evidence_search
+      found none.
+  L2:
+    cell: ○
+    link: null
+    note: 'README read 2026-12-16: no verifier or review step that cannot edit the work, and no measured catch or false-pass
+      rate.'
+  L3:
+    cell: –
+    link: null
+    note: n/a
+    na_reason: Skill (instruction files) with no hook, CI, headless or event-trigger component documented in the README
+      read 2026-12-16.
+  L4:
+    cell: –
+    link: null
+    note: n/a
+    na_reason: Skill (instruction files) with no hook, CI, headless or event-trigger component documented in the README
+      read 2026-12-16.
+  L5:
+    cell: ○
+    link: null
+    note: 'README read 2026-12-16: no published tokens or dollars per task, and no context bill.'
+  L6:
+    cell: ◐
+    link: https://github.com/heydamir/unslop#readme
+    note: 'Public install steps in the README and documented support for: claude-code, codex and other hosts named in
+      hosts_note. Docs only; no published install test or matrix found.'
+    source: project-published
+  L7:
+    cell: –
+    link: null
+    note: n/a
+    na_reason: Skill (instruction files) with no hook, CI, headless or event-trigger component documented in the README
+      read 2026-12-16.
+  L8:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-16 additions hunt; launch policy keeps L8 at '?'.
+notable_feature: 'README: finds the slop first (purple gradients, glows, emoji labels, shouty copy, uneven spacing),
+  sets a direction from the product, then fixes the screen pass by pass like a designer''s redline review; works on a
+  live site from a link.'
+claims_checked: []
+reviewed_by: []
+sources:
+- https://github.com/heydamir/unslop
+- https://github.com/heydamir/unslop/blob/HEAD/README.md
+- https://github.com/heydamir/unslop#readme
+added: '2026-12-16'
+checked_on: '2026-12-16'
+hosts_note: 'README (https://github.com/heydamir/unslop#readme), read 2026-12-16: ''unslop is a skill for Claude Code,
+  Codex and Google Antigravity''; install steps for Claude Code (plugin marketplace) and Codex ($skill-installer or ~/.agents/skills/).
+  other-host = Google Antigravity.'

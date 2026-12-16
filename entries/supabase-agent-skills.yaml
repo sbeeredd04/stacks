@@ -1,0 +1,112 @@
+# Stacks Ledger entry (LOCKED v1.1). Added 2026-12-16 (additions hunt).
+schema_version: 1
+taxonomy_version: 2
+topics:
+- backend
+- data
+- security
+slug: supabase-agent-skills
+name: Supabase Agent Skills
+category: skill
+one_line: Agent Skills that teach AI coding agents to build on Supabase, including Postgres guidance
+url: https://github.com/supabase/agent-skills
+repo: https://github.com/supabase/agent-skills
+author: Supabase (supabase)
+maintainer_handles: []
+license: MIT
+layers:
+- build-loop
+shapes:
+- skills-pack
+- plugin
+hosts:
+- claude-code
+- cursor
+- copilot
+- other-host
+postures: []
+use_cases:
+- build-feature
+- connect-tools
+primary_use_case: build-feature
+repo_facts:
+  stars:
+    value: 3246
+    checked: '2026-12-16'
+    scope: repo
+  last_commit:
+    date: '2026-10-02'
+    branch: main
+    checked: '2026-12-16'
+    scope: default-branch
+    note: GitHub REST API commits endpoint, default-branch HEAD committer date, converted to America/Los_Angeles; fetched
+      2026-12-16.
+  archived: false
+disclosures: []
+evidence_tier: E0
+evidence_search:
+  date: '2026-12-16'
+  checked:
+  - https://github.com/supabase/agent-skills
+  - https://github.com/supabase/agent-skills/blob/HEAD/README.md
+  - https://supabase.com/blog/supabase-agent-skills
+  note: 'Additions hunt 2026-12-16: README fetched via the GitHub API (4507 bytes) and read for install, hosts and evidence;
+    web search run 2026-12-16 for: ''supabase agent skills eval benchmark''. Supabase launch post (2026-04-09) read for
+    install and scope; no measured result for the skills found in it. ''Introducing Supabase Evals'' and github.com/supabase/evals
+    surfaced in the search but were not read.'
+evidence: []
+ledger:
+  L1:
+    cell: ○
+    link: null
+    note: README read 2026-12-16 (4507 bytes) reports no measured lift vs a no-stack baseline; the web search in evidence_search
+      found none.
+  L2:
+    cell: ○
+    link: null
+    note: 'README read 2026-12-16: no verifier or review step that cannot edit the work, and no measured catch or false-pass
+      rate.'
+  L3:
+    cell: –
+    link: null
+    note: n/a
+    na_reason: Skill (instruction files) with no hook, CI, headless or event-trigger component documented in the README
+      read 2026-12-16.
+  L4:
+    cell: –
+    link: null
+    note: n/a
+    na_reason: Skill (instruction files) with no hook, CI, headless or event-trigger component documented in the README
+      read 2026-12-16.
+  L5:
+    cell: ○
+    link: null
+    note: 'README read 2026-12-16: no published tokens or dollars per task, and no context bill.'
+  L6:
+    cell: ◐
+    link: https://github.com/supabase/agent-skills#readme
+    note: 'Public install steps in the README and documented support for: claude-code, cursor, copilot and other hosts
+      named in hosts_note. Docs only; no published install test or matrix found.'
+    source: project-published
+  L7:
+    cell: –
+    link: null
+    note: n/a
+    na_reason: Skill (instruction files) with no hook, CI, headless or event-trigger component documented in the README
+      read 2026-12-16.
+  L8:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-16 additions hunt; launch policy keeps L8 at '?'.
+claims_checked: []
+reviewed_by: []
+sources:
+- https://github.com/supabase/agent-skills
+- https://github.com/supabase/agent-skills/blob/HEAD/README.md
+- https://github.com/supabase/agent-skills#readme
+- https://supabase.com/blog/supabase-agent-skills
+added: '2026-12-16'
+checked_on: '2026-12-16'
+hosts_note: 'README (https://github.com/supabase/agent-skills#readme), read 2026-12-16: ''Compatible with 18+ AI agents
+  including Claude Code, GitHub Copilot, Cursor, Cline''; npx skills add and Claude Code plugin install. other-host =
+  Cline.'

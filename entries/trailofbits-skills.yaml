@@ -1,0 +1,107 @@
+# Stacks Ledger entry (LOCKED v1.1). Added 2026-12-16 (additions hunt).
+schema_version: 1
+taxonomy_version: 2
+topics:
+- security
+- code-review
+- testing
+slug: trailofbits-skills
+name: Trail of Bits Skills
+category: skill
+one_line: Trail of Bits skills and plugins for AI-assisted security analysis, testing and audit workflows
+url: https://github.com/trailofbits/skills
+repo: https://github.com/trailofbits/skills
+author: Trail of Bits (trailofbits)
+maintainer_handles: []
+license: CC-BY-SA-4.0
+layers:
+- review
+- verify
+shapes:
+- skills-pack
+- plugin
+hosts:
+- claude-code
+- codex
+postures: []
+use_cases:
+- review-code
+- verify-work
+primary_use_case: review-code
+repo_facts:
+  stars:
+    value: 8976
+    checked: '2026-12-16'
+    scope: repo
+  last_commit:
+    date: '2026-12-10'
+    branch: main
+    checked: '2026-12-16'
+    scope: default-branch
+    note: GitHub REST API commits endpoint, default-branch HEAD committer date, converted to America/Los_Angeles; fetched
+      2026-12-16.
+  archived: false
+disclosures: []
+evidence_tier: E0
+evidence_search:
+  date: '2026-12-16'
+  checked:
+  - https://github.com/trailofbits/skills
+  - https://github.com/trailofbits/skills/blob/HEAD/README.md
+  note: 'Additions hunt 2026-12-16: README fetched via the GitHub API (10833 bytes) and read for install, hosts and evidence;
+    web search run 2026-12-16 for: ''trail of bits claude skills evaluation results''. Search hits were directory listings
+    and reviews (guardian.security, faun.dev, tooluck.org); none were measurements and they were not read in full.'
+evidence: []
+ledger:
+  L1:
+    cell: ○
+    link: null
+    note: README read 2026-12-16 (10833 bytes) reports no measured lift vs a no-stack baseline; the web search in evidence_search
+      found none.
+  L2:
+    cell: ○
+    link: null
+    note: 'README read 2026-12-16: no verifier or review step that cannot edit the work, and no measured catch or false-pass
+      rate.'
+  L3:
+    cell: –
+    link: null
+    note: n/a
+    na_reason: Skill (instruction files) with no hook, CI, headless or event-trigger component documented in the README
+      read 2026-12-16.
+  L4:
+    cell: –
+    link: null
+    note: n/a
+    na_reason: Skill (instruction files) with no hook, CI, headless or event-trigger component documented in the README
+      read 2026-12-16.
+  L5:
+    cell: ○
+    link: null
+    note: 'README read 2026-12-16: no published tokens or dollars per task, and no context bill.'
+  L6:
+    cell: ◐
+    link: https://github.com/trailofbits/skills#readme
+    note: 'Public install steps in the README and documented support for: claude-code, codex. Docs only; no published
+      install test or matrix found.'
+    source: project-published
+  L7:
+    cell: –
+    link: null
+    note: n/a
+    na_reason: Skill (instruction files) with no hook, CI, headless or event-trigger component documented in the README
+      read 2026-12-16.
+  L8:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-16 additions hunt; launch policy keeps L8 at '?'.
+claims_checked: []
+reviewed_by: []
+sources:
+- https://github.com/trailofbits/skills
+- https://github.com/trailofbits/skills/blob/HEAD/README.md
+- https://github.com/trailofbits/skills#readme
+added: '2026-12-16'
+checked_on: '2026-12-16'
+hosts_note: 'README (https://github.com/trailofbits/skills#readme), read 2026-12-16: install as a Claude Code marketplace
+  (/plugin marketplace add trailofbits/skills) or in Codex (codex plugin marketplace add trailofbits/skills).'

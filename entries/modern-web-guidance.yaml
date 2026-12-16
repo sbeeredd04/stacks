@@ -1,0 +1,167 @@
+# Stacks Ledger entry (LOCKED v1.1). Added 2026-12-16 (additions hunt).
+schema_version: 1
+taxonomy_version: 2
+topics:
+- web-dev
+- frontend
+- evals
+slug: modern-web-guidance
+name: Modern Web Guidance
+category: skill
+one_line: Skills from the Google Chrome team that steer coding agents to current web platform guidance and browser compatibility
+  data
+url: https://github.com/GoogleChrome/modern-web-guidance
+repo: https://github.com/GoogleChrome/modern-web-guidance
+author: Google Chrome (GoogleChrome)
+maintainer_handles: []
+license: Apache-2.0
+layers:
+- build-loop
+shapes:
+- skills-pack
+- cli
+- plugin
+hosts:
+- claude-code
+- codex
+- copilot
+- gemini-cli
+- other-host
+postures: []
+use_cases:
+- build-feature
+primary_use_case: build-feature
+repo_facts:
+  stars:
+    value: 30934
+    checked: '2026-12-16'
+    scope: repo
+  last_commit:
+    date: '2026-12-14'
+    branch: main
+    checked: '2026-12-16'
+    scope: default-branch
+    note: GitHub REST API commits endpoint, default-branch HEAD committer date, converted to America/Los_Angeles; fetched
+      2026-12-16.
+  archived: false
+related:
+- role: eval-repo
+  url: https://github.com/GoogleChrome/modern-web-guidance-src
+  note: Linked from the README as 'Source Code'; the README's Eval Dashboard is served from its GitHub Pages site (googlechrome.github.io/modern-web-guidance-src).
+disclosures: []
+evidence_tier: E1
+evidence_search:
+  date: '2026-12-16'
+  checked:
+  - https://github.com/GoogleChrome/modern-web-guidance
+  - https://github.com/GoogleChrome/modern-web-guidance/blob/HEAD/README.md
+  - https://developer.chrome.com/docs/modern-web-guidance/get-started
+  - https://googlechrome.github.io/modern-web-guidance-src/
+  - https://redreamality.com/blog/modern-web-guidance-skill-hands-on/
+  note: 'Additions hunt 2026-12-16: README fetched via the GitHub API (115626 bytes) and read for install, hosts and
+    evidence; web search run 2026-12-16 for: ''Modern Web Guidance Chrome skill eval results independent test''. Found:
+    the project eval snapshot in the README and its Eval Dashboard (project-published), and one third-party hands-on
+    test (redreamality.com, 2026-11-21). Other search hits (agentspulse.github.io, seo-kreativ.de) were not read.'
+evidence:
+- id: ev1
+  kind: project-eval-report
+  url: https://github.com/GoogleChrome/modern-web-guidance/blob/HEAD/README.md
+  date: '2026-12-14'
+  scopes:
+  - vs-no-stack-baseline
+  independent: false
+  meets_bar: false
+  note: 'README ''Recent eval results snapshot'' (rows for Dec 9 added in commit f86bda7, 2026-12-14): claude_code (opus-5-5),
+    229 tasks / 2025 checks, unguided 55% -> guided 92% (+37pp); antigravity_cli (gemini-4-argon), 229 / 1908, 57% ->
+    97% (+40pp). Pass rate = Playwright checks passed; no cost per task in the snapshot. Method described in the README
+    (graders calibrated on golden solutions and an unmodified base app); not reviewed against C1-C7 (launch policy: no
+    reviewer).'
+- id: ev2
+  kind: third-party-measurement
+  finding: mixed
+  url: https://redreamality.com/blog/modern-web-guidance-skill-hands-on/
+  date: '2026-11-21'
+  scopes:
+  - vs-no-stack-baseline
+  independent: true
+  meets_bar: false
+  note: 'One static-page task (dialog, menu, form), three models in OpenCode (''opencode run --auto'', 15-minute timeout),
+    each run once with and once without the skill, graded by 16 Playwright checks in Chrome 156. Author: small/free models
+    gained the most; deepseek-v4.1-flash passed all 16 checks without the skill, where the skill changed how the code
+    was written but not whether it was correct.'
+ledger:
+  L1:
+    cell: ◐
+    link: https://github.com/GoogleChrome/modern-web-guidance/blob/HEAD/README.md
+    note: 'Project eval snapshot (ev1): Dec 9, claude_code (opus-5-5) 55% -> 92% and antigravity_cli (gemini-4-argon)
+      57% -> 97% check pass rate, guided vs unguided, 229 tasks; no cost reported, so not a pass-rate-and-cost comparison.
+      Third-party test (ev2, redreamality.com, one task, three models) reports gains for small models and none for one
+      strong model. Not reviewed (launch policy).'
+    source: project-published
+  L2:
+    cell: ○
+    link: null
+    note: 'README read 2026-12-16: no verifier or review step that cannot edit the work, and no measured catch or false-pass
+      rate.'
+  L3:
+    cell: –
+    link: null
+    note: n/a
+    na_reason: Skill (instruction files) with no hook, CI, headless or event-trigger component documented in the README
+      read 2026-12-16.
+  L4:
+    cell: –
+    link: null
+    note: n/a
+    na_reason: Skill (instruction files) with no hook, CI, headless or event-trigger component documented in the README
+      read 2026-12-16.
+  L5:
+    cell: ◐
+    link: https://github.com/GoogleChrome/modern-web-guidance/blob/HEAD/README.md
+    note: 'README: guides are ''designed to be token-efficient; we run evals enabling us to prune lowest-common-denominator
+      content that models already know.'' Mechanism only; no tokens or dollars per task published in the README.'
+    source: project-published
+  L6:
+    cell: ◐
+    link: https://github.com/GoogleChrome/modern-web-guidance#readme
+    note: 'Public install steps in the README and documented support for: claude-code, codex, copilot, gemini-cli and
+      other hosts named in hosts_note. Docs only; no published install test or matrix found.'
+    source: project-published
+  L7:
+    cell: –
+    link: null
+    note: n/a
+    na_reason: Skill (instruction files) with no hook, CI, headless or event-trigger component documented in the README
+      read 2026-12-16.
+  L8:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-16 additions hunt; launch policy keeps L8 at '?'.
+notable_feature: 'README: under the hood an agent skill that tells the agent to call the modern-web-guidance CLI to search
+  and retrieve guides for 100+ web use cases, with browser compatibility data; the CLI also has a legacy-scan command.'
+claims_checked:
+- claim: Official Google Chrome team project
+  source_url: https://developer.chrome.com/docs/modern-web-guidance/get-started
+  status: confirmed
+  note: Chrome for Developers docs describe Modern Web Guidance and install it from github.com/GoogleChrome/modern-web-guidance.
+  date: '2026-12-16'
+- claim: Guided pass rate 92% vs 55% unguided for Claude Code (Dec 9 snapshot)
+  source_url: https://github.com/GoogleChrome/modern-web-guidance/blob/HEAD/README.md
+  status: unconfirmed
+  note: Project-published; not reproduced or reviewed.
+  date: '2026-12-16'
+reviewed_by: []
+sources:
+- https://github.com/GoogleChrome/modern-web-guidance
+- https://github.com/GoogleChrome/modern-web-guidance/blob/HEAD/README.md
+- https://github.com/GoogleChrome/modern-web-guidance#readme
+- https://developer.chrome.com/docs/modern-web-guidance/get-started
+- https://developer.chrome.com/blog/modern-web-guidance-v1
+- https://redreamality.com/blog/modern-web-guidance-skill-hands-on/
+- https://github.com/GoogleChrome/modern-web-guidance-src
+added: '2026-12-16'
+checked_on: '2026-12-16'
+hosts_note: 'README (https://github.com/GoogleChrome/modern-web-guidance#readme) and Chrome for Developers ''Get started''
+  page (https://developer.chrome.com/docs/modern-web-guidance/get-started), read 2026-12-16: install sections for GitHub
+  Copilot CLI, Claude Code plugin, OpenAI Codex, Gemini CLI (gemini extensions install) and Antigravity CLI (agy plugin
+  install), plus npx modern-web-guidance / npx skills. other-host = Antigravity CLI.'

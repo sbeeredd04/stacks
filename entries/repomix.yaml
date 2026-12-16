@@ -1,0 +1,134 @@
+# Stacks Ledger entry (LOCKED v1.1). Added 2026-12-16 (additions hunt).
+schema_version: 1
+taxonomy_version: 2
+topics:
+- context-management
+- token-efficiency
+- mcp-servers
+slug: repomix
+name: Repomix
+category: mcp-server
+category_note: Also a CLI and Claude Code plugins; filed as mcp-server because it ships an MCP server mode and there
+  is no category for context-packing CLIs.
+one_line: Packs a repository into a single AI-friendly file; also runs as an MCP server and ships agent plugins and a
+  skill
+url: https://github.com/yamadashy/repomix
+repo: https://github.com/yamadashy/repomix
+author: yamadashy
+maintainer_handles:
+- yamadashy
+license: MIT
+layers:
+- cross-cutting
+shapes:
+- cli
+- mcp-server
+- plugin
+hosts:
+- claude-code
+- codex
+- cursor
+- copilot
+- other-host
+postures: []
+use_cases:
+- onboard-codebase
+- cut-token-cost
+primary_use_case: onboard-codebase
+repo_facts:
+  stars:
+    value: 29963
+    checked: '2026-12-16'
+    scope: repo
+  last_commit:
+    date: '2026-12-16'
+    branch: main
+    checked: '2026-12-16'
+    scope: default-branch
+    note: GitHub REST API commits endpoint, default-branch HEAD committer date, converted to America/Los_Angeles; fetched
+      2026-12-16.
+  archived: false
+disclosures: []
+evidence_tier: E1
+evidence_search:
+  date: '2026-12-16'
+  checked:
+  - https://github.com/yamadashy/repomix
+  - https://github.com/yamadashy/repomix/blob/HEAD/README.md
+  - https://qiita.com/kai_kou/items/206bcbdd2eaed6e72627
+  note: 'Additions hunt 2026-12-16: README fetched via the GitHub API (86166 bytes) and read for install, hosts and evidence;
+    web search run 2026-12-16 for: ''repomix token reduction benchmark''. Found one third-party measurement (Qiita, 2026-07-31).
+    Other hits (repomix.com guide, a release page) are project docs.'
+evidence:
+- id: ev1
+  kind: third-party-measurement
+  finding: mixed
+  url: https://qiita.com/kai_kou/items/206bcbdd2eaed6e72627
+  date: '2026-07-31'
+  scopes:
+  - cost-footprint
+  independent: true
+  meets_bar: false
+  note: 'Four repo-packing CLIs on psf/requests (commit 414f051, 128 files), tokens counted with tiktoken o200k_base:
+    repomix 1.17.0 688,856 tokens; repomix --compress 665,019 (about 3.5% fewer); spread across tools 167,232 to 728,914
+    (4.4x), which the author attributes mainly to default file-exclusion behavior. Recorded as mixed pending a reviewer
+    read: the measured compress saving is far below the README''s ~70% figure, but on a corpus whose size the author
+    attributes mostly to one default-included file.'
+ledger:
+  L1:
+    cell: ○
+    link: null
+    note: README read 2026-12-16 (86166 bytes) reports no measured lift vs a no-stack baseline; the web search in evidence_search
+      found none.
+  L2:
+    cell: –
+    link: null
+    note: n/a
+    na_reason: 'Packing tool / MCP server: no review step, headless run or event trigger (n/a for mcp-server).'
+  L3:
+    cell: ○
+    link: null
+    note: 'README read 2026-12-16: no hooks, scripts or CI that block an agent action, and no enforcement test.'
+  L4:
+    cell: –
+    link: null
+    note: n/a
+    na_reason: 'Packing tool / MCP server: no review step, headless run or event trigger (n/a for mcp-server).'
+  L5:
+    cell: ◐
+    link: https://qiita.com/kai_kou/items/206bcbdd2eaed6e72627
+    note: 'README: --compress ''reduces token usage by ~70%'' (no method linked). Third-party (ev1): repomix 688,856
+      vs 665,019 tokens with --compress on psf/requests. Footprint figures only; not reviewed.'
+    source: third-party-published
+  L6:
+    cell: ◐
+    link: https://github.com/yamadashy/repomix#readme
+    note: 'Public install steps in the README and documented support for: claude-code, codex, cursor, copilot and other
+      hosts named in hosts_note. Docs only; no published install test or matrix found.'
+    source: project-published
+  L7:
+    cell: –
+    link: null
+    note: n/a
+    na_reason: 'Packing tool / MCP server: no review step, headless run or event trigger (n/a for mcp-server).'
+  L8:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-16 additions hunt; launch policy keeps L8 at '?'.
+claims_checked:
+- claim: Tree-sitter compression 'reduces token usage by ~70%'
+  source_url: https://github.com/yamadashy/repomix/blob/HEAD/README.md
+  status: unconfirmed
+  note: No method linked; one third-party run (Qiita, 2026-07-31) measured about 3.5% on one corpus (see ev1).
+  date: '2026-12-16'
+reviewed_by: []
+sources:
+- https://github.com/yamadashy/repomix
+- https://github.com/yamadashy/repomix/blob/HEAD/README.md
+- https://github.com/yamadashy/repomix#readme
+- https://qiita.com/kai_kou/items/206bcbdd2eaed6e72627
+added: '2026-12-16'
+checked_on: '2026-12-16'
+hosts_note: 'README (https://github.com/yamadashy/repomix#readme), read 2026-12-16: MCP setup for Cursor and Claude Code,
+  Claude Code plugins, and a Repomix Explorer skill for ''Claude Code, Cursor, Codex, GitHub Copilot''. other-host =
+  Cline (MCP config example).'

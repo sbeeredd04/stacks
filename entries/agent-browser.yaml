@@ -1,0 +1,126 @@
+# Stacks Ledger entry (LOCKED v1.1). Added 2026-12-16 (additions hunt).
+schema_version: 1
+taxonomy_version: 2
+topics:
+- browser-automation
+- testing
+- token-efficiency
+slug: agent-browser
+name: agent-browser
+category: skill
+category_note: A native Rust CLI that ships version-matched skills; filed as skill like browser-harness.
+one_line: 'Browser automation CLI for AI agents: open pages, read them as an accessibility tree, act on element refs
+  from the shell'
+url: https://github.com/vercel-labs/agent-browser
+repo: https://github.com/vercel-labs/agent-browser
+author: Vercel Labs (vercel-labs)
+maintainer_handles: []
+license: Apache-2.0
+layers:
+- verify
+shapes:
+- cli
+- skills-pack
+hosts:
+- unknown
+postures: []
+use_cases:
+- verify-work
+- connect-tools
+primary_use_case: verify-work
+repo_facts:
+  stars:
+    value: 56394
+    checked: '2026-12-16'
+    scope: repo
+  last_commit:
+    date: '2026-12-16'
+    branch: main
+    checked: '2026-12-16'
+    scope: default-branch
+    note: GitHub REST API commits endpoint, default-branch HEAD committer date, converted to America/Los_Angeles; fetched
+      2026-12-16.
+  archived: false
+disclosures: []
+evidence_tier: E1
+evidence_search:
+  date: '2026-12-16'
+  checked:
+  - https://github.com/vercel-labs/agent-browser
+  - https://github.com/vercel-labs/agent-browser/blob/HEAD/README.md
+  - https://agent-browser.dev/
+  - https://dev.classmethod.jp/articles/agent-browser-output-and-time-measured/
+  note: 'Additions hunt 2026-12-16: README fetched via the GitHub API (8856 bytes) and read for install, hosts and evidence;
+    web search run 2026-12-16 for: ''vercel agent-browser benchmark tokens vs playwright mcp''. Found one third-party
+    measurement (DevelopersIO / classmethod, 2026-09-17). A morphllm.com search hit redirected to an unrelated page;
+    other hits (ytyng.com, maximilianfabian.dev, a YouTube video) were not read.'
+evidence:
+- id: ev1
+  kind: third-party-measurement
+  finding: supports
+  url: https://dev.classmethod.jp/articles/agent-browser-output-and-time-measured/
+  date: '2026-09-17'
+  scopes:
+  - cost-footprint
+  independent: true
+  meets_bar: false
+  note: 'Six ways of reading one small test page for a before/after check: raw HTML via agent-browser 11,498 tokens (0.282
+    s) vs agent-browser snapshot 1,806 tokens (0.304 s); 160x spread in output between the largest and smallest method
+    and 3x in time depending on the wait condition. Playwright 1.59.1 also measured.'
+ledger:
+  L1:
+    cell: ○
+    link: null
+    note: README read 2026-12-16 (8856 bytes) reports no measured lift vs a no-stack baseline; the web search in evidence_search
+      found none.
+  L2:
+    cell: ○
+    link: null
+    note: 'README read 2026-12-16: no verifier or review step that cannot edit the work, and no measured catch or false-pass
+      rate.'
+  L3:
+    cell: –
+    link: null
+    note: n/a
+    na_reason: Skill (instruction files) with no hook, CI, headless or event-trigger component documented in the README
+      read 2026-12-16.
+  L4:
+    cell: –
+    link: null
+    note: n/a
+    na_reason: Skill (instruction files) with no hook, CI, headless or event-trigger component documented in the README
+      read 2026-12-16.
+  L5:
+    cell: ◐
+    link: https://dev.classmethod.jp/articles/agent-browser-output-and-time-measured/
+    note: 'Third-party (ev1): agent-browser snapshot 1,806 tokens vs 11,498 for raw HTML on one small page; a footprint
+      comparison of reading modes, not a per-task bill. README: snapshot returns compact text with refs.'
+    source: third-party-published
+  L6:
+    cell: ◐
+    link: https://github.com/vercel-labs/agent-browser#readme
+    note: 'Public install steps in the README and documented support for: . Docs only; no published install test or matrix
+      found.'
+    source: project-published
+  L7:
+    cell: –
+    link: null
+    note: n/a
+    na_reason: Skill (instruction files) with no hook, CI, headless or event-trigger component documented in the README
+      read 2026-12-16.
+  L8:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-16 additions hunt; launch policy keeps L8 at '?'.
+claims_checked: []
+reviewed_by: []
+sources:
+- https://github.com/vercel-labs/agent-browser
+- https://github.com/vercel-labs/agent-browser/blob/HEAD/README.md
+- https://github.com/vercel-labs/agent-browser#readme
+- https://dev.classmethod.jp/articles/agent-browser-output-and-time-measured/
+added: '2026-12-16'
+checked_on: '2026-12-16'
+hosts_note: 'README (https://github.com/vercel-labs/agent-browser#readme) and agent-browser.dev, read 2026-12-16: ''Browser
+  automation for AI agents''; the discovery skill installs with npx skills add. No named host list found in the README
+  or on the landing page, so hosts stay unknown.'

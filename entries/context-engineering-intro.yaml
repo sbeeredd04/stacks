@@ -1,0 +1,107 @@
+# Stacks Ledger entry (LOCKED v1.1). Added 2026-12-16 (additions hunt).
+schema_version: 1
+taxonomy_version: 2
+topics:
+- context-management
+- spec-driven
+- planning
+slug: context-engineering-intro
+name: Context Engineering Template (PRP)
+category: rules-template
+category_note: Clone-and-edit template (CLAUDE.md, examples/, INITIAL.md, /generate-prp and /execute-prp commands).
+one_line: 'Template for context engineering with Claude Code: project rules, examples and PRP generate/execute commands'
+url: https://github.com/coleam00/context-engineering-intro
+repo: https://github.com/coleam00/context-engineering-intro
+author: Cole Medin (coleam00)
+maintainer_handles:
+- coleam00
+license: MIT
+layers:
+- planning
+- spec
+- build-loop
+shapes:
+- template
+- skills-pack
+hosts:
+- claude-code
+postures:
+- spec-first
+use_cases:
+- write-specs
+- build-feature
+primary_use_case: write-specs
+repo_facts:
+  stars:
+    value: 13932
+    checked: '2026-12-16'
+    scope: repo
+  last_commit:
+    date: '2026-03-16'
+    branch: main
+    checked: '2026-12-16'
+    scope: default-branch
+    note: GitHub REST API commits endpoint, default-branch HEAD committer date, converted to America/Los_Angeles; fetched
+      2026-12-16.
+  archived: false
+disclosures: []
+evidence_tier: E0
+evidence_search:
+  date: '2026-12-16'
+  checked:
+  - https://github.com/coleam00/context-engineering-intro
+  - https://github.com/coleam00/context-engineering-intro/blob/HEAD/README.md
+  note: 'Additions hunt 2026-12-16: README fetched via the GitHub API (9600 bytes) and read for install, hosts and evidence;
+    web search run 2026-12-16 for: ''coleam00 context engineering PRP benchmark''. Search hits were files in this repo
+    and the author knowledge base; no measurement found.'
+evidence: []
+ledger:
+  L1:
+    cell: ○
+    link: null
+    note: README read 2026-12-16 (9600 bytes) reports no measured lift vs a no-stack baseline; the web search in evidence_search
+      found none.
+  L2:
+    cell: –
+    link: null
+    note: n/a
+    na_reason: 'Rules/template repo: no review, enforcement, headless or trigger component (n/a for rules-template).'
+  L3:
+    cell: –
+    link: null
+    note: n/a
+    na_reason: 'Rules/template repo: no review, enforcement, headless or trigger component (n/a for rules-template).'
+  L4:
+    cell: –
+    link: null
+    note: n/a
+    na_reason: 'Rules/template repo: no review, enforcement, headless or trigger component (n/a for rules-template).'
+  L5:
+    cell: ○
+    link: null
+    note: 'README read 2026-12-16: no published tokens or dollars per task, and no context bill.'
+  L6:
+    cell: ◐
+    link: https://github.com/coleam00/context-engineering-intro#readme
+    note: 'Public install steps in the README and documented support for: claude-code. Docs only; no published install
+      test or matrix found.'
+    source: project-published
+  L7:
+    cell: –
+    link: null
+    note: n/a
+    na_reason: 'Rules/template repo: no review, enforcement, headless or trigger component (n/a for rules-template).'
+  L8:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-16 additions hunt; launch policy keeps L8 at '?'.
+claims_checked: []
+reviewed_by: []
+sources:
+- https://github.com/coleam00/context-engineering-intro
+- https://github.com/coleam00/context-engineering-intro/blob/HEAD/README.md
+- https://github.com/coleam00/context-engineering-intro#readme
+added: '2026-12-16'
+checked_on: '2026-12-16'
+hosts_note: 'README (https://github.com/coleam00/context-engineering-intro#readme), read 2026-12-16: quick start runs
+  /generate-prp and /execute-prp in Claude Code.'

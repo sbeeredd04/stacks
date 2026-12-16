@@ -1,0 +1,105 @@
+# Stacks Ledger entry (LOCKED v1.1). Added 2026-12-16 (additions hunt).
+schema_version: 1
+taxonomy_version: 2
+topics:
+- multi-agent
+slug: agency-agents
+name: The Agency (agency-agents)
+category: subagent-pack
+one_line: Collection of specialized AI agent personas (engineering, design, testing, marketing and more) for coding agents
+url: https://github.com/msitarzewski/agency-agents
+repo: https://github.com/msitarzewski/agency-agents
+author: Michael Sitarzewski (msitarzewski)
+maintainer_handles:
+- msitarzewski
+license: MIT
+layers:
+- cross-cutting
+shapes:
+- agent-files
+hosts:
+- claude-code
+- codex
+- cursor
+- copilot
+- gemini-cli
+- opencode
+- other-host
+postures: []
+use_cases:
+- coordinate-agents
+primary_use_case: coordinate-agents
+repo_facts:
+  stars:
+    value: 176427
+    checked: '2026-12-16'
+    scope: repo
+  last_commit:
+    date: '2026-12-03'
+    branch: main
+    checked: '2026-12-16'
+    scope: default-branch
+    note: GitHub REST API commits endpoint, default-branch HEAD committer date, converted to America/Los_Angeles; fetched
+      2026-12-16.
+  archived: false
+disclosures: []
+evidence_tier: E0
+evidence_search:
+  date: '2026-12-16'
+  checked:
+  - https://github.com/msitarzewski/agency-agents
+  - https://github.com/msitarzewski/agency-agents/blob/HEAD/README.md
+  note: 'Additions hunt 2026-12-16: README fetched via the GitHub API (86743 bytes) and read for install, hosts and evidence;
+    web search run 2026-12-16 for: ''msitarzewski agency-agents evaluation benchmark''. A search hit (sshworld/roster
+    docs/benchmarks/msitarzewski--agency-agents.md) fetched as an empty file; no measurement found.'
+evidence: []
+ledger:
+  L1:
+    cell: ○
+    link: null
+    note: README read 2026-12-16 (86743 bytes) reports no measured lift vs a no-stack baseline; the web search in evidence_search
+      found none.
+  L2:
+    cell: ○
+    link: null
+    note: 'README read 2026-12-16: no verifier or review step that cannot edit the work, and no measured catch or false-pass
+      rate.'
+  L3:
+    cell: –
+    link: null
+    note: n/a
+    na_reason: 'Subagent pack: no hook or event-trigger component (L3/L7 n/a for subagent-pack).'
+  L4:
+    cell: ○
+    link: null
+    note: 'README read 2026-12-16: no documented headless run with an explicit stop rule and cost cap.'
+  L5:
+    cell: ○
+    link: null
+    note: 'README read 2026-12-16: no published tokens or dollars per task, and no context bill.'
+  L6:
+    cell: ◐
+    link: https://github.com/msitarzewski/agency-agents#readme
+    note: 'Public install steps in the README and documented support for: claude-code, codex, cursor, copilot, gemini-cli,
+      opencode and other hosts named in hosts_note. Docs only; no published install test or matrix found.'
+    source: project-published
+  L7:
+    cell: –
+    link: null
+    note: n/a
+    na_reason: 'Subagent pack: no hook or event-trigger component (L3/L7 n/a for subagent-pack).'
+  L8:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-16 additions hunt; launch policy keeps L8 at '?'.
+claims_checked: []
+reviewed_by: []
+sources:
+- https://github.com/msitarzewski/agency-agents
+- https://github.com/msitarzewski/agency-agents/blob/HEAD/README.md
+- https://github.com/msitarzewski/agency-agents#readme
+added: '2026-12-16'
+checked_on: '2026-12-16'
+hosts_note: 'README (https://github.com/msitarzewski/agency-agents#readme), read 2026-12-16: copy into ~/.claude/agents/;
+  ''Use with Other Tools (GitHub Copilot, Antigravity, Gemini CLI, OpenCode, OpenClaw, Cursor, Aider, Windsurf, Kimi
+  Code, Codex, ...)'' via scripts/install.sh --tool. other-host = Antigravity, Aider, Windsurf and others listed.'

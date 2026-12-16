@@ -1,0 +1,109 @@
+# Stacks Ledger entry (LOCKED v1.1). Added 2026-12-16 (additions hunt).
+schema_version: 1
+taxonomy_version: 2
+topics:
+- testing
+slug: tdd-guard
+name: TDD Guard
+category: hook-pack
+one_line: Hooks that enforce test-driven development in Claude Code, blocking implementation without a failing test
+url: https://github.com/nizos/tdd-guard
+repo: https://github.com/nizos/tdd-guard
+author: Nizar Selander (nizos)
+maintainer_handles:
+- nizos
+license: MIT
+layers:
+- build-loop
+shapes:
+- plugin
+hosts:
+- claude-code
+postures:
+- evidence-gated
+use_cases:
+- enforce-guardrails
+- keep-changes-small
+primary_use_case: enforce-guardrails
+repo_facts:
+  stars:
+    value: 2407
+    checked: '2026-12-16'
+    scope: repo
+  last_commit:
+    date: '2026-12-06'
+    branch: main
+    checked: '2026-12-16'
+    scope: default-branch
+    note: GitHub REST API commits endpoint, default-branch HEAD committer date, converted to America/Los_Angeles; fetched
+      2026-12-16.
+  archived: false
+related:
+- role: successor
+  url: https://github.com/nizos/probity
+  note: 'README: ''TDD Guard grew into Probity ... New projects should start there. TDD Guard remains maintained.'''
+disclosures: []
+evidence_tier: E0
+evidence_search:
+  date: '2026-12-16'
+  checked:
+  - https://github.com/nizos/tdd-guard
+  - https://github.com/nizos/tdd-guard/blob/HEAD/README.md
+  note: 'Additions hunt 2026-12-16: README fetched via the GitHub API (3973 bytes) and read for install, hosts and evidence;
+    web search run 2026-12-16 for: ''tdd-guard claude code evaluation''. Search hits were reviews and directory pages
+    (faun.dev, alphasignal.ai, claudelog.com); no measurement found.'
+evidence: []
+ledger:
+  L1:
+    cell: ○
+    link: null
+    note: README read 2026-12-16 (3973 bytes) reports no measured lift vs a no-stack baseline; the web search in evidence_search
+      found none.
+  L2:
+    cell: –
+    link: null
+    note: n/a
+    na_reason: 'Hook pack: no separate review step, headless run or event trigger (n/a for hook-pack).'
+  L3:
+    cell: ◐
+    link: https://github.com/nizos/tdd-guard#readme
+    note: 'README: ''When your agent tries to skip tests or over-implement, TDD Guard blocks the action and explains
+      what needs to happen instead'' (Claude Code hooks; test-first and minimal-implementation checks). The repo has
+      test suites, but no enforcement test showing a block was reviewed in this hunt.'
+    source: project-published
+  L4:
+    cell: –
+    link: null
+    note: n/a
+    na_reason: 'Hook pack: no separate review step, headless run or event trigger (n/a for hook-pack).'
+  L5:
+    cell: ○
+    link: null
+    note: 'README read 2026-12-16: no published tokens or dollars per task, and no context bill.'
+  L6:
+    cell: ◐
+    link: https://github.com/nizos/tdd-guard#readme
+    note: 'Public install steps in the README and documented support for: claude-code. Docs only; no published install
+      test or matrix found.'
+    source: project-published
+  L7:
+    cell: –
+    link: null
+    note: n/a
+    na_reason: 'Hook pack: no separate review step, headless run or event trigger (n/a for hook-pack).'
+  L8:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-16 additions hunt; launch policy keeps L8 at '?'.
+known_limits: 'README: TDD Guard grew into Probity; new projects should start there. Hooks run with the user''s permissions.'
+claims_checked: []
+reviewed_by: []
+sources:
+- https://github.com/nizos/tdd-guard
+- https://github.com/nizos/tdd-guard/blob/HEAD/README.md
+- https://github.com/nizos/tdd-guard#readme
+- https://github.com/nizos/probity
+added: '2026-12-16'
+checked_on: '2026-12-16'
+hosts_note: 'README (https://github.com/nizos/tdd-guard#readme), read 2026-12-16: ''Automated TDD enforcement for Claude
+  Code''; install via /plugin marketplace add nizos/tdd-guard. Codex and Copilot CLI support is in the successor, Probity.'

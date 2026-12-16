@@ -1,0 +1,102 @@
+# Stacks Ledger entry (LOCKED v1.1). Added 2026-12-16 (additions hunt).
+schema_version: 1
+taxonomy_version: 2
+topics:
+- mcp-servers
+slug: mcp-reference-servers
+name: MCP Reference Servers
+category: mcp-server
+one_line: Reference Model Context Protocol server implementations maintained by the MCP steering group
+url: https://github.com/modelcontextprotocol/servers
+repo: https://github.com/modelcontextprotocol/servers
+author: Model Context Protocol (modelcontextprotocol)
+maintainer_handles: []
+license: NOASSERTION
+layers:
+- cross-cutting
+shapes:
+- mcp-server
+hosts:
+- other-host
+postures: []
+use_cases:
+- connect-tools
+primary_use_case: connect-tools
+repo_facts:
+  stars:
+    value: 92940
+    checked: '2026-12-16'
+    scope: repo
+  last_commit:
+    date: '2026-12-10'
+    branch: main
+    checked: '2026-12-16'
+    scope: default-branch
+    note: GitHub REST API commits endpoint, default-branch HEAD committer date, converted to America/Los_Angeles; fetched
+      2026-12-16.
+  archived: false
+disclosures: []
+evidence_tier: E0
+evidence_search:
+  date: '2026-12-16'
+  checked:
+  - https://github.com/modelcontextprotocol/servers
+  - https://github.com/modelcontextprotocol/servers/blob/HEAD/README.md
+  note: 'Additions hunt 2026-12-16: README fetched via the GitHub API (10844 bytes) and read for install, hosts and evidence;
+    web search run 2026-12-16 for: ''modelcontextprotocol reference servers benchmark evaluation''. Search hits were
+    general MCP benchmarks (dev.to, tmdevlab.com, modelscope/MCPBench), not measurements of these reference servers;
+    not read in full.'
+evidence: []
+ledger:
+  L1:
+    cell: ○
+    link: null
+    note: README read 2026-12-16 (10844 bytes) reports no measured lift vs a no-stack baseline; the web search in evidence_search
+      found none.
+  L2:
+    cell: –
+    link: null
+    note: n/a
+    na_reason: 'MCP server collection: no review step, headless run or event trigger (L2/L4/L7 n/a for mcp-server).'
+  L3:
+    cell: ○
+    link: null
+    note: 'README read 2026-12-16: no hooks, scripts or CI that block an agent action, and no enforcement test.'
+  L4:
+    cell: –
+    link: null
+    note: n/a
+    na_reason: 'MCP server collection: no review step, headless run or event trigger (L2/L4/L7 n/a for mcp-server).'
+  L5:
+    cell: ○
+    link: null
+    note: 'README read 2026-12-16: no published tokens or dollars per task, and no context bill.'
+  L6:
+    cell: ◐
+    link: https://github.com/modelcontextprotocol/servers#readme
+    note: 'Public install steps in the README and documented support for:  and other hosts named in hosts_note. Docs
+      only; no published install test or matrix found.'
+    source: project-published
+  L7:
+    cell: –
+    link: null
+    note: n/a
+    na_reason: 'MCP server collection: no review step, headless run or event trigger (L2/L4/L7 n/a for mcp-server).'
+  L8:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-16 additions hunt; launch policy keeps L8 at '?'.
+known_limits: 'README: ''intended as reference implementations to demonstrate MCP features and SDK usage ... not as production-ready
+  solutions.'' License: GitHub API reports NOASSERTION; LICENSE says the project is moving from MIT to Apache-2.0, with
+  docs under CC-BY-4.0.'
+claims_checked: []
+reviewed_by: []
+sources:
+- https://github.com/modelcontextprotocol/servers
+- https://github.com/modelcontextprotocol/servers/blob/HEAD/README.md
+- https://github.com/modelcontextprotocol/servers#readme
+added: '2026-12-16'
+checked_on: '2026-12-16'
+hosts_note: 'README (https://github.com/modelcontextprotocol/servers#readme), read 2026-12-16: servers are meant to be
+  configured into an MCP client; the README''s example is Claude Desktop. other-host = any MCP client (Claude Desktop
+  example).'

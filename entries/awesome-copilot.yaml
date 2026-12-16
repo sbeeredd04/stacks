@@ -1,0 +1,101 @@
+# Stacks Ledger entry (LOCKED v1.1). Added 2026-12-16 (additions hunt).
+schema_version: 1
+taxonomy_version: 2
+topics:
+- prompting
+slug: awesome-copilot
+name: Awesome GitHub Copilot
+category: plugin
+category_note: Community collection published by GitHub with a Copilot plugin marketplace; filed as plugin (marketplace).
+one_line: Community-contributed agents, instructions, skills, hooks, workflows and plugins for GitHub Copilot
+url: https://github.com/github/awesome-copilot
+repo: https://github.com/github/awesome-copilot
+author: GitHub (github)
+maintainer_handles: []
+license: MIT
+layers:
+- cross-cutting
+shapes:
+- plugin
+- skills-pack
+- agent-files
+- prompt-file
+hosts:
+- copilot
+postures: []
+use_cases:
+- find-and-install
+primary_use_case: find-and-install
+repo_facts:
+  stars:
+    value: 42180
+    checked: '2026-12-16'
+    scope: repo
+  last_commit:
+    date: '2026-12-15'
+    branch: main
+    checked: '2026-12-16'
+    scope: default-branch
+    note: GitHub REST API commits endpoint, default-branch HEAD committer date, converted to America/Los_Angeles; fetched
+      2026-12-16.
+  archived: false
+disclosures: []
+evidence_tier: E0
+evidence_search:
+  date: '2026-12-16'
+  checked:
+  - https://github.com/github/awesome-copilot
+  - https://github.com/github/awesome-copilot/blob/HEAD/README.md
+  note: 'Additions hunt 2026-12-16: README fetched via the GitHub API (123522 bytes) and read for install, hosts and
+    evidence; web search run 2026-12-16 for: ''github awesome-copilot evaluation''. No measurement of this project was
+    found in the README or the search results read.'
+evidence: []
+ledger:
+  L1:
+    cell: ○
+    link: null
+    note: README read 2026-12-16 (123522 bytes) reports no measured lift vs a no-stack baseline; the web search in evidence_search
+      found none.
+  L2:
+    cell: –
+    link: null
+    note: n/a
+    na_reason: 'Catalog/marketplace: no review step, headless run or event trigger of its own (README read 2026-12-16).'
+  L3:
+    cell: ○
+    link: null
+    note: 'README read 2026-12-16: no hooks, scripts or CI that block an agent action, and no enforcement test.'
+  L4:
+    cell: –
+    link: null
+    note: n/a
+    na_reason: 'Catalog/marketplace: no review step, headless run or event trigger of its own (README read 2026-12-16).'
+  L5:
+    cell: ○
+    link: null
+    note: 'README read 2026-12-16: no published tokens or dollars per task, and no context bill.'
+  L6:
+    cell: ◐
+    link: https://github.com/github/awesome-copilot#readme
+    note: 'Public install steps in the README and documented support for: copilot. Docs only; no published install test
+      or matrix found.'
+    source: project-published
+  L7:
+    cell: –
+    link: null
+    note: n/a
+    na_reason: 'Catalog/marketplace: no review step, headless run or event trigger of its own (README read 2026-12-16).'
+  L8:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-16 additions hunt; launch policy keeps L8 at '?'.
+claims_checked: []
+reviewed_by: []
+sources:
+- https://github.com/github/awesome-copilot
+- https://github.com/github/awesome-copilot/blob/HEAD/README.md
+- https://github.com/github/awesome-copilot#readme
+added: '2026-12-16'
+checked_on: '2026-12-16'
+hosts_note: 'README (https://github.com/github/awesome-copilot#readme), read 2026-12-16: ''copilot plugin install <plugin-name>@awesome-copilot'';
+  Copilot CLI and VS Code.'

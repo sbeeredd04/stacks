@@ -1,0 +1,119 @@
+# Stacks Ledger entry (LOCKED v1.1). Added 2026-12-16 (additions hunt).
+schema_version: 1
+taxonomy_version: 2
+topics:
+- design-ui
+- frontend
+- code-review
+slug: anti-slop
+name: antislop (anti-slop)
+category: skill
+one_line: Rulebook and skills for coding agents that filter generic AI-generated UI, user-facing copy and code comments
+url: https://github.com/miqdadbadjuber/anti-slop
+repo: https://github.com/miqdadbadjuber/anti-slop
+author: miqdadbadjuber
+maintainer_handles:
+- miqdadbadjuber
+license: MIT
+layers:
+- review
+- build-loop
+shapes:
+- skills-pack
+- plugin
+- cli
+hosts:
+- claude-code
+- codex
+- cursor
+- copilot
+- gemini-cli
+- opencode
+- other-host
+postures: []
+use_cases:
+- review-code
+- build-feature
+primary_use_case: review-code
+repo_facts:
+  stars:
+    value: 11529
+    checked: '2026-12-16'
+    scope: repo
+  last_commit:
+    date: '2026-12-12'
+    branch: main
+    checked: '2026-12-16'
+    scope: default-branch
+    note: GitHub REST API commits endpoint, default-branch HEAD committer date, converted to America/Los_Angeles; fetched
+      2026-12-16.
+  archived: false
+disclosures: []
+evidence_tier: E0
+evidence_search:
+  date: '2026-12-16'
+  checked:
+  - https://github.com/miqdadbadjuber/anti-slop
+  - https://github.com/miqdadbadjuber/anti-slop/blob/HEAD/README.md
+  note: 'Additions hunt 2026-12-16: README fetched via the GitHub API (16186 bytes) and read for install, hosts and evidence;
+    web search run 2026-12-16 for: ''antislop miqdadbadjuber anti-slop benchmark''. Search hits were directory and release
+    pages; no measurement found. The README shows before/after image pairs (one brief run twice), which are examples,
+    not measurements.'
+evidence: []
+ledger:
+  L1:
+    cell: ○
+    link: null
+    note: README read 2026-12-16 (16186 bytes) reports no measured lift vs a no-stack baseline; the web search in evidence_search
+      found none.
+  L2:
+    cell: ○
+    link: null
+    note: 'README read 2026-12-16: ''a mandatory PASS/FAIL report'' is written by the same agent that did the work; no
+      step that cannot edit the work and no measured rate.'
+  L3:
+    cell: –
+    link: null
+    note: n/a
+    na_reason: Skill (instruction files) with no hook, CI, headless or event-trigger component documented in the README
+      read 2026-12-16.
+  L4:
+    cell: –
+    link: null
+    note: n/a
+    na_reason: Skill (instruction files) with no hook, CI, headless or event-trigger component documented in the README
+      read 2026-12-16.
+  L5:
+    cell: ○
+    link: null
+    note: 'README read 2026-12-16: no published tokens or dollars per task, and no context bill.'
+  L6:
+    cell: ◐
+    link: https://github.com/miqdadbadjuber/anti-slop#readme
+    note: 'Public install steps in the README and documented support for: claude-code, codex, cursor, copilot, gemini-cli,
+      opencode and other hosts named in hosts_note. Docs only; no published install test or matrix found.'
+    source: project-published
+  L7:
+    cell: –
+    link: null
+    note: n/a
+    na_reason: Skill (instruction files) with no hook, CI, headless or event-trigger component documented in the README
+      read 2026-12-16.
+  L8:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-16 additions hunt; launch policy keeps L8 at '?'.
+notable_feature: 'README: 40 rules in three tiers, a Liveliness Toolkit, a mandatory PASS/FAIL report and seven on-demand
+  skills; a filter, not a style guide, with direction supplied by DESIGN.md.'
+claims_checked: []
+reviewed_by: []
+sources:
+- https://github.com/miqdadbadjuber/anti-slop
+- https://github.com/miqdadbadjuber/anti-slop/blob/HEAD/README.md
+- https://github.com/miqdadbadjuber/anti-slop#readme
+added: '2026-12-16'
+checked_on: '2026-12-16'
+hosts_note: 'README (https://github.com/miqdadbadjuber/anti-slop#readme), read 2026-12-16: plugin installs for Claude
+  Code, Antigravity, Codex and Cursor, plus npx skills; compatibility list ''Claude Code, Codex, Antigravity, OpenCode,
+  Cursor, Cline, Amp, Gemini CLI, Hermes, GitHub Copilot, Kimi Code, DeepSeek Harness''. other-host = Antigravity, Cline,
+  Amp, Hermes, Kimi Code, DeepSeek Harness.'

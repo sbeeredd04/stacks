@@ -1,0 +1,129 @@
+# Stacks Ledger entry (LOCKED v1.1). Added 2026-12-16 (additions hunt).
+schema_version: 1
+taxonomy_version: 2
+topics:
+- spec-driven
+- planning
+- multi-agent
+- git-workflow
+slug: ccpm
+name: CCPM
+category: stack
+one_line: Spec-driven project management skill system for agents using PRDs, GitHub Issues and Git worktrees for parallel
+  work
+url: https://github.com/automazeio/ccpm
+repo: https://github.com/automazeio/ccpm
+author: Automaze (automazeio)
+maintainer_handles: []
+license: MIT
+layers:
+- planning
+- spec
+- orchestration
+- ship
+shapes:
+- skills-pack
+hosts:
+- claude-code
+- codex
+- cursor
+- opencode
+- other-host
+postures:
+- spec-first
+- parallel-agents
+use_cases:
+- write-specs
+- coordinate-agents
+- ship-changes
+primary_use_case: write-specs
+repo_facts:
+  stars:
+    value: 8504
+    checked: '2026-12-16'
+    scope: repo
+  last_commit:
+    date: '2026-11-04'
+    branch: main
+    checked: '2026-12-16'
+    scope: default-branch
+    note: GitHub REST API commits endpoint, default-branch HEAD committer date, converted to America/Los_Angeles; fetched
+      2026-12-16.
+  archived: false
+disclosures: []
+evidence_tier: E1
+evidence_search:
+  date: '2026-12-16'
+  checked:
+  - https://github.com/automazeio/ccpm
+  - https://github.com/automazeio/ccpm/blob/HEAD/README.md
+  note: 'Additions hunt 2026-12-16: README fetched via the GitHub API (15918 bytes) and read for install, hosts and evidence;
+    web search run 2026-12-16 for: ''automazeio ccpm benchmark eval''. Search found only the repo itself; the project
+    benchmark is in the README.'
+evidence:
+- id: ev1
+  kind: project-eval-report
+  url: https://github.com/automazeio/ccpm/blob/HEAD/README.md
+  date: '2026-03-18'
+  scopes:
+  - vs-no-stack-baseline
+  independent: false
+  meets_bar: false
+  note: 'README ''Benchmark'' (first added in commit 4321569, 2026-03-18): ''structured evals comparing CCPM-equipped
+    agents vs baseline (no skill)'': PRD creation 4/4 vs 2/4, issue execution 4/4 vs 0/4, standup 3/3 vs 1/3; overall
+    100% vs 27.7%. No method link, model or cost found in the README.'
+ledger:
+  L1:
+    cell: ◐
+    link: https://github.com/automazeio/ccpm/blob/HEAD/README.md
+    note: 'Project README (ev1): with vs without the skill, 11 scenario checks, overall 100% vs 27.7%; behavior checks,
+      no cost and no method link, so not a pass-rate-and-cost comparison.'
+    source: project-published
+  L2:
+    cell: ○
+    link: null
+    note: 'README read 2026-12-16: no verifier or review step that cannot edit the work, and no measured catch or false-pass
+      rate.'
+  L3:
+    cell: ○
+    link: null
+    note: 'README read 2026-12-16: no hooks, scripts or CI that block an agent action, and no enforcement test.'
+  L4:
+    cell: ○
+    link: null
+    note: 'README read 2026-12-16: no documented headless run with an explicit stop rule and cost cap.'
+  L5:
+    cell: ○
+    link: null
+    note: 'README read 2026-12-16: no published tokens or dollars per task, and no context bill.'
+  L6:
+    cell: ◐
+    link: https://github.com/automazeio/ccpm#readme
+    note: 'Public install steps in the README and documented support for: claude-code, codex, cursor, opencode and other
+      hosts named in hosts_note. Docs only; no published install test or matrix found.'
+    source: project-published
+  L7:
+    cell: ○
+    link: null
+    note: 'README read 2026-12-16: no schedule, GitHub-event or CI-failure trigger documented.'
+  L8:
+    cell: '?'
+    link: null
+    note: Not checked in the 2026-12-16 additions hunt; launch policy keeps L8 at '?'.
+notable_feature: 'README: turns ideas into PRDs, PRDs into epics, epics into GitHub issues, and issues into parallel
+  work in Git worktrees, with a local-vs-GitHub split for what syncs.'
+claims_checked:
+- claim: '''89% less time lost to context switching'' and ''75% reduction in bug rates'' (teams using this system report)'
+  source_url: https://github.com/automazeio/ccpm/blob/HEAD/README.md
+  status: unconfirmed
+  note: No data or method linked in the README.
+  date: '2026-12-16'
+reviewed_by: []
+sources:
+- https://github.com/automazeio/ccpm
+- https://github.com/automazeio/ccpm/blob/HEAD/README.md
+- https://github.com/automazeio/ccpm#readme
+added: '2026-12-16'
+checked_on: '2026-12-16'
+hosts_note: 'README (https://github.com/automazeio/ccpm#readme), read 2026-12-16: ''Works with Factory, Claude Code,
+  Amp, OpenCode, Codex, Cursor, and more'' (Agent Skills standard). other-host = Factory, Amp.'
