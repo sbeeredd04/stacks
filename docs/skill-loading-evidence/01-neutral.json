@@ -1,0 +1,52 @@
+{
+  "session": "01-neutral",
+  "prompt": "What is 2 + 2? Reply with just the number.",
+  "claude_code_version": "2.1.326",
+  "model": "claude-sonnet-5-5",
+  "permission_mode": "default",
+  "stacks_skill_listed_at_start": true,
+  "skills_listed_at_start": [
+    "stacks",
+    "deep-research",
+    "design",
+    "design-sync",
+    "dataviz",
+    "update-config",
+    "verify",
+    "debug",
+    "code-review",
+    "simplify",
+    "batch",
+    "fewer-permission-prompts",
+    "doctor",
+    "loop",
+    "schedule",
+    "claude-api",
+    "workflow-authoring",
+    "run",
+    "run-skill-generator",
+    "plugin-authoring"
+  ],
+  "tool_calls": [],
+  "transcript": [
+    {
+      "role": "assistant",
+      "text": "4"
+    }
+  ],
+  "final_reply": "4",
+  "num_turns": 1,
+  "total_cost_usd": 0.069902,
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 17467,
+    "cache_read_input_tokens": 0,
+    "output_tokens": 3,
+    "web_fetch_requests": 0
+  },
+  "permission_denials": [],
+  "is_error": false,
+  "skills_dir_after": [
+    "stacks"
+  ]
+}
