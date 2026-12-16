@@ -31,97 +31,83 @@ repo_facts:
     branch: main
     checked: 2026-12-14
     scope: default-branch
-    note: "Latest entry of the GitHub commits Atom feed for the default branch, converted to America/Los_Angeles. Unmerged branch: feat/factory-v2."
+    note: "Latest entry of the GitHub commits Atom feed for the default branch, converted to America/Los_Angeles. Main holds one commit, df8fe6d (v1.0.0, 2026-12-13); the feat/factory-v2 branch no longer exists."
   archived: false
 disclosures:
 - author-entry
 evidence_tier: NR
 evidence_search:
-  date: '2026-12-03'
+  date: '2026-12-16'
   checked:
   - https://github.com/sbeeredd04/software-factory
-  note: Author entry. Public repo README only. No numbers recorded (pilot results not cited).
+  - https://github.com/sbeeredd04/software-factory/tree/df8fe6d8e98deb8709c19d0a5e7f22e4e2909ca0
+  note: Author entry. Public repo README and docs/ARCHITECTURE.md at v1.0.0 (commit df8fe6d). No numbers recorded (pilot results not cited).
 evidence: []
 ledger:
   L1:
-    cell: ◐
-    link: https://github.com/sbeeredd04/software-factory/tree/feat/factory-v2
-    note: Self-scored. Public v2 README (feat/factory-v2) describes an A/B bench in bench/ (Claude Code alone vs
-      Claude Code with the factory, five tasks, one fresh Docker container per trial). It states that the dry run
-      (no model calls) passes and that 'No real trial has run yet, so cost and results are unknown.' Skill evals
-      are written but not yet run. Re-check against the branch README before launch.
-    source: project-published
+    cell: ○
+    link: https://github.com/sbeeredd04/software-factory/blob/df8fe6d8e98deb8709c19d0a5e7f22e4e2909ca0/README.md
+    note: 'Self-scored. The v1.0.0 README on main (commit df8fe6d, 2026-12-13) says head-to-head results against other setups are not published yet and makes no claim about accuracy or speed beyond its checks. The plugin eval suites are written and have not been run. That commit has no bench against a no-stack baseline.'
     self_scored: true
   L2:
     cell: ◐
-    link: https://github.com/sbeeredd04/software-factory/tree/feat/factory-v2
-    note: Self-scored. Public v2 README describes acceptance examples frozen before build, with a hook that stops
-      the builder editing them, and a verifier agent with no write tools. No measured false-done or catch rate is
-      published.
+    link: https://github.com/sbeeredd04/software-factory/blob/df8fe6d8e98deb8709c19d0a5e7f22e4e2909ca0/plugins/factory/agents/verifier.md
+    note: 'Self-scored. At commit df8fe6d, factory verify runs the tests a change adds on the base and on the change, frozen acceptance examples cannot be edited by the agent that builds against them, and the verifier and reviewer agents have no Write or Edit tool. No measured false-done or catch rate is published.'
     source: project-published
     self_scored: true
   L3:
     cell: ◐
-    link: https://github.com/sbeeredd04/software-factory/tree/feat/factory-v2
-    note: Self-scored. Public v2 README describes hooks, a kernel CLI covered by pytest, and scripts/check.sh. Live-session
-      hook behavior and plugin install are listed as 'not yet verified.'
+    link: https://github.com/sbeeredd04/software-factory/blob/df8fe6d8e98deb8709c19d0a5e7f22e4e2909ca0/README.md
+    note: 'Self-scored. At commit df8fe6d, a PreToolUse guard hook denies writes to frozen examples and kernel files, and the README lists the kernel CLI (pytest suite), the skill linter and the module checks as run by scripts/check.sh and CI on every change. Install with dependency enforcement and claude plugin validate are listed as not yet verified end to end.'
     source: project-published
     self_scored: true
   L4:
     cell: ○
-    link: https://github.com/sbeeredd04/software-factory/tree/feat/factory-v2
-    note: Self-scored. Public v2 README lists a zero-prompt full ticket and an unattended multi-ticket loop as 'not
-      yet verified,' and event triggers as not built. No published unattended result.
+    link: https://github.com/sbeeredd04/software-factory/blob/df8fe6d8e98deb8709c19d0a5e7f22e4e2909ca0/README.md
+    note: 'Self-scored. The df8fe6d README describes a loop that continues through the backlog with factory next, with unattended sessions parking questions and moving on. It lists whether a full ticket runs from ask to merge with no permission prompt as not yet verified end to end. No published unattended result.'
     self_scored: true
   L5:
     cell: ○
-    link: https://github.com/sbeeredd04/software-factory/tree/feat/factory-v2
-    note: Self-scored. Public v2 README says cost and results are unknown because no real bench trial had been published
-      there. Re-check against the branch README before launch.
+    link: https://github.com/sbeeredd04/software-factory/blob/df8fe6d8e98deb8709c19d0a5e7f22e4e2909ca0/README.md
+    note: 'Self-scored. The df8fe6d README publishes no cost, token or context-footprint figures, and says head-to-head results are not published yet.'
     self_scored: true
   L6:
     cell: ○
-    link: https://github.com/sbeeredd04/software-factory/tree/feat/factory-v2
-    note: Self-scored. Public v2 README lists plugin install, claude plugin validate, SessionStart hook output,
-      and bin/ on PATH as 'not yet verified.' The main-branch v0.1.0 README also lists some installer paths as unverified.
+    link: https://github.com/sbeeredd04/software-factory/blob/df8fe6d8e98deb8709c19d0a5e7f22e4e2909ca0/README.md
+    note: 'Self-scored. The df8fe6d README gives a plugin-marketplace install and INSTALL.md, but lists install from the marketplace with dependency enforcement and claude plugin validate as not yet verified end to end. Known limit from that README: claude.ai and Cowork do not install the factory plugin because it ships a bin/ directory.'
     self_scored: true
   L7:
     cell: ○
-    link: https://github.com/sbeeredd04/software-factory/tree/feat/factory-v2
-    note: Self-scored. Public v2 README says event triggers and GitHub Action wiring are not built.
+    link: https://github.com/sbeeredd04/software-factory/blob/df8fe6d8e98deb8709c19d0a5e7f22e4e2909ca0/docs/ARCHITECTURE.md#deferred
+    note: 'Self-scored. At commit df8fe6d, docs/ARCHITECTURE.md lists event triggers and GitHub Action wiring as deferred, to come after the core loop runs.'
     self_scored: true
   L8:
     cell: ◐
-    link: https://github.com/sbeeredd04/software-factory/tree/feat/factory-v2
-    note: Self-scored. The public v2 README is explicit about what is not yet run or verified. There is no published
-      evidence yet of removing features that did not help.
+    link: https://github.com/sbeeredd04/software-factory/blob/df8fe6d8e98deb8709c19d0a5e7f22e4e2909ca0/README.md
+    note: 'Self-scored. The df8fe6d README separates what CI checks from what is not yet verified end to end, and makes no claim beyond those checks. There is no published evidence yet of removing features that did not help.'
     source: project-published
     self_scored: true
 notable_feature: Acceptance examples frozen before build, with a hook; a verifier that has no write tools. Unranked
   author entry.
-known_limits: 'Public v2 README status, self-reported: evals written but not yet run; A/B bench dry-run only, with
-  no published trial results on that README; plugin install, validate, and a zero-prompt ticket not yet verified;
-  event triggers and GitHub Action wiring not built. v2 is on branch feat/factory-v2 and is not the default branch.
-  0 stars as of 2026-12-03. main last commit 2026-10-16 (slow).'
+known_limits: 'Public README at v1.0.0 (main, commit df8fe6d, 2026-12-13), self-reported: plugin eval suites written but not run; install from the marketplace with dependency enforcement and claude plugin validate not verified end to end; a full ticket from ask to merge with no permission prompt not verified; head-to-head results not published; event triggers and GitHub Action wiring deferred. The factory plugin ships a bin/ directory, so claude.ai and Cowork do not install it. 0 stars as of 2026-12-14.'
 claims_checked:
 - claim: The public repository has 0 GitHub stars.
   source_url: https://github.com/sbeeredd04/software-factory
   status: confirmed
   date: '2026-12-03'
   note: Confirmed via the public GitHub REST API on 2026-12-03.
-- claim: Evals are written but not yet run, and the A/B bench has had no real trial published on the v2 README.
-  source_url: https://github.com/sbeeredd04/software-factory/tree/feat/factory-v2
+- claim: Plugin eval suites are written but not yet run, and no head-to-head results are published on the v1.0.0 README.
+  source_url: https://github.com/sbeeredd04/software-factory/blob/df8fe6d8e98deb8709c19d0a5e7f22e4e2909ca0/README.md
   status: confirmed
-  date: '2026-12-03'
-  note: Confirmed against the public feat/factory-v2 README status section, as recorded in the 2026-12-03 research
-    notes. Re-check before launch.
+  date: '2026-12-16'
+  note: 'Confirmed against the Status section of README.md at commit df8fe6d (v1.0.0, main, 2026-12-13). The feat/factory-v2 branch cited on 2026-12-03 no longer exists.'
 reviewed_by: []
 sources:
 - https://github.com/sbeeredd04/software-factory
 - https://github.com/sbeeredd04/software-factory/blob/HEAD/README.md
-- https://github.com/sbeeredd04/software-factory/tree/feat/factory-v2
+- https://github.com/sbeeredd04/software-factory/tree/df8fe6d8e98deb8709c19d0a5e7f22e4e2909ca0
 added: '2026-12-03'
-checked_on: '2026-12-03'
+checked_on: '2026-12-16'
 take:
   by: sri
   verdict: daily-driver
