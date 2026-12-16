@@ -2,8 +2,8 @@
 schema_version: 1
 taxonomy_version: 2
 topics:
+- catalog
 - mcp-servers
-- prompting
 slug: openai-plugins
 name: OpenAI plugins (Codex marketplace)
 category: plugin

@@ -2,6 +2,7 @@
 schema_version: 1
 taxonomy_version: 2
 topics:
+- observability
 - token-efficiency
 slug: codexbar
 name: CodexBar

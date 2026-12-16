@@ -171,7 +171,7 @@ Sri's opinions. They do not change any tier, order, or evidence cell.
 | [context-mode](https://github.com/mksglu/context-mode) · seed | E1 | ◐ | – | ◐ | – | ◐ | ◐ | – | ? | 40,117 | 2026-12-14 | active | 2026-12-13 |
 | [Context7](https://github.com/upstash/context7) · seed | E1 | ◐ | – | ○ | – | ◐ | ◐ | – | ? | 66,404 | 2026-12-14 | active | 2026-12-13 |
 | [Playwright MCP](https://github.com/microsoft/playwright-mcp) · seed | E1 | ◐ | ○ | ○ | ○ | ◐ | ◐ | – | ? | 41,022 | 2026-12-14 | active | 2026-12-13 |
-| [Repomix](https://github.com/yamadashy/repomix) · seed | E1 | ○ | – | ○ | – | ◐ | ◐ | – | ? | 29,963 | 2026-12-16 | active | 2026-12-16 |
+| [Repomix](https://github.com/yamadashy/repomix) · seed · Contested | E1 | ○ | – | ○ | – | ◐ | ◐ | – | ? | 29,963 | 2026-12-16 | active | 2026-12-16 |
 | [Serena](https://github.com/oraios/serena) · seed | E1 | ○ | – | ○ | – | ○ | ◐ | – | ? | 32,230 | 2026-12-14 | active | 2026-12-13 |
 | [Framelink Figma MCP](https://github.com/GLips/Figma-Context-MCP) · seed | E0 | ○ | – | ○ | – | ○ | ◐ | – | ? | 16,441 | 2026-06-24 | stale | 2026-12-13 |
 | [GitHub MCP Server](https://github.com/github/github-mcp-server) · seed | E0 | ○ | ○ | ○ | ○ | ○ | ◐ | ○ | ? | 35,271 | 2026-12-14 | active | 2026-12-13 |
@@ -2339,22 +2339,24 @@ Packs a repository into a single AI-friendly file; also runs as an MCP server an
 - Layers: cross-cutting; shapes: cli, mcp-server, plugin; hosts: claude-code, codex, cursor, copilot, other-host
 - Primary use: onboard-codebase; checked on 2026-12-16
 
+Contested: Repomix's --compress (Tree-sitter compression) 'reduces token usage by ~70%'. Sources: [ev1](https://qiita.com/kai_kou/items/206bcbdd2eaed6e72627)
+
 | Cell | Value | Source | Note |
 |---|---|---|---|
 | L1 | ○ |  | README read 2026-12-16 (86166 bytes) reports no measured lift vs a no-stack baseline; the web search in evidence_search found none. |
 | L2 | – |  | n/a |
 | L3 | ○ |  | README read 2026-12-16: no hooks, scripts or CI that block an agent action, and no enforcement test. |
 | L4 | – |  | n/a |
-| L5 | ◐ | [link](https://qiita.com/kai_kou/items/206bcbdd2eaed6e72627) | README: --compress 'reduces token usage by ~70%' (no method linked). Third-party (ev1): repomix 688,856 vs 665,019 tokens with --compress on psf/requests. Footprint figures only; not reviewed. |
+| L5 | ◐ | [link](https://qiita.com/kai_kou/items/206bcbdd2eaed6e72627) | README: --compress 'reduces token usage by ~70%' (no method linked; marked experimental). Third-party (ev1, Qiita 2026-07-31): 688,856 -> 665,019 tokens (3.5% fewer) on the whole psf/requests repo; 125,282 -> 101,445 (19.0% fewer) with asset files removed. Recorded as contradicting the ~70% claim; not reviewed. |
 | L6 | ◐ | [link](https://github.com/yamadashy/repomix#readme) | Public install steps in the README and documented support for: claude-code, codex, cursor, copilot and other hosts named in hosts_note. Docs only; no published install test or matrix found. |
 | L7 | – |  | n/a |
 | L8 | ? |  | Not checked in the 2026-12-16 additions hunt; launch policy keeps L8 at '?'. |
 
 Evidence:
-- ev1 (third-party-measurement, 2026-07-31): [link](https://qiita.com/kai_kou/items/206bcbdd2eaed6e72627) Four repo-packing CLIs on psf/requests (commit 414f051, 128 files), tokens counted with tiktoken o200k_base: repomix 1.17.0 688,856 tokens; repomix --compress 665,019 (about 3.5% fewer); spread across tools 167,232 to 728,914 (4.4x), which the author attributes mainly to default file-exclusion behavior. Recorded as mixed pending a reviewer read: the measured compress saving is far below the README's ~70% figure, but on a corpus whose size the author attributes mostly to one default-included file.
+- ev1 (third-party-measurement, 2026-07-31): [link](https://qiita.com/kai_kou/items/206bcbdd2eaed6e72627) Qiita (2026-07-31), re-read 2026-12-16. Same metric as the README headline (token count of Repomix output with --compress vs without, tiktoken o200k_base, repomix 1.17.0, psf/requests at 414f051, --style markdown, median of 3 runs), and far below ~70%. Whole repo (128 files): 688,856 -> 665,019 tokens, 3.5% fewer; the author notes an 883KB logo SVG (563,459 tokens by itself), which compression does not reduce, inflated the total. With ext/ assets removed (121 files): 125,282 -> 101,445, 19.0% fewer. Both runs are materially smaller than ~70%. Recorded as contradicts under the strict rubric (2026-12-16). Caveats: one Python repository, one version; the README marks --compress as experimental and links no method for the ~70% figure.
 
 Claims checked:
-- unconfirmed (2026-12-16): Tree-sitter compression 'reduces token usage by ~70%' [source](https://github.com/yamadashy/repomix/blob/HEAD/README.md)
+- contradicted (2026-12-16): Tree-sitter compression 'reduces token usage by ~70%' [source](https://qiita.com/kai_kou/items/206bcbdd2eaed6e72627)
 
 ### Serena
 

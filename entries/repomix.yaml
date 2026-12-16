@@ -62,18 +62,20 @@ evidence_search:
 evidence:
 - id: ev1
   kind: third-party-measurement
-  finding: mixed
+  finding: contradicts
   url: https://qiita.com/kai_kou/items/206bcbdd2eaed6e72627
   date: '2026-07-31'
   scopes:
   - cost-footprint
   independent: true
   meets_bar: false
-  note: 'Four repo-packing CLIs on psf/requests (commit 414f051, 128 files), tokens counted with tiktoken o200k_base:
-    repomix 1.17.0 688,856 tokens; repomix --compress 665,019 (about 3.5% fewer); spread across tools 167,232 to 728,914
-    (4.4x), which the author attributes mainly to default file-exclusion behavior. Recorded as mixed pending a reviewer
-    read: the measured compress saving is far below the README''s ~70% figure, but on a corpus whose size the author
-    attributes mostly to one default-included file.'
+  note: 'Qiita (2026-07-31), re-read 2026-12-16. Same metric as the README headline (token count of Repomix output with
+    --compress vs without, tiktoken o200k_base, repomix 1.17.0, psf/requests at 414f051, --style markdown, median of
+    3 runs), and far below ~70%. Whole repo (128 files): 688,856 -> 665,019 tokens, 3.5% fewer; the author notes an 883KB
+    logo SVG (563,459 tokens by itself), which compression does not reduce, inflated the total. With ext/ assets removed
+    (121 files): 125,282 -> 101,445, 19.0% fewer. Both runs are materially smaller than ~70%. Recorded as contradicts
+    under the strict rubric (2026-12-16). Caveats: one Python repository, one version; the README
+    marks --compress as experimental and links no method for the ~70% figure.'
 ledger:
   L1:
     cell: ○
@@ -97,8 +99,9 @@ ledger:
   L5:
     cell: ◐
     link: https://qiita.com/kai_kou/items/206bcbdd2eaed6e72627
-    note: 'README: --compress ''reduces token usage by ~70%'' (no method linked). Third-party (ev1): repomix 688,856
-      vs 665,019 tokens with --compress on psf/requests. Footprint figures only; not reviewed.'
+    note: 'README: --compress ''reduces token usage by ~70%'' (no method linked; marked experimental). Third-party (ev1,
+      Qiita 2026-07-31): 688,856 -> 665,019 tokens (3.5% fewer) on the whole psf/requests repo; 125,282 -> 101,445 (19.0%
+      fewer) with asset files removed. Recorded as contradicting the ~70% claim; not reviewed.'
     source: third-party-published
   L6:
     cell: ◐
@@ -117,9 +120,12 @@ ledger:
     note: Not checked in the 2026-12-16 additions hunt; launch policy keeps L8 at '?'.
 claims_checked:
 - claim: Tree-sitter compression 'reduces token usage by ~70%'
-  source_url: https://github.com/yamadashy/repomix/blob/HEAD/README.md
-  status: unconfirmed
-  note: No method linked; one third-party run (Qiita, 2026-07-31) measured about 3.5% on one corpus (see ev1).
+  source_url: https://qiita.com/kai_kou/items/206bcbdd2eaed6e72627
+  status: contradicted
+  note: Claim text is from the README (https://github.com/yamadashy/repomix/blob/HEAD/README.md), which marks --compress
+    as experimental and links no method. source_url is the contradicting third-party run, as the validator requires.
+    Qiita (2026-07-31, ev1) measured 3.5% fewer tokens on the whole psf/requests repo and 19.0% fewer with asset files
+    removed, same metric (--compress vs without).
   date: '2026-12-16'
 reviewed_by: []
 sources:
@@ -132,3 +138,10 @@ checked_on: '2026-12-16'
 hosts_note: 'README (https://github.com/yamadashy/repomix#readme), read 2026-12-16: MCP setup for Cursor and Claude Code,
   Claude Code plugins, and a Repomix Explorer skill for ''Claude Code, Cursor, Codex, GitHub Copilot''. other-host =
   Cline (MCP config example).'
+contested:
+  claim: Repomix's --compress (Tree-sitter compression) 'reduces token usage by ~70%'.
+  sources:
+  - url: https://qiita.com/kai_kou/items/206bcbdd2eaed6e72627
+    evidence_id: ev1
+    note: 'Qiita (2026-07-31): --compress cut tokens 3.5% on the whole psf/requests repo and 19.0% with asset files removed
+      (125,282 -> 101,445).'
