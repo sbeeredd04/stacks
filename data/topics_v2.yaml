@@ -29,6 +29,8 @@ topics:
   mcp-servers: "Model Context Protocol servers"
   browser-automation: "Driving a browser"
   evals: "Evals and benchmarks for agents"
+  catalog: "Curated lists or directories of other tools"
+  observability: "Tracing, logging and cost or usage reporting for agent runs"
 taxonomy_block: |
   # --- topics (LOCAL taxonomy v2 addition, 2026-12-16; not from the locked spec) ---
   # Subject tags an entry is about, stored per entry as `topics` (a list of 1-5 values from this list).
@@ -64,4 +66,6 @@ taxonomy_block: |
     mcp-servers: "Model Context Protocol servers"
     browser-automation: "Driving a browser"
     evals: "Evals and benchmarks for agents"
+    catalog: "Curated lists or directories of other tools"
+    observability: "Tracing, logging and cost or usage reporting for agent runs"
   # --- end topics ---

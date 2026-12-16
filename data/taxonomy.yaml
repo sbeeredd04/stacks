@@ -209,6 +209,8 @@ topics:
   mcp-servers: "Model Context Protocol servers"
   browser-automation: "Driving a browser"
   evals: "Evals and benchmarks for agents"
+  catalog: "Curated lists or directories of other tools"
+  observability: "Tracing, logging and cost or usage reporting for agent runs"
 # --- end topics ---
 
 # --- launch_policy (ported from rubric.md § 6; re-applied by scripts/sync_from_spec.sh) ---

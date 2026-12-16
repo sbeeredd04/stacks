@@ -28,7 +28,8 @@ def _run(run, path):
 def test_taxonomy_topics_list_matches_schema():
     topics = list(yaml.safe_load((ROOT / "data" / "taxonomy.yaml").read_text())["topics"])
     schema = json.loads((ROOT / "schema" / "entry.schema.json").read_text())
-    assert len(topics) == 28 and len(set(topics)) == 28
+    assert len(topics) == 30 and len(set(topics)) == 30
+    assert topics[-2:] == ["catalog", "observability"]
     assert schema["properties"]["topics"]["items"]["enum"] == topics
     assert schema["properties"]["taxonomy_version"] == {"enum": [1, 2]}
 

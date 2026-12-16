@@ -74,7 +74,9 @@
           "prompting",
           "mcp-servers",
           "browser-automation",
-          "evals"
+          "evals",
+          "catalog",
+          "observability"
         ]
       },
       "minItems": 1,

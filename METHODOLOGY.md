@@ -83,6 +83,8 @@ Taxonomy v2 adds `topics`: 1 to 5 values per entry from this controlled list, de
 | `mcp-servers` | Model Context Protocol servers |
 | `browser-automation` | Driving a browser |
 | `evals` | Evals and benchmarks for agents |
+| `catalog` | Curated lists or directories of other tools |
+| `observability` | Tracing, logging and cost or usage reporting for agent runs |
 
 `tags` is never stored in an entry. It is derived as category, then topics, shapes, hosts and primary use case, keeping the first occurrence of each value. The stacks skill index (`skills/stacks/index.tsv`) carries it as a comma-separated column, so an agent can match a vague ask without reading every entry.
 
