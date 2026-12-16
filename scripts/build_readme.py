@@ -340,6 +340,31 @@ def render_author(ctx: Ctx) -> str:
                       table(sorted(mine, key=lambda e: e["name"].lower()), ctx)])
 
 
+def render_install(ctx: Ctx) -> str:
+    """How to install the stacks skill (skills/stacks). The commands are the ones tests run."""
+    repo = ctx.site["repo"]
+    return "\n".join([
+        "## Install the stacks skill", "",
+        f"`skills/stacks` is an agent skill for this ledger. It carries a one-line index of all {len(ctx.entries)} entries "
+        "and reads a full entry only when you name one. It installs an entry's own skill or plugin only after you confirm, "
+        "and only from that entry's source repository. MIT, like everything in `skills/`.", "",
+        "Claude Code:", "",
+        "```sh",
+        f"git clone https://github.com/{repo}.git",
+        "sh stacks/scripts/install-skill.sh --claude   # copies skills/stacks to ~/.claude/skills/stacks",
+        "```", "",
+        "Codex, from the same clone:", "",
+        "```sh",
+        "sh stacks/scripts/install-skill.sh --codex    # copies skills/stacks to ~/.agents/skills/stacks",
+        "```", "",
+        "Add `--link` to symlink instead, so a `git pull` keeps the index current. Without the script: "
+        "`mkdir -p ~/.claude/skills && cp -R stacks/skills/stacks ~/.claude/skills/stacks`. "
+        "Then ask, for example, \"what does the stacks ledger have for code review?\" or \"add caveman from stacks\".", "",
+        "The index, `skills/stacks/index.tsv`, is generated from `entries/` by `scripts/build_skill_index.py`; "
+        "`scripts/check.sh` fails when it is stale.",
+    ])
+
+
 def render_details(ctx: Ctx) -> str:
     live, old, mine = _grouped(ctx)
     ordered = []
@@ -439,6 +464,7 @@ SECTIONS: list[tuple[str, Callable[[Ctx], str]]] = [
     ("ledger", render_ledger),     # one evidence table per category
     ("archive", render_archive),
     ("author", render_author),
+    ("install", render_install),   # how to install skills/stacks
     ("details", render_details),
     ("footer", render_footer),
 ]

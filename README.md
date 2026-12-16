@@ -182,6 +182,27 @@ Unranked (NR): the maintainer's own project. It stays out of the ranked tables. 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | [Software Factory](https://github.com/sbeeredd04/software-factory) · seed | NR | ○ | ◐ | ◐ | ○ | ○ | ○ | ○ | ◐ | 0 | 2026-12-13 | active | 2026-12-16 |
 
+## Install the stacks skill
+
+`skills/stacks` is an agent skill for this ledger. It carries a one-line index of all 88 entries and reads a full entry only when you name one. It installs an entry's own skill or plugin only after you confirm, and only from that entry's source repository. MIT, like everything in `skills/`.
+
+Claude Code:
+
+```sh
+git clone https://github.com/sbeeredd04/stacks.git
+sh stacks/scripts/install-skill.sh --claude   # copies skills/stacks to ~/.claude/skills/stacks
+```
+
+Codex, from the same clone:
+
+```sh
+sh stacks/scripts/install-skill.sh --codex    # copies skills/stacks to ~/.agents/skills/stacks
+```
+
+Add `--link` to symlink instead, so a `git pull` keeps the index current. Without the script: `mkdir -p ~/.claude/skills && cp -R stacks/skills/stacks ~/.claude/skills/stacks`. Then ask, for example, "what does the stacks ledger have for code review?" or "add caveman from stacks".
+
+The index, `skills/stacks/index.tsv`, is generated from `entries/` by `scripts/build_skill_index.py`; `scripts/check.sh` fails when it is stale.
+
 ## Entry details
 
 ### gstack
