@@ -1,0 +1,89 @@
+slug	name	one_line
+addyosmani-agent-skills	Agent Skills (Addy Osmani)	Engineering skills that package senior-engineer workflows and quality gates for coding agents
+agent-os	Agent OS	Injects codebase standards and writes specs for spec-driven development
+agent-rules	agent-rules (steipete)	Rules and knowledge files for working with agents such as Claude Code or Cursor (archived)
+agentic-project-management	Agentic Project Management (APM)	Spec-driven multi-agent framework for AI-assisted software engineering
+agentmemory	agentmemory	Persistent memory for AI coding agents with triple-stream retrieval
+ai-blueprint	AI Blueprint	File-backed, spec-driven AI coding workflow framework that keeps the developer in control
+aidd-framework	AIDD (AI-Driven Dev Framework)	Marketplace framework of plugins, agents, skills, hooks and templates for an AI-driven SDLC
+alirezarezvani-claude-skills	claude-skills (alirezarezvani)	Large collection of Claude Code skills, agents and plugins
+andrej-karpathy-skills	andrej-karpathy-skills	A single CLAUDE.md derived from Andrej Karpathy's observations on LLM coding pitfalls
+anthropic-official-plugins	Anthropic official plugins	Anthropic-managed plugin directory, including first-party plugins such as feature-dev, code-review, and ralph-loop
+anthropic-skills	Anthropic Agent Skills	Anthropic's public repository of Agent Skills
+archon	Archon	Open-source harness builder for AI coding aimed at deterministic, repeatable workflows
+awesome-cursorrules	awesome-cursorrules	Collection of .cursorrules configuration files for the Cursor editor
+benjamin-plus-skill	Benjamin-Plus	Token-efficiency skill for coding agents from JetBrains' own paired benchmark series
+bmad-method	BMad Method	Agile AI-driven development with PRD, architecture, stories, and role agents
+browser-harness	Browser Harness	Lets Claude Code, Codex or Cursor drive your real, logged-in Chrome
+caveman	Caveman	Output-brevity skill plus a local proxy that shrinks tool output the agent reads; install works across 30+ agents per its README
+cc-sdd	cc-sdd	Kiro-style spec-driven SDLC as Agent Skills, with autonomous implementation and per-task review
+ccusage	ccusage	CLI that reports token usage and cost from local coding-agent logs
+chrome-devtools-mcp	Chrome DevTools MCP	Chrome DevTools for coding agents: debug, inspect and automate a live Chrome over MCP
+claude-code-action	Claude Code Action	GitHub Action that runs Claude Code on PRs and issues to answer questions and implement changes
+claude-code-game-studios	Claude Code Game Studios	Game-dev studio setup for Claude Code: 49 agents, 75 workflow skills and a coordination hierarchy
+claude-code-hooks-mastery	Claude Code Hooks Mastery	Worked examples of every Claude Code hook event
+claude-code-router	Claude Code Router	Local control plane that routes coding-agent requests across models
+claude-code-templates	claude-code-templates	Registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings
+claude-context	Claude Context	Code-search MCP that indexes the whole codebase as context for coding agents
+claude-hud	claude-hud	Claude Code plugin showing context usage, active tools, running agents and todo progress
+claude-mem	claude-mem	Captures agent sessions, compresses them with AI and injects context into later sessions
+claude-squad	Claude Squad	Manages multiple terminal agents such as Claude Code, Codex, OpenCode and Amp in parallel
+claude-task-master	Taskmaster AI	Task-management system for AI coding agents, dropped into Cursor, Windsurf, Roo and others
+cmux	cmux	Ghostty-based macOS terminal with vertical tabs and notifications for running many coding agents
+code-review-graph	code-review-graph	Local code-intelligence graph for MCP and CLI so tools read only what matters
+codebase-memory-mcp	codebase-memory-mcp	Local code-intelligence graph of code, docs and infrastructure exposed to agents through MCP tools
+codegraph	CodeGraph	Pre-indexed code knowledge graph that auto-syncs on code changes, for many coding agents
+codex-plugin-cc	Codex plugin for Claude Code	Use Codex from Claude Code to review code or delegate tasks
+codexbar	CodexBar	Menu-bar usage stats for OpenAI Codex and Claude Code
+comet	Comet	Agent-skill harness that turns ideas into evaluated workflows (Native, Classic, SDK, Eval)
+compound-engineering	Compound Engineering	38-skill plugin built around brainstorm, plan, build, review, and capturing what you learned
+conductor	Conductor	Spec-driven development plugin: context, then spec and plan, then implement
+container-use	container-use	Isolated development environments so multiple coding agents can work safely in parallel
+contains-studio-agents	contains-studio agents	Claude Code subagent definitions the studio uses day to day
+context-mode	context-mode	Local plugin that keeps tool output out of the context window via a sandbox and SQLite FTS5 search
+context7	Context7	MCP server and platform giving coding agents up-to-date, version-specific library docs
+ecc	Everything Claude Code / ECC	Agent-harness performance optimization system of skills, memory, security, and research-first development, per its README
+elephant-goldfish-model	Elephant Goldfish Model (EGM)	Open-source plugin for designing and reviewing software with agents
+emilkowalski-skills	Emil Kowalski skills	Design and UI-engineering skills for designers and engineers
+eve	eve + Foreman template	Filesystem-first framework for durable AI agents, plus a Foreman template that plans, implements, reviews, and opens a draft PR
+factory-missions	Factory (Missions / Droids)	Hosted agent product whose Missions plan and orchestrate multi-feature work with milestones and validation
+figma-context-mcp	Framelink Figma MCP	MCP server that gives coding agents such as Cursor Figma layout information
+github-mcp-server	GitHub MCP Server	GitHub's official MCP server for repos, issues, PRs and Actions
+graphify	graphify	Turns a codebase and its docs into a queryable knowledge graph via a /graphify skill
+gsd-core	GSD Core	Context-engineering and spec-driven system that uses a fresh context per phase to fight context rot
+gstack	gstack	Role-based software factory of review, QA, ship, and retro skills, plus a destructive-command guard
+hallmark	hallmark	Design skill for Claude Code, Cursor and Codex aimed at avoiding generic AI-looking UI
+headroom	Headroom	Compresses tool outputs, logs, files and RAG chunks before they reach the model
+herdr	herdr	Runtime that coding agents live on
+i-have-adhd	i-have-adhd	Skill that makes the coding agent lead with the answer instead of burying it
+impeccable	Impeccable	Design-vocabulary skills to steer, critique and audit agent-built UI before it ships
+jsmastery-skills	JS Mastery skills	Agent Skills taking a change from scope to shipped, verified, documented code, one skill per phase
+killer-saas	killer-saas	Agentic pipeline from PRD and stories to per-story research, plan, execute, fresh-context review and ship
+mattpocock-skills	Matt Pocock skills	Small composable engineering skills from the author's own .agents directory
+oh-my-claudecode	oh-my-claudecode	Teams-first multi-agent orchestration for Claude Code
+oh-my-openagent	oh-my-openagent (OmO)	Agent harness add-on triggered by keywords in the prompt
+open-code-review	Open Code Review	Hybrid code-review tool: deterministic pipelines plus an LLM agent for line-level PR comments
+openai-plugins	OpenAI plugins (Codex marketplace)	OpenAI's plugins repository, used as the Codex plugin marketplace
+openai-skills	OpenAI Codex skills catalog	Skills catalog for Codex
+openspec	OpenSpec	Lightweight spec-driven development layer, described as fluid rather than rigid, and brownfield-first
+orca	Orca	Runs a fleet of coding-agent bots (Claude Code, Codex and others) on your own subscription, desktop and mobile
+paseo	Paseo	Orchestrates multiple coding agents from desktop and mobile
+planning-with-files	planning-with-files	File-based persistent planning for coding agents; plans on disk survive /clear, compaction or crashes
+playwright-mcp	Playwright MCP	MCP server that lets agents drive a browser through Playwright accessibility snapshots
+ponytail	Ponytail	'Lazy senior dev' skill: smallest complete change, with review and audit commands; one core prompt adapted to many agents
+pstack	pstack	Rigorous-engineering skills for Cursor and Claude Code; /poteto-mode picks a playbook. Stars shown are the parent repo cursor/plugins'
+rtk	rtk (Rust Token Killer)	CLI proxy and PreToolUse hook that compresses dev-command output before the agent reads it
+ruflo	Ruflo	Agent meta-harness for Claude Code and Codex, described as supporting swarms and coordinated workflows
+serena	Serena	MCP toolkit giving agents symbol-level semantic retrieval and editing
+skillsbench	SkillsBench	Benchmark that evaluates how well skills work and how effectively agents use them
+software-factory	Software Factory	Claude Code plugin with an intent log, a per-ticket loop, frozen acceptance cases, and a read-only verifier
+spec-kit	Spec Kit	Spec-driven toolkit with process templates for build, bug fix, and idea assessment
+spec-workflow-mcp	Spec Workflow MCP	MCP server with structured spec-driven development workflow tools and a dashboard
+superclaude	SuperClaude Framework	Configuration framework adding commands, cognitive personas and methodologies to Claude Code
+superpowers	Superpowers	Skills-based methodology: brainstorm, design sign-off, plan, and subagent TDD
+taste-skill	Taste Skill	Agent skills for art direction, reference images and a browser check instead of generic AI pages
+ui-ux-pro-max	UI UX Pro Max	Design-intelligence skill for building UI/UX across platforms, with a saved design system
+understand-anything	Understand Anything	Turns a codebase into an interactive knowledge graph to explore, search and question
+vibe-kanban	Vibe Kanban	Kanban-style manager for running Claude Code, Codex or other agents on tasks
+voltagent-subagents	awesome-claude-code-subagents	Collection of 100+ specialized Claude Code subagents
+wshobson-agents	wshobson/agents	Plugin, agent, and skill marketplace for several coding-agent hosts, with 93 plugins per its README
